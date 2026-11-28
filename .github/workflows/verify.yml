@@ -27,9 +27,12 @@ jobs:
       - name: Scanner page draws in every plan state (headless browser)
         # renders docs/scanner.html with this code in each plan state (in stocks, cash, TLT, DBMF, the whipsaw switch,
         # signal day, trade night, missing data, short lists) and fails on any script error (scripts/check_page.py)
+        # uses the Chrome already on GitHub's runners (Playwright can't install its own browser on every runner image)
         run: |
           pip install -q playwright==1.55.0
-          python -m playwright install --with-deps chromium
+          export CHROMIUM_PATH=$(command -v google-chrome || command -v google-chrome-stable || command -v chromium || command -v chromium-browser || true)
+          echo "browser: ${CHROMIUM_PATH:-Playwright's own}"
+          if [ -z "$CHROMIUM_PATH" ]; then python -m playwright install chromium; fi
           python scripts/check_page.py --states
       - name: Verify any committed documents
         run: |

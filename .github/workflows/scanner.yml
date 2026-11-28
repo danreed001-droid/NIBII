@@ -268,7 +268,9 @@ jobs:
         continue-on-error: true
         timeout-minutes: 10
         run: |
-          pip install -q playwright==1.55.0 && python -m playwright install --with-deps chromium
+          pip install -q playwright==1.55.0
+          export CHROMIUM_PATH=$(command -v google-chrome || command -v google-chrome-stable || command -v chromium || command -v chromium-browser || true)
+          if [ -z "$CHROMIUM_PATH" ]; then python -m playwright install chromium; fi
           python scripts/check_page.py --log
 
       - name: Commit and push the dashboard
