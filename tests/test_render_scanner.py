@@ -426,3 +426,22 @@ def test_holding_card_lookups_are_defined_before_the_plans_holdings_are_drawn():
     draw = page.index("box.innerHTML = PH.map(function (h) { return holdCard(h, true); })")
     for name in ('var ES_HELD = ', 'var VB = ', 'var GR = '):
         assert page.index(name) < draw, name
+
+
+def test_every_top_level_step_of_the_page_script_is_guarded():
+    # Nov 28, 2026: one failing step used to blank every section after it; now each runs through __g
+    import render_scanner as _rs
+    page = _rs.PAGE
+    assert 'var __errs = window.__scannerErrors = [];' in page and "__g('error note'" in page
+    assert page.count('__g("L') >= 90
+
+
+def test_check_page_states_cover_the_plan_modes():
+    import importlib.util as _iu, os as _os
+    sp = _iu.spec_from_file_location('check_page', _os.path.join(_os.path.dirname(__file__), '..', 'scripts', 'check_page.py'))
+    m = _iu.module_from_spec(sp); sp.loader.exec_module(m)
+    D = {'asOf': '2026-11-27', 'holdings': [1, 2, 3], 'planHoldings': [1], 'story': {}, 'plan': {'auto': {'rotation': {'mode': 'boost', 'earnsell': {}}}}}
+    st = m.states(D)
+    assert {'mode CASH', 'mode TLT', 'mode DBMF', 'whipsaw switch', 'signal day', 'missing extras', 'short lists'} <= set(st)
+    assert st['mode CASH']['plan']['auto']['rotation']['mode'] == 'CASH' and D['plan']['auto']['rotation']['mode'] == 'boost'
+    assert 'earnsell' not in st['missing extras']['plan']['auto']['rotation'] and st['short lists']['planHoldings'] == []
