@@ -416,3 +416,13 @@ def test_clock_script_has_no_clashing_function_names():
     import re
     names = re.findall(r'\bfunction\s+([A-Za-z_$][\w$]*)\s*\(', render_scanner.CLOCK_JS)
     assert [n for n, c in collections.Counter(names).items() if c > 1] == []
+
+
+def test_holding_card_lookups_are_defined_before_the_plans_holdings_are_drawn():
+    # Nov 27, 2026: the plan's holdings were drawn before ES_HELD / VB / GR existed; with the plan back in stocks the
+    # first card threw and every section after it came up blank
+    import render_scanner as _rs
+    page = _rs.PAGE
+    draw = page.index("box.innerHTML = PH.map(function (h) { return holdCard(h, true); })")
+    for name in ('var ES_HELD = ', 'var VB = ', 'var GR = '):
+        assert page.index(name) < draw, name

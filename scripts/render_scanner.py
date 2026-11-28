@@ -1802,6 +1802,13 @@ __ISSUES__
     return '<svg class="spark" viewBox="0 0 ' + w + ' ' + h + '" preserveAspectRatio="none" aria-hidden="true"><path d="' + d + '" style="stroke:' + c + '" vector-effect="non-scaling-stroke"></path></svg>';
   }
 
+  // the lookups the holding cards read (defined before the plan's holdings are drawn: a card drawn earlier
+  // found them undefined and the script stopped, blanking every section after it)
+  var ES_HELD = (D.plan && D.plan.auto && D.plan.auto.rotation && D.plan.auto.rotation.earnsell && D.plan.auto.rotation.earnsell.held) || {};
+  var GR = D.sectorRsi || null, GSEC = {'Information Technology': 'XLK', 'Technology': 'XLK', 'Communication Services': 'XLC', 'Consumer Discretionary': 'XLY',
+    'Consumer Cyclical': 'XLY', 'Consumer Staples': 'XLP', 'Consumer Defensive': 'XLP', 'Energy': 'XLE', 'Financials': 'XLF', 'Financial Services': 'XLF',
+    'Health Care': 'XLV', 'Healthcare': 'XLV', 'Industrials': 'XLI', 'Materials': 'XLB', 'Basic Materials': 'XLB', 'Real Estate': 'XLRE', 'Utilities': 'XLU'};
+  var VB = D.volBreak || {};
   // holdings
   $('hold-hint').textContent = 'the basic ranking only, not your plan (your plan’s stocks are above)' + (D.signalDay ? ' · after Monday’s trades' : '') + ' · 6-1m = return from 6 months to 1 month ago';
   var PART = (function () { var RT0 = D.plan && D.plan.auto && D.plan.auto.rotation, W0 = RT0 && RT0.whip; return W0 && W0.half && (W0.part == null ? 0.5 : W0.part) < 1 ? 1 - (W0.part == null ? 0.5 : W0.part) : 1; })();   // the stock part of the account
@@ -1849,10 +1856,6 @@ __ISSUES__
     if (!h.earn || !D.asOf) return null;
     return Math.round((Date.parse(h.earn.slice(0, 10)) - Date.parse(D.asOf.slice(0, 10))) / 864e5);
   }
-  var ES_HELD = (D.plan && D.plan.auto && D.plan.auto.rotation && D.plan.auto.rotation.earnsell && D.plan.auto.rotation.earnsell.held) || {};
-  var GR = D.sectorRsi || null, GSEC = {'Information Technology': 'XLK', 'Technology': 'XLK', 'Communication Services': 'XLC', 'Consumer Discretionary': 'XLY',
-    'Consumer Cyclical': 'XLY', 'Consumer Staples': 'XLP', 'Consumer Defensive': 'XLP', 'Energy': 'XLE', 'Financials': 'XLF', 'Financial Services': 'XLF',
-    'Health Care': 'XLV', 'Healthcare': 'XLV', 'Industrials': 'XLI', 'Materials': 'XLB', 'Basic Materials': 'XLB', 'Real Estate': 'XLRE', 'Utilities': 'XLU'};
   function grpLines(h) {   // the stock's sector and theme: RSI tonight and 6-month return (Sector and theme RSI section)
     if (!GR || !GR.hist) return '';
     var H = GR.hist, e = H.dates.length - 1, out = '';
@@ -1868,7 +1871,6 @@ __ISSUES__
     if (g && H.themes[g]) out += line('Theme', g, H.themes[g][e], (H.r6t || {})[g] ? H.r6t[g][e] : null, g + ' (' + (H.n[g] || '?') + ' S&P 500 stocks): 14-day RSI and 6-month return of their equal-weight index');
     return out ? '<div class="grp-box">' + out + '</div>' : '';
   }
-  var VB = D.volBreak || {};
   function vbTag(t) {   // heavy-volume break warning (mtl/volbreak.py): information only, the plan does not act on it
     var v = VB[t];
     if (!v) return '';
