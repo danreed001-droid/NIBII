@@ -1,0 +1,126 @@
+"""Open the scanner page in a real browser (headless Chromium, via Playwright) and check that its script ran cleanly.
+
+    python scripts/check_page.py                     # docs/scanner.html as it is
+    python scripts/check_page.py --states            # instead: redrawn by this code in each plan state from the page's data:
+                                                     # in stocks, cash, TLT, DBMF, the whipsaw switch, a signal
+                                                     # day, a trade night, missing data and an empty plan list
+    python scripts/check_page.py --log               # on a failure, also add a line to the issues log
+
+Every top-level step of the page's script runs through a guard (render_scanner.py, since Nov 28, 2026): a step that
+throws is noted at the top of the page and in window.__scannerErrors instead of blanking every section after it. This
+check reads that list and any uncaught page error, and exits 1 when either has anything. Network requests other than
+the page's own files are blocked, so it runs offline; failures to fetch those files don't count.
+
+Needs `pip install playwright` and `python -m playwright install chromium` (the Verify and Top 5 Strongest workflows
+install them). Without them it says so and exits 0, so a missing browser never blocks a run."""
+import copy
+import json
+import os
+import re
+import sys
+import tempfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PAGE = os.path.join(ROOT, 'docs', 'scanner.html')
+IGNORE = re.compile(r'Failed to load resource|Fetch API cannot load|net::ERR_|file://', re.I)
+SECTIONS = ('plan-holdings', 'holdings', 'trades', 'heat', 'dheat', 'story', 'you2')
+
+
+def scan_data(html):
+    m = re.search(r'<script type="application/json" id="scan-data">(.*?)</script>', html, re.S)
+    return json.loads(m.group(1).replace('<\\/', '</')) if m else None
+
+
+def states(D):
+    """{name: scan data} for each plan state, built from tonight's data."""
+    def rot(d):
+        return d['plan']['auto']['rotation']
+    out = {'as is': copy.deepcopy(D)}
+    for mode in ('CASH', 'TLT', 'DBMF', 'boost'):
+        d = copy.deepcopy(D)
+        rot(d)['mode'] = mode
+        out[f'mode {mode}'] = d
+    d = copy.deepcopy(D)
+    rot(d)['whip'] = dict(rot(d).get('whip') or {}, half='GLD', part=1.0)
+    out['whipsaw switch'] = d
+    d = copy.deepcopy(D)
+    d['signalDay'] = True
+    out['signal day'] = d
+    d = copy.deepcopy(D)
+    rot(d)['trade'] = d.get('asOf')
+    out['trade night'] = d
+    d = copy.deepcopy(D)
+    for k in ('story', 'volBreak', 'sectorRsi', 'marketClock', 'track', 'human', 'option'):
+        d.pop(k, None)
+    for k in ('earnsell', 'resist', 'candle', 'reentry', 'credit', 'fallgroup', 'crashrank'):
+        rot(d).pop(k, None)
+    out['missing extras'] = d
+    d = copy.deepcopy(D)
+    d['planHoldings'] = []
+    d['holdings'] = (d.get('holdings') or [])[:2]
+    out['short lists'] = d
+    return out
+
+
+def check(paths):
+    """{path: [problems]} for each page file."""
+    from playwright.sync_api import sync_playwright
+    out = {}
+    with sync_playwright() as pw:
+        exe = os.environ.get('CHROMIUM_PATH')   # a browser already on the machine (else Playwright's own)
+        browser = pw.chromium.launch(executable_path=exe) if exe else pw.chromium.launch()
+        for path in paths:
+            page = browser.new_page(viewport={'width': 420, 'height': 900})
+            probs = []
+            page.on('pageerror', lambda e, p=probs: p.append('uncaught: ' + str(e)[:300]))
+            page.on('console', lambda m, p=probs: p.append('console: ' + m.text[:300])
+                    if m.type == 'error' and not IGNORE.search(m.text) else None)
+            page.route('**/*', lambda r: r.continue_() if r.request.url.startswith('file:') else r.abort())
+            page.goto('file://' + os.path.abspath(path), wait_until='domcontentloaded')
+            page.wait_for_timeout(2000)
+            probs += ['section: ' + x for x in (page.evaluate('window.__scannerErrors || []') or [])]
+            if page.evaluate('window.__scannerErrors === undefined'):
+                probs.append('the page script never started (no error list)')
+            out[path] = probs
+            page.close()
+        browser.close()
+    return out
+
+
+def main(argv):
+    try:
+        import playwright  # noqa: F401
+    except ImportError:
+        print('check_page: Playwright is not installed here; skipped')
+        return 0
+    with open(PAGE) as f:
+        html = f.read()
+    files = {} if '--states' in argv else {'docs/scanner.html': PAGE}
+    tmp = None
+    if '--states' in argv:
+        D = scan_data(html)
+        if D is None:
+            print('check_page: no scan data in docs/scanner.html')
+            return 1
+        sys.path.insert(0, os.path.join(ROOT, 'scripts'))
+        import render_scanner as rs
+        tmp = tempfile.mkdtemp()
+        for name, d in states(D).items():
+            p = os.path.join(tmp, re.sub(r'\W+', '_', name) + '.html')
+            with open(p, 'w') as f:
+                f.write(rs.render(d))
+            files['state: ' + name] = p
+    res = check(list(files.values()))
+    bad = {k: res[p] for k, p in files.items() if res[p]}
+    for k, p in files.items():
+        print(('FAIL ' if res[p] else 'ok   ') + k + ('' if not res[p] else ': ' + ' | '.join(res[p])[:500]))
+    if bad and '--log' in argv:
+        import subprocess
+        what = '; '.join(f"{k}: {v[0]}" for k, v in bad.items())[:400]
+        subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', 'log_issue.py'), 'page',
+                        f"Part of tonight's scanner page failed to draw ({what}). The rest of the page shows; the plan is unaffected."])
+    return 1 if bad else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1:]))

@@ -830,11 +830,20 @@ __ISSUES__
 <script type="application/json" id="scan-data">__DATA__</script>
 <script>
 (function () {
-  var D = JSON.parse(document.getElementById('scan-data').textContent);
-  var SINCE = (D.rule && D.rule.start ? D.rule.start : '2020').slice(0, 4);
+  // Every top-level step below runs through __g: a step that throws is reported (console, and a note at the top of the
+  // page) instead of stopping the whole script and blanking every section after it (Nov 28, 2026 fix).
+  var __errs = window.__scannerErrors = [];
+  function __g(name, f) {
+    try { f(); } catch (e) {
+      __errs.push(name + ': ' + (e && e.message));
+      try { console.error('[scanner] a section failed to draw:', name, e); } catch (x) {}
+    }
+  }
+  var D; __g("L3 var D = JSON.parse(document.getElementById(scan-data).text", function () { D = JSON.parse(document.getElementById('scan-data').textContent); });
+  var SINCE; __g("L4 var SINCE = (D.rule && D.rule.start ? D.rule.start : 2020)", function () { SINCE = (D.rule && D.rule.start ? D.rule.start : '2020').slice(0, 4); });
   var RESIST_AUDIT = '61.5% a year from 2000 vs 60.4% without it, 63.3% vs 61.9% from 2010, 82.0% from 2016 and 122.5% from 2020 (the same as without it), worst drop −25% both, ahead in 3 years and behind in none (t-stat 1.6; the first version of Nov 13 made 61.7% and was behind in 2024)';
   // the track record and its figures come from the point-in-time backtest (data/track_record.json) when there is one
-  var TRK = D.track || null, TSINCE = TRK && TRK.start ? TRK.start.slice(0, 4) : SINCE;
+  var TRK, TSINCE; __g("L7 var TRK = D.track || null, TSINCE = TRK && TRK.start ? TRK.s", function () { TRK = D.track || null; TSINCE = TRK && TRK.start ? TRK.start.slice(0, 4) : SINCE; });
   function bt(k) { return TRK && TRK.stats && TRK.stats[k] ? TRK.stats[k] : null; }
   var NS = 'http://www.w3.org/2000/svg';
   function $(id) { return document.getElementById(id); }
@@ -1342,12 +1351,13 @@ __ISSUES__
       (B.prev != null ? ' (' + Math.round(B.prev * 100) + '% yesterday)' : '') + ' — ' + (broad ? '<b>a broad selloff</b>' : 'a narrow one') + ' by the ' + sh + '% line.</span>' +
       '<span class="muted"> A clue for your call, not a rule: at the 32 warnings since 2001, broad selloffs favoured going out (bonds + gold beat the plan in 10 of 15) and narrow ones favoured staying (the plan won 13 of 17); March 2020 was the broadest and still rebounded hard. As an automatic rule it cost 1–7 points a year, so it stays information only.</span>';
   }
-  document.addEventListener('click', function (e) {
+  __g("L515 document.addEventListener(click, function (e) { var b = e.", function () { document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('[data-wcall]');
     if (!b) return;
     var o = wcLoad(); o[D.asOf] = { c: b.getAttribute('data-wcall'), note: '', at: new Date().toISOString() }; wcSave(o);
     var el = document.getElementById('warn-call'), RT = D.plan && D.plan.auto && D.plan.auto.rotation;
     if (el && RT) el.outerHTML = warnCallNote(RT);
+  });
   });
   function rsiNote(W) {   // RSI(14) support-line break (information only)
     if (!W) return '';
@@ -1475,10 +1485,11 @@ __ISSUES__
   var ARW = { up: '▲', down: '▼', chop: '◆' };
   function trend(tr) { if (!tr) return '<span class="muted">–</span>'; return '<span class="tr" title="weekly / daily structure"><span>W <i class="' + (tr[0] || 'chop') + '">' + (ARW[tr[0]] || '·') + '</i></span><span>D <i class="' + (tr[1] || 'chop') + '">' + (ARW[tr[1]] || '·') + '</i></span></span>'; }
   function delta(n) { if (n == null) return '<span class="muted">new</span>'; if (n === 0) return '<span class="muted">–</span>'; return '<span class="' + (n > 0 ? 'pos' : 'neg') + '">' + (n > 0 ? '▲' : '▼') + Math.abs(n) + '</span>'; }
-  var held = {}; D.holdings.forEach(function (h) { held[h.t] = 1; });
+  var held = {}; __g("L648 D.holdings.forEach(function (h) { held[h.t] = 1; });", function () { D.holdings.forEach(function (h) { held[h.t] = 1; });
+  });
 
   // masthead meta + freshness
-  var gen = new Date(D.generatedAt);
+  var gen; __g("L651 var gen = new Date(D.generatedAt);", function () { gen = new Date(D.generatedAt); });
   function ago() { var m = Math.floor((Date.now() - gen) / 60000), h = m / 60; return m < 60 ? m + ' min ago' : h < 48 ? Math.floor(h) + 'h ago' : Math.floor(h / 24) + ' days ago'; }
   function meta() {
     var h = (Date.now() - gen) / 3600000;
@@ -1502,9 +1513,12 @@ __ISSUES__
       if (m && Date.parse(m[1]) > Date.parse(D.generatedAt)) location.reload();
     }).catch(function () {});
   }
-  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') checkNewer(); });
-  window.addEventListener('pageshow', function (e) { if (e.persisted) checkNewer(); });
-  setInterval(function () { if (document.visibilityState === 'visible') checkNewer(); }, 15 * 60000);
+  __g("L675 document.addEventListener(visibilitychange, function () { ", function () { document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') checkNewer(); });
+  });
+  __g("L676 window.addEventListener(pageshow, function (e) { if (e.per", function () { window.addEventListener('pageshow', function (e) { if (e.persisted) checkNewer(); });
+  });
+  __g("L677 setInterval(function () { if (document.visibilityState === ", function () { setInterval(function () { if (document.visibilityState === 'visible') checkNewer(); }, 15 * 60000);
+  });
   // market phase: bull run / correction / bear market (information only; no rule reads it)
   function marketPill() {
     var M = D.market; if (!M || !M.phase) return '';
@@ -1519,16 +1533,20 @@ __ISSUES__
       M.signs.map(function (x) { return esc(x.what) + ' (' + fmtDate(x.d, { month: 'short', day: 'numeric' }) + ')'; }).join('; ') + '</div>' : '';
     return '<span title="' + esc('Bear market: SPY 20%+ below its high. New bull run: up 20% from a bear-market low, until a new high. Correction: 10-20% below the high. Information only; the plan does not use it.') + '">Market <b class="' + tone + '">' + name + '</b>' + since + ' · ' + tip + '</span>' + signs;
   }
-  meta(); setInterval(meta, 60000);
-  $('gen').textContent = 'built ' + gen.toLocaleString();
-  if (TRK && TRK.end) $('trk-end').textContent = fmtDate(TRK.end);
+  __g("L692 meta();", function () { meta();
+  }); __g("L692 setInterval(meta, 60000);", function () { setInterval(meta, 60000);
+  });
+  __g("L693 $(gen).textContent = built  + gen.toLocaleString();", function () { $('gen').textContent = 'built ' + gen.toLocaleString();
+  });
+  __g("L694 if (TRK && TRK.end) $(trk-end).textContent = fmtDate(TRK.e", function () { if (TRK && TRK.end) $('trk-end').textContent = fmtDate(TRK.end);
+  });
 
   // rebalance banner
-  var ch = D.changes;
-  var SLb = D.sleeve, md = { month: 'short', day: 'numeric' }, wd = { weekday: 'short', month: 'short', day: 'numeric' };
-  var tags = ch.sell.map(function (t) { return '<span class="tag sell">sell ' + esc(t) + '</span>'; }).join('') +
-    ch.buy.map(function (t) { return '<span class="tag buy">buy ' + esc(t) + '</span>'; }).join('');
-  if (D.signalDay) {
+  var ch; __g("L697 var ch = D.changes;", function () { ch = D.changes; });
+  var SLb, md, wd; __g("L698 var SLb = D.sleeve, md = { month: short, day: numeric },", function () { SLb = D.sleeve; md = { month: 'short', day: 'numeric' }; wd = { weekday: 'short', month: 'short', day: 'numeric' }; });
+  var tags; __g("L699 var tags = ch.sell.map(function (t) { return <span class=\"t", function () { tags = ch.sell.map(function (t) { return '<span class="tag sell">sell ' + esc(t) + '</span>'; }).join('') +
+    ch.buy.map(function (t) { return '<span class="tag buy">buy ' + esc(t) + '</span>'; }).join(''); });
+  __g("L701 if (D.signalDay) { var PA = D.plan && D.plan.auto, pm = (D.p", function () { if (D.signalDay) {
     var PA = D.plan && D.plan.auto, pm = (D.plan && D.plan['default']) || 'auto';
     try { pm = localStorage.getItem('nibii-plan-mix5') || pm; } catch (e) {}
     var BO = PA && PA.boost, BXb = PA && (PA.boostx || PA.boost);
@@ -1570,6 +1588,7 @@ __ISSUES__
         : '<b>No changes so far</b><span class="muted">At ' + fmtDate(D.asOf, wd) + '’s close all five holdings still rank in the top ' + D.rule.keepRank + '.</span>') +
       '<span class="muted">Signal Fri ' + fmtDate(D.signalDate, md) + ' → trade Mon ' + fmtDate(D.tradeDate, md) + ' before the close.</span>' + callWhy(pm2);
   }
+  });
 
   // a small line chart for the You-2 and paper records: every line ends in a label (a colour swatch, its name and its value in $)
   // and the labels are pushed apart so none overprint, with room on the right for the longest; a dashed line marks the $100 start
@@ -1602,7 +1621,7 @@ __ISSUES__
   }
 
   // You-2: your stocks, the default plan's timing (mtl/you2.py; docs/my_calls.json "you2")
-  (function () {
+  __g("L775 (function () { if (!$(you2)) return; var Y = D.plan && D.p", function () { (function () {
     if (!$('you2')) return;
     var Y = D.plan && D.plan.you2, inp = $('y2-in'), sub = $('y2-submit');
     var hn = { stocks: 'your stocks', cash: 'cash', CASH: 'cash', DBMF: 'DBMF (managed futures)', TLT: 'TLT (Treasuries)', GLD: 'GLD (gold)', BIL: 'T-bills' };
@@ -1678,9 +1697,10 @@ __ISSUES__
       mvUpdate();
     }
   })();
+  });
 
   // My plans: the viewer's named stock lists (mtl/you2.plans_block; docs/my_calls.json "plans")
-  (function () {
+  __g("L853 (function () { if (!$(myplans)) return; var MP = (D.plan &", function () { (function () {
     if (!$('myplans')) return;
     var MP = (D.plan && D.plan.myPlans) || {}, names = Object.keys(MP);
     var pick = $('mp-pick'), nm = $('mp-name'), inp = $('mp-in'), note = $('mp-note'), sub = $('mp-submit');
@@ -1724,9 +1744,10 @@ __ISSUES__
         (C.length >= 2 ? miniLines([[n, C, COL[i % COL.length]], ['Default plan', P.plan || [], 'var(--s-rot)'], ['SPY', P.spy || [], 'var(--s-spy)']], n + ' vs the default plan and SPY') : '<p class="note">Its chart starts after the first closes.</p>') + '</div>';
     }).join('') : '<p class="note">No plans yet. Pick ＋ New plan, give it a name, its stocks and why, and save it.</p>';
   })();
+  });
 
   // Your plans and why: every weekly call, You-2 list and named-plan list with the viewer's reason
-  (function () {
+  __g("L899 (function () { if (!$(mylog)) return; var md = { month: s", function () { (function () {
     if (!$('mylog')) return;
     var md = { month: 'short', day: 'numeric', year: 'numeric' }, rows = [];
     var CL = { rotation: 'Follow the default plan', gold: '100% gold', bonds: '100% bonds', mf: '100% managed futures', auto: 'Auto mix', boost: 'Auto + news boost', boost100: 'Boost 100% (all stocks)', cushion: 'Boost + cushion', steps: 'Steps mix', cash: 'Cash', custom: 'Custom mix' };
@@ -1747,9 +1768,10 @@ __ISSUES__
     var nn = rows.filter(function (r) { return !r.why; }).length;
     $('mylog-note').textContent = 'A stock list’s “since then” runs from the close after you saved it to your next list for that plan (or today), with the default plan over the same days. Weekly calls are saved under Your calls above.' + (nn ? ' ' + nn + ' of ' + rows.length + ' have no note yet: add your reason when you save the next one.' : '');
   })();
+  });
 
   // Paper record: the default plan's frozen, time-stamped forward test (mtl/paper.py; data/paper_ledger.json)
-  (function () {
+  __g("L922 (function () { var P = D.plan && D.plan.paper; if (!P || !$(", function () { (function () {
     var P = D.plan && D.plan.paper;
     if (!P || !$('paper')) return;
     var md = { month: 'short', day: 'numeric', year: 'numeric' };
@@ -1793,6 +1815,7 @@ __ISSUES__
         return fmtDate(e.d, { month: 'short', day: 'numeric' }) + ': ' + esc(what(e)) + (t ? ' <span class="muted">(logged ' + esc(t) + ')</span>' : '');
       }).join(' · ') + '</p>';
   })();
+  });
 
   function spark(vals, w, h) {
     if (!vals || vals.length < 2) return '';
@@ -1802,10 +1825,18 @@ __ISSUES__
     return '<svg class="spark" viewBox="0 0 ' + w + ' ' + h + '" preserveAspectRatio="none" aria-hidden="true"><path d="' + d + '" style="stroke:' + c + '" vector-effect="non-scaling-stroke"></path></svg>';
   }
 
+  // the lookups the holding cards read (defined before the plan's holdings are drawn: a card drawn earlier
+  // found them undefined and the script stopped, blanking every section after it)
+  var ES_HELD; __g("L977 var ES_HELD = (D.plan && D.plan.auto && D.plan.auto.rotation", function () { ES_HELD = (D.plan && D.plan.auto && D.plan.auto.rotation && D.plan.auto.rotation.earnsell && D.plan.auto.rotation.earnsell.held) || {}; });
+  var GR, GSEC; __g("L978 var GR = D.sectorRsi || null, GSEC = {Information Technolog", function () { GR = D.sectorRsi || null; GSEC = {'Information Technology': 'XLK', 'Technology': 'XLK', 'Communication Services': 'XLC', 'Consumer Discretionary': 'XLY',
+    'Consumer Cyclical': 'XLY', 'Consumer Staples': 'XLP', 'Consumer Defensive': 'XLP', 'Energy': 'XLE', 'Financials': 'XLF', 'Financial Services': 'XLF',
+    'Health Care': 'XLV', 'Healthcare': 'XLV', 'Industrials': 'XLI', 'Materials': 'XLB', 'Basic Materials': 'XLB', 'Real Estate': 'XLRE', 'Utilities': 'XLU'}; });
+  var VB; __g("L981 var VB = D.volBreak || {};", function () { VB = D.volBreak || {}; });
   // holdings
-  $('hold-hint').textContent = 'the basic ranking only, not your plan (your plan’s stocks are above)' + (D.signalDay ? ' · after Monday’s trades' : '') + ' · 6-1m = return from 6 months to 1 month ago';
-  var PART = (function () { var RT0 = D.plan && D.plan.auto && D.plan.auto.rotation, W0 = RT0 && RT0.whip; return W0 && W0.half && (W0.part == null ? 0.5 : W0.part) < 1 ? 1 - (W0.part == null ? 0.5 : W0.part) : 1; })();   // the stock part of the account
-  (function () {   // the default plan's own holdings, with their weights (rule 12), or where the account sits when out of stocks
+  __g("L983 $(hold-hint).textContent = the basic ranking only, not yo", function () { $('hold-hint').textContent = 'the basic ranking only, not your plan (your plan’s stocks are above)' + (D.signalDay ? ' · after Monday’s trades' : '') + ' · 6-1m = return from 6 months to 1 month ago';
+  });
+  var PART; __g("L984 var PART = (function () { var RT0 = D.plan && D.plan.auto &&", function () { PART = (function () { var RT0 = D.plan && D.plan.auto && D.plan.auto.rotation, W0 = RT0 && RT0.whip; return W0 && W0.half && (W0.part == null ? 0.5 : W0.part) < 1 ? 1 - (W0.part == null ? 0.5 : W0.part) : 1; })(); });   // the stock part of the account
+  __g("L985 (function () { // the default plans own holdings, with thei", function () { (function () {   // the default plan's own holdings, with their weights (rule 12), or where the account sits when out of stocks
     var RT = D.plan && D.plan.auto && D.plan.auto.rotation, W = RT && RT.whip, PH = D.planHoldings;
     var hint = $('plan-hold-hint'), box = $('plan-holdings');
     if (!PH) { $('plan-hold-label').hidden = true; box.hidden = true; return; }
@@ -1820,7 +1851,8 @@ __ISSUES__
     hint.textContent = (D.signalDay ? 'after Monday’s trades · ' : '') + 'the default plan · % = share of the whole account (adds to 100%' + (rest > 0.001 ? ' with ' + Math.round(rest * 1000) / 10 + '% ' + (PART < 1 ? 'in the whipsaw switch’s asset or cash' : 'in cash or the haven pick') : '') + ') · 2× vol = rule 12, 2× earnings = rule 13 · dollar amounts in “Your plan” below';
     box.innerHTML = PH.map(function (h) { return holdCard(h, true); }).join('');
   })();
-  (function () {
+  });
+  __g("L1000 (function () { var O = D.option; if (!O) return; var md = { ", function () { (function () {
     var O = D.option;
     if (!O) return;
     var md = { month: 'short', day: 'numeric' };
@@ -1839,6 +1871,7 @@ __ISSUES__
       'Compare your broker’s ask price for the call with the numbers above. Between them is borderline. A rough guide from a backtest with modelled option prices, not a recommendation.</p>';
     $('optcheck').hidden = false;
   })();
+  });
   function revCell(v) {   // analyst estimate revisions: 90-day change in this year's EPS estimate, raised / cut in 30 days
     if (!v) return '<span class="muted">–</span>';
     var a = v.eps90 != null ? '<span class="' + tone(v.eps90) + '">' + pct(v.eps90, Math.abs(v.eps90) < 0.1 ? 1 : 0) + '</span>' : '–';
@@ -1849,10 +1882,6 @@ __ISSUES__
     if (!h.earn || !D.asOf) return null;
     return Math.round((Date.parse(h.earn.slice(0, 10)) - Date.parse(D.asOf.slice(0, 10))) / 864e5);
   }
-  var ES_HELD = (D.plan && D.plan.auto && D.plan.auto.rotation && D.plan.auto.rotation.earnsell && D.plan.auto.rotation.earnsell.held) || {};
-  var GR = D.sectorRsi || null, GSEC = {'Information Technology': 'XLK', 'Technology': 'XLK', 'Communication Services': 'XLC', 'Consumer Discretionary': 'XLY',
-    'Consumer Cyclical': 'XLY', 'Consumer Staples': 'XLP', 'Consumer Defensive': 'XLP', 'Energy': 'XLE', 'Financials': 'XLF', 'Financial Services': 'XLF',
-    'Health Care': 'XLV', 'Healthcare': 'XLV', 'Industrials': 'XLI', 'Materials': 'XLB', 'Basic Materials': 'XLB', 'Real Estate': 'XLRE', 'Utilities': 'XLU'};
   function grpLines(h) {   // the stock's sector and theme: RSI tonight and 6-month return (Sector and theme RSI section)
     if (!GR || !GR.hist) return '';
     var H = GR.hist, e = H.dates.length - 1, out = '';
@@ -1868,7 +1897,6 @@ __ISSUES__
     if (g && H.themes[g]) out += line('Theme', g, H.themes[g][e], (H.r6t || {})[g] ? H.r6t[g][e] : null, g + ' (' + (H.n[g] || '?') + ' S&P 500 stocks): 14-day RSI and 6-month return of their equal-weight index');
     return out ? '<div class="grp-box">' + out + '</div>' : '';
   }
-  var VB = D.volBreak || {};
   function vbTag(t) {   // heavy-volume break warning (mtl/volbreak.py): information only, the plan does not act on it
     var v = VB[t];
     if (!v) return '';
@@ -1892,21 +1920,27 @@ __ISSUES__
       '<div style="display:flex;justify-content:space-between;align-items:center"><span class="small">' + esc(h.sec) + '</span>' + trend(h.trend) + '</div>' + grpLines(h) +
       (h.chart ? '<div class="chart-hint">Swing chart ›</div>' : '') + '</article>';
   }
-  $('holdings').innerHTML = D.holdings.slice().sort(function (a, b) { return (a.rank || 99) - (b.rank || 99); }).map(function (h) { return holdCard(h, false); }).join('');
+  __g("L1067 $(holdings).innerHTML = D.holdings.slice().sort(function (", function () { $('holdings').innerHTML = D.holdings.slice().sort(function (a, b) { return (a.rank || 99) - (b.rank || 99); }).map(function (h) { return holdCard(h, false); }).join('');
+  });
 
   // swing chart panel: tap a card to open it
-  var HB = {}; D.table.forEach(function (r) { if (r.chart) HB[r.t] = r; }); D.holdings.concat(D.planHoldings || []).forEach(function (h) { if (h.chart) HB[h.t] = h; });
+  var HB = {}; __g("L1070 D.table.forEach(function (r) { if (r.chart) HB[r.t] = r; });", function () { D.table.forEach(function (r) { if (r.chart) HB[r.t] = r; });
+  }); __g("L1070 D.holdings.concat(D.planHoldings || []).forEach(function (h)", function () { D.holdings.concat(D.planHoldings || []).forEach(function (h) { if (h.chart) HB[h.t] = h; });
+  });
   var openT = {};   // panel id -> ticker shown
   function svgEl(tag, a, txt) { var e = el(tag, a); if (txt != null) e.textContent = txt; return e; }
   // candlestick patterns (mtl/candlepat.py) on the swing charts: a selector, the markers, and the candle-noise reading
   var PTN = { BE: 'Bullish engulfing', SE: 'Bearish engulfing', HM: 'Hammer', SS: 'Shooting star', DJ: 'Doji', MS: 'Morning star', ES: 'Evening star', WS: 'Three white soldiers', BC: 'Three black crows', RE: 'Re-entry (two red lows, then a close above both opens)' };
   var PTBULL = { BE: 1, HM: 1, MS: 1, WS: 1, RE: 1 }, PTBEAR = { SE: 1, SS: 1, ES: 1, BC: 1 };
   var PTSEL = 'all';
-  try { PTSEL = localStorage.getItem('nibii-pt') || 'all'; } catch (e) {}
+  __g("L1077 try { PTSEL = localStorage.getItem(nibii-pt) || all; } c", function () { try { PTSEL = localStorage.getItem('nibii-pt') || 'all'; } catch (e) {}
+  });
   var SWN = 252;   // the swing chart's range in sessions: 63 / 126 / 252 (3M / 6M / 1Y), remembered in the browser
-  try { SWN = +(localStorage.getItem('nibii-swn') || 252) || 252; } catch (e) {}
+  __g("L1079 try { SWN = +(localStorage.getItem(nibii-swn) || 252) || 2", function () { try { SWN = +(localStorage.getItem('nibii-swn') || 252) || 252; } catch (e) {}
+  });
   var WKC = true;   // weekly candles drawn hollow around their days on the daily swing charts (owner's ask, Nov 21, 2026)
-  try { WKC = localStorage.getItem('nibii-wkc') !== '0'; } catch (e) {}
+  __g("L1081 try { WKC = localStorage.getItem(nibii-wkc) !== 0; } cat", function () { try { WKC = localStorage.getItem('nibii-wkc') !== '0'; } catch (e) {}
+  });
   function ptShown(code) { return PTSEL === 'all' || (PTSEL === 'bull' && PTBULL[code]) || (PTSEL === 'bear' && PTBEAR[code]) || PTSEL === code; }
   function ptBar(C) {
     if (!C.pt) return '';
@@ -2047,11 +2081,12 @@ __ISSUES__
     drawSwing(t, pid);
     $(pid).scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }
-  ['holdings', 'plan-holdings'].forEach(function (id) {
+  __g("L1222 [holdings, plan-holdings].forEach(function (id) { $(id).", function () { ['holdings', 'plan-holdings'].forEach(function (id) {
     $(id).addEventListener('click', function (e) { var c = e.target.closest('.hold[data-t]'); if (c) openSwing(c.getAttribute('data-t'), null, c); });
     $(id).addEventListener('keydown', function (e) { var c = e.target.closest('.hold[data-t]'); if (c && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openSwing(c.getAttribute('data-t'), null, c); } });
   });
-  (function () {   // the "any stock" chart at the bottom (docs/ohlc.json from mtl/pickchart.py; owner's ask, Nov 21, 2026)
+  });
+  __g("L1226 (function () { // the \"any stock\" chart at the bottom (docs/", function () { (function () {   // the "any stock" chart at the bottom (docs/ohlc.json from mtl/pickchart.py; owner's ask, Nov 21, 2026)
     var inp = $('pk-in');
     if (!inp) return;
     var PK = null, loading = false, waiters = [], pkN = 126, pkT = null;
@@ -2169,10 +2204,12 @@ __ISSUES__
     if (pkT) { inp.value = pkT; if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { io.disconnect(); go(); } }); io.observe(box); } }
     var pkr; window.addEventListener('resize', function () { clearTimeout(pkr); pkr = setTimeout(function () { if (pkT && PK) draw(); }, 200); });
   })();
-  var swr; window.addEventListener('resize', function () { clearTimeout(swr); swr = setTimeout(function () { Object.keys(openT).forEach(function (pid) { if (openT[pid]) drawSwing(openT[pid], pid); }); }, 150); });
+  });
+  var swr; __g("L1344 window.addEventListener(resize, function () { clearTimeout", function () { window.addEventListener('resize', function () { clearTimeout(swr); swr = setTimeout(function () { Object.keys(openT).forEach(function (pid) { if (openT[pid]) drawSwing(openT[pid], pid); }); }, 150); });
+  });
 
   // plan + your own weekly calls ("Mine", the human model)
-  (function () {
+  __g("L1347 (function () { var P = D.plan, SL = D.sleeve, HU = D.human, ", function () { (function () {
     var P = D.plan, SL = D.sleeve, HU = D.human, A_ = null;
     if (!P || !SL) { $('plan-hint').textContent = ''; return; }
     var A = P.auto, md = { month: 'short', day: 'numeric' };
@@ -2693,9 +2730,10 @@ __ISSUES__
       'Sleeve alone since ' + SINCE + ': ' + pct(ss.annual, 0) + ' a year, worst drop ' + pct(ss.maxDD, 0) + '. 6-month returns, dividends included. ' +
       '<b>Only the Auto, Steps, Boost and Boost + cushion mixes (and fixed splits with a sleeve part) hold the sleeve.</b> The default plan (Boost + rotation) never does: when it steps out of stocks it holds long Treasuries (TLT), gold (GLD) or managed futures (DBMF), picked by its own rules.';
   })();
+  });
 
   // date range for the track record (defaults to everything since the start)
-  var ALL0 = D.curves.strategy[0][0], ALL1 = D.curves.strategy[D.curves.strategy.length - 1][0];
+  var ALL0, ALL1; __g("L1870 var ALL0 = D.curves.strategy[0][0], ALL1 = D.curves.strategy", function () { ALL0 = D.curves.strategy[0][0]; ALL1 = D.curves.strategy[D.curves.strategy.length - 1][0]; });
   var R = { a: ALL0, b: ALL1 };
   function inR(c) { return c.filter(function (p) { return p[0] >= R.a && p[0] <= R.b; }); }
   // after-tax view, measured from the start of the selected range: what you would keep if you cashed out
@@ -2739,7 +2777,7 @@ __ISSUES__
     return { tot: tot, ann: yrs >= 0.95 ? Math.pow(1 + tot, 1 / yrs) - 1 : null, dd: dd };
   }
   // the default plan's curve (Boost + rotation unless the scan says otherwise)
-  var DEFK = ({ auto: 'plan', rotation: 'rotation', boost: 'boost', boost100: 'boost100', cushion: 'cushion', calls: 'calls', cushionCalls: 'cushionCalls' })[(D.plan && D.plan['default']) || 'rotation'] || 'rotation';
+  var DEFK; __g("L1914 var DEFK = ({ auto: plan, rotation: rotation, boost: bo", function () { DEFK = ({ auto: 'plan', rotation: 'rotation', boost: 'boost', boost100: 'boost100', cushion: 'cushion', calls: 'calls', cushionCalls: 'cushionCalls' })[(D.plan && D.plan['default']) || 'rotation'] || 'rotation'; });
   function tile(label, value, sub, cls, wcls) { return '<div class="stat' + (wcls ? ' ' + wcls : '') + '"><span class="stat-label">' + label + '</span><span class="stat-value ' + (cls || '') + '">' + value + '</span><span class="stat-sub">' + sub + '</span></div>'; }
   function drawStats() {
     var t5 = rstat('strategy'), au = rstat('plan'), st = rstat('steps'), sp = rstat('SPY'), qq = rstat('QQQ'), sm = rstat('SPMO'), bo = rstat('boost'), b1 = rstat('boost100'), cs = rstat('cushion'), ro = rstat('rotation'), ca = rstat('calls'), cc = rstat('cushionCalls');
@@ -2763,20 +2801,27 @@ __ISSUES__
     $('range-hint').textContent = (TRK ? 'Backtest with the stocks in the S&P 500 at the time' : '$100 in the rule vs buying and holding') + ' · ' + fmtDate(inR(D.curves.strategy)[0][0]) + ' – ' + fmtDate(R.b) +
       (TAX ? ' · after tax: rule 37% on each year’s gains (paid each April), SPY/QQQ/SPMO held, 20% long-term · value if cashed out that day' : ' · before tax');
   }
-  var rf = $('r-from'), rto = $('r-to'), ryf = $('ry-from'), ryt = $('ry-to');
-  (function () {
+  var rf, rto, ryf, ryt; __g("L1938 var rf = $(r-from), rto = $(r-to), ryf = $(ry-from), r", function () { rf = $('r-from'); rto = $('r-to'); ryf = $('ry-from'); ryt = $('ry-to'); });
+  __g("L1939 (function () { var o = ; for (var y = +ALL0.slice(0, 4); y", function () { (function () {
     var o = '';
     for (var y = +ALL0.slice(0, 4); y <= +ALL1.slice(0, 4); y++) o += '<option value="' + y + '">' + y + '</option>';
     ryf.innerHTML = ryt.innerHTML = o;
     ryf.value = ALL0.slice(0, 4); ryt.value = ALL1.slice(0, 4);
   })();
+  });
   // a whole-year range: Jan 1 of the first year (the prior year's last close is the base) to Dec 31 of the last
   // a range based on the last close of December belongs to the next year
   function shownYear(d) { var y = +d.slice(0, 4); return String(d.slice(5) >= '12-24' && y < +ALL1.slice(0, 4) ? y + 1 : y); }
   function yearStart(y) { var prev = D.curves.strategy.filter(function (p) { return p[0] < y + '-01-01'; }); return prev.length ? prev[prev.length - 1][0] : ALL0; }
-  ryf.onchange = function () { var a = +ryf.value, b = Math.max(a, +ryt.value); setRange(yearStart(a), b + '-12-31'); };
-  ryt.onchange = function () { var b = +ryt.value, a = Math.min(+ryf.value, b); setRange(yearStart(a), b + '-12-31'); };
-  rf.min = rto.min = ALL0; rf.max = rto.max = ALL1; rf.value = ALL0; rto.value = ALL1;
+  __g("L1949 ryf.onchange = function () { var a = +ryf.value, b = Math.ma", function () { ryf.onchange = function () { var a = +ryf.value, b = Math.max(a, +ryt.value); setRange(yearStart(a), b + '-12-31'); };
+  });
+  __g("L1950 ryt.onchange = function () { var b = +ryt.value, a = Math.mi", function () { ryt.onchange = function () { var b = +ryt.value, a = Math.min(+ryf.value, b); setRange(yearStart(a), b + '-12-31'); };
+  });
+  __g("L1951 rf.min = rto.min = ALL0;", function () { rf.min = rto.min = ALL0;
+  }); __g("L1951 rf.max = rto.max = ALL1;", function () { rf.max = rto.max = ALL1;
+  }); __g("L1951 rf.value = ALL0;", function () { rf.value = ALL0;
+  }); __g("L1951 rto.value = ALL1;", function () { rto.value = ALL1;
+  });
   function setRange(a, b) {
     R.a = a < ALL0 ? ALL0 : a; R.b = b > ALL1 ? ALL1 : b;
     if (R.a > R.b) { var t = R.a; R.a = R.b; R.b = t; }
@@ -2785,15 +2830,18 @@ __ISSUES__
     document.querySelectorAll('#r-pre button').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
     drawStats(); drawGrowth();
   }
-  rf.onchange = function () { if (rf.value) setRange(rf.value, R.b); };
-  rto.onchange = function () { if (rto.value) setRange(R.a, rto.value); };
-  $('r-tax').onclick = function (e) {
+  __g("L1960 rf.onchange = function () { if (rf.value) setRange(rf.value,", function () { rf.onchange = function () { if (rf.value) setRange(rf.value, R.b); };
+  });
+  __g("L1961 rto.onchange = function () { if (rto.value) setRange(R.a, rt", function () { rto.onchange = function () { if (rto.value) setRange(R.a, rto.value); };
+  });
+  __g("L1962 $(r-tax).onclick = function (e) { var bt = e.target.closes", function () { $('r-tax').onclick = function (e) {
     var bt = e.target.closest('button'); if (!bt) return;
     TAX = bt.getAttribute('data-t') === '1';
     document.querySelectorAll('#r-tax button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === bt)); });
     drawStats(); drawGrowth();
   };
-  $('r-pre').onclick = function (e) {
+  });
+  __g("L1968 $(r-pre).onclick = function (e) { var bt = e.target.closes", function () { $('r-pre').onclick = function (e) {
     var bt = e.target.closest('button'); if (!bt) return;
     var k = bt.getAttribute('data-r'), end = new Date(ALL1 + 'T12:00:00Z'), a = ALL0;
     if (k === 'ytd') a = yearStart(+ALL1.slice(0, 4));
@@ -2801,9 +2849,10 @@ __ISSUES__
     setRange(a, ALL1);
     bt.setAttribute('aria-pressed', 'true');
   };
+  });
 
   // monthly plans
-  (function () {
+  __g("L1978 (function () { var M = D.monthly; if (!M) return; var md = {", function () { (function () {
     var M = D.monthly;
     if (!M) return;
     var md = { month: 'short', day: 'numeric' };
@@ -2828,28 +2877,42 @@ __ISSUES__
     $('monthly').innerHTML = card(M.boost, 'Monthly boost', 'var(--s-monb)', next) + card(M.auto, 'Monthly auto', 'var(--s-mon)', next + pv);
     $('monthly-wrap').hidden = false;
   })();
+  });
 
   // growth chart
   var SER = [['strategy', 'Top 5 basic rule', 'var(--s-strat)', 'main'], ['QQQ', 'QQQ', 'var(--s-qqq)', ''], ['SPY', 'SPY', 'var(--s-spy)', '']];
-  if (D.curves.SPMO) SER.splice(SER.length - 2, 0, ['SPMO', 'SPMO (from Oct 2015)', 'var(--s-spmo)', '']);
-  if (D.curves.plan && D.plan) SER.splice(1, 0, ['plan', 'Plan (auto mix)', 'var(--s-plan)', 'main']);
-  if (D.curves.boost && D.plan) SER.splice(1, 0, ['boost', 'Plan (boost)', 'var(--s-boost)', 'main']);
-  if (D.curves.boost100 && D.plan) SER.splice(2, 0, ['boost100', 'Boost 100%', 'var(--s-b100)', 'main']);
-  if (D.curves.cushion && D.plan) SER.splice(3, 0, ['cushion', 'Boost + cushion', 'var(--s-cush)', 'main']);
-  if (D.curves.calls && D.plan) SER.splice(3, 0, ['calls', 'Boost 100% + calls', 'var(--s-calls)', 'main']);
-  if (D.curves.rotation && D.plan) SER.splice(1, 0, ['rotation', 'Boost + rotation', 'var(--s-rot)', 'main']);
-  if (D.curves.cushionCalls && D.plan) SER.splice(6, 0, ['cushionCalls', 'Boost + cushion + calls', 'var(--s-ccalls)', 'main']);
-  if (D.curves.monthlyBoost) SER.splice(SER.length - 2, 0, ['monthlyBoost', 'Monthly boost', 'var(--s-monb)', 'main']);
-  if (D.curves.monthly) SER.splice(SER.length - 2, 0, ['monthly', 'Monthly auto', 'var(--s-mon)', 'main']);
+  __g("L2006 if (D.curves.SPMO) SER.splice(SER.length - 2, 0, [SPMO, S", function () { if (D.curves.SPMO) SER.splice(SER.length - 2, 0, ['SPMO', 'SPMO (from Oct 2015)', 'var(--s-spmo)', '']);
+  });
+  __g("L2007 if (D.curves.plan && D.plan) SER.splice(1, 0, [plan, Plan", function () { if (D.curves.plan && D.plan) SER.splice(1, 0, ['plan', 'Plan (auto mix)', 'var(--s-plan)', 'main']);
+  });
+  __g("L2008 if (D.curves.boost && D.plan) SER.splice(1, 0, [boost, Pl", function () { if (D.curves.boost && D.plan) SER.splice(1, 0, ['boost', 'Plan (boost)', 'var(--s-boost)', 'main']);
+  });
+  __g("L2009 if (D.curves.boost100 && D.plan) SER.splice(2, 0, [boost100", function () { if (D.curves.boost100 && D.plan) SER.splice(2, 0, ['boost100', 'Boost 100%', 'var(--s-b100)', 'main']);
+  });
+  __g("L2010 if (D.curves.cushion && D.plan) SER.splice(3, 0, [cushion,", function () { if (D.curves.cushion && D.plan) SER.splice(3, 0, ['cushion', 'Boost + cushion', 'var(--s-cush)', 'main']);
+  });
+  __g("L2011 if (D.curves.calls && D.plan) SER.splice(3, 0, [calls, Bo", function () { if (D.curves.calls && D.plan) SER.splice(3, 0, ['calls', 'Boost 100% + calls', 'var(--s-calls)', 'main']);
+  });
+  __g("L2012 if (D.curves.rotation && D.plan) SER.splice(1, 0, [rotation", function () { if (D.curves.rotation && D.plan) SER.splice(1, 0, ['rotation', 'Boost + rotation', 'var(--s-rot)', 'main']);
+  });
+  __g("L2013 if (D.curves.cushionCalls && D.plan) SER.splice(6, 0, [cush", function () { if (D.curves.cushionCalls && D.plan) SER.splice(6, 0, ['cushionCalls', 'Boost + cushion + calls', 'var(--s-ccalls)', 'main']);
+  });
+  __g("L2014 if (D.curves.monthlyBoost) SER.splice(SER.length - 2, 0, [m", function () { if (D.curves.monthlyBoost) SER.splice(SER.length - 2, 0, ['monthlyBoost', 'Monthly boost', 'var(--s-monb)', 'main']);
+  });
+  __g("L2015 if (D.curves.monthly) SER.splice(SER.length - 2, 0, [monthl", function () { if (D.curves.monthly) SER.splice(SER.length - 2, 0, ['monthly', 'Monthly auto', 'var(--s-mon)', 'main']);
+  });
   // the default plan leads the legend, drawn thickest and labelled as the default
-  (function () {
+  __g("L2017 (function () { var i = SER.findIndex(function (x) { return x", function () { (function () {
     var i = SER.findIndex(function (x) { return x[0] === DEFK; });
     if (i >= 0) { var d0 = SER.splice(i, 1)[0]; SER.unshift([d0[0], d0[1] + ' (default)', d0[2], 'main default']); }
   })();
+  });
   var SIMPLE = [DEFK, 'SPY', 'QQQ'];
   function simpleHide() { var h = {}; SER.forEach(function (x) { if (SIMPLE.indexOf(x[0]) < 0) h[x[0]] = 1; }); return h; }
-  var HIDE = null; try { HIDE = JSON.parse(localStorage.getItem('nibii-hide-lines2') || 'null'); } catch (e) {}
-  if (!HIDE) HIDE = simpleHide();
+  var HIDE = null; __g("L2023 try { HIDE = JSON.parse(localStorage.getItem(nibii-hide-lin", function () { try { HIDE = JSON.parse(localStorage.getItem('nibii-hide-lines2') || 'null'); } catch (e) {}
+  });
+  __g("L2024 if (!HIDE) HIDE = simpleHide();", function () { if (!HIDE) HIDE = simpleHide();
+  });
   function drawLegend() {
     var simple = SER.every(function (x) { return !HIDE[x[0]] === (SIMPLE.indexOf(x[0]) >= 0); });
     var all = SER.every(function (x) { return !HIDE[x[0]]; });
@@ -2858,9 +2921,11 @@ __ISSUES__
       '<span class="muted lg-hint">tap a line to hide / show it</span>';
   }
   var scale = 'log';
-  try { scale = localStorage.getItem('nibii-mom-scale') || 'log'; } catch (e) {}
-  drawLegend();
-  $('legend').onclick = function (e) {
+  __g("L2033 try { scale = localStorage.getItem(nibii-mom-scale) || lo", function () { try { scale = localStorage.getItem('nibii-mom-scale') || 'log'; } catch (e) {}
+  });
+  __g("L2034 drawLegend();", function () { drawLegend();
+  });
+  __g("L2035 $(legend).onclick = function (e) { var pb = e.target.close", function () { $('legend').onclick = function (e) {
     var pb = e.target.closest('#lg-preset button');
     if (pb) { HIDE = pb.getAttribute('data-p') === 'all' ? {} : simpleHide(); try { localStorage.setItem('nibii-hide-lines2', JSON.stringify(HIDE)); } catch (x) {} drawLegend(); drawGrowth(); return; }
     var b = e.target.closest('.lg'); if (!b) return;
@@ -2870,6 +2935,7 @@ __ISSUES__
     try { localStorage.setItem('nibii-hide-lines2', JSON.stringify(HIDE)); } catch (x) {}
     drawLegend(); drawGrowth();
   };
+  });
   function day(s) { return Date.parse(s + 'T12:00:00Z'); }
   function money(v) { return '$' + (v >= 1000 ? Math.round(v).toLocaleString() : v.toFixed(0)); }
   function drawGrowth() {
@@ -2928,11 +2994,15 @@ __ISSUES__
     });
     svg.addEventListener('pointerleave', function () { tip.hidden = true; cross.setAttribute('visibility', 'hidden'); dots.forEach(function (d) { d.setAttribute('visibility', 'hidden'); }); });
   }
-  $('scale-seg').onclick = function (e) { var b = e.target.closest('button'); if (!b) return; scale = b.getAttribute('data-v'); try { localStorage.setItem('nibii-mom-scale', scale); } catch (x) {} drawGrowth(); };
-  drawStats(); drawGrowth();
-  var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(drawGrowth, 150); });
+  __g("L2103 $(scale-seg).onclick = function (e) { var b = e.target.clo", function () { $('scale-seg').onclick = function (e) { var b = e.target.closest('button'); if (!b) return; scale = b.getAttribute('data-v'); try { localStorage.setItem('nibii-mom-scale', scale); } catch (x) {} drawGrowth(); };
+  });
+  __g("L2104 drawStats();", function () { drawStats();
+  }); __g("L2104 drawGrowth();", function () { drawGrowth();
+  });
+  var rt; __g("L2105 window.addEventListener(resize, function () { clearTimeout", function () { window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(drawGrowth, 150); });
+  });
 
-  (function () {
+  __g("L2107 (function () { var yS = D.years && D.years.strategy, yQ = D.", function () { (function () {
     var yS = D.years && D.years.strategy, yQ = D.years && D.years.QQQ;
     if (!yS || !yQ) return;
     var lag = Object.keys(yS).sort().filter(function (y) { return yQ[y] != null && yS[y] < yQ[y]; });
@@ -2941,39 +3011,52 @@ __ISSUES__
     var txt = lag.length ? (lag.length > 1 ? lag.slice(0, -1).join(', ') + ' and ' + lag[lag.length - 1] : lag[0]) : 'no full year';
     var t = document.getElementById('trail-yrs'); if (t) t.textContent = txt;
   })();
-  if (bt('boost100') && $('risk-dd')) $('risk-dd').textContent = pct(bt('boost100').maxDD, 0);
-  if (bt('rotation') && $('risk-dd-plan')) $('risk-dd-plan').textContent = pct(bt('rotation').maxDD, 0);
+  });
+  __g("L2116 if (bt(boost100) && $(risk-dd)) $(risk-dd).textContent", function () { if (bt('boost100') && $('risk-dd')) $('risk-dd').textContent = pct(bt('boost100').maxDD, 0);
+  });
+  __g("L2117 if (bt(rotation) && $(risk-dd-plan)) $(risk-dd-plan).t", function () { if (bt('rotation') && $('risk-dd-plan')) $('risk-dd-plan').textContent = pct(bt('rotation').maxDD, 0);
+  });
   // years
-  var ys = Object.keys(D.years.strategy).sort(), maxAbs = 0;
-  var YK = (D.years.monthly ? ['rotation', 'calls', 'boost100', 'cushionCalls', 'cushion', 'boost', 'plan', 'SPY', 'QQQ', 'SPMO'] : ['strategy', 'rotation', 'calls', 'boost100', 'cushionCalls', 'cushion', 'boost', 'plan', 'SPY', 'QQQ', 'SPMO'])
-    .filter(function (k) { return D.years[k]; });
-  if (YK.indexOf(DEFK) > 0) { YK.splice(YK.indexOf(DEFK), 1); YK.unshift(DEFK); }
+  var ys, maxAbs; __g("L2119 var ys = Object.keys(D.years.strategy).sort(), maxAbs = 0;", function () { ys = Object.keys(D.years.strategy).sort(); maxAbs = 0; });
+  var YK; __g("L2120 var YK = (D.years.monthly ? [rotation, calls, boost100", function () { YK = (D.years.monthly ? ['rotation', 'calls', 'boost100', 'cushionCalls', 'cushion', 'boost', 'plan', 'SPY', 'QQQ', 'SPMO'] : ['strategy', 'rotation', 'calls', 'boost100', 'cushionCalls', 'cushion', 'boost', 'plan', 'SPY', 'QQQ', 'SPMO'])
+    .filter(function (k) { return D.years[k]; }); });
+  __g("L2122 if (YK.indexOf(DEFK) > 0) { YK.splice(YK.indexOf(DEFK), 1); ", function () { if (YK.indexOf(DEFK) > 0) { YK.splice(YK.indexOf(DEFK), 1); YK.unshift(DEFK); }
+  });
   var YC = { strategy: 'var(--s-strat)', boost: 'var(--s-boost)', boost100: 'var(--s-b100)', cushion: 'var(--s-cush)', plan: 'var(--s-plan)', monthlyBoost: 'var(--s-monb)', monthly: 'var(--s-mon)', SPY: 'var(--s-spy)', QQQ: 'var(--s-qqq)', SPMO: 'var(--s-spmo)', calls: 'var(--s-calls)', cushionCalls: 'var(--s-ccalls)', rotation: 'var(--s-rot)' };
   var YH = { strategy: 'Top 5 basic', boost: 'Boost', boost100: 'Boost 100%', cushion: 'Cushion', plan: 'Auto', monthlyBoost: 'M boost', monthly: 'M auto', SPY: 'SPY', QQQ: 'QQQ', SPMO: 'SPMO', calls: 'B100 + calls', cushionCalls: 'Cush + calls', rotation: 'Boost + rotation' };
   var YHD = function (k) { return k === DEFK ? 'Default<span class="sub">' + YH[k] + '</span>' : YH[k]; };
-  ys.forEach(function (y) { YK.forEach(function (k) { maxAbs = Math.max(maxAbs, Math.abs(D.years[k][y] || 0)); }); });
-  var barMax = YK.length > 5 ? 3 : YK.length > 4 ? 18 : YK.length > 3 ? 26 : 70;
+  __g("L2126 ys.forEach(function (y) { YK.forEach(function (k) { maxAbs =", function () { ys.forEach(function (y) { YK.forEach(function (k) { maxAbs = Math.max(maxAbs, Math.abs(D.years[k][y] || 0)); }); });
+  });
+  var barMax; __g("L2127 var barMax = YK.length > 5 ? 3 : YK.length > 4 ? 18 : YK.len", function () { barMax = YK.length > 5 ? 3 : YK.length > 4 ? 18 : YK.length > 3 ? 26 : 70; });
   function ybar(v, c) { var w = Math.max(2, Math.abs(v) / maxAbs * barMax); return '<span class="ybar' + (v < 0 ? ' neg' : '') + '"><i style="--c:' + c + ';width:' + w + 'px"></i><span class="num ' + tone(v) + '">' + pct(v, 0) + '</span></span>'; }
-  $('years').className = 'years' + (YK.length > 5 ? ' tight' : '');
-  $('years').innerHTML = '<thead><tr><th class="l">Year</th>' + YK.map(function (k) { return '<th class="l y-' + k + (k === DEFK ? ' def' : '') + '">' + YHD(k) + '</th>'; }).join('') + '</tr></thead><tbody>' +
+  __g("L2129 $(years).className = years + (YK.length > 5 ?  tight :", function () { $('years').className = 'years' + (YK.length > 5 ? ' tight' : '');
+  });
+  __g("L2130 $(years).innerHTML = <thead><tr><th class=\"l\">Year</th> ", function () { $('years').innerHTML = '<thead><tr><th class="l">Year</th>' + YK.map(function (k) { return '<th class="l y-' + k + (k === DEFK ? ' def' : '') + '">' + YHD(k) + '</th>'; }).join('') + '</tr></thead><tbody>' +
     ys.map(function (y) { return '<tr><td class="l">' + y + '</td>' + YK.map(function (k) { return '<td class="l y-' + k + (k === DEFK ? ' def' : '') + '">' + (D.years[k][y] == null ? '<span class="muted">–</span>' : ybar(D.years[k][y], YC[k])) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody>';
-  $('ytd-note').textContent = 'The shaded first column is the default plan (' + YH[DEFK] + '); the rest are alternatives. ' + ys[ys.length - 1] + ' is year to date (' + fmtDate(D.asOf, { month: 'short', day: 'numeric' }) + ').' +
+  });
+  __g("L2132 $(ytd-note).textContent = The shaded first column is the ", function () { $('ytd-note').textContent = 'The shaded first column is the default plan (' + YH[DEFK] + '); the rest are alternatives. ' + ys[ys.length - 1] + ' is year to date (' + fmtDate(D.asOf, { month: 'short', day: 'numeric' }) + ').' +
     (TRK ? ' Backtest with the stocks in the S&P 500 at the time that have price history (56% of members in 2000, 82% in 2010, 90% in 2015, 97% since 2020, from the real daily member lists; most of the rest went bankrupt or were bought out before 2010, which likely flatters the early years), 0.15% a trade' + (TRK.end ? '; after ' + fmtDate(TRK.end, { month: 'short', day: 'numeric', year: 'numeric' }) + ' the lines follow the live scan' : '') + '.' : '');
-  if (TRK) $('growth-sub').innerHTML = 'The thick line is the default plan, <b>Boost + rotation</b>; the others are alternatives. Backtest from ' + TSINCE + ' with the stocks that were in the S&amp;P 500 at each date and have price history (56% of members in 2000, 82% in 2010, 90% in 2015, 97% since 2020, from the real daily member lists; most of the rest went bankrupt or were bought out before 2010, which likely flatters the early years), news gaps and 0.15% a trade' + (TRK.end ? '; after ' + fmtDate(TRK.end, { month: 'short', day: 'numeric', year: 'numeric' }) + ' the lines follow the live scan' : '') + '. Lines with no such backtest (cushion, calls, monthly mixes) are not shown.';
+  });
+  __g("L2134 if (TRK) $(growth-sub).innerHTML = The thick line is the ", function () { if (TRK) $('growth-sub').innerHTML = 'The thick line is the default plan, <b>Boost + rotation</b>; the others are alternatives. Backtest from ' + TSINCE + ' with the stocks that were in the S&amp;P 500 at each date and have price history (56% of members in 2000, 82% in 2010, 90% in 2015, 97% since 2020, from the real daily member lists; most of the rest went bankrupt or were bought out before 2010, which likely flatters the early years), news gaps and 0.15% a trade' + (TRK.end ? '; after ' + fmtDate(TRK.end, { month: 'short', day: 'numeric', year: 'numeric' }) + ' the lines follow the live scan' : '') + '. Lines with no such backtest (cushion, calls, monthly mixes) are not shown.';
+  });
 
   // on deck
-  $('deck').innerHTML = D.table.filter(function (r) { return r.rank > 5 && r.rank <= 20; }).map(function (r) {
+  __g("L2137 $(deck).innerHTML = D.table.filter(function (r) { return r", function () { $('deck').innerHTML = D.table.filter(function (r) { return r.rank > 5 && r.rank <= 20; }).map(function (r) {
     var tap = r.chart ? ' data-t="' + esc(r.t) + '" tabindex="0" role="button" aria-expanded="false" aria-controls="swpanel2" aria-label="' + esc(r.t) + ': show swing chart"' : '';
     return '<div class="dk' + (held[r.t] ? ' held' : '') + '"' + tap + '><span class="rank">#' + r.rank + '</span><span class="tk2">' + esc(r.t) + (held[r.t] ? ' <span class="tag ndx" title="currently held">HELD</span>' : '') + (r.ndx ? ' <span class="tag ndx">NDX</span>' : '') +
       '</span><span class="val ' + tone(r.score) + '">' + pct(r.score, 0) + '</span><span class="nm2">' + esc(r.n) + '</span><span class="chg">' + delta(r.d1w) + '</span></div>';
   }).join('');
-  $('deck').addEventListener('click', function (e) { var c = e.target.closest('.dk[data-t]'); if (c) openSwing(c.getAttribute('data-t'), 'swpanel2'); });
-  $('deck').addEventListener('keydown', function (e) { var c = e.target.closest('.dk[data-t]'); if (c && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openSwing(c.getAttribute('data-t'), 'swpanel2'); } });
+  });
+  __g("L2142 $(deck).addEventListener(click, function (e) { var c = e", function () { $('deck').addEventListener('click', function (e) { var c = e.target.closest('.dk[data-t]'); if (c) openSwing(c.getAttribute('data-t'), 'swpanel2'); });
+  });
+  __g("L2143 $(deck).addEventListener(keydown, function (e) { var c =", function () { $('deck').addEventListener('keydown', function (e) { var c = e.target.closest('.dk[data-t]'); if (c && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openSwing(c.getAttribute('data-t'), 'swpanel2'); } });
+  });
 
   // trades
-  $('trades').innerHTML = D.trades.slice(0, 12).map(function (x) {
+  __g("L2146 $(trades).innerHTML = D.trades.slice(0, 12).map(function (", function () { $('trades').innerHTML = D.trades.slice(0, 12).map(function (x) {
     return '<li><span class="when">' + fmtDate(x.d, { month: 'short', day: 'numeric', year: '2-digit' }) + '</span><span class="tag ' + x.side + '">' + x.side + '</span><span><b>' + esc(x.t) + '</b> <span class="muted" style="font-size:0.76rem">' + esc(x.n) + '</span></span><span class="num muted">$' + (x.px != null ? x.px.toLocaleString(undefined, { maximumFractionDigits: 2 }) : '–') + '</span></li>';
   }).join('');
+  });
 
   // rank heatmaps: the current top 15 week by week, and the top 30 (+ a few large caps) day by day
   function heatmap(H, p) {
@@ -3153,11 +3236,13 @@ __ISSUES__
     draw();
     if (H.partial) $(p + '-note').textContent = '* this ' + unit + ' is still in progress. Hover or tap a cell for details.';
   }
-  heatmap(D.heat, 'heat');
-  heatmap(D.dheat, 'dheat');
+  __g("L2328 heatmap(D.heat, heat);", function () { heatmap(D.heat, 'heat');
+  });
+  __g("L2329 heatmap(D.dheat, dheat);", function () { heatmap(D.dheat, 'dheat');
+  });
 
   // 3D price-volume chart: x = trading day, y = close, z = volume; Plotly is loaded only when the section comes into view
-  (function () {
+  __g("L2332 (function () { var PV = D.pv3d, box = $(pv); if (!box) ret", function () { (function () {
     var PV = D.pv3d, box = $('pv');
     if (!box) return;
     if (!PV || !PV.tickers || !PV.tickers.length) { box.hidden = true; box.previousElementSibling.hidden = true; return; }
@@ -3288,10 +3373,11 @@ __ISSUES__
       io.observe(box);
     } else load();
   })();
+  });
 
   // the weekly grid's top 15 as lines on one chart: daily closes (~6 months), or the grid's weekly closes
   // when the scan predates the daily ones; the stocks held now get a colour, the rest stay grey
-  (function () {
+  __g("L2466 (function () { var HT = D.heat, box = $(heat-ov); if (!box", function () { (function () {
     var HT = D.heat, box = $('heat-ov');
     if (!box || !window.mtlOverlay || !HT || !HT.tickers || !HT.tickers.length) { if (box) box.hidden = true; return; }
     var nm = {}; D.table.forEach(function (r) { nm[r.t] = r.n; });
@@ -3306,12 +3392,16 @@ __ISSUES__
       note: (hl.length ? 'Coloured = held now (' + hl.join(', ') + '); grey = the rest of the top ' + HT.tickers.length + '. ' : '') +
             'Hover a name in the legend to bring its line forward; click it to hide the line.' }).set(data);
   })();
+  });
 
   // table
   var T = { q: '', sec: '', sort: 'rank', dir: 1, all: false };
-  D.table.forEach(function (r) { r.revEps = r.rev && r.rev.eps90 != null ? r.rev.eps90 : null; });
-  var secs = {}; D.table.forEach(function (r) { if (r.sec) secs[r.sec] = 1; });
-  Object.keys(secs).sort().forEach(function (s) { var o = document.createElement('option'); o.value = s; o.textContent = s; $('sector').appendChild(o); });
+  __g("L2484 D.table.forEach(function (r) { r.revEps = r.rev && r.rev.eps", function () { D.table.forEach(function (r) { r.revEps = r.rev && r.rev.eps90 != null ? r.rev.eps90 : null; });
+  });
+  var secs = {}; __g("L2485 D.table.forEach(function (r) { if (r.sec) secs[r.sec] = 1; }", function () { D.table.forEach(function (r) { if (r.sec) secs[r.sec] = 1; });
+  });
+  __g("L2486 Object.keys(secs).sort().forEach(function (s) { var o = docu", function () { Object.keys(secs).sort().forEach(function (s) { var o = document.createElement('option'); o.value = s; o.textContent = s; $('sector').appendChild(o); });
+  });
   function renderTable() {
     var q = T.q.trim().toLowerCase();
     var list = D.table.filter(function (r) { return (!T.sec || r.sec === T.sec) && (!q || r.t.toLowerCase().indexOf(q) >= 0 || r.n.toLowerCase().indexOf(q) >= 0); });
@@ -3327,14 +3417,28 @@ __ISSUES__
     }).join('') || '<tr><td colspan="12" class="l muted">No stocks match.</td></tr>';
     document.querySelectorAll('th button[data-sort]').forEach(function (b) { if (b.getAttribute('data-sort') === T.sort) b.setAttribute('data-dir', T.dir > 0 ? '↑' : '↓'); else b.removeAttribute('data-dir'); });
   }
-  $('q').oninput = function (e) { T.q = e.target.value; renderTable(); };
-  $('sector').onchange = function (e) { T.sec = e.target.value; renderTable(); };
-  $('more').onclick = function () { T.all = true; renderTable(); };
-  document.querySelector('thead').onclick = function (e) {
+  __g("L2502 $(q).oninput = function (e) { T.q = e.target.value; render", function () { $('q').oninput = function (e) { T.q = e.target.value; renderTable(); };
+  });
+  __g("L2503 $(sector).onchange = function (e) { T.sec = e.target.value", function () { $('sector').onchange = function (e) { T.sec = e.target.value; renderTable(); };
+  });
+  __g("L2504 $(more).onclick = function () { T.all = true; renderTable(", function () { $('more').onclick = function () { T.all = true; renderTable(); };
+  });
+  __g("L2505 document.querySelector(thead).onclick = function (e) { var", function () { document.querySelector('thead').onclick = function (e) {
     var b = e.target.closest('button[data-sort]'); if (!b) return; var k = b.getAttribute('data-sort');
     T.dir = T.sort === k ? -T.dir : (k === 'rank' || k === 't' || k === 'sec' ? 1 : -1); T.sort = k; renderTable();
   };
-  renderTable();
+  });
+  __g("L2509 renderTable();", function () { renderTable();
+  });
+  __g('error note', function () {
+    if (!__errs.length) return;
+    var box = document.createElement('div');
+    box.id = 'page-errors'; box.className = 'card';
+    box.setAttribute('role', 'alert');
+    box.style.cssText = 'border-color: var(--neg); margin: 10px 0; font-size: .85rem';
+    box.textContent = 'Part of this page failed to draw (' + __errs.length + '). The rest is fine and the plan is unaffected. Details: ' + __errs.join(' · ').slice(0, 600);
+    var w = document.querySelector('.wrap'); if (w) w.insertBefore(box, w.firstChild);
+  });
 })();
 (function () {
   var root = document.documentElement, sun = document.getElementById('icon-sun'), moon = document.getElementById('icon-moon');

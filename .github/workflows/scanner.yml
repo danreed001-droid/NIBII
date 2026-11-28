@@ -262,6 +262,17 @@ jobs:
         # after the events step, so a news feed problem it logs shows on tonight's page
         run: python scripts/render_scanner.py
 
+      - name: Check the page draws (headless browser)
+        # opens tonight's docs/scanner.html in Chromium; a section that fails to draw is logged to the issues list
+        # (scripts/check_page.py --log). The page itself shows a note and keeps every other section; never blocks the push
+        continue-on-error: true
+        timeout-minutes: 10
+        run: |
+          pip install -q playwright==1.55.0
+          export CHROMIUM_PATH=$(command -v google-chrome || command -v google-chrome-stable || command -v chromium || command -v chromium-browser || true)
+          if [ -z "$CHROMIUM_PATH" ]; then python -m playwright install chromium; fi
+          python scripts/check_page.py --log
+
       - name: Commit and push the dashboard
         run: |
           git config user.name "github-actions[bot]"
