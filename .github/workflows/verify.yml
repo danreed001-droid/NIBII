@@ -31,7 +31,7 @@ jobs:
         run: |
           pip install -q playwright==1.55.0
           export CHROMIUM_PATH=$(command -v google-chrome || command -v google-chrome-stable || command -v chromium || command -v chromium-browser || true)
-          echo "browser: ${CHROMIUM_PATH:-Playwright's own}"
+          echo "browser: ${CHROMIUM_PATH:-the Playwright default}"
           if [ -z "$CHROMIUM_PATH" ]; then python -m playwright install chromium; fi
           python scripts/check_page.py --states
       - name: Verify any committed documents
