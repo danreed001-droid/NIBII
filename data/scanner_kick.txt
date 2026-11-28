@@ -1,0 +1,2 @@
+The evening Claude backup task writes the time here when tonight's scanner run is missing; the push starts the
+scanner (.github/workflows/scanner.yml, push on this file). Nothing reads the contents.

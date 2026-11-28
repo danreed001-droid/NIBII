@@ -35,6 +35,12 @@ on:
     - cron: '35 3 * * 2-6'
     - cron: '50 4 * * 2-6'
   workflow_dispatch: {}
+  # a push of data/scanner_kick.txt starts it too: the evening Claude backup task (6:43pm New York, weekdays) writes the
+  # file when tonight's run is missing. Scheduled tasks can push with git but have no GitHub API access to start a
+  # workflow; the gate below still skips the run when tonight's is already in
+  push:
+    branches: [main]
+    paths: ['data/scanner_kick.txt']
 
 permissions:
   contents: write
@@ -59,7 +65,7 @@ jobs:
           python-version: '3.13'
       - id: need
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event_name }}" = "push" ]; then
             # if the check itself breaks, run anyway: a second run is harmless, a missed one isn't
             python scripts/check_scanner_fresh.py gate || echo "run=true" >> "$GITHUB_OUTPUT"
           else
