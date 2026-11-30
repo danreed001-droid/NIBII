@@ -553,8 +553,8 @@
        true
       ]
      ],
-     "maturityClose": 7366.75,
-     "ret": 0.057416,
+     "maturityClose": 7332.75,
+     "ret": 0.052535,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -2676,8 +2676,8 @@
        false
       ]
      ],
-     "maturityClose": 106.421875,
-     "ret": -0.001759,
+     "maturityClose": 106.390625,
+     "ret": -0.002052,
      "correct": true,
      "shadowCorrect": false,
      "preReversionCorrect": true,
@@ -5317,8 +5317,8 @@
        false
       ]
      ],
-     "maturityClose": 3683.60009765625,
-     "ret": 0.040859,
+     "maturityClose": 3645.0,
+     "ret": 0.029952,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -7354,7 +7354,7 @@
       [
        "bull",
        "structure.weekly computes uptrend for DX-Y.NYB - the last labeled weekly swings are LH 101.64 (27 July), HL 98.56 (17 August), HL 98.60 (8 September), HH 102.95 (12 October) and HL 101.10 (2 November): higher highs and higher lows. The 20 November close of 103.84 sits above both the 50-day (101.89) and the 200-day (100.01) and within 0.06% of the 252-session closing high of 103.90, and Kitco's David Morrison noted that day that the dollar 'continues to trade near a 19-month high'. Bullish.",
-       false
+       true
       ],
       [
        "neu",
@@ -7399,7 +7399,7 @@
       [
        "bull",
        "The 5-session window, maturing 30 November, contains the 25 November release of October PCE alongside the preliminary Q3 GDP revision, durable goods orders and jobless claims, with US markets closed 26 November for Thanksgiving and reduced liquidity expected (Kitco, 20 November; Market Digest, 20 November). The dated priors skew the inflation risk hot: October PPI final demand rose 6.5% y/y, the highest since November 2022, with core ex food, energy and trade +4.9% y/y (news log, 13 November), and the Philadelphia Fed's prices-paid gauge jumped to 58.2 from 43.2 (news log, 19 November). A hot PCE hardens December-hike pricing, which is the dollar's support - the mirror image of the vote this fact earns for the equity assets, Treasuries and gold. Bullish.",
-       false
+       true
       ],
       [
        "neu",
@@ -7409,19 +7409,19 @@
       [
        "bull",
        "The risk-off backdrop is dollar-supportive over a week even though it did not show on Friday: The week, not just the day: the S&P 500 lost 8.61% and the Nasdaq Composite 10.02% in the week to 20 November, the worst since April 2025, with Asia having its worst week since 2020, gold down roughly 9.5% and silver more than 15% (news log, 20 November; AP closing data, 20 November; Kitco, 20 November). Liquidity-driven selling across assets rather than a rotation into anything keeps cross-asset correlations high. Saxo's Ole Hansen names the metals rout's mechanism as 'a dash for cash, dollar strength, the AI calamity and deeply negative momentum' (Kitco, 20 November) - the dollar is the asset that forced liquidation raises. Bullish.",
-       false
+       true
       ],
       [
        "bull",
        "Weekly structure is uptrend - last labeled swings: HL/HL/HH/HL.",
-       false
+       true
       ]
      ],
-     "maturityClose": 104.18000030517578,
-     "ret": 0.003274,
-     "correct": false,
-     "shadowCorrect": false,
-     "preReversionCorrect": false,
+     "maturityClose": 104.4020004272461,
+     "ret": 0.005412,
+     "correct": true,
+     "shadowCorrect": true,
+     "preReversionCorrect": true,
      "settlementNote": "graded against DX-Y.NYB",
      "provisional": true
     },
@@ -9581,8 +9581,8 @@
        null
       ]
      ],
-     "maturityClose": 2768.10009765625,
-     "ret": 0.064695,
+     "maturityClose": 2761.60009765625,
+     "ret": 0.062195,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -11598,8 +11598,8 @@
        null
       ]
      ],
-     "maturityClose": 27093.75,
-     "ret": 0.07128,
+     "maturityClose": 26922.5,
+     "ret": 0.064509,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
