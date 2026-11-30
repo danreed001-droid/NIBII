@@ -6557,5 +6557,85 @@
       "time": "Pre-market",
       "vsExp": "n/a (proposal, rates not finalized)"
     }
+  },
+  {
+    "id": "2026-11-30-1-ai-rebound-futures-higher-jobs-week",
+    "data": {
+      "addedAt": "2026-11-30",
+      "category": "Market",
+      "date": "2026-11-30",
+      "day": "Mon",
+      "direction": "Bullish",
+      "event": "The AI complex is extending Friday's recovery into Cyber Monday, with Nasdaq futures leading a modestly higher open after what coverage called the best week for US stocks since 2025. Nvidia is the conspicuous laggard, quoted anywhere from slightly up to down about 1% around $147-$149 ahead of CEO Jensen Huang's congressional testimony. Gold is the other mover: it bounced as much as 1.4% toward $3,700 after setting a 15-month low last week, with the dollar index near 104 and the 10-year holding just under 4.94%. The week is front-loaded with labor data - job openings, Challenger cuts and ADP private payrolls - into Friday's November jobs report, and the Dec 8-9 FOMC is still priced for a HIKE, not a cut.",
+      "impact": "High",
+      "numbers": "S&P 500 futures +0.3% to +0.5%; Nasdaq 100 futures +0.66% to ~+1%; Dow futures roughly flat to +0.2% (one snapshot -0.03%). Nvidia ~$147.08-$149.03 (quotes range +0.3% to -1%). 10-year Treasury 4.936%-4.939%; spot gold ~$3,659-$3,678, intraday high near $3,700 (+1.4%) off a 15-month low; DXY 104.014. Today's data: MNI Chicago PMI Nov (prior 55.3) 9:45 ET, Dallas Fed mfg Nov (prior 13.4) 10:30 ET. Dec 8-9 FOMC: ~95.5%-97.5% priced for a 25bp hike, with reporting pointing to up to three more tightening moves this cycle",
+      "order": 1,
+      "reaction": "The signal is that the bid is in beta, not in the leader: Nasdaq futures up roughly twice the S&P with Nvidia flat-to-lower says this is short-covering and index repair rather than conviction in the biggest AI name, and Huang's testimony is the obvious reason nobody wants to be long that specific headline. Gold bouncing 1.4% off a 15-month low while the dollar firms and the Fed is odds-on to hike is a bounce in an unwind, not a reversal. With no US print before 9:30 and Chicago PMI not out until 9:45, the open is pure positioning; the real test is the labor data stack into Friday.",
+      "region": "US/Global",
+      "source": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html",
+      "tickers": "SPY, S&P, QQQ, Nasdaq, TLT, 10Y, Treasury, yield, GLD, gold, DXY, USD, dollar",
+      "time": "Pre-market",
+      "vsExp": "n/a (no US data released before the open)"
+    }
+  },
+  {
+    "id": "2026-11-30-2-tesla-spacex-merger-near-wsj",
+    "data": {
+      "addedAt": "2026-11-30",
+      "category": "Deals",
+      "date": "2026-11-30",
+      "day": "Mon",
+      "direction": "Bullish",
+      "event": "The Wall Street Journal reported Sunday that SpaceX and Tesla could reach an all-stock merger agreement by year-end or shortly after, which would be the largest corporate combination on record at roughly $3.4 trillion. Formal talks began in October, both boards have standing special committees, and Elon Musk is kept out of the negotiating room; the open item is the exchange ratio - how many SpaceX shares Tesla holders receive per share. The Journal flagged that talks could still drag and that Chinese and EU regulators are likely to scrutinise any deal. No definitive agreement exists yet.",
+      "impact": "High",
+      "numbers": "Combined value ~$3.4T: SpaceX ~$1.8T, Tesla ~$1.6T. Tesla premarket +3.3% to +4.9% (quoted around $413); talks opened October 2026, special committees in place, exchange ratio unresolved; possible signing year-end 2026 or shortly after; China and EU antitrust review flagged",
+      "order": 2,
+      "reaction": "A 4%-plus move in a $1.6T company is about 15 index points of market cap on a merger that is still unsigned, which is why this is a single-stock story contributing to the tape rather than a market story. Treat the timing as the soft part: Tesla's shareholder meeting already passed without a deal, the exchange ratio is the one term that decides who wins, and an all-stock structure means Tesla holders are being asked to price SpaceX without a public market in it. The regulatory path through Beijing and Brussels is the tail risk nobody is discounting at these levels.",
+      "region": "US",
+      "source": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-could-reach-stock-111910910.html",
+      "tickers": "SPY, S&P, QQQ, Nasdaq",
+      "time": "Pre-market",
+      "vsExp": "n/a (report of talks, no terms filed)"
+    }
+  },
+  {
+    "id": "2026-11-30-3-korea-fund-expansion-kospi-6pct",
+    "data": {
+      "addedAt": "2026-11-30",
+      "category": "Policy",
+      "date": "2026-11-30",
+      "day": "Mon",
+      "direction": "Bullish",
+      "event": "Korea delivered the overnight headline: financial authorities and the major financial institutions agreed to expand the Stock Market Stabilization Fund, currently around 10-11 trillion won, to a size sufficient to absorb the recent volatility, and the Kospi closed up 6.21% at 5,221 - its third straight gain. Analysts credited foreign buying and bargain-hunting in chips as much as the fund itself, and regulators have not said how much new money is coming or when. The rest of Asia followed: Nikkei 225 +2.32% to 60,070.73, Hang Seng +0.92%, CSI 300 +1.26%, Nifty +2.12%. Europe opened only marginally higher.",
+      "impact": "Medium",
+      "numbers": "Kospi +6.21% to 5,221 (intraday 5,083.98, +3.42% at 11:10 KST); fund currently ~10-11tn won, expansion size and timing unspecified. Nikkei 225 +2.32% (+1,359.64) to 60,070.73; Hang Seng +0.92% to 22,902.43; CSI 300 +1.26% to 4,114; Nifty +2.12% to 26,151. Europe: DAX +0.18%, CAC 40 +0.23%, FTSE 100 +0.15%, STOXX +0.24%",
+      "order": 3,
+      "reaction": "The divergence is the whole story: Asia up 2-6% and Europe up a fifth of a percent means this was a Korea-specific liquidity backstop plus a semis bounce, not a global risk-on impulse, and it travels to the US tape only through chips. A 6% single-session move three sessions after a 6.2% collapse is the same positioning whipsaw that has defined Korean and Japanese books all month. A fund with no stated size is a sentiment instrument until it is funded, and that is the part to watch rather than today's print.",
+      "region": "Asia",
+      "source": "https://news.sbs.co.kr/english/article.do?news_id=N1008870768",
+      "tickers": "QQQ, Nasdaq, SPY, S&P, Kospi, Nikkei",
+      "time": "Pre-market",
+      "vsExp": "n/a (policy announcement, not a scheduled release)"
+    }
+  },
+  {
+    "id": "2026-11-30-4-opec-defers-2027-quotas",
+    "data": {
+      "addedAt": "2026-11-30",
+      "category": "Energy",
+      "date": "2026-11-30",
+      "day": "Mon",
+      "direction": "Mixed",
+      "event": "OPEC+ ended Sunday's ministerial meeting without setting 2027 production quotas, deferring the decision to its June 2027 meeting or earlier if conditions allow, and leaving the existing cuts of roughly 2 million b/d in place. The Washington Post reported the delay was pinned on market uncertainty around the Middle East and Ukraine, with internal disagreement over quotas spilling into the open against a supply glut and pressure from President Trump. Crude quotes this morning conflict sharply across sources, so the size of the move is not established.",
+      "impact": "Medium",
+      "numbers": "No 2027 quotas set; decision pushed to the June 2027 ministerial (or earlier); ~2mn b/d of cuts remain through end-2026. Brent closed Friday Nov 28 at $95.44/bbl; Monday quotes conflict badly - one report has Brent edging higher around $91.24, another board shows $88.68, WTI quoted ~$83.54. Treat the level as unverified pending a live feed",
+      "order": 4,
+      "reaction": "Deferral is the status quo with a longer fuse: cuts stay on, nobody is forced to defend a number, and the group buys six months. The read-through for equities is benign - no supply shock added to a tape that is already paying up for AI beta - but it does nothing for the Ras Tanura and Hormuz risk premium that drove last week's rally. The honest caveat is the price: a $6-7 spread between this morning's quotes means somebody is printing stale or weekly figures, so the direction here is low-confidence until settlement.",
+      "region": "Global",
+      "source": "https://www.washingtonpost.com/world/2026/11/29/opec-set-oil-production-targets-2027-amid-internal-divisions/",
+      "tickers": "USO, oil, XLE, SPY, S&P",
+      "time": "Pre-market",
+      "vsExp": "n/a (expectation was unchanged targets through Q1 2027, which the deferral effectively delivers)"
+    }
   }
 ]
