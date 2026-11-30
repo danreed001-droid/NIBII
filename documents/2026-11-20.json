@@ -489,62 +489,77 @@
      "votes": [
       [
        "neu",
-       "structure.weekly still computes uptrend for ES=F - the last labeled weekly swings are HL 7324.0 (27 July), HH 7838.5 (10 August), HL 7509.25 (14 September) and HH 7897.5 (5 October) - but the 20 November close of 6966.75 is 7.2% below that last labeled higher low and below both the 50-day (7663.91) and the 200-day (7377.81), and the cash index closed more than 10% under its 6 October record, in correction territory (UPI and AP closing data, 20 November). A computed uptrend whose most recent higher low has already broken is not a directional read, so neutral - the mechanical uptrend signal is carried by category 13."
+       "structure.weekly still computes uptrend for ES=F - the last labeled weekly swings are HL 7324.0 (27 July), HH 7838.5 (10 August), HL 7509.25 (14 September) and HH 7897.5 (5 October) - but the 20 November close of 6966.75 is 7.2% below that last labeled higher low and below both the 50-day (7663.91) and the 200-day (7377.81), and the cash index closed more than 10% under its 6 October record, in correction territory (UPI and AP closing data, 20 November). A computed uptrend whose most recent higher low has already broken is not a directional read, so neutral - the mechanical uptrend signal is carried by category 13.",
+       null
       ],
       [
        "neu",
-       "The one dated breadth statistic is a single-session count (376 decliners to 123 advancers on 20 November), and it cuts against the other dated breadth fact: equal-weight RSP fell only 1.98% against the cap-weighted index's 3.70%, a 172bp outperformance saying the damage was concentrated in mega-cap technology rather than broad-based (CappNotes Closing Look, 20 November). No dated advance/decline line or percent-above-200-day series was obtained for this window. Neutral."
+       "The one dated breadth statistic is a single-session count (376 decliners to 123 advancers on 20 November), and it cuts against the other dated breadth fact: equal-weight RSP fell only 1.98% against the cap-weighted index's 3.70%, a 172bp outperformance saying the damage was concentrated in mega-cap technology rather than broad-based (CappNotes Closing Look, 20 November). No dated advance/decline line or percent-above-200-day series was obtained for this window. Neutral.",
+       null
       ],
       [
        "neu",
-       "VIX at 35.89 is up about 86% from its 13 November close, but no source dated at or before 20 November names a percentile or record for it, and a volatility spike of that size is two-sided over a week: it marks forced selling, and it widens this asset's flat zone to 2.53% at 5 sessions, which makes continuation harder to register. Neutral."
+       "VIX at 35.89 is up about 86% from its 13 November close, but no source dated at or before 20 November names a percentile or record for it, and a volatility spike of that size is two-sided over a week: it marks forced selling, and it widens this asset's flat zone to 2.53% at 5 sessions, which makes continuation harder to register. Neutral.",
+       null
       ],
       [
        "bear",
-       "High yield has widened in each of the last three reported sessions (3.43% -> 3.47% -> 3.52%) while investment grade went 0.92% -> 0.93% -> 0.94%, and HYG fell on 20 November even as LQD gained 0.59% (CappNotes Closing Look, 19 and 20 November). A steady, one-directional widening into a correction is a multi-day headwind."
+       "High yield has widened in each of the last three reported sessions (3.43% -> 3.47% -> 3.52%) while investment grade went 0.92% -> 0.93% -> 0.94%, and HYG fell on 20 November even as LQD gained 0.59% (CappNotes Closing Look, 19 and 20 November). A steady, one-directional widening into a correction is a multi-day headwind.",
+       false
       ],
       [
        "neu",
-       "The 10-year has fallen from the 5.14-5.16% it held on 17 November (news log) to 5.04% on 19 November and 4.92% on 20 November, about 24bp in four sessions, with the 2-year at 4.63% (CappNotes Closing Look, 19 and 20 November). The same split applies as at 1 day: the dominant 10-year correlation of +0.424 makes a haven-driven yield decline a negative, while the big-day 2-year correlation of -0.628 makes it a positive. Two-sided, so neutral."
+       "The 10-year has fallen from the 5.14-5.16% it held on 17 November (news log) to 5.04% on 19 November and 4.92% on 20 November, about 24bp in four sessions, with the 2-year at 4.63% (CappNotes Closing Look, 19 and 20 November). The same split applies as at 1 day: the dominant 10-year correlation of +0.424 makes a haven-driven yield decline a negative, while the big-day 2-year correlation of -0.628 makes it a positive. Two-sided, so neutral.",
+       null
       ],
       [
        "bear",
-       "December-hike pricing firmed on 20 November: Kalshi put a 25bp hike at the 9 December FOMC at 90% (hold 9%, a larger hike 2%) against 89.3% the prior session, and CME FedWatch stood at 98.4% (CappNotes Closing Look, 19 and 20 November; news log, 20 November), after Philadelphia Fed President Paulson said rates must rise again on too-high inflation and Governors Cook and Waller reinforced December expectations (news log, 20 November; Market Digest, 20 November). The tightening is not US-only either: Barchart put a BoJ hike on 18 December at 79% and an ECB hike on 17 December at 91% (CappNotes Closing Look, 20 November), and Kitco's 20 November wrap frames the backdrop as 'an extended global central bank tightening cycle'. The 9 December FOMC falls outside all three horizons here (they mature 23 November, 30 November and 7 December), so this vote reflects accumulating pricing pressure, not the decision itself."
+       "December-hike pricing firmed on 20 November: Kalshi put a 25bp hike at the 9 December FOMC at 90% (hold 9%, a larger hike 2%) against 89.3% the prior session, and CME FedWatch stood at 98.4% (CappNotes Closing Look, 19 and 20 November; news log, 20 November), after Philadelphia Fed President Paulson said rates must rise again on too-high inflation and Governors Cook and Waller reinforced December expectations (news log, 20 November; Market Digest, 20 November). The tightening is not US-only either: Barchart put a BoJ hike on 18 December at 79% and an ECB hike on 17 December at 91% (CappNotes Closing Look, 20 November), and Kitco's 20 November wrap frames the backdrop as 'an extended global central bank tightening cycle'. The 9 December FOMC falls outside all three horizons here (they mature 23 November, 30 November and 7 December), so this vote reflects accumulating pricing pressure, not the decision itself.",
+       false
       ],
       [
        "bull",
-       "Contrarian: AAII's survey for the week ending 18 November showed bearish sentiment at 42.2% (down 9.2 percentage points from 51.4%), bullish 33.3% and neutral 24.4%, with bearish above its 31.5% historical average for a 41st consecutive week (AAII Sentiment Survey, 'Pessimism Backtracks'). At 42.2% bearish the reading is still 10.7 percentage points above the long-run average, and the survey closed before the 20 November session's 3.70% decline and the VIX's 26.20% jump to 35.89, so it understates current pessimism. Bullish over a week."
+       "Contrarian: AAII's survey for the week ending 18 November showed bearish sentiment at 42.2% (down 9.2 percentage points from 51.4%), bullish 33.3% and neutral 24.4%, with bearish above its 31.5% historical average for a 41st consecutive week (AAII Sentiment Survey, 'Pessimism Backtracks'). At 42.2% bearish the reading is still 10.7 percentage points above the long-run average, and the survey closed before the 20 November session's 3.70% decline and the VIX's 26.20% jump to 35.89, so it understates current pessimism. Bullish over a week.",
+       true
       ],
       [
        "bull",
-       "Positioning is already washed out: Citadel Securities put aggregate CTA US-equity positioning at -3.3 standard deviations, sub-2nd percentile of its one-year range, as of 3 November, and Morgan Stanley's prime data had gross hedge-fund exposure down about 7.8% from peak as of 27 October - the largest de-grossing in its series back to 2016 - with US long/short gross leverage falling 8.7 points to 207.5% in the week to 6 November, the largest weekly drop since March 2020. These readings are 10-17 sessions before 20 November and reach this document only through secondary summaries, so they do not qualify for the crowd input, but as a direction they are a contrarian positive."
+       "Positioning is already washed out: Citadel Securities put aggregate CTA US-equity positioning at -3.3 standard deviations, sub-2nd percentile of its one-year range, as of 3 November, and Morgan Stanley's prime data had gross hedge-fund exposure down about 7.8% from peak as of 27 October - the largest de-grossing in its series back to 2016 - with US long/short gross leverage falling 8.7 points to 207.5% in the week to 6 November, the largest weekly drop since March 2020. These readings are 10-17 sessions before 20 November and reach this document only through secondary summaries, so they do not qualify for the crowd input, but as a direction they are a contrarian positive.",
+       true
       ],
       [
        "bear",
-       "The Nvidia SEC accounting inquiry reported on 20 November has no resolution date - Reuters could not determine when it began or which issues it covers, the SEC declined to comment and Nvidia did not immediately respond - leaving an open-ended overhang on the index's largest weight at a 52-week low of $125.53 (Reuters via Yahoo Finance, 20 November). An SEC inquiry is not a finding of wrongdoing, but an unresolved one is a multi-day headwind. No earnings calendar for the 23-27 November week dated at or before 20 November was obtained, so only this overhang is voted."
+       "The Nvidia SEC accounting inquiry reported on 20 November has no resolution date - Reuters could not determine when it began or which issues it covers, the SEC declined to comment and Nvidia did not immediately respond - leaving an open-ended overhang on the index's largest weight at a 52-week low of $125.53 (Reuters via Yahoo Finance, 20 November). An SEC inquiry is not a finding of wrongdoing, but an unresolved one is a multi-day headwind. No earnings calendar for the 23-27 November week dated at or before 20 November was obtained, so only this overhang is voted.",
+       false
       ],
       [
        "bear",
-       "The 5-session window, maturing 30 November, contains the 25 November release of October PCE alongside the preliminary Q3 GDP revision, durable goods orders and jobless claims, with US markets closed 26 November for Thanksgiving and reduced liquidity expected (Kitco, 20 November; Market Digest, 20 November). The dated priors skew the inflation risk hot: October PPI final demand rose 6.5% y/y, the highest since November 2022, with core ex food, energy and trade +4.9% y/y (news log, 13 November), and the Philadelphia Fed's prices-paid gauge jumped to 58.2 from 43.2 (news log, 19 November). A hot PCE into near-certain December-hike pricing is this window's main risk."
+       "The 5-session window, maturing 30 November, contains the 25 November release of October PCE alongside the preliminary Q3 GDP revision, durable goods orders and jobless claims, with US markets closed 26 November for Thanksgiving and reduced liquidity expected (Kitco, 20 November; Market Digest, 20 November). The dated priors skew the inflation risk hot: October PPI final demand rose 6.5% y/y, the highest since November 2022, with core ex food, energy and trade +4.9% y/y (news log, 13 November), and the Philadelphia Fed's prices-paid gauge jumped to 58.2 from 43.2 (news log, 19 November). A hot PCE into near-certain December-hike pricing is this window's main risk.",
+       false
       ],
       [
        "neu",
-       "The same long-run Thanksgiving-week averages of roughly +0.3% apply, against a 5-session band of 2.53%: inside the flat zone, and no statistic dated at or before 20 November was obtained. Neutral."
+       "The same long-run Thanksgiving-week averages of roughly +0.3% apply, against a 5-session band of 2.53%: inside the flat zone, and no statistic dated at or before 20 November was obtained. Neutral.",
+       null
       ],
       [
        "bear",
-       "The week, not just the day: the S&P 500 lost 8.61% and the Nasdaq Composite 10.02% in the week to 20 November, the worst since April 2025, with Asia having its worst week since 2020, gold down roughly 9.5% and silver more than 15% (news log, 20 November; AP closing data, 20 November; Kitco, 20 November). Liquidity-driven selling across assets rather than a rotation into anything keeps cross-asset correlations high. Bearish for a week."
+       "The week, not just the day: the S&P 500 lost 8.61% and the Nasdaq Composite 10.02% in the week to 20 November, the worst since April 2025, with Asia having its worst week since 2020, gold down roughly 9.5% and silver more than 15% (news log, 20 November; AP closing data, 20 November; Kitco, 20 November). Liquidity-driven selling across assets rather than a rotation into anything keeps cross-asset correlations high. Bearish for a week.",
+       false
       ],
       [
        "bull",
-       "Weekly structure is uptrend - last labeled swings: HL/HH/HL/HH."
+       "Weekly structure is uptrend - last labeled swings: HL/HH/HL/HH.",
+       true
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 7366.75,
+     "ret": 0.057416,
+     "correct": false,
+     "shadowCorrect": false,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against ES=F",
+     "provisional": true
     },
     {
      "h": 10,
@@ -2597,62 +2612,77 @@
      "votes": [
       [
        "bear",
-       "structure.weekly computes downtrend for ZN=F - the last labeled weekly swings are LH 110.328125 (22 June), LL 107.984375 (27 July), LH 109.109375 (10 August), LL 103.890625 (28 September) and LH 107.5 (2 November): lower highs and lower lows throughout. The moving-average read agrees in the longer frame, with the 20 November close of 106.609375 2.2% below the 200-day (109.02), even though it is above the 50-day (105.62). RSI 57.39. Bearish."
+       "structure.weekly computes downtrend for ZN=F - the last labeled weekly swings are LH 110.328125 (22 June), LL 107.984375 (27 July), LH 109.109375 (10 August), LL 103.890625 (28 September) and LH 107.5 (2 November): lower highs and lower lows throughout. The moving-average read agrees in the longer frame, with the 20 November close of 106.609375 2.2% below the 200-day (109.02), even though it is above the 50-day (105.62). RSI 57.39. Bearish.",
+       false
       ],
       [
        "neu",
-       "Breadth is an equity-market statistic with no dated Treasury analogue; the 20 November S&P 500 split of 376 decliners to 123 advancers is read for its haven effect under Cross-asset instead. Neutral by construction, not by oversight."
+       "Breadth is an equity-market statistic with no dated Treasury analogue; the 20 November S&P 500 split of 376 decliners to 123 advancers is read for its haven effect under Cross-asset instead. Neutral by construction, not by oversight.",
+       null
       ],
       [
        "neu",
-       "The only dated Treasury-volatility reading obtained is the ICE BofA MOVE index at 96.04 on 19 November, down from 98.15 on 18 November and still below its 5 October high of 113.60 (StreetStats) - a normal-range level with no percentile, record or multi-year extreme named. The bonds sigma input is also a TLT implied-volatility value carried from 25 September rather than a Treasury-futures gauge, so there is no reliable volatility read here. Neutral, and volRegime stays 0."
+       "The only dated Treasury-volatility reading obtained is the ICE BofA MOVE index at 96.04 on 19 November, down from 98.15 on 18 November and still below its 5 October high of 113.60 (StreetStats) - a normal-range level with no percentile, record or multi-year extreme named. The bonds sigma input is also a TLT implied-volatility value carried from 25 September rather than a Treasury-futures gauge, so there is no reliable volatility read here. Neutral, and volRegime stays 0.",
+       null
       ],
       [
        "bull",
-       "High yield has widened in each of the last three reported sessions (3.43% -> 3.47% -> 3.52%) while investment grade went 0.92% -> 0.93% -> 0.94%, and HYG fell on 20 November even as LQD gained 0.59% (CappNotes Closing Look, 19 and 20 November). A widening-credit, bid-duration pattern sustained over several sessions is a multi-day positive for Treasury notes."
+       "High yield has widened in each of the last three reported sessions (3.43% -> 3.47% -> 3.52%) while investment grade went 0.92% -> 0.93% -> 0.94%, and HYG fell on 20 November even as LQD gained 0.59% (CappNotes Closing Look, 19 and 20 November). A widening-credit, bid-duration pattern sustained over several sessions is a multi-day positive for Treasury notes.",
+       false
       ],
       [
        "bull",
-       "The 10-year has fallen from the 5.14-5.16% it held on 17 November (news log) to 5.04% on 19 November and 4.92% on 20 November - roughly 24bp of haven-driven rally in four sessions - with the 2-year down 13bp to 4.63% on 20 November alone and the 30-year at 5.31% (CappNotes Closing Look, 19 and 20 November). At a measured 10-year correlation of -0.985, the direction of travel is with the note price. Bullish."
+       "The 10-year has fallen from the 5.14-5.16% it held on 17 November (news log) to 5.04% on 19 November and 4.92% on 20 November - roughly 24bp of haven-driven rally in four sessions - with the 2-year down 13bp to 4.63% on 20 November alone and the 30-year at 5.31% (CappNotes Closing Look, 19 and 20 November). At a measured 10-year correlation of -0.985, the direction of travel is with the note price. Bullish.",
+       false
       ],
       [
        "bear",
-       "December-hike pricing firmed on 20 November: Kalshi put a 25bp hike at the 9 December FOMC at 90% (hold 9%, a larger hike 2%) against 89.3% the prior session, and CME FedWatch stood at 98.4% (CappNotes Closing Look, 19 and 20 November; news log, 20 November), after Philadelphia Fed President Paulson said rates must rise again on too-high inflation and Governors Cook and Waller reinforced December expectations (news log, 20 November; Market Digest, 20 November). The tightening is not US-only either: Barchart put a BoJ hike on 18 December at 79% and an ECB hike on 17 December at 91% (CappNotes Closing Look, 20 November), and Kitco's 20 November wrap frames the backdrop as 'an extended global central bank tightening cycle'. The 9 December FOMC falls outside all three horizons here (they mature 23 November, 30 November and 7 December), so this vote reflects accumulating pricing pressure, not the decision itself."
+       "December-hike pricing firmed on 20 November: Kalshi put a 25bp hike at the 9 December FOMC at 90% (hold 9%, a larger hike 2%) against 89.3% the prior session, and CME FedWatch stood at 98.4% (CappNotes Closing Look, 19 and 20 November; news log, 20 November), after Philadelphia Fed President Paulson said rates must rise again on too-high inflation and Governors Cook and Waller reinforced December expectations (news log, 20 November; Market Digest, 20 November). The tightening is not US-only either: Barchart put a BoJ hike on 18 December at 79% and an ECB hike on 17 December at 91% (CappNotes Closing Look, 20 November), and Kitco's 20 November wrap frames the backdrop as 'an extended global central bank tightening cycle'. The 9 December FOMC falls outside all three horizons here (they mature 23 November, 30 November and 7 December), so this vote reflects accumulating pricing pressure, not the decision itself.",
+       false
       ],
       [
        "neu",
-       "No dated Treasury-specific sentiment reading - a bond-market bull/bear survey, a primary-dealer or client survey position - was obtained for this window. AAII's 18 November survey covers equities only and is not borrowed here. Neutral."
+       "No dated Treasury-specific sentiment reading - a bond-market bull/bear survey, a primary-dealer or client survey position - was obtained for this window. AAII's 18 November survey covers equities only and is not borrowed here. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated Treasury positioning or flow figure was obtained for this window: no CFTC commitments-of-traders reading in ZN futures, no primary-dealer position and no bond-fund flow number. The only dated flow figures in the sources are equity-fund flows (SPY -$11.65B, QQQ -$1.29B, ARKK +$1.85B on 19 November data; CappNotes Closing Look, 20 November), which do not read across. Neutral."
+       "No dated Treasury positioning or flow figure was obtained for this window: no CFTC commitments-of-traders reading in ZN futures, no primary-dealer position and no bond-fund flow number. The only dated flow figures in the sources are equity-fund flows (SPY -$11.65B, QQQ -$1.29B, ARKK +$1.85B on 19 November data; CappNotes Closing Look, 20 November), which do not read across. Neutral.",
+       null
       ],
       [
        "neu",
-       "Company earnings have no direct read on 10-year note prices; the effect of the AI equity rout - Nvidia's 14.01% fall on the SEC accounting report driving haven demand - is voted under Cross-asset instead. Neutral by construction."
+       "Company earnings have no direct read on 10-year note prices; the effect of the AI equity rout - Nvidia's 14.01% fall on the SEC accounting report driving haven demand - is voted under Cross-asset instead. Neutral by construction.",
+       null
       ],
       [
        "bear",
-       "The 5-session window, maturing 30 November, contains the 25 November release of October PCE alongside the preliminary Q3 GDP revision, durable goods orders and jobless claims, with US markets closed 26 November for Thanksgiving and reduced liquidity expected (Kitco, 20 November; Market Digest, 20 November). The dated priors skew the inflation risk hot: October PPI final demand rose 6.5% y/y, the highest since November 2022, with core ex food, energy and trade +4.9% y/y (news log, 13 November), and the Philadelphia Fed's prices-paid gauge jumped to 58.2 from 43.2 (news log, 19 November). A hot PCE would push yields back up, so this is a headwind for note prices."
+       "The 5-session window, maturing 30 November, contains the 25 November release of October PCE alongside the preliminary Q3 GDP revision, durable goods orders and jobless claims, with US markets closed 26 November for Thanksgiving and reduced liquidity expected (Kitco, 20 November; Market Digest, 20 November). The dated priors skew the inflation risk hot: October PPI final demand rose 6.5% y/y, the highest since November 2022, with core ex food, energy and trade +4.9% y/y (news log, 13 November), and the Philadelphia Fed's prices-paid gauge jumped to 58.2 from 43.2 (news log, 19 November). A hot PCE would push yields back up, so this is a headwind for note prices.",
+       false
       ],
       [
        "neu",
-       "No dated seasonality statistic for Treasury notes over a Thanksgiving-shortened window was obtained, so neutral."
+       "No dated seasonality statistic for Treasury notes over a Thanksgiving-shortened window was obtained, so neutral.",
+       null
       ],
       [
        "bull",
-       "The equity rout is a weekly rather than a one-day event: The week, not just the day: the S&P 500 lost 8.61% and the Nasdaq Composite 10.02% in the week to 20 November, the worst since April 2025, with Asia having its worst week since 2020, gold down roughly 9.5% and silver more than 15% (news log, 20 November; AP closing data, 20 November; Kitco, 20 November). Liquidity-driven selling across assets rather than a rotation into anything keeps cross-asset correlations high. With ZN=F up 0.62% on 20 November and the 10-year down about 24bp over four sessions, continued de-risking supports notes. Bullish."
+       "The equity rout is a weekly rather than a one-day event: The week, not just the day: the S&P 500 lost 8.61% and the Nasdaq Composite 10.02% in the week to 20 November, the worst since April 2025, with Asia having its worst week since 2020, gold down roughly 9.5% and silver more than 15% (news log, 20 November; AP closing data, 20 November; Kitco, 20 November). Liquidity-driven selling across assets rather than a rotation into anything keeps cross-asset correlations high. With ZN=F up 0.62% on 20 November and the 10-year down about 24bp over four sessions, continued de-risking supports notes. Bullish.",
+       false
       ],
       [
        "bear",
-       "Weekly structure is downtrend - last labeled swings: LL/LH/LL/LH."
+       "Weekly structure is downtrend - last labeled swings: LL/LH/LL/LH.",
+       false
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 106.421875,
+     "ret": -0.001759,
+     "correct": true,
+     "shadowCorrect": false,
+     "preReversionCorrect": true,
+     "settlementNote": "graded against ZN=F",
+     "provisional": true
     },
     {
      "h": 10,
@@ -5223,62 +5253,77 @@
      "votes": [
       [
        "bear",
-       "structure.weekly also computes downtrend for GC=F - the last labeled weekly swings are LL 4100.0 (23 March), LH 4917.70 (13 April), LH 4783.40 (11 May), LL 3955.40 (29 June) and LH 4755.0 (24 August): lower highs and lower lows on weekly bars. Price is below both the 50-day (4111.33) and the 200-day (4444.80) and at a 252-session closing low of 3539.0, 33.5% beneath the 252-session closing high of 5318.40. Bearish."
+       "structure.weekly also computes downtrend for GC=F - the last labeled weekly swings are LL 4100.0 (23 March), LH 4917.70 (13 April), LH 4783.40 (11 May), LL 3955.40 (29 June) and LH 4755.0 (24 August): lower highs and lower lows on weekly bars. Price is below both the 50-day (4111.33) and the 200-day (4444.80) and at a 252-session closing low of 3539.0, 33.5% beneath the 252-session closing high of 5318.40. Bearish.",
+       false
       ],
       [
        "neu",
-       "Breadth is an equity-market statistic with no dated precious-metals analogue; the complex-wide move (silver -7.41% to $41.03, copper -2.82% to $5.4665 on 20 November) is voted under Cross-asset instead. Neutral by construction."
+       "Breadth is an equity-market statistic with no dated precious-metals analogue; the complex-wide move (silver -7.41% to $41.03, copper -2.82% to $5.4665 on 20 November) is voted under Cross-asset instead. Neutral by construction.",
+       null
       ],
       [
        "neu",
-       "GVZ, the fetched gold volatility gauge, closed 34.80 on 20 November. Kitco's wrap that day calls gold's and silver's weekly falls 'their worst weekly declines since March', with both metals at 'their lowest levels in 14 months' and gold 'down roughly 9.5% this week' - a worst-since-March or 14-month comparison, not a percentile, record or documented multi-year extreme. A Substack post claiming the week was gold's third-worst this century could not be verified against a primary source and is not used. volRegime stays 0 and this vote is neutral."
+       "GVZ, the fetched gold volatility gauge, closed 34.80 on 20 November. Kitco's wrap that day calls gold's and silver's weekly falls 'their worst weekly declines since March', with both metals at 'their lowest levels in 14 months' and gold 'down roughly 9.5% this week' - a worst-since-March or 14-month comparison, not a percentile, record or documented multi-year extreme. A Substack post claiming the week was gold's third-worst this century could not be verified against a primary source and is not used. volRegime stays 0 and this vote is neutral.",
+       null
       ],
       [
        "neu",
-       "No dated credit measure bears on bullion directly; the 20 November high-yield spread of 3.52% (19 November data) and investment grade of 0.94% are voted for the equity and Treasury assets. Neutral by construction."
+       "No dated credit measure bears on bullion directly; the 20 November high-yield spread of 3.52% (19 November data) and investment grade of 0.94% are voted for the equity and Treasury assets. Neutral by construction.",
+       null
       ],
       [
        "neu",
-       "Nominal yields fell hard on 20 November - the 2-year 13bp to 4.63%, the 10-year 12bp to 4.92%, the 30-year 9bp to 5.31% (CappNotes Closing Look, 20 November) - which would normally cut bullion's carry cost, and high real yields with a firm dollar are exactly what Kitco's 19 and 20 November wraps name as the pressure on metals. But gold's measured 21-session correlation to the 10-year in this document is only -0.038, essentially no relationship (its dominant driver is oil at -0.557), and gold still fell 2.18% on the day. No usable read, so neutral."
+       "Nominal yields fell hard on 20 November - the 2-year 13bp to 4.63%, the 10-year 12bp to 4.92%, the 30-year 9bp to 5.31% (CappNotes Closing Look, 20 November) - which would normally cut bullion's carry cost, and high real yields with a firm dollar are exactly what Kitco's 19 and 20 November wraps name as the pressure on metals. But gold's measured 21-session correlation to the 10-year in this document is only -0.038, essentially no relationship (its dominant driver is oil at -0.557), and gold still fell 2.18% on the day. No usable read, so neutral.",
+       null
       ],
       [
        "bear",
-       "December-hike pricing firmed on 20 November: Kalshi put a 25bp hike at the 9 December FOMC at 90% (hold 9%, a larger hike 2%) against 89.3% the prior session, and CME FedWatch stood at 98.4% (CappNotes Closing Look, 19 and 20 November; news log, 20 November), after Philadelphia Fed President Paulson said rates must rise again on too-high inflation and Governors Cook and Waller reinforced December expectations (news log, 20 November; Market Digest, 20 November). The tightening is not US-only either: Barchart put a BoJ hike on 18 December at 79% and an ECB hike on 17 December at 91% (CappNotes Closing Look, 20 November), and Kitco's 20 November wrap frames the backdrop as 'an extended global central bank tightening cycle'. Kitco's 20 November wrap frames gold as 'one trade: the end of the Fed's hiking cycle' (Waleed Said), which makes further hike pricing the dominant weekly headwind. The 9 December FOMC falls outside all three horizons here (they mature 23 November, 30 November and 7 December), so this vote reflects accumulating pricing pressure, not the decision itself."
+       "December-hike pricing firmed on 20 November: Kalshi put a 25bp hike at the 9 December FOMC at 90% (hold 9%, a larger hike 2%) against 89.3% the prior session, and CME FedWatch stood at 98.4% (CappNotes Closing Look, 19 and 20 November; news log, 20 November), after Philadelphia Fed President Paulson said rates must rise again on too-high inflation and Governors Cook and Waller reinforced December expectations (news log, 20 November; Market Digest, 20 November). The tightening is not US-only either: Barchart put a BoJ hike on 18 December at 79% and an ECB hike on 17 December at 91% (CappNotes Closing Look, 20 November), and Kitco's 20 November wrap frames the backdrop as 'an extended global central bank tightening cycle'. Kitco's 20 November wrap frames gold as 'one trade: the end of the Fed's hiking cycle' (Waleed Said), which makes further hike pricing the dominant weekly headwind. The 9 December FOMC falls outside all three horizons here (they mature 23 November, 30 November and 7 December), so this vote reflects accumulating pricing pressure, not the decision itself.",
+       false
       ],
       [
        "bull",
-       "Contrarian, and this is the strongest sourced contrarian case in the document: the fetched RSI of 22.19 is the lowest of the six assets, and four named analysts in Kitco's 20 November wrap read the move the same way - Commerzbank's Fritsch on RSI 'deep into oversold territory', conditions that 'have historically been short-lived and followed by price recoveries'; David Morrison on oversold MACDs; TD Securities that gold 'has dropped sharply into oversold territory'; Ole Hansen that 'gold's best chance of a rebound may simply be that the selling has become excessive'. Bullish over a week."
+       "Contrarian, and this is the strongest sourced contrarian case in the document: the fetched RSI of 22.19 is the lowest of the six assets, and four named analysts in Kitco's 20 November wrap read the move the same way - Commerzbank's Fritsch on RSI 'deep into oversold territory', conditions that 'have historically been short-lived and followed by price recoveries'; David Morrison on oversold MACDs; TD Securities that gold 'has dropped sharply into oversold territory'; Ole Hansen that 'gold's best chance of a rebound may simply be that the selling has become excessive'. Bullish over a week.",
+       true
       ],
       [
        "bull",
-       "TD Securities' observation in Kitco's 20 November wrap that CTAs 'could cover short positions across the precious metals complex' is a stated positioning catalyst in gold's favour over a week, alongside its note that ETF 'holdings remain resilient'; Fritsch attributes the day's move to 'renewed forced selling ... following another sell-off in technology stocks', which is a flow that exhausts rather than one that persists indefinitely. No numeric position figure was given, so this is a direction only - which is why crowd stays 0. Bullish."
+       "TD Securities' observation in Kitco's 20 November wrap that CTAs 'could cover short positions across the precious metals complex' is a stated positioning catalyst in gold's favour over a week, alongside its note that ETF 'holdings remain resilient'; Fritsch attributes the day's move to 'renewed forced selling ... following another sell-off in technology stocks', which is a flow that exhausts rather than one that persists indefinitely. No numeric position figure was given, so this is a direction only - which is why crowd stays 0. Bullish.",
+       true
       ],
       [
        "neu",
-       "Company earnings have no direct read on bullion; the AI equity sell-off's role in forced metals selling - Commerzbank's Fritsch on 'renewed forced selling ... following another sell-off in technology stocks' (Kitco, 20 November) - is voted under Cross-asset instead. Neutral by construction."
+       "Company earnings have no direct read on bullion; the AI equity sell-off's role in forced metals selling - Commerzbank's Fritsch on 'renewed forced selling ... following another sell-off in technology stocks' (Kitco, 20 November) - is voted under Cross-asset instead. Neutral by construction.",
+       null
       ],
       [
        "bear",
-       "The 5-session window, maturing 30 November, contains the 25 November release of October PCE alongside the preliminary Q3 GDP revision, durable goods orders and jobless claims, with US markets closed 26 November for Thanksgiving and reduced liquidity expected (Kitco, 20 November; Market Digest, 20 November). The dated priors skew the inflation risk hot: October PPI final demand rose 6.5% y/y, the highest since November 2022, with core ex food, energy and trade +4.9% y/y (news log, 13 November), and the Philadelphia Fed's prices-paid gauge jumped to 58.2 from 43.2 (news log, 19 November). Kitco's own framing of gold as 'one trade: the end of the Fed's hiking cycle' makes a hot print the dominant risk for bullion in this window. Bearish."
+       "The 5-session window, maturing 30 November, contains the 25 November release of October PCE alongside the preliminary Q3 GDP revision, durable goods orders and jobless claims, with US markets closed 26 November for Thanksgiving and reduced liquidity expected (Kitco, 20 November; Market Digest, 20 November). The dated priors skew the inflation risk hot: October PPI final demand rose 6.5% y/y, the highest since November 2022, with core ex food, energy and trade +4.9% y/y (news log, 13 November), and the Philadelphia Fed's prices-paid gauge jumped to 58.2 from 43.2 (news log, 19 November). Kitco's own framing of gold as 'one trade: the end of the Fed's hiking cycle' makes a hot print the dominant risk for bullion in this window. Bearish.",
+       false
       ],
       [
        "neu",
-       "No dated seasonality statistic for gold over this window was obtained, so neutral."
+       "No dated seasonality statistic for gold over this window was obtained, so neutral.",
+       null
       ],
       [
        "bear",
-       "Gold lost roughly 9.5% on the week and silver more than 15%, both their worst weekly declines since March and their lowest levels in 14 months, driven by liquidity demands rather than a change in the macro case, with the World Gold Council cited as noting that AI-valuation concerns triggered broader reductions in leveraged positions (Kitco, 20 November). The week, not just the day: the S&P 500 lost 8.61% and the Nasdaq Composite 10.02% in the week to 20 November, the worst since April 2025, with Asia having its worst week since 2020, gold down roughly 9.5% and silver more than 15% (news log, 20 November; AP closing data, 20 November; Kitco, 20 November). Liquidity-driven selling across assets rather than a rotation into anything keeps cross-asset correlations high. The liquidation pressure is still live. Bearish."
+       "Gold lost roughly 9.5% on the week and silver more than 15%, both their worst weekly declines since March and their lowest levels in 14 months, driven by liquidity demands rather than a change in the macro case, with the World Gold Council cited as noting that AI-valuation concerns triggered broader reductions in leveraged positions (Kitco, 20 November). The week, not just the day: the S&P 500 lost 8.61% and the Nasdaq Composite 10.02% in the week to 20 November, the worst since April 2025, with Asia having its worst week since 2020, gold down roughly 9.5% and silver more than 15% (news log, 20 November; AP closing data, 20 November; Kitco, 20 November). Liquidity-driven selling across assets rather than a rotation into anything keeps cross-asset correlations high. The liquidation pressure is still live. Bearish.",
+       false
       ],
       [
        "bear",
-       "Weekly structure is downtrend - last labeled swings: LH/LH/LL/LH."
+       "Weekly structure is downtrend - last labeled swings: LH/LH/LL/LH.",
+       false
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 3683.60009765625,
+     "ret": 0.040859,
+     "correct": false,
+     "shadowCorrect": false,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against GC=F",
+     "provisional": true
     },
     {
      "h": 10,
@@ -7308,62 +7353,77 @@
      "votes": [
       [
        "bull",
-       "structure.weekly computes uptrend for DX-Y.NYB - the last labeled weekly swings are LH 101.64 (27 July), HL 98.56 (17 August), HL 98.60 (8 September), HH 102.95 (12 October) and HL 101.10 (2 November): higher highs and higher lows. The 20 November close of 103.84 sits above both the 50-day (101.89) and the 200-day (100.01) and within 0.06% of the 252-session closing high of 103.90, and Kitco's David Morrison noted that day that the dollar 'continues to trade near a 19-month high'. Bullish."
+       "structure.weekly computes uptrend for DX-Y.NYB - the last labeled weekly swings are LH 101.64 (27 July), HL 98.56 (17 August), HL 98.60 (8 September), HH 102.95 (12 October) and HL 101.10 (2 November): higher highs and higher lows. The 20 November close of 103.84 sits above both the 50-day (101.89) and the 200-day (100.01) and within 0.06% of the 252-session closing high of 103.90, and Kitco's David Morrison noted that day that the dollar 'continues to trade near a 19-month high'. Bullish.",
+       false
       ],
       [
        "neu",
-       "Breadth is an equity-market statistic with no dated dollar-index analogue; cross-currency performance is voted under Cross-asset instead. Neutral by construction."
+       "Breadth is an equity-market statistic with no dated dollar-index analogue; cross-currency performance is voted under Cross-asset instead. Neutral by construction.",
+       null
       ],
       [
        "neu",
-       "No FX volatility gauge dated 20 November was obtainable. The dollar sigma input is EUR/USD one-month at-the-money implied volatility of 6.10% as of the 13 November close, against a one-year average of 5.80% (Cross Vol Research, published 14 November) - slightly above average, and not a percentile, record or multi-year extreme. volRegime stays 0 and this vote is neutral."
+       "No FX volatility gauge dated 20 November was obtainable. The dollar sigma input is EUR/USD one-month at-the-money implied volatility of 6.10% as of the 13 November close, against a one-year average of 5.80% (Cross Vol Research, published 14 November) - slightly above average, and not a percentile, record or multi-year extreme. volRegime stays 0 and this vote is neutral.",
+       null
       ],
       [
        "neu",
-       "No dated credit measure bears on the dollar index directly; the 20 November high-yield spread of 3.52% (19 November data) and investment grade of 0.94% are voted for the equity and Treasury assets. Neutral by construction."
+       "No dated credit measure bears on the dollar index directly; the 20 November high-yield spread of 3.52% (19 November data) and investment grade of 0.94% are voted for the equity and Treasury assets. Neutral by construction.",
+       null
       ],
       [
        "bear",
-       "The 10-year has fallen from the 5.14-5.16% it held on 17 November (news log) to 5.04% on 19 November and 4.92% on 20 November, roughly 24bp in four sessions, with the 2-year at 4.63% (CappNotes Closing Look, 19 and 20 November). Against a measured 10-year correlation of +0.438 that is a multi-day headwind, even though the index has held within 0.06% of its 252-session closing high. Bearish."
+       "The 10-year has fallen from the 5.14-5.16% it held on 17 November (news log) to 5.04% on 19 November and 4.92% on 20 November, roughly 24bp in four sessions, with the 2-year at 4.63% (CappNotes Closing Look, 19 and 20 November). Against a measured 10-year correlation of +0.438 that is a multi-day headwind, even though the index has held within 0.06% of its 252-session closing high. Bearish.",
+       false
       ],
       [
        "neu",
-       "Beyond a single session the Fed-path read turns two-sided, because a currency is a relative trade and both legs are tightening. December-hike pricing for the Fed is 90% on Kalshi and 98.4% on FedWatch, but The tightening is not US-only either: Barchart put a BoJ hike on 18 December at 79% and an ECB hike on 17 December at 91% (CappNotes Closing Look, 20 November), and Kitco's 20 November wrap frames the backdrop as 'an extended global central bank tightening cycle'. USD/JPY actually fell 0.74% on 20 November as the yen was bid. The 9 December FOMC falls outside all three horizons here (they mature 23 November, 30 November and 7 December), so this vote reflects accumulating pricing pressure, not the decision itself. Neutral."
+       "Beyond a single session the Fed-path read turns two-sided, because a currency is a relative trade and both legs are tightening. December-hike pricing for the Fed is 90% on Kalshi and 98.4% on FedWatch, but The tightening is not US-only either: Barchart put a BoJ hike on 18 December at 79% and an ECB hike on 17 December at 91% (CappNotes Closing Look, 20 November), and Kitco's 20 November wrap frames the backdrop as 'an extended global central bank tightening cycle'. USD/JPY actually fell 0.74% on 20 November as the yen was bid. The 9 December FOMC falls outside all three horizons here (they mature 23 November, 30 November and 7 December), so this vote reflects accumulating pricing pressure, not the decision itself. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated dollar-specific sentiment or survey reading was obtained for this window; AAII's 18 November survey covers equities only and is not borrowed here. Neutral."
+       "No dated dollar-specific sentiment or survey reading was obtained for this window; AAII's 18 November survey covers equities only and is not borrowed here. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated dollar-index or FX-futures positioning figure was obtained for 20 November - no CFTC commitments-of-traders reading in DX or the major crosses, no bank positioning index. The equity-fund flows in CappNotes' 20 November wrap do not read across to the dollar. Neutral."
+       "No dated dollar-index or FX-futures positioning figure was obtained for 20 November - no CFTC commitments-of-traders reading in DX or the major crosses, no bank positioning index. The equity-fund flows in CappNotes' 20 November wrap do not read across to the dollar. Neutral.",
+       null
       ],
       [
        "neu",
-       "Company earnings have no direct read on the dollar index. Neutral by construction."
+       "Company earnings have no direct read on the dollar index. Neutral by construction.",
+       null
       ],
       [
        "bull",
-       "The 5-session window, maturing 30 November, contains the 25 November release of October PCE alongside the preliminary Q3 GDP revision, durable goods orders and jobless claims, with US markets closed 26 November for Thanksgiving and reduced liquidity expected (Kitco, 20 November; Market Digest, 20 November). The dated priors skew the inflation risk hot: October PPI final demand rose 6.5% y/y, the highest since November 2022, with core ex food, energy and trade +4.9% y/y (news log, 13 November), and the Philadelphia Fed's prices-paid gauge jumped to 58.2 from 43.2 (news log, 19 November). A hot PCE hardens December-hike pricing, which is the dollar's support - the mirror image of the vote this fact earns for the equity assets, Treasuries and gold. Bullish."
+       "The 5-session window, maturing 30 November, contains the 25 November release of October PCE alongside the preliminary Q3 GDP revision, durable goods orders and jobless claims, with US markets closed 26 November for Thanksgiving and reduced liquidity expected (Kitco, 20 November; Market Digest, 20 November). The dated priors skew the inflation risk hot: October PPI final demand rose 6.5% y/y, the highest since November 2022, with core ex food, energy and trade +4.9% y/y (news log, 13 November), and the Philadelphia Fed's prices-paid gauge jumped to 58.2 from 43.2 (news log, 19 November). A hot PCE hardens December-hike pricing, which is the dollar's support - the mirror image of the vote this fact earns for the equity assets, Treasuries and gold. Bullish.",
+       false
       ],
       [
        "neu",
-       "No dated seasonality statistic for the dollar index over a Thanksgiving-shortened window was obtained, so neutral."
+       "No dated seasonality statistic for the dollar index over a Thanksgiving-shortened window was obtained, so neutral.",
+       null
       ],
       [
        "bull",
-       "The risk-off backdrop is dollar-supportive over a week even though it did not show on Friday: The week, not just the day: the S&P 500 lost 8.61% and the Nasdaq Composite 10.02% in the week to 20 November, the worst since April 2025, with Asia having its worst week since 2020, gold down roughly 9.5% and silver more than 15% (news log, 20 November; AP closing data, 20 November; Kitco, 20 November). Liquidity-driven selling across assets rather than a rotation into anything keeps cross-asset correlations high. Saxo's Ole Hansen names the metals rout's mechanism as 'a dash for cash, dollar strength, the AI calamity and deeply negative momentum' (Kitco, 20 November) - the dollar is the asset that forced liquidation raises. Bullish."
+       "The risk-off backdrop is dollar-supportive over a week even though it did not show on Friday: The week, not just the day: the S&P 500 lost 8.61% and the Nasdaq Composite 10.02% in the week to 20 November, the worst since April 2025, with Asia having its worst week since 2020, gold down roughly 9.5% and silver more than 15% (news log, 20 November; AP closing data, 20 November; Kitco, 20 November). Liquidity-driven selling across assets rather than a rotation into anything keeps cross-asset correlations high. Saxo's Ole Hansen names the metals rout's mechanism as 'a dash for cash, dollar strength, the AI calamity and deeply negative momentum' (Kitco, 20 November) - the dollar is the asset that forced liquidation raises. Bullish.",
+       false
       ],
       [
        "bull",
-       "Weekly structure is uptrend - last labeled swings: HL/HL/HH/HL."
+       "Weekly structure is uptrend - last labeled swings: HL/HL/HH/HL.",
+       false
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 104.18000030517578,
+     "ret": 0.003274,
+     "correct": false,
+     "shadowCorrect": false,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against DX-Y.NYB",
+     "provisional": true
     },
     {
      "h": 10,
@@ -9457,62 +9517,77 @@
      "votes": [
       [
        "neu",
-       "structure.weekly computes choppy for RTY=F - the last labeled weekly swings are HL 2793.70 (8 June), HH 3068.40 (29 June), HL 2902.30 (27 July), HH 3079.90 (17 August) and LH 2888.70 (2 November): mixed labels with no run of consistently higher or lower swings. Price is below both the 50-day (2812.23) and the 200-day (2822.84), 15.4% above the 252-session closing low of 2310.70 and 15.4% below the high of 3074.90. The honest read is that there is no computed trend here, so neutral."
+       "structure.weekly computes choppy for RTY=F - the last labeled weekly swings are HL 2793.70 (8 June), HH 3068.40 (29 June), HL 2902.30 (27 July), HH 3079.90 (17 August) and LH 2888.70 (2 November): mixed labels with no run of consistently higher or lower swings. Price is below both the 50-day (2812.23) and the 200-day (2822.84), 15.4% above the 252-session closing low of 2310.70 and 15.4% below the high of 3074.90. The honest read is that there is no computed trend here, so neutral.",
+       null
       ],
       [
        "neu",
-       "The Russell 2000's 2.76% fall on 20 November was better than the S&P 500's 3.70% and the Nasdaq-100's 5.61%, so small caps outperformed in the rout even as the headline split was 376 decliners to 123 advancers (CappNotes Closing Look, 20 November). No dated multi-session small-cap breadth statistic - advance/decline line, percent above the 200-day - was obtained. Two-sided, so neutral."
+       "The Russell 2000's 2.76% fall on 20 November was better than the S&P 500's 3.70% and the Nasdaq-100's 5.61%, so small caps outperformed in the rout even as the headline split was 376 decliners to 123 advancers (CappNotes Closing Look, 20 November). No dated multi-session small-cap breadth statistic - advance/decline line, percent above the 200-day - was obtained. Two-sided, so neutral.",
+       null
       ],
       [
        "neu",
-       "RVX has gone 21.38 on 13 November to 24.86, 27.46, 26.73 and 30.46 on 19 November (FRED RVXCLS) and 36.88 on 20 November (Cboe), a rise of about 72% in six sessions. No source dated at or before 20 November names a percentile or record for it, and a spike of that size is two-sided over a week - it marks forced selling, and at 36.88 it widens this asset's flat zone to 2.60% at 5 sessions. Neutral."
+       "RVX has gone 21.38 on 13 November to 24.86, 27.46, 26.73 and 30.46 on 19 November (FRED RVXCLS) and 36.88 on 20 November (Cboe), a rise of about 72% in six sessions. No source dated at or before 20 November names a percentile or record for it, and a spike of that size is two-sided over a week - it marks forced selling, and at 36.88 it widens this asset's flat zone to 2.60% at 5 sessions. Neutral.",
+       null
       ],
       [
        "bear",
-       "High yield has widened in each of the last three reported sessions (3.43% -> 3.47% -> 3.52%) while investment grade went 0.92% -> 0.93% -> 0.94%, and HYG fell on 20 November even as LQD gained 0.59% (CappNotes Closing Look, 19 and 20 November). For the most credit-sensitive of the six assets a sustained, one-directional widening is a multi-day headwind."
+       "High yield has widened in each of the last three reported sessions (3.43% -> 3.47% -> 3.52%) while investment grade went 0.92% -> 0.93% -> 0.94%, and HYG fell on 20 November even as LQD gained 0.59% (CappNotes Closing Look, 19 and 20 November). For the most credit-sensitive of the six assets a sustained, one-directional widening is a multi-day headwind.",
+       false
       ],
       [
        "bull",
-       "The front end has rallied through the week: the 2-year was above 4.80% on 18-19 November (news log, 19 November), closed 4.76% on 19 November and 4.63% on 20 November (CappNotes Closing Look, 19 and 20 November). With the Russell's 2-year beta at -0.0592 and its big-day correlation at -0.706, both the most negative of the six assets, falling short rates are a multi-day small-cap positive. Bullish."
+       "The front end has rallied through the week: the 2-year was above 4.80% on 18-19 November (news log, 19 November), closed 4.76% on 19 November and 4.63% on 20 November (CappNotes Closing Look, 19 and 20 November). With the Russell's 2-year beta at -0.0592 and its big-day correlation at -0.706, both the most negative of the six assets, falling short rates are a multi-day small-cap positive. Bullish.",
+       true
       ],
       [
        "bear",
-       "December-hike pricing firmed on 20 November: Kalshi put a 25bp hike at the 9 December FOMC at 90% (hold 9%, a larger hike 2%) against 89.3% the prior session, and CME FedWatch stood at 98.4% (CappNotes Closing Look, 19 and 20 November; news log, 20 November), after Philadelphia Fed President Paulson said rates must rise again on too-high inflation and Governors Cook and Waller reinforced December expectations (news log, 20 November; Market Digest, 20 November). The tightening is not US-only either: Barchart put a BoJ hike on 18 December at 79% and an ECB hike on 17 December at 91% (CappNotes Closing Look, 20 November), and Kitco's 20 November wrap frames the backdrop as 'an extended global central bank tightening cycle'. The 9 December FOMC falls outside all three horizons here (they mature 23 November, 30 November and 7 December), so this vote reflects accumulating pricing pressure, not the decision itself."
+       "December-hike pricing firmed on 20 November: Kalshi put a 25bp hike at the 9 December FOMC at 90% (hold 9%, a larger hike 2%) against 89.3% the prior session, and CME FedWatch stood at 98.4% (CappNotes Closing Look, 19 and 20 November; news log, 20 November), after Philadelphia Fed President Paulson said rates must rise again on too-high inflation and Governors Cook and Waller reinforced December expectations (news log, 20 November; Market Digest, 20 November). The tightening is not US-only either: Barchart put a BoJ hike on 18 December at 79% and an ECB hike on 17 December at 91% (CappNotes Closing Look, 20 November), and Kitco's 20 November wrap frames the backdrop as 'an extended global central bank tightening cycle'. The 9 December FOMC falls outside all three horizons here (they mature 23 November, 30 November and 7 December), so this vote reflects accumulating pricing pressure, not the decision itself.",
+       false
       ],
       [
        "bull",
-       "Contrarian: AAII's survey for the week ending 18 November showed bearish sentiment at 42.2% (down 9.2 percentage points from 51.4%), bullish 33.3% and neutral 24.4%, with bearish above its 31.5% historical average for a 41st consecutive week (AAII Sentiment Survey, 'Pessimism Backtracks'). At 42.2% bearish the reading is still 10.7 percentage points above the long-run average, and the survey closed before the 20 November session, when the Russell fell 2.76% and RVX jumped 17.41% to 36.88. Bullish over a week."
+       "Contrarian: AAII's survey for the week ending 18 November showed bearish sentiment at 42.2% (down 9.2 percentage points from 51.4%), bullish 33.3% and neutral 24.4%, with bearish above its 31.5% historical average for a 41st consecutive week (AAII Sentiment Survey, 'Pessimism Backtracks'). At 42.2% bearish the reading is still 10.7 percentage points above the long-run average, and the survey closed before the 20 November session, when the Russell fell 2.76% and RVX jumped 17.41% to 36.88. Bullish over a week.",
+       true
       ],
       [
        "bull",
-       "Positioning is already washed out: Citadel Securities put aggregate CTA US-equity positioning at -3.3 standard deviations, sub-2nd percentile of its one-year range, as of 3 November, and Morgan Stanley's prime data had gross hedge-fund exposure down about 7.8% from peak as of 27 October - the largest de-grossing in its series back to 2016 - with US long/short gross leverage falling 8.7 points to 207.5% in the week to 6 November, the largest weekly drop since March 2020. These readings are 10-17 sessions before 20 November and reach this document only through secondary summaries, so they do not qualify for the crowd input, but as a direction they are a contrarian positive. None of these readings is small-cap specific, which is why the vote is a direction rather than a crowd value."
+       "Positioning is already washed out: Citadel Securities put aggregate CTA US-equity positioning at -3.3 standard deviations, sub-2nd percentile of its one-year range, as of 3 November, and Morgan Stanley's prime data had gross hedge-fund exposure down about 7.8% from peak as of 27 October - the largest de-grossing in its series back to 2016 - with US long/short gross leverage falling 8.7 points to 207.5% in the week to 6 November, the largest weekly drop since March 2020. These readings are 10-17 sessions before 20 November and reach this document only through secondary summaries, so they do not qualify for the crowd input, but as a direction they are a contrarian positive. None of these readings is small-cap specific, which is why the vote is a direction rather than a crowd value.",
+       true
       ],
       [
        "neu",
-       "No earnings calendar for the 23-27 November week dated at or before 20 November was obtained, and the Russell 2000 has no single dominant reporter whose result would move the index. Neutral."
+       "No earnings calendar for the 23-27 November week dated at or before 20 November was obtained, and the Russell 2000 has no single dominant reporter whose result would move the index. Neutral.",
+       null
       ],
       [
        "bear",
-       "The 5-session window, maturing 30 November, contains the 25 November release of October PCE alongside the preliminary Q3 GDP revision, durable goods orders and jobless claims, with US markets closed 26 November for Thanksgiving and reduced liquidity expected (Kitco, 20 November; Market Digest, 20 November). The dated priors skew the inflation risk hot: October PPI final demand rose 6.5% y/y, the highest since November 2022, with core ex food, energy and trade +4.9% y/y (news log, 13 November), and the Philadelphia Fed's prices-paid gauge jumped to 58.2 from 43.2 (news log, 19 November). Bearish."
+       "The 5-session window, maturing 30 November, contains the 25 November release of October PCE alongside the preliminary Q3 GDP revision, durable goods orders and jobless claims, with US markets closed 26 November for Thanksgiving and reduced liquidity expected (Kitco, 20 November; Market Digest, 20 November). The dated priors skew the inflation risk hot: October PPI final demand rose 6.5% y/y, the highest since November 2022, with core ex food, energy and trade +4.9% y/y (news log, 13 November), and the Philadelphia Fed's prices-paid gauge jumped to 58.2 from 43.2 (news log, 19 November). Bearish.",
+       false
       ],
       [
        "neu",
-       "The same long-run Thanksgiving-week averages of roughly +0.3% are large-cap statistics from undated pieces, and they sit inside this asset's 5-session band of 2.60%. Neutral."
+       "The same long-run Thanksgiving-week averages of roughly +0.3% are large-cap statistics from undated pieces, and they sit inside this asset's 5-session band of 2.60%. Neutral.",
+       null
       ],
       [
        "bear",
-       "The week, not just the day: the S&P 500 lost 8.61% and the Nasdaq Composite 10.02% in the week to 20 November, the worst since April 2025, with Asia having its worst week since 2020, gold down roughly 9.5% and silver more than 15% (news log, 20 November; AP closing data, 20 November; Kitco, 20 November). Liquidity-driven selling across assets rather than a rotation into anything keeps cross-asset correlations high. Bearish for a week."
+       "The week, not just the day: the S&P 500 lost 8.61% and the Nasdaq Composite 10.02% in the week to 20 November, the worst since April 2025, with Asia having its worst week since 2020, gold down roughly 9.5% and silver more than 15% (news log, 20 November; AP closing data, 20 November; Kitco, 20 November). Liquidity-driven selling across assets rather than a rotation into anything keeps cross-asset correlations high. Bearish for a week.",
+       false
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 2768.10009765625,
+     "ret": 0.064695,
+     "correct": false,
+     "shadowCorrect": false,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against RTY=F",
+     "provisional": true
     },
     {
      "h": 10,
@@ -11459,62 +11534,77 @@
      "votes": [
       [
        "neu",
-       "structure.weekly computes choppy for NQ=F - the last labeled weekly swings are HH 30968.0 (22 June), LL 27201.5 (27 July), LH 30343.0 (17 August), HL 28763.75 (14 September) and HH 31616.5 (5 October): mixed labels with no consistent run. The 20 November close of 25291.0 is 12.1% below that last labeled weekly higher low of 28763.75 and below both the 50-day (29395.23) and the 200-day (28201.69), with the Nasdaq Composite having fallen below its 2025 close and erased its 2026 gain (UPI, 20 November). No computed trend, so neutral."
+       "structure.weekly computes choppy for NQ=F - the last labeled weekly swings are HH 30968.0 (22 June), LL 27201.5 (27 July), LH 30343.0 (17 August), HL 28763.75 (14 September) and HH 31616.5 (5 October): mixed labels with no consistent run. The 20 November close of 25291.0 is 12.1% below that last labeled weekly higher low of 28763.75 and below both the 50-day (29395.23) and the 200-day (28201.69), with the Nasdaq Composite having fallen below its 2025 close and erased its 2026 gain (UPI, 20 November). No computed trend, so neutral.",
+       null
       ],
       [
        "bear",
-       "The loss is concentrating in technology rather than spreading out: the Nasdaq Composite fell 10.02% in the week to 20 November against the S&P 500's 8.61% and the Dow's 8.02% (AP closing data, 20 November), and on Friday Technology was the worst of the 11 sectors at -7.27% with SMH -10.60%. 24/7 Wall St. had already noted on 17 November that the Nasdaq-100 was tracking its worst November since 2008. Bearish."
+       "The loss is concentrating in technology rather than spreading out: the Nasdaq Composite fell 10.02% in the week to 20 November against the S&P 500's 8.61% and the Dow's 8.02% (AP closing data, 20 November), and on Friday Technology was the worst of the 11 sectors at -7.27% with SMH -10.60%. 24/7 Wall St. had already noted on 17 November that the Nasdaq-100 was tracking its worst November since 2008. Bearish.",
+       false
       ],
       [
        "neu",
-       "A VXN of 45.25 is the highest volatility reading in the document, but no source dated at or before 20 November puts a percentile or record on it, and a spike of that size is two-sided over a week: it marks forced selling, and it widens this asset's flat zone to 3.19% at 5 sessions, the widest here. Neutral."
+       "A VXN of 45.25 is the highest volatility reading in the document, but no source dated at or before 20 November puts a percentile or record on it, and a spike of that size is two-sided over a week: it marks forced selling, and it widens this asset's flat zone to 3.19% at 5 sessions, the widest here. Neutral.",
+       null
       ],
       [
        "bear",
-       "High yield has widened in each of the last three reported sessions (3.43% -> 3.47% -> 3.52%) while investment grade went 0.92% -> 0.93% -> 0.94%, and HYG fell on 20 November even as LQD gained 0.59% (CappNotes Closing Look, 19 and 20 November). For the index whose capex cycle is financed in that market, a sustained widening is a multi-day headwind. Bearish."
+       "High yield has widened in each of the last three reported sessions (3.43% -> 3.47% -> 3.52%) while investment grade went 0.92% -> 0.93% -> 0.94%, and HYG fell on 20 November even as LQD gained 0.59% (CappNotes Closing Look, 19 and 20 November). For the index whose capex cycle is financed in that market, a sustained widening is a multi-day headwind. Bearish.",
+       false
       ],
       [
        "neu",
-       "The same cancellation as at 1 day, over the week's moves: the 10-year has fallen about 24bp to 4.92% since 17 November and the 2-year to 4.63% (news log, 17 November; CappNotes Closing Look, 19 and 20 November). The dominant 10-year correlation of +0.496 makes a haven-driven yield decline a negative; the big-day 2-year correlation of -0.589 and the duration-discount logic make it a positive. Neutral."
+       "The same cancellation as at 1 day, over the week's moves: the 10-year has fallen about 24bp to 4.92% since 17 November and the 2-year to 4.63% (news log, 17 November; CappNotes Closing Look, 19 and 20 November). The dominant 10-year correlation of +0.496 makes a haven-driven yield decline a negative; the big-day 2-year correlation of -0.589 and the duration-discount logic make it a positive. Neutral.",
+       null
       ],
       [
        "bear",
-       "December-hike pricing firmed on 20 November: Kalshi put a 25bp hike at the 9 December FOMC at 90% (hold 9%, a larger hike 2%) against 89.3% the prior session, and CME FedWatch stood at 98.4% (CappNotes Closing Look, 19 and 20 November; news log, 20 November), after Philadelphia Fed President Paulson said rates must rise again on too-high inflation and Governors Cook and Waller reinforced December expectations (news log, 20 November; Market Digest, 20 November). The tightening is not US-only either: Barchart put a BoJ hike on 18 December at 79% and an ECB hike on 17 December at 91% (CappNotes Closing Look, 20 November), and Kitco's 20 November wrap frames the backdrop as 'an extended global central bank tightening cycle'. The 9 December FOMC falls outside all three horizons here (they mature 23 November, 30 November and 7 December), so this vote reflects accumulating pricing pressure, not the decision itself."
+       "December-hike pricing firmed on 20 November: Kalshi put a 25bp hike at the 9 December FOMC at 90% (hold 9%, a larger hike 2%) against 89.3% the prior session, and CME FedWatch stood at 98.4% (CappNotes Closing Look, 19 and 20 November; news log, 20 November), after Philadelphia Fed President Paulson said rates must rise again on too-high inflation and Governors Cook and Waller reinforced December expectations (news log, 20 November; Market Digest, 20 November). The tightening is not US-only either: Barchart put a BoJ hike on 18 December at 79% and an ECB hike on 17 December at 91% (CappNotes Closing Look, 20 November), and Kitco's 20 November wrap frames the backdrop as 'an extended global central bank tightening cycle'. The 9 December FOMC falls outside all three horizons here (they mature 23 November, 30 November and 7 December), so this vote reflects accumulating pricing pressure, not the decision itself.",
+       false
       ],
       [
        "bull",
-       "Contrarian: AAII's survey for the week ending 18 November showed bearish sentiment at 42.2% (down 9.2 percentage points from 51.4%), bullish 33.3% and neutral 24.4%, with bearish above its 31.5% historical average for a 41st consecutive week (AAII Sentiment Survey, 'Pessimism Backtracks'). At 42.2% bearish the reading is 10.7 percentage points above its long-run average and was surveyed before the 20 November session, when the Nasdaq-100 fell 5.61% and VXN closed at 45.25. Bullish over a week."
+       "Contrarian: AAII's survey for the week ending 18 November showed bearish sentiment at 42.2% (down 9.2 percentage points from 51.4%), bullish 33.3% and neutral 24.4%, with bearish above its 31.5% historical average for a 41st consecutive week (AAII Sentiment Survey, 'Pessimism Backtracks'). At 42.2% bearish the reading is 10.7 percentage points above its long-run average and was surveyed before the 20 November session, when the Nasdaq-100 fell 5.61% and VXN closed at 45.25. Bullish over a week.",
+       true
       ],
       [
        "bull",
-       "Technology positioning is the most de-grossed part of the market: Positioning is already washed out: Citadel Securities put aggregate CTA US-equity positioning at -3.3 standard deviations, sub-2nd percentile of its one-year range, as of 3 November, and Morgan Stanley's prime data had gross hedge-fund exposure down about 7.8% from peak as of 27 October - the largest de-grossing in its series back to 2016 - with US long/short gross leverage falling 8.7 points to 207.5% in the week to 6 November, the largest weekly drop since March 2020. These readings are 10-17 sessions before 20 November and reach this document only through secondary summaries, so they do not qualify for the crowd input, but as a direction they are a contrarian positive. The week to 6 November specifically saw hedge funds cutting technology exposure at a near-record pace. Bullish."
+       "Technology positioning is the most de-grossed part of the market: Positioning is already washed out: Citadel Securities put aggregate CTA US-equity positioning at -3.3 standard deviations, sub-2nd percentile of its one-year range, as of 3 November, and Morgan Stanley's prime data had gross hedge-fund exposure down about 7.8% from peak as of 27 October - the largest de-grossing in its series back to 2016 - with US long/short gross leverage falling 8.7 points to 207.5% in the week to 6 November, the largest weekly drop since March 2020. These readings are 10-17 sessions before 20 November and reach this document only through secondary summaries, so they do not qualify for the crowd input, but as a direction they are a contrarian positive. The week to 6 November specifically saw hedge funds cutting technology exposure at a near-record pace. Bullish.",
+       true
       ],
       [
        "bear",
-       "The Nvidia SEC accounting inquiry has no resolution date - Reuters could not determine when it began or which issues it covers, the SEC declined to comment and Nvidia did not immediately respond - leaving an open-ended overhang on the index's largest weight at a 52-week low of $125.53 (Reuters via Yahoo Finance, 20 November). An inquiry is not a finding of wrongdoing, but an unresolved one is a multi-day headwind. No earnings calendar for the 23-27 November week dated at or before 20 November was obtained, so only this overhang is voted. Bearish."
+       "The Nvidia SEC accounting inquiry has no resolution date - Reuters could not determine when it began or which issues it covers, the SEC declined to comment and Nvidia did not immediately respond - leaving an open-ended overhang on the index's largest weight at a 52-week low of $125.53 (Reuters via Yahoo Finance, 20 November). An inquiry is not a finding of wrongdoing, but an unresolved one is a multi-day headwind. No earnings calendar for the 23-27 November week dated at or before 20 November was obtained, so only this overhang is voted. Bearish.",
+       false
       ],
       [
        "bear",
-       "The 5-session window, maturing 30 November, contains the 25 November release of October PCE alongside the preliminary Q3 GDP revision, durable goods orders and jobless claims, with US markets closed 26 November for Thanksgiving and reduced liquidity expected (Kitco, 20 November; Market Digest, 20 November). The dated priors skew the inflation risk hot: October PPI final demand rose 6.5% y/y, the highest since November 2022, with core ex food, energy and trade +4.9% y/y (news log, 13 November), and the Philadelphia Fed's prices-paid gauge jumped to 58.2 from 43.2 (news log, 19 November). Bearish for the longest-duration equity in the document."
+       "The 5-session window, maturing 30 November, contains the 25 November release of October PCE alongside the preliminary Q3 GDP revision, durable goods orders and jobless claims, with US markets closed 26 November for Thanksgiving and reduced liquidity expected (Kitco, 20 November; Market Digest, 20 November). The dated priors skew the inflation risk hot: October PPI final demand rose 6.5% y/y, the highest since November 2022, with core ex food, energy and trade +4.9% y/y (news log, 13 November), and the Philadelphia Fed's prices-paid gauge jumped to 58.2 from 43.2 (news log, 19 November). Bearish for the longest-duration equity in the document.",
+       false
       ],
       [
        "neu",
-       "The same undated, large-cap Thanksgiving-week averages of roughly +0.3% sit inside this asset's 5-session band of 3.19%, and the Nasdaq-100's worst-November-since-2008 pace is a realized-return statistic rather than a forward seasonal edge. Neutral."
+       "The same undated, large-cap Thanksgiving-week averages of roughly +0.3% sit inside this asset's 5-session band of 3.19%, and the Nasdaq-100's worst-November-since-2008 pace is a realized-return statistic rather than a forward seasonal edge. Neutral.",
+       null
       ],
       [
        "bear",
-       "Asia had its worst week since 2020 and the Nasdaq Composite lost 10.02% on the week, its worst since April 2025, closing below its 2025 close (news log, 20 November; AP closing data, 20 November). Kitco's 20 November wrap names the mechanism now pulling even gold down - 'growing fears surrounding the artificial intelligence sector' and 'potential pushback against data center buildouts' - which puts this index at the centre of the liquidation rather than at its edge. Bearish."
+       "Asia had its worst week since 2020 and the Nasdaq Composite lost 10.02% on the week, its worst since April 2025, closing below its 2025 close (news log, 20 November; AP closing data, 20 November). Kitco's 20 November wrap names the mechanism now pulling even gold down - 'growing fears surrounding the artificial intelligence sector' and 'potential pushback against data center buildouts' - which puts this index at the centre of the liquidation rather than at its edge. Bearish.",
+       false
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 27093.75,
+     "ret": 0.07128,
+     "correct": false,
+     "shadowCorrect": false,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against NQ=F",
+     "provisional": true
     },
     {
      "h": 10,
