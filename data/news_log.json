@@ -6637,5 +6637,85 @@
       "time": "Pre-market",
       "vsExp": "n/a (expectation was unchanged targets through Q1 2027, which the deferral effectively delivers)"
     }
+  },
+  {
+    "id": "2026-12-01-1-iran-bans-26-hormuz-service-vessels-oil-up",
+    "data": {
+      "addedAt": "2026-12-01",
+      "category": "Geopolitics",
+      "date": "2026-12-01",
+      "day": "Tue",
+      "direction": "Bearish",
+      "event": "The Hormuz disruption escalated overnight. The Wall Street Journal reported that Iran's Persian Gulf Strait Authority added 26 service ships - including the tugboats that shepherd tankers through the strait - to its list of vessels barred from crossing, which attacks the support layer rather than the tankers themselves. Iran's Revolutionary Guards navy separately claimed two tankers exploded after hitting mines east of Musandam and north of Khasab, saying the ships were leaving under US air cover on a southern route Iran deems unauthorised; neither vessel nor flag was named and the claims are unconfirmed. Saudi-led forces said they intercepted two cruise missiles aimed at the Riyadh region and six drones over the Eastern Province on Tuesday, after a Houthi-claimed drone hit a gas facility at Khamis Mushait on Monday with a limited fire and no operational impact. Brent and WTI were up as much as $2 before settling back to roughly +1% as of 6:31 AM ET.",
+      "impact": "High",
+      "numbers": "Brent (Feb) $91.60, +$1.16 (+1.3%); WTI (Jan) $83.30, +$0.90 (+1.1%); both up as much as $2 intraday. 26 service vessels, incl. tugboats, banned from the strait; 2 tankers claimed mine-hit east of Musandam / north of Khasab (unconfirmed, vessels unnamed); 2 cruise missiles + 6 drones intercepted over Saudi Arabia Tue. Context: WTI -21% in November (worst month since March 2020), Brent -18%+; Asia seaborne crude imports a record 28.40M bpd in Nov (China 11.04M vs 8.85M in Oct) while Middle East exports fell 16% m/m to 15.94M bpd, pointing to thinner January arrivals",
+      "order": 1,
+      "reaction": "The asymmetry here is the point: oil just fell 21% in a month and hedge funds have cut outright bullish bets to their lowest in about a year, so positioning is short into a supply story that is getting worse, not better. Banning the tugboats is a smarter form of pressure than hitting ships - it degrades throughput without creating an attributable casualty, and it is harder to escort around. Treat the mine claims as unverified, but note that the 16% drop in November Middle East exports is already in the water and shows up as January arrivals, which is the part that does not depend on today's headline being true. For equities this is a slow tax rather than a shock at +1%; the live risk is that a confirmed tanker loss re-rates the whole energy complex at a moment when the Fed has no room to look through an oil-driven inflation print.",
+      "region": "Middle East",
+      "source": "https://www.cornerstonefuturesllc.com/post/morning-highlights-brent-up-over-1-as-iran-bans-26-hormuz-service-vessels-and-claims-two-more-mine",
+      "tickers": "SPY, S&P, TLT, 10Y, Treasury, yield",
+      "time": "Pre-market",
+      "vsExp": "n/a (no consensus for geopolitical events; oil reaction +1% vs -21% November drawdown)"
+    }
+  },
+  {
+    "id": "2026-12-01-2-dec-fed-hike-95pct-priced-10y-497",
+    "data": {
+      "addedAt": "2026-12-01",
+      "category": "Rates",
+      "date": "2026-12-01",
+      "day": "Tue",
+      "direction": "Bearish",
+      "event": "Rates are the dominant macro input into today's open: traders went into December pricing roughly a 95% chance that the FOMC hikes 25bp at the December 8-9 meeting (decision Wednesday the 9th), with a small residual probability of 50bp, and Kalshi showing 95% for 25bp and 4% for more. The driver is inflation, not growth - the Fed's preferred PCE gauge accelerated to 3.8% in October, nearly double the 2% target. The 10-year Treasury yield stood at 4.97% early Tuesday. Two data points land at 10:00 AM ET, after the cash open: the November ISM manufacturing index, consensus 55 versus 55.5 in October with prices paid seen cooling to 71 from 75.2, and October JOLTS job openings, consensus 7.33M versus 7.52M prior. Friday's November jobs report is the last major labour reading before the meeting. Market pricing also carries a 60-67% probability of a further hike by the January 27 meeting.",
+      "impact": "High",
+      "numbers": "Dec 9 FOMC: ~95% priced for +25bp (Kalshi 95% / 4% for >25bp; some futures-based reads at 99%+ for some hike); target range 3.75-4.00% going to 4.00-4.25%. Jan 27, 2027: 60-67% odds of a second cumulative hike. 10Y 4.97% early Tue. October PCE 3.8% y/y vs 2% target. 10:00 AM ET: ISM mfg 55.0e vs 55.5 prior, prices paid 71e vs 75.2; JOLTS openings 7.33Me vs 7.52M prior. Payrolls Fri Dec 4",
+      "order": 2,
+      "reaction": "A hike this well priced is not the risk; the risk is the path. With 10s at 4.97% and a second hike already 60-67% priced for January, the market has done the Fed's work for it, which means the asymmetry in today's data is to the downside for yields only if both prints miss together. Watch ISM prices paid more than the headline - 75.2 falling to 71 is the one component that argues the hike is the last one, and an upside surprise there with oil rising puts the January hike closer to fully priced. JOLTS at 7.33M would be the lowest of this cycle's run and is the softest part of the Fed's case; a weak openings number alongside hot prices paid is the stagflationary combination equities are least set up for. Note both land at 10:00, after the open, so the first half hour is positioning, not information.",
+      "region": "US",
+      "source": "https://conservativedailynews.com/2026/12/stock-futures-rise-to-start-december-but-traders-see-a-95-chance-of-a-fed-rate-hike/",
+      "tickers": "TLT, 10Y, Treasury, yield, SPY, S&P, QQQ, Nasdaq",
+      "time": "Pre-market",
+      "vsExp": "ISM mfg 55.0 expected (55.5 prior); JOLTS 7.33M expected (7.52M prior); both released 10:00 AM ET, after this log"
+    }
+  },
+  {
+    "id": "2026-12-01-3-us-futures-higher-to-start-december",
+    "data": {
+      "addedAt": "2026-12-01",
+      "category": "Market",
+      "date": "2026-12-01",
+      "day": "Tue",
+      "direction": "Bullish",
+      "event": "US futures opened December higher, extending Monday's AI-led recovery after a losing November. Shortly before 8:45 AM ET S&P 500 futures were +0.46% at 7,385, Nasdaq 100 futures +0.55% at 27,249.75 and Dow futures +0.11% at 50,905 - a firmer read than the 4:51 AM ET snapshot (+0.24% / +0.20% / +0.13%), so the bid built through the European morning. November closed with the S&P 500 -3.1% and the Nasdaq -3.8%, and Monday's session was already a recovery: Nasdaq Composite +1.45%, S&P 500 +0.65%, Dow +0.1%. Single-stock pre-market: Rubrik -15.9% at $98.30 on weak Q4 revenue guidance, Vaxcyte roughly -9%, GSK -3%, Robinhood +7%, Bloom Energy about +6% near $205. Marvell, Okta and MongoDB report after the close.",
+      "impact": "Medium",
+      "numbers": "ES +0.46% at 7,385; NQ +0.55% at 27,249.75; YM +0.11% at 50,905 (just before 8:45 AM ET). Earlier 4:51 AM ET: +0.24% / +0.20% / +0.13%. November: S&P 500 -3.1%, Nasdaq -3.8%. Mon Nov 30 close: Nasdaq Comp +1.45%, S&P 500 +0.65%, Dow +0.10%. Pre-market: RBRK -15.9% ($98.30), PCVX ~-9%, GSK -3%, HOOD +7%, BE ~+6% (~$205). After the close: MRVL, OKTA, MDB",
+      "order": 3,
+      "reaction": "Two things worth separating. First, the shape of the pre-market is constructive - gains widened from 4:51 AM to 8:45 AM rather than fading, and Nasdaq is leading Dow by 4-to-1, which is the AI complex repairing itself rather than a defensive rotation. Second, the month that just ended was a 3-4% drawdown, so a 0.5% bounce on day one of December is not a trend; it is the first test of whether the November lows held. The breadth tell is that the two best pre-market movers are a brokerage and a fuel-cell name, not megacap tech, which argues the bid is broader than the index weighting suggests. The 10:00 AM data is the real event risk, so an open that holds the overnight high into 10:00 means more than the futures print itself.",
+      "region": "US",
+      "source": "https://mlq.ai/news/us-futures-edge-up-after-novembers-loss-rubrik-sinks-16-premarket/",
+      "tickers": "SPY, S&P, QQQ, Nasdaq",
+      "time": "Pre-market",
+      "vsExp": "n/a (futures levels, no consensus)"
+    }
+  },
+  {
+    "id": "2026-12-01-4-china-pmi-soft-asia-chip-names-rally",
+    "data": {
+      "addedAt": "2026-12-01",
+      "category": "Macro",
+      "date": "2026-12-01",
+      "day": "Tue",
+      "direction": "Mixed",
+      "event": "Asia split along the AI line overnight. China and Hong Kong lagged on soft factory data: the private RatingDog manufacturing PMI slipped to 51.6 in November from 52.0 in October, a three-month low, though it still edged past the 51.5 consensus, while the official NBS gauge left manufacturing in contraction for a second straight month. Everything levered to semiconductors went the other way - Korea's Kospi rose about 2% after the country passed $1 trillion in annual exports on the back of chips, Japan's Nikkei 225 added roughly 0.65% and reclaimed the 60,000 level with Kioxia up about 12%, and Taiwan's manufacturing PMI firmed to 55.7. Hong Kong's Hang Seng fell, though sources disagree on the size (between -0.4% and -1.1%, around 22,640-22,800). European stocks opened higher, with regional PMIs due and the focus on the Huang testimony in Washington.",
+      "impact": "Medium",
+      "numbers": "China Nov RatingDog mfg PMI 51.6 vs 51.5e and 52.0 prior (3-month low); official NBS mfg PMI in contraction a second straight month. Kospi ~+2%; Korea annual exports past $1T (semiconductor-led). Nikkei 225 ~+0.65%, back above 60,000; Kioxia ~+12%. Taiwan Nov mfg PMI 55.7. Hang Seng -0.4% to -1.1% (~22,641-22,801; sources conflict). European stocks higher at the open",
+      "order": 4,
+      "reaction": "The divergence is the signal: the same week can have Chinese factory demand rolling over and Korean and Taiwanese chip exports at records, because AI capex is not the Chinese domestic cycle. That is a reason to treat Asian strength as a semiconductor read-through rather than a global growth read-through - it supports Nasdaq more than it supports cyclicals or the industrial complex. A 51.6 private PMI beating consensus while the official series contracts is the familiar split between export-facing and state-heavy manufacturing, and the official number is the one Beijing responds to, so it raises the odds of more stimulus talk than it lowers. Keep the Hang Seng figure loose until the close; the sources do not agree, and the move is small either way.",
+      "region": "Asia / Europe",
+      "source": "https://www.fxstreet.com/news/asia-stocks-trade-mixed-after-end-november-ai-led-rally-china-and-hongkong-markets-lag-202612010554",
+      "tickers": "QQQ, Nasdaq, SPY, S&P",
+      "time": "Pre-market",
+      "vsExp": "China RatingDog mfg PMI 51.6 vs 51.5 expected (beat); official NBS PMI still contracting"
+    }
   }
 ]
