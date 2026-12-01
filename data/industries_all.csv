@@ -278,7 +278,7 @@ ALLO,Biotechnology: Biological Products (No Diagnostic Substances)
 ALLR,Biotechnology: Pharmaceutical Preparations
 ALLT,Computer Communications Equipment
 ALLY,Major Banks
-ALM,Other Metals and Minerals
+ALM,Metal Mining
 ALMR,Biotechnology: Laboratory Analytical Instruments
 ALMS,Biotechnology: Pharmaceutical Preparations
 ALMU,Semiconductors
@@ -535,7 +535,6 @@ ATHR,Computer Software: Prepackaged Software
 ATHS,Life Insurance
 ATI,Steel/Iron Ore
 ATLC,Finance: Consumer Services
-ATLCL,Finance: Consumer Services
 ATLCP,Finance: Consumer Services
 ATLCZ,Finance: Consumer Services
 ATLO,Major Banks
@@ -819,7 +818,7 @@ BIOA,Biotechnology: Pharmaceutical Preparations
 BIOT,Package Goods/Cosmetics
 BIOTW,Package Goods/Cosmetics
 BIOX,Agricultural Chemicals
-BIP,Marine Transportation
+BIP,Oil & Gas Production
 BIPH,Marine Transportation
 BIPI,Marine Transportation
 BIPJ,Marine Transportation
@@ -919,7 +918,6 @@ BOOT,Clothing/Shoe/Accessory Stores
 BORR,Oil & Gas Production
 BOSC,Computer Communications Equipment
 BOTJ,Major Banks
-BOW,Property-Casualty Insurers
 BOX,Computer Software: Prepackaged Software
 BOXL,Other Consumer Services
 BP,Integrated oil Companies
@@ -1172,7 +1170,6 @@ CDNS,Computer Software: Prepackaged Software
 CDP,Real Estate Investment Trusts
 CDRE,Industrial Specialties
 CDRO,Services-Misc. Amusement & Recreation
-CDROW,Services-Misc. Amusement & Recreation
 CDT,Biotechnology: Pharmaceutical Preparations
 CDTG,Miscellaneous
 CDTTW,Biotechnology: Pharmaceutical Preparations
@@ -1821,7 +1818,6 @@ DUKU,Power Generation
 DUO,Real Estate
 DUOL,Computer Software: Prepackaged Software
 DUOT,Computer Software: Prepackaged Software
-DV,Computer Software: Programming Data Processing
 DVA,Misc Health and Biotechnology Services
 DVN,Oil & Gas Production
 DWSN,Oil & Gas Production
@@ -2620,7 +2616,7 @@ GRBK,Homebuilding
 GRC,Fluid Controls
 GRCE,Biotechnology: Pharmaceutical Preparations
 GRDN,Retail-Drug Stores and Proprietary Stores
-GRDX,Biotechnology: Pharmaceutical Preparations
+GRDX,Power Generation
 GRF,Finance/Investors Services
 GRFS,Biotechnology: Pharmaceutical Preparations
 GRI,Biotechnology: Pharmaceutical Preparations
@@ -2864,6 +2860,7 @@ HTHT,Hotels/Resorts
 HTLD,Trucking Freight/Courier Services
 HTLM,Other Specialty Stores
 HTO,Water Supply
+HTOEU,Water Supply
 HTOO,Industrial Machinery/Components
 HTT,Finance: Consumer Services
 HTZ,Rental/Leasing Companies
@@ -4544,7 +4541,6 @@ PBFS,Banks
 PBH,Biotechnology: Pharmaceutical Preparations
 PBHC,Major Banks
 PBI,Office Equipment/Supplies/Services
-PBK,Power Generation
 PBLS,Biotechnology: Pharmaceutical Preparations
 PBM,Biotechnology: Pharmaceutical Preparations
 PBMWW,Biotechnology: Pharmaceutical Preparations
@@ -5194,6 +5190,7 @@ SAIQ,Telecommunications Equipment
 SAJ,Investment Managers
 SAM,Beverages (Production/Distribution)
 SAMG,Investment Managers
+SAMO-U,Blank Checks
 SAN,Commercial Banks
 SANA,Biotechnology: Biological Products (No Diagnostic Substances)
 SANG,Computer Software: Programming Data Processing
@@ -5228,6 +5225,7 @@ SBS,Water Supply
 SBSI,Major Banks
 SBSW,Precious Metals
 SBUX,Restaurants
+SBXE-U,Blank Checks
 SCAG,Construction/Ag Equipment/Trucks
 SCAGW,Construction/Ag Equipment/Trucks
 SCAT,Blank Checks
@@ -6452,7 +6450,7 @@ XIFR,Electric Utilities: Central
 XLAB,Computer Software: Prepackaged Software
 XLABW,Computer Software: Prepackaged Software
 XLO,Biotechnology: Pharmaceutical Preparations
-XMAX,Home Furnishings
+XMAX,Computer Software: Programming Data Processing
 XMTR,Business Services
 XNCR,Biotechnology: Pharmaceutical Preparations
 XNDU,Computer Manufacturing

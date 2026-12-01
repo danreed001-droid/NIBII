@@ -762,6 +762,90 @@
    ],
    "coming": [],
    "by": "script"
+  },
+  {
+   "date": "2026-11-30",
+   "headline": "Stocks edge up 0.6%",
+   "tape": [
+    {
+     "t": "SPY",
+     "n": "S&P 500",
+     "pct": 0.0063,
+     "close": 732.92
+    },
+    {
+     "t": "QQQ",
+     "n": "Nasdaq-100",
+     "pct": 0.011
+    },
+    {
+     "t": "RSP",
+     "n": "Equal-weight S&P",
+     "pct": -0.0031
+    }
+   ],
+   "facts": [
+    "SPY is 5.9% under its 1-year high (Tue Oct 6, 2026).",
+    "188 of 502 S&P 500 stocks rose."
+   ],
+   "up": [
+    {
+     "t": "BE",
+     "n": "Bloom Energy",
+     "pct": 0.1803
+    },
+    {
+     "t": "STX",
+     "n": "Seagate Technology",
+     "pct": 0.1058
+    },
+    {
+     "t": "PANW",
+     "n": "Palo Alto Networks",
+     "pct": 0.1014
+    }
+   ],
+   "down": [
+    {
+     "t": "LULU",
+     "n": "Lululemon Athletica",
+     "pct": -0.0643
+    },
+    {
+     "t": "LVS",
+     "n": "Las Vegas Sands",
+     "pct": -0.0578
+    },
+    {
+     "t": "CDW",
+     "n": "CDW Corporation",
+     "pct": -0.0504
+    }
+   ],
+   "headlines": [
+    {
+     "src": "AP News",
+     "t": "More gains for tech stocks send Wall Street to its first 2-day winning streak in 3 weeks",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdFR5T1daeTNONDl5dlFqX3NsMFJXOExocXhMbU9SYWRKY05lMklNYWlHaHNra0hyUUhIWFpwYzJuTS05RnFjOW5xc2NEcEV0dHZHbDR0WmwzTS1VaFlZcDJTcFc3QzZDWnRFM1hxRks2TlJYU1lIN2F1TUd3THFuWWZVVFM?oc=5"
+    },
+    {
+     "src": "Reuters",
+     "t": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR?oc=5"
+    },
+    {
+     "src": "CNBC",
+     "t": "The stock market has made a powerful bounce out of a correction. Chart analysts don’t trust it",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOVdoSzhfc0dxXzNuNFVOcUNwekpOMkdfUmRvaGVaQVl0YXdKWkstT2lvR2prclRMb01jMERPNE9sazl0c3QzMHZyLVRtSlhJQXd0LWlNQk1kT3AxVUNoSGh2UHUtaDdnNjRNNHN0RkJydzYwdWpuVlZvc3YyZU9YeDRkTDJoTXNzaDhKRkJkc0VDMVlZaHNBZTEyeFROQnNEaXBCdFRvOEI1Q0Z6ZkNtaExxTzhWeFhIak5qOEMtd3ZJZlZWRDZPcQ?oc=5"
+    },
+    {
+     "src": "Barron's",
+     "t": "Stock Market Forecast for December 2026: Wall Street Weighs Fed Rate Hikes Against AI Turmoil",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3czd1BNNVFPUklqRHB5d1dfVzVBTnBrQlI5Q2Y5MmttbWdSVWlVRXdnblB2Mk02U2x3ZFM4dHV1V1RyUlVpUllGMGVvRGJrOTd5T2F0OU1pVW9hWGRFYzdLb2JaQTBQb3BHYzJfakJJR1hmU1dRSmM1NFE2MTdhcVB3?oc=5"
+    }
+   ],
+   "coming": [],
+   "by": "script"
   }
  ],
  "about": "Today's story on the scanner page (docs/scanner.html), built each weekday evening by scripts/story_build.py from the scanner's prices (docs/ohlc.json), the saved news headlines (data/headlines_log.json) and the exchange and Fed calendars - no AI writing. Oldest first, the last 60 sessions. Information only: never part of the plan."
