@@ -846,6 +846,92 @@
    ],
    "coming": [],
    "by": "script"
+  },
+  {
+   "date": "2026-12-01",
+   "headline": "Stocks edge up 0.8%; 3rd gain in a row",
+   "tape": [
+    {
+     "t": "SPY",
+     "n": "S&P 500",
+     "pct": 0.0084,
+     "close": 739.05
+    },
+    {
+     "t": "QQQ",
+     "n": "Nasdaq-100",
+     "pct": 0.018
+    },
+    {
+     "t": "RSP",
+     "n": "Equal-weight S&P",
+     "pct": 0.0041
+    }
+   ],
+   "facts": [
+    "SPY is 5.1% under its 1-year high (Tue Oct 6, 2026).",
+    "255 of 503 S&P 500 stocks rose."
+   ],
+   "up": [
+    {
+     "t": "BE",
+     "n": "Bloom Energy",
+     "pct": 0.1809
+    },
+    {
+     "t": "COHR",
+     "n": "Coherent Corp.",
+     "pct": 0.0957
+    },
+    {
+     "t": "PWR",
+     "n": "Quanta Services",
+     "pct": 0.0942
+    }
+   ],
+   "down": [
+    {
+     "t": "CAH",
+     "n": "Cardinal Health",
+     "pct": -0.0553
+    },
+    {
+     "t": "CPRT",
+     "n": "Copart",
+     "pct": -0.0538
+    },
+    {
+     "t": "UHS",
+     "n": "Universal Health Services",
+     "pct": -0.0531
+    }
+   ],
+   "headlines": [
+    {
+     "src": "WSJ",
+     "t": "Americans Are More Exposed to the Stock Market Than Ever Before",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5"
+    },
+    {
+     "src": "Bloomberg.com",
+     "t": "China Warned Funds Against Heavy Selling After Stock Market Rout",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbjM0Q2RNRVVWM2lIRWJBSWVXWHpNZFNlVXFPYkw3MjhCbUdwbVpYaTF0RjZpbUJNczVIQlBjdWtQUFdsanR1VGcxZGFxcDRzUXFSZWczU29NUGdRUTdhZlo3Nm5vbU1Pa2o5TnBMa1hZcjlxUEJxTzBkRjBFZ093c3dnbkdtd2tfMlpncXJFSU15NHpBTkZjU2FPX1pmTVlpLUFka1BJV0dQdHRRZ2FfalNsaGNRQQ?oc=5"
+    },
+    {
+     "src": "Kiplinger",
+     "t": "Stocks Rally, Nvidia Rises as Markets Feel for a Bottom: Stock Market Today",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZVpad3I2bkdfc1JBWWlMOUZpenZEZl9qSmQyOXdibTNXblB3eDRSWVhpd1FWYXVVZnNDU3E5cEZfaTFOanh6T050LUhRaWttQ2d4NEtkd2dTV0xhV0RHa0NJaEFDdFpIYmpSVkVLb3V3MWN4MGRtb0VWQWMxQUlFUEZEZkJhNG1ndU1XRXZhSDlaN05mQzAyc2VsZE5NemJ2Y0VDT0ZSUXBsYmdHSnRBXzB3SkduWVE?oc=5"
+    },
+    {
+     "src": "Barron's",
+     "t": "Anthropic vs Nvidia: The Battle of the Stock Market Influencers",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN3lTelo5WWJ3LTVyN3dveWp3NXdBaHpuX0NUYzl1YWtGLWJrME5zdXktRWhnUnRwMmczT25fWk10NzRyODN5V25FdE1NdGJtTnRaRDgxTldHcFcxMDVSOEZfYWRYMUZQTkxocEZUUnNiZi1wVC01RU1VRktZU0lTZQ?oc=5"
+    }
+   ],
+   "coming": [
+    "Wed Dec 9: Fed rate decision (2pm ET)"
+   ],
+   "by": "script"
   }
  ],
  "about": "Today's story on the scanner page (docs/scanner.html), built each weekday evening by scripts/story_build.py from the scanner's prices (docs/ohlc.json), the saved news headlines (data/headlines_log.json) and the exchange and Fed calendars - no AI writing. Oldest first, the last 60 sessions. Information only: never part of the plan."
