@@ -1,7 +1,7 @@
 {
  "date": "2026-11-13",
  "basisDate": "2026-11-13",
- "scored": false,
+ "scored": true,
  "generatedAt": "2026-11-16T14:24:46Z",
  "generationLag": null,
  "schema": "multi-asset-v4",
@@ -554,13 +554,12 @@
        false
       ]
      ],
-     "maturityClose": 7353.75,
-     "ret": -0.02741,
+     "maturityClose": 7368.25,
+     "ret": -0.025493,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ES=F",
-     "provisional": true
+     "settlementNote": "graded against ES=F"
     }
    ],
    "structure": {
@@ -2681,13 +2680,12 @@
        false
       ]
      ],
-     "maturityClose": 106.375,
-     "ret": 0.010389,
+     "maturityClose": 106.21875,
+     "ret": 0.008905,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ZN=F",
-     "provisional": true
+     "settlementNote": "graded against ZN=F"
     }
    ],
    "structure": {
@@ -5298,13 +5296,12 @@
        true
       ]
      ],
-     "maturityClose": 3652.800048828125,
-     "ret": -0.060397,
+     "maturityClose": 3655.89990234375,
+     "ret": -0.0596,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against GC=F",
-     "provisional": true
+     "settlementNote": "graded against GC=F"
     }
    ],
    "structure": {
@@ -7425,13 +7422,12 @@
        null
       ]
      ],
-     "maturityClose": 104.43499755859375,
-     "ret": 0.009902,
+     "maturityClose": 104.3479995727539,
+     "ret": 0.009061,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against DX-Y.NYB",
-     "provisional": true
+     "settlementNote": "graded against DX-Y.NYB"
     }
    ],
    "structure": {
@@ -9628,13 +9624,12 @@
        false
       ]
      ],
-     "maturityClose": 2753.699951171875,
-     "ret": -0.013435,
+     "maturityClose": 2760.60009765625,
+     "ret": -0.010963,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against RTY=F",
-     "provisional": true
+     "settlementNote": "graded against RTY=F"
     }
    ],
    "structure": {
@@ -11589,7 +11584,7 @@
       [
        "bear",
        "Fed-path pricing stayed hawkish on 13 November: CME FedWatch has a December hike fully priced with roughly a 10-13% chance of 50bp, Kalshi 91.5% for 25bp (up 2 points after PPI), Polymarket 90.5%; SF Fed's Daly said her bias is that further tightening will be needed and Boston Fed's Collins that tighter policy is coming (CappNotes Closing Look, 13 November); 50bp odds were 0% a week earlier (Investrade Market Review, 13 November); more tightening priced is a headwind for equity multiples",
-       true
+       false
       ],
       [
        "neu",
@@ -11627,13 +11622,12 @@
        null
       ]
      ],
-     "maturityClose": 27074.5,
-     "ret": -0.030535,
+     "maturityClose": 27190.5,
+     "ret": -0.026381,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against NQ=F",
-     "provisional": true
+     "settlementNote": "graded against NQ=F"
     }
    ],
    "structure": {

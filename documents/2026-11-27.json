@@ -329,12 +329,12 @@
       [
        "bull",
        "The cleanest fact of the session and it is one-sided: 406 advancers to 94 decliners among S&P 500 members, all eleven sectors green - Technology +2.80%, Consumer Discretionary +2.11%, Communication Services +1.99%, Materials +1.84%, Industrials +1.60%, Energy +1.26%, Financials +1.15%, Real Estate +0.64%, Consumer Staples +0.41%, Health Care +0.28%, Utilities +0.28% - with equal-weight RSP up 1.22%, the S&P MidCap 400 up 1.31% to 3,624.31, the SmallCap 600 up 1.38% to 1,680.85 and the Russell 2000 up 1.71% (CappNotes Closing Look, 27 November; a second aggregator has the breadth count at 419 to 80, recorded in nullInputs). The cap-weighted index beat RSP by only 38 basis points, so this was not three stocks carrying an index. A 1-day positive.",
-       false
+       true
       ],
       [
        "bull",
        "Implied volatility collapsed. The VIX closed at 23.81, down 15.84% on the session and 33.7% on the week, and VVIX - the volatility of VIX options - fell to 107.8 from 138.0 (CappNotes and a Sunday recap describing the 27 November close; theweekendspread has the VIX at 24.57, recorded in nullInputs, and 23.81 is the value the engine's own ^VIX fetch returned and the one used for sigma). A 15.84% one-day decline in implied volatility alongside a 1.60% index gain is vol compression, not a vol event, and the VVIX move says the demand for convexity came out too. The honest offset is the level: 23.81 is still well above the high teens this gauge sat at before November. A 1-day positive.",
-       false
+       true
       ],
       [
        "neu",
@@ -344,7 +344,7 @@
       [
        "bull",
        "On the measured channel, rising yields are this index's friend, and the ledger votes the measurement rather than the textbook. The S&P 500's 21-session correlation to the 10-year is +0.419, above the 0.40 dominance cut and one of its two dominant drivers, and the 10-year rose 9bp to 4.94% with the 2-year up 8bp to 4.69% and the 30-year up 9bp to 5.33% - a parallel bear shift that left 2s10s near 25bp (CappNotes, 27 November; theweekendspread has the 10-year at 4.93% up 8bp). That is a positive on the measured sign, and the index rose 1.60% on the day it happened, which is the relationship, not a coincidence. The mechanism objection is real and is stated rather than hidden: a 4.94% 10-year is at the top of its recent range and is a discount-rate headwind in the abstract. For one session the measured channel is the better guide. A 1-day positive.",
-       false
+       true
       ],
       [
        "neu",
@@ -354,12 +354,12 @@
       [
        "bull",
        "The contrarian gauges are still at dated extremes, and they are not the overlay's. CNN's Fear and Greed index read 25 on 27 November, described by one outlet as 'Fear' up from 10 the prior week and by Benzinga as remaining in the 'Extreme Fear' zone against a prior reading of 21 - a labelling and anchoring disagreement recorded in nullInputs, with both CNN-sourced accounts agreeing on the level and on the direction of travel. AAII's survey for the week ended 25 November has bulls at 37.1% and bears at 45.4%, a spread of -8.3% that is below its historical average for a 19th straight week, with bears above their 31.5% average for a 42nd. NAAIM is 54.50, up from 51.20 and still near its lowest since April 2025. Neither the overlay's oscillator (RSI 44.26) nor its range component fires, so this is not the same signal as the stretch score. A 1-day positive.",
-       false
+       true
       ],
       [
        "bull",
        "Positioning is at named multi-year extremes and the week's dated flows went with the index. Goldman Sachs' Sentiment and Positioning Indicator stands at the 36th percentile, its lowest since April 2025; fundamental long/short net leverage is 42.3%, described as the bottom 1% of the past year; beta-adjusted net leverage is 48.2%, described as a five-year low; and CTAs, having sold roughly $57 billion of equities over a month, are net short about $19 billion of US stocks. All of those are dated on or about 24 November and no newer reading was obtainable, which is stated rather than glossed. The dated flow table for the week ended 25 November has Direxion Daily Semiconductor Bull 3X (SOXL) taking $3.5 billion and Invesco QQQ $3.1 billion, the two largest inflows of the week (ETFiQ via CappNotes). Against it, the same desk's estimate that CTAs could sell up to $80.6 billion more. Net, a 1-day positive.",
-       false
+       true
       ],
       [
        "neu",
@@ -369,7 +369,7 @@
       [
        "bull",
        "The 1-session window matures on Monday 30 November and carries no first-tier release. The calendar has Chicago PMI at 9:45am ET, the Dallas Fed Manufacturing Index at 10:30am and 13- and 26-week bill auctions at 11:30am - second-tier regional and survey data and no coupon supply (CappNotes calendar, 27 November). The entire first-tier block for this stretch of the calendar is either behind the tape (October PCE, the Q3 GDP second estimate, personal income, durable goods and the Beige Book, all 25 November) or ahead of it and outside this window (ISM Manufacturing and JOLTS on 1 December, payrolls on 4 December). It is also the final session of November, with the index down 3.7% for the month. A window with nothing first-tier in it, immediately after a 1.60% session on 406-to-94 breadth, is a 1-day positive.",
-       false
+       true
       ],
       [
        "neu",
@@ -379,7 +379,7 @@
       [
        "bull",
        "Both dominant measured drivers moved in the index's favour. The S&P 500's 21-session correlations are -0.498 to crude and +0.419 to the 10-year, the only two at or above the 0.40 dominance cut; WTI fell 0.72% to $83.08 (theweekendspread has $82.81, -1.0%) after being up 2.60% at $85.80 pre-market, and the 10-year rose 9bp. The global tape led rather than followed: the Kospi +4.3% to 4,915.68, the Shanghai Composite +3.73%, the CSI 300 +3.8%, the Star 50 +13.8%, Hang Seng Tech +6.3%, the Nikkei +2.11% to 58,711.11, the DAX +2.08% and the Stoxx 600 up 1.1% to 1.75%, with Korea and Taiwan leading on the USTR's 15% cap being kept and calculated net of MFN duties. Silver +9.11% and copper +5.03% add a reflationary read. The offset is specific and it straddles this window: Brent's January contract settled at $95.44, up 0.88% and near monthly highs, with OPEC+ meeting on Sunday 29 November and the Iran conflict having widened to Kuwait, where two Italian technicians were killed - a weekend gap risk running straight at a -0.498 oil correlation before Monday's close. Net, a 1-day positive.",
-       false
+       true
       ],
       [
        "bear",
@@ -387,13 +387,12 @@
        false
       ]
      ],
-     "maturityClose": 7353.75,
-     "ret": 0.006226,
-     "correct": false,
-     "shadowCorrect": false,
-     "preReversionCorrect": false,
-     "settlementNote": "graded against ES=F",
-     "provisional": true
+     "maturityClose": 7368.25,
+     "ret": 0.00821,
+     "correct": true,
+     "shadowCorrect": true,
+     "preReversionCorrect": true,
+     "settlementNote": "graded against ES=F"
     },
     {
      "h": 5,
@@ -2433,13 +2432,12 @@
        null
       ]
      ],
-     "maturityClose": 106.375,
-     "ret": -0.001467,
+     "maturityClose": 106.21875,
+     "ret": -0.002933,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ZN=F",
-     "provisional": true
+     "settlementNote": "graded against ZN=F"
     },
     {
      "h": 5,
@@ -5000,13 +4998,12 @@
        null
       ]
      ],
-     "maturityClose": 3652.800048828125,
-     "ret": -0.00428,
+     "maturityClose": 3655.89990234375,
+     "ret": -0.003435,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against GC=F",
-     "provisional": true
+     "settlementNote": "graded against GC=F"
     },
     {
      "h": 5,
@@ -7074,13 +7071,12 @@
        null
       ]
      ],
-     "maturityClose": 104.43499755859375,
-     "ret": 0.004048,
+     "maturityClose": 104.3479995727539,
+     "ret": 0.003211,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against DX-Y.NYB",
-     "provisional": true
+     "settlementNote": "graded against DX-Y.NYB"
     },
     {
      "h": 5,
@@ -9150,13 +9146,12 @@
        null
       ]
      ],
-     "maturityClose": 2753.699951171875,
-     "ret": -0.000254,
+     "maturityClose": 2760.60009765625,
+     "ret": 0.002251,
      "correct": true,
      "shadowCorrect": true,
      "preReversionCorrect": true,
-     "settlementNote": "graded against RTY=F",
-     "provisional": true
+     "settlementNote": "graded against RTY=F"
     },
     {
      "h": 5,
@@ -11069,12 +11064,12 @@
       [
        "bull",
        "The complex rallied harder than the index, which is the breadth signal for a cap-weighted technology benchmark. SMH rose 4.17% against the Nasdaq-100's 2.61%, and the SOX gained 9.3% on the week; Sandisk rose 15.96%, Coherent 14.07%, Astera Labs 8.67%, Micron 7.6%, Tesla 5.22% and Amazon 3.96%, while across the broad market 406 advancers beat 94 decliners with all eleven S&P 500 sectors green and equal-weight RSP up 1.22% (CappNotes Closing Look, 27 November). The honest and significant offset: Nvidia, this index's largest weight, added only 0.80% to $150.49 and is roughly 30% to 37% below its October record, so the single most important constituent sat out the rally it is usually the cause of. Net, a session where the semiconductor complex doubles the index's gain is a 1-day positive. Bull.",
-       false
+       true
       ],
       [
        "bull",
        "Implied volatility came in hard. The VIX fell 15.84% to 23.81 on the session and 33.7% on the week, with VVIX down to 107.8 from 138.0, and the Nasdaq's own gauge fell with it: theweekendspread read VXN at about 34.64 at 12:43pm ET, roughly four points below the 38.53 close dated 25 November that this document uses for sigma (no official 27 November VXN close was obtainable, which is recorded in nullInputs). The offset is specific and it belongs to this asset: the same source puts the VXN-VIX spread near 10.2 intraday, which it describes as the widest of the last 60 days, with Nasdaq protection priced roughly 40% above broad protection - so the options market is still charging a large premium specifically for Nasdaq risk even as broad volatility collapses. That claim is single-source and intraday and is not treated as a documented extreme (volRegime stays 0). For one session, a 15.84% fall in the VIX and a four-point fall in VXN is a positive. Bull.",
-       false
+       true
       ],
       [
        "neu",
@@ -11084,7 +11079,7 @@
       [
        "bull",
        "Both dominant measured drivers moved in this index's favour, and the rate one is the larger. The Nasdaq-100's 21-session correlations are +0.475 to the 10-year and -0.438 to crude, both above the 0.40 dominance cut; the 10-year rose 9bp to 4.94% with the 2-year up 8bp and the 30-year up 9bp, and WTI fell 0.72% to $83.08. On the measured signs that is a positive on both channels, and the index rose 2.61% on the day it happened. The mechanism objection is stated rather than hidden and it is sharper here than for the S&P 500: this is the longest-duration index on the board, with a 2-year beta of -0.1347, the most negative of the six, so a parallel 8 to 9bp curve shift should in principle hurt it most. For one session the measured channel is the better guide, and it was. A 1-day positive. Bull.",
-       false
+       true
       ],
       [
        "bear",
@@ -11094,12 +11089,12 @@
       [
        "bull",
        "The contrarian gauges are at dated extremes and are not the overlay restated. CNN's Fear and Greed index read 25 on 27 November, described as 'Fear' up from 10 by one outlet and as remaining in the 'Extreme Fear' zone against a prior 21 by Benzinga (the disagreement is recorded in the S&P 500's nullInputs). AAII's survey for the week ended 25 November has bulls at 37.1% and bears at 45.4%, above their 31.5% historical average for a 42nd straight week, with a spread of -8.3% below average for a 19th. NAAIM at 54.50 is still near its lowest since April 2025. This index's own RSI of 43.25 is well clear of the overlay's 30 trigger and its range component does not fire at 14.99% below the 252-session closing high and 15.67% above the low, so the oscillator and range channels are not double counted - the extension and crowd components do describe related facts, which is stated rather than hidden. A 1-day positive. Bull.",
-       false
+       true
       ],
       [
        "bull",
        "The week's dated flows went straight into this index and its leadership, on top of positioning at named multi-year extremes. In the week ended 25 November, Invesco QQQ took in $3.1 billion and Direxion Daily Semiconductor Bull 3X (SOXL) $3.5 billion - the two largest ETF inflows of the week, both aimed at exactly this index and exactly the group that led S (ETFiQ via CappNotes). Alongside: Goldman Sachs' Sentiment and Positioning Indicator at the 36th percentile, its lowest since April 2025; fundamental long/short net leverage at 42.3%, described as the bottom 1% of the past year; beta-adjusted net leverage at 48.2%, described as a five-year low; CTAs net short about $19 billion of US equities after selling roughly $57 billion in a month. Two honest offsets: every Goldman figure is dated on or about 24 November with no newer reading obtainable, and the same desk puts potential further CTA selling at up to $80.6 billion. A 1-day positive. Bull.",
-       false
+       true
       ],
       [
        "neu",
@@ -11109,7 +11104,7 @@
       [
        "bull",
        "The 1-session window carries no first-tier release. Monday 30 November has Chicago PMI at 9:45am ET, the Dallas Fed Manufacturing Index at 10:30am and 13- and 26-week bill auctions at 11:30am - second-tier survey data and no coupon supply (CappNotes calendar, 27 November). Everything first-tier is either behind the tape (October PCE, the Q3 GDP second estimate and the Beige Book, all 25 November) or outside the window (ISM and JOLTS on 1 December, payrolls on 4 December, the FOMC on the 9th, CPI on the 10th). For the longest-duration index on the board, a window with no inflation print, no labour print, no coupon supply and no Fed voice available is the quietest the calendar gets. A 1-day positive. Bull.",
-       false
+       true
       ],
       [
        "neu",
@@ -11119,7 +11114,7 @@
       [
        "bull",
        "The overnight tape led and the reason was policy, not just chips. The Kospi rose 4.3% to 4,915.68, the Shanghai Composite 3.73%, the CSI 300 3.8%, the Star 50 13.8%, Hang Seng Tech 6.3% and the Nikkei 2.11% to 58,711.11, with the DAX up 2.08% and the Stoxx 600 1.1% to 1.75%, after the USTR's Section 301 excess-capacity notice turned out to keep a 15% ceiling for the EU, Japan, South Korea, Taiwan and Switzerland and to calculate it net of ordinary MFN duties and prior Section 301 duties rather than stacking on them, with China the outlier at 20% (news log entries 1 and 4, 27 November). Korea and Taiwan led precisely because both had been priced for worse than a cap they already live under. On the measured drivers, the 10-year at +0.475 rose 9bp and crude at -0.438 fell 0.72%, both favourable. The offsets are named: nothing is in force, no effective date is set, comments are due 5 January 2027 with hearings from 25 January, the US-China truce expires 10 January, and the reported fallback rates if talks fail run up to 25% for Korea and Taiwan and 40% for China - and Brent's January contract settled at $95.44 with OPEC+ meeting on 29 November. Net, a 1-day positive. Bull.",
-       false
+       true
       ],
       [
        "bear",
@@ -11127,13 +11122,12 @@
        false
       ]
      ],
-     "maturityClose": 27074.5,
-     "ret": 0.011564,
-     "correct": true,
-     "shadowCorrect": false,
-     "preReversionCorrect": true,
-     "settlementNote": "graded against NQ=F",
-     "provisional": true
+     "maturityClose": 27190.5,
+     "ret": 0.015898,
+     "correct": false,
+     "shadowCorrect": true,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against NQ=F"
     },
     {
      "h": 5,
