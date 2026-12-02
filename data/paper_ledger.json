@@ -697,6 +697,28 @@
    "at": "2026-12-01T21:54:28+00:00",
    "fp": "1d06935a71dc8c0b",
    "src": "scanner run"
+  },
+  {
+   "d": "2026-12-02",
+   "mode": "boost",
+   "half": null,
+   "list": [
+    "CRL",
+    "MPWR",
+    "MRNA",
+    "MU",
+    "OKTA"
+   ],
+   "w": {
+    "MRNA": 0.4,
+    "CRL": 0.1,
+    "OKTA": 0.2,
+    "MU": 0.2,
+    "MPWR": 0.1
+   },
+   "at": "2026-12-02T21:57:57+00:00",
+   "fp": "1d06935a71dc8c0b",
+   "src": "scanner run"
   }
  ],
  "updates": [

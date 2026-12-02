@@ -932,6 +932,92 @@
     "Wed Dec 9: Fed rate decision (2pm ET)"
    ],
    "by": "script"
+  },
+  {
+   "date": "2026-12-02",
+   "headline": "Stocks little changed",
+   "tape": [
+    {
+     "t": "SPY",
+     "n": "S&P 500",
+     "pct": -0.0003,
+     "close": 738.86
+    },
+    {
+     "t": "QQQ",
+     "n": "Nasdaq-100",
+     "pct": -0.0056
+    },
+    {
+     "t": "RSP",
+     "n": "Equal-weight S&P",
+     "pct": 0.0047
+    }
+   ],
+   "facts": [
+    "SPY is 5.2% under its 1-year high (Tue Oct 6, 2026).",
+    "323 of 500 S&P 500 stocks rose."
+   ],
+   "up": [
+    {
+     "t": "MRNA",
+     "n": "Moderna",
+     "pct": 0.0593
+    },
+    {
+     "t": "HUM",
+     "n": "Humana",
+     "pct": 0.0525
+    },
+    {
+     "t": "CRL",
+     "n": "Charles River Laboratories",
+     "pct": 0.0515
+    }
+   ],
+   "down": [
+    {
+     "t": "ARE",
+     "n": "Alexandria Real Estate Equities",
+     "pct": -0.0865
+    },
+    {
+     "t": "SWKS",
+     "n": "Skyworks Solutions",
+     "pct": -0.0836
+    },
+    {
+     "t": "F",
+     "n": "Ford Motor Company",
+     "pct": -0.069
+    }
+   ],
+   "headlines": [
+    {
+     "src": "AP News",
+     "t": "Much of Wall Street rises, but Nvidia’s drop helps keep the US stock market mixed",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdmthM1Q1ZEtRby1jVWt5Si1pbnVlMnkyb2RnWXg5MV8xOVhIeU5OTzdTMGEyU0M3RnV6Tmh5NjlvNGZtTWU2U293dW1HUGNmNW5NaUoycUZPZnB2OERzSVYyQkIzRktTLXR0bDhYeGt4a2hsTlFUQXdJZEhDVThrc2NieTNEZFBDemZrNmhCajRuT0ZF?oc=5"
+    },
+    {
+     "src": "Reuters",
+     "t": "Wall Street ends mixed; Nvidia weighs on Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVBkREQyVjMwa0N1eVlydkVsQ0Vla3lYYjRoMWs2UWluQWsxTWhya2ZteVEyRFNRbVBfQUthbE50ekJsa3dHNUR4VVJ2ZERnX3QtRFljTERIOVkyMUk2TS1PN1dBS3gxTUptYzB4WmVXVGRMVGJxdldDMEt4WWdVTjB1MWpCTkdlSmtZZDhXc0dOWmRw?oc=5"
+    },
+    {
+     "src": "Kiplinger",
+     "t": "Dow Adds 322 Points as Investors Look Beyond AI Concerns: Stock Market Today",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUm1URmJKR3hSQ01xMWhhV2hTOFpsQ1VxX2JXT3NMQVF4TFlOSlVSX3VzS1BTWXhJTHlvNXV0bTM1dnZQcGlMSkhEdkJQTE43RnBWS0d6VWN5RHZzOGQzV1lmSVgzMnRsMTZtMkJLUHJKVnFXaXA5a1MxV1QzY242LWZ3VjRUWFAwOGl6NkN6bnZ0cDgxTEI4WTJWMllsQmxKNU1zRjR2a1BUVkZ6Ny1UZW1BWU9hM1JKUFE?oc=5"
+    },
+    {
+     "src": "Bloomberg.com",
+     "t": "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk9nVkhPY25TZERJT1hiT3JwbENQbUVyS3JfMVVmTXIwdS0yekthVnZ2NGtSS3FFNFdBVm9vQ3MxU3o3VkxNTW9NLTlDeUFCN2MxS2h4aVE3RHJfMGRjY1hldDFJeEVsOTZ1ZjhfSjNOdmVydWJ3TXpNenAyWmRheTZUb1lyaFBqR0hqNmU3X1RsRXZq?oc=5"
+    }
+   ],
+   "coming": [
+    "Wed Dec 9: Fed rate decision (2pm ET)"
+   ],
+   "by": "script"
   }
  ],
  "about": "Today's story on the scanner page (docs/scanner.html), built each weekday evening by scripts/story_build.py from the scanner's prices (docs/ohlc.json), the saved news headlines (data/headlines_log.json) and the exchange and Fed calendars - no AI writing. Oldest first, the last 60 sessions. Information only: never part of the plan."
