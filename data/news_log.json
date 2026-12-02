@@ -6717,5 +6717,85 @@
       "time": "Pre-market",
       "vsExp": "China RatingDog mfg PMI 51.6 vs 51.5 expected (beat); official NBS PMI still contracting"
     }
+  },
+  {
+    "id": "2026-12-02-1-adp-payrolls-76k-nov-below-forecast",
+    "data": {
+      "addedAt": "2026-12-02",
+      "category": "Macro",
+      "date": "2026-12-02",
+      "day": "Wed",
+      "direction": "Mixed",
+      "event": "ADP said US private employers added 76,000 jobs in November, a touch under the roughly 80,000 economists expected, and revised October down hard - to 67,000 from the 86,000 first reported, a 19,000 cut. The internals were narrow: education and health services led, followed by leisure and hospitality and financial services, while ADP noted that construction, education and health care have added jobs every month of 2026 but professional and business services, mining and natural resources are negative for the year. Pay growth was steady rather than hot - base pay for job-stayers +3.3% y/y, gross pay +4.8%. This is the warm-up act for Friday's BLS November employment report, where Dow Jones consensus is 86,000 nonfarm payrolls with the unemployment rate holding at 4.1%; a Reuters survey puts nonfarm payrolls nearer 90-92,000 after October's 159-165,000. Futures and yields barely moved on the print: just after the release USA 500 futures were +0.25%, USA 30 +0.62% and US Tech 100 -0.26%, with the 10-year at 5.06% and the dollar index at 104.72.",
+      "impact": "High",
+      "numbers": "ADP November private payrolls +76,000 vs ~80,000 expected. October revised to +67,000 from +86,000 (-19,000). Base pay for job-stayers +3.3% y/y; gross pay +4.8%. Friday BLS November NFP consensus +86,000 (Dow Jones) / ~90-92,000 (Reuters), unemployment 4.1%; October NFP +159,000 to +165,000. Post-print snapshot: USA 500 futures +0.25%, USA 30 +0.62%, US Tech 100 -0.26%, US 10Y 5.06%, US 30Y 5.403%, DXY 104.718",
+      "order": 1,
+      "reaction": "The headline was a near-miss, so the revision is the real news: October going from 86k to 67k means the labour market everyone priced two weeks ago was roughly 20k softer than reported, and that is the second consecutive month of downward drift. Normally a cooling jobs market is a bond rally, but not in this regime - the Fed is going into December 9 expected to hike, so soft employment does not buy easier policy, it buys stagflationary unease, which is exactly why the 10-year sat still at 5.06% instead of dropping. Watch the composition rather than the count: education, health care and leisure are the non-cyclical, largely government-and-demographics-funded end of the economy, while professional and business services is negative for the year. That mix is what a late-cycle labour market looks like. Treat this as low information for Friday - ADP has been a poor predictor of the BLS private number - but high information about direction of travel. The trade that gets hurt here is small caps, which need growth and cheap money and are currently being offered neither.",
+      "region": "US",
+      "source": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+      "tickers": "SPY, S&P, TLT, 10Y, Treasury, yield, DXY, USD, dollar, IWM, Russell",
+      "time": "Pre-market",
+      "vsExp": "Miss: +76,000 vs ~+80,000 consensus (-4,000); October revised -19,000 to +67,000"
+    }
+  },
+  {
+    "id": "2026-12-02-2-10y-above-5-fed-hike-odds-over-90",
+    "data": {
+      "addedAt": "2026-12-02",
+      "category": "Rates",
+      "date": "2026-12-02",
+      "day": "Wed",
+      "direction": "Bearish",
+      "event": "The 10-year Treasury yield held above the 5% line into the US morning, rising about 1 basis point to 5.064%, with the 2-year up more than 2 basis points to 4.86% and the 30-year a shade lower at 5.411% - a flattening at the front end that is the market pricing more Fed, not less. CME FedWatch shows traders assigning better than a 90% probability to a 25 basis point hike at the December 8-9 FOMC meeting and a 9.1% chance of a 50 basis point move, from a current target range of 3.75%-4%. The economist community is unanimous in a way it rarely is: a Reuters survey found all 93 respondents expect a 25bp increase on December 9, with inflation risk pushing their terminal-rate estimates higher. Governor Christopher Waller has publicly floated the case for a half-point move, which is what keeps the 9.1% tail alive. The next real test is Friday's November payrolls report, which is the last major data point before the meeting.",
+      "impact": "High",
+      "numbers": "US 10Y 5.064% (+1bp); US 2Y 4.86% (+2bp+); US 30Y 5.411% (-<1bp). CME FedWatch: >90% odds of +25bp on Dec 9, 9.1% odds of +50bp. Current fed funds target range 3.75%-4.00%. Reuters survey: 93 of 93 economists expect +25bp. DXY 104.718. Friday Nov NFP consensus +86,000, unemployment 4.1%",
+      "order": 2,
+      "reaction": "A 5% 10-year with a hiking Fed is the single most important fact on the screen today, and it dwarfs any individual earnings headline. Both ends are moving the wrong way for equities: the 2-year rising faster than the 30-year says the market is adding near-term tightening, and the curve flattening from the front is the classic shape of a central bank being forced to chase inflation rather than choosing to. At a 94-97% implied probability, the hike itself is not the risk - it is fully in the price, and a 25bp move on December 9 should be a non-event. The risk is the dot plot and the Waller tail: if 9.1% of the market is right about 50bp, or if the statement signals January too, the repricing comes out of multiples, and the most expensive part of the index pays for it first. That is the thread connecting this to the AI complex selling off this morning. For the rest of the week, Friday's payrolls is the only thing that can change the shape of the meeting, and note the asymmetry - a weak number no longer rescues bonds, because this Fed is responding to prices, not to employment.",
+      "region": "US",
+      "source": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
+      "tickers": "TLT, 10Y, Treasury, yield, SPY, S&P, DXY, USD, dollar, IWM, Russell, GLD, gold",
+      "time": "Pre-market",
+      "vsExp": "In line with pricing: >90% of a 25bp hike already discounted; 9.1% tail on 50bp is the live surprise"
+    }
+  },
+  {
+    "id": "2026-12-02-3-ai-chips-retreat-marvell-nvidia-slide",
+    "data": {
+      "addedAt": "2026-12-02",
+      "category": "Earnings",
+      "date": "2026-12-02",
+      "day": "Wed",
+      "direction": "Bearish",
+      "event": "The AI complex gave back Tuesday's gains pre-market and dragged Nasdaq 100 futures roughly 0.2-0.8% lower while Dow futures were up 0.4-0.7%, a clean split between rate-proof value and expensive growth. Marvell fell about 7-8% despite a beat on both lines: October-quarter revenue $3.16 billion, up 52% y/y and ahead of the $3.15 billion FactSet consensus, with adjusted EPS of $1.11 versus $1.10 expected. The stock sold off because $1.11 missed the buy-side whisper of $1.14, and because analysts are nervous about AI infrastructure spending and the pending Lumentum acquisition - even as CEO Matt Murphy guided next fiscal year revenue to $22 billion on the call, up from a prior $20 billion. Morningstar went the other way and lifted its fair value to $345, calling the selloff potentially overdone. Nvidia slipped about 2% after closing up 2.7% on Tuesday, as Jensen Huang's appearance before members of Congress in Washington landed badly: CNBC reported Huang conceded that some Nvidia processors had been diverted to China, while maintaining that US trade restrictions were not breached through smuggling. He is scheduled to appear before the Senate Banking Committee on December 3. Elsewhere pre-market, GitLab jumped about 27%, Credo fell more than 10%, and Okta, Asana and Astera Labs were among the other big movers.",
+      "impact": "Medium",
+      "numbers": "Marvell (MRVL) -7% to -8% pre-market: Q3 revenue $3.16B (+52% y/y) vs $3.15B FactSet est.; adj. EPS $1.11 vs $1.10 est. but below ~$1.14 whisper; FY guide raised to ~$22B from ~$20B; Morningstar fair value to $345. Nvidia (NVDA) ~-2% pre-market after +2.7% Tuesday close. GitLab (GTLB) +27.2%; Credo (CRDO) -10%+. Nasdaq 100 futures -0.19% to -0.76%; Dow futures +0.41% to +0.71%; S&P 500 futures roughly flat to +0.3%. Huang Senate Banking Committee appearance Dec 3",
+      "order": 3,
+      "reaction": "Marvell is the tell, and it is not a bad-results story. Revenue up 52%, both lines beaten, and the full-year guide raised by $2 billion - and the stock is down 8% because it cleared the sell-side bar but not the buy-side one. That is what a crowded trade looks like when the discount rate is rising: a beat is the entry fee, not the reward, and anything short of spectacular gets sold. The read-across is that the market has stopped paying for AI revenue growth in the abstract and started interrogating who funds the capex, which is also why Credo is down double digits and why the Lumentum deal is being treated as a liability rather than a build-out. Huang's testimony is the second-order risk and the more durable one: an admission that chips were diverted to China hands Congress a reason to tighten export rules further, and he is back in front of the Senate Banking Committee tomorrow, so this headline is not finished. Note the index mechanics - Dow up 0.5% while Nasdaq is down is a rotation, not a risk-off, and with the 10-year at 5.06% that rotation has a reason. GitLab's 27% move shows the bid has not left growth entirely; it has just become extremely selective.",
+      "region": "US",
+      "source": "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html",
+      "tickers": "QQQ, Nasdaq, SPY, S&P, MRVL, NVDA, GTLB, CRDO, OKTA, ALAB, AMD, MU, LITE",
+      "time": "Pre-market",
+      "vsExp": "Marvell beat on revenue ($3.16B vs $3.15B) and EPS ($1.11 vs $1.10) but missed the ~$1.14 whisper number"
+    }
+  },
+  {
+    "id": "2026-12-02-4-warren-buffett-dies-at-96",
+    "data": {
+      "addedAt": "2026-12-02",
+      "category": "Market",
+      "date": "2026-12-02",
+      "day": "Wed",
+      "direction": "Neutral",
+      "event": "Berkshire Hathaway said in a statement on Tuesday evening that Warren Buffett had passed away peacefully at age 96. He had stepped down as chairman in September and was serving as chairman emeritus, with Greg Abel having taken over as CEO at the start of this year and Howard Buffett chairing the board - so the succession was already complete and operational, not pending. Bloomberg put his fortune at an estimated $160 billion; other outlets cited figures above $152 billion. He had pledged to give away nearly all of it, with the vast majority going to a new charitable trust. The market reaction was muted and slightly negative, against Buffett's own 2017 prediction that Berkshire shares would rise immediately after his death: Class B traded around $569.61 pre-market, down roughly 0.7% from Tuesday's near-flat $573.72 close, with other quotes through the pre-market session ranging from $567.49 (-1.1%) to $573.93 (-0.03%). BRK.B is up 14.14% year to date against the S&P 500's 8.16%.",
+      "impact": "Medium",
+      "numbers": "BRK.B pre-market ~$569.61, -0.7% vs Tuesday close $573.72; pre-market quote range $567.49 (-1.1%) to $573.93 (-0.03%). BRK.B YTD +14.14% vs S&P 500 +8.16%. Estimated fortune $160B (Bloomberg) / $152B+ (other outlets). Age 96. Stepped down as chairman September 2026; Greg Abel CEO since January 2026; Howard Buffett chairs the board",
+      "order": 4,
+      "reaction": "The market impact is small for a reason worth stating plainly: this transition was priced in installments over two years. Abel has been CEO all year, Buffett gave up the chairmanship in September, and the board already has Howard Buffett in the chair - so there is no governance vacuum to discount this morning, which is why a 0.7% move is the whole reaction. The two things that could still matter are mechanical rather than sentimental. First, the estate: a $150-160 billion fortune pledged almost entirely to a charitable trust implies a long, scheduled program of share disposals, and the market will want the schedule, because known supply is manageable and unknown supply is not. Second, the break-up question - Buffett himself warned in 2017 that activists would argue the parts are worth more than the whole and that they would be wrong. With Berkshire outperforming the index by six points this year, that argument has no obvious opening today, but it is the thing to watch into the next annual meeting. For index purposes this is a non-event; the S&P's direction today is being set by the 10-year at 5.06%, not by Omaha.",
+      "region": "US",
+      "source": "https://www.forbes.com/sites/siladityaray/2026/12/02/berkshire-hathaway-shares-fall-in-premarket-after-warren-buffetts-death/",
+      "tickers": "BRK.B, BRK.A, SPY, S&P",
+      "time": "Pre-market",
+      "vsExp": "Reaction ran against Buffett's 2017 prediction that shares would rise on his death: BRK.B -0.7% pre-market"
+    }
   }
 ]
