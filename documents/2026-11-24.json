@@ -481,8 +481,8 @@
        true
       ]
      ],
-     "maturityClose": 7422.5,
-     "ret": 0.030903,
+     "maturityClose": 7412.5,
+     "ret": 0.029514,
      "correct": true,
      "shadowCorrect": true,
      "preReversionCorrect": true,
@@ -2554,7 +2554,7 @@
       [
        "bear",
        "A 25bp hike on 9 December is priced at about 94-96% across CME FedWatch, Polymarket and Kalshi with Kitco at about 95%, and Williams on 24 November said policy 'will need to adjust' to return inflation to 2% 'in a timely manner and on a sustained basis' and that 'there is still work to do', with the economy strong and inflation too high (CNBC and news log, 24 November). Tuesday's confidence jump to 103.3, the highest since January 2025, removes the growth argument for restraint. A headwind over five sessions.",
-       true
+       false
       ],
       [
        "neu",
@@ -2574,7 +2574,7 @@
       [
        "bear",
        "The window opens on 25 November with October PCE, the Q3 GDP second estimate, October durable goods, jobless claims and the Beige Book, with core PCE consensus at +0.3% month-on-month and headline annual inflation expected near 3.8% (Kitco, 24 November; week-ahead calendars dated 23 November). Then Thursday is a holiday, Friday a half day, and no December Treasury auction schedule or data calendar dated at or before S was obtained. With a hike about 95% priced the asymmetry is unhelpful for duration: an upside core print reprices the terminal rate, an in-line print changes little.",
-       true
+       false
       ],
       [
        "neu",
@@ -2584,7 +2584,7 @@
       [
        "bear",
        "The activity data turned firmly against duration on S and it was not one print: consumer confidence 103.3 against about 92.2 expected and up 11.4 points, its highest since January 2025; Richmond Fed manufacturing 3 from -2; Case-Shiller +2.1% year-on-year; WTI back up 2.35% to $82.05 with natural gas +15.30%; and S&P Global's 23 November flash PMIs still reading about 3% annualised Q4 GDP with elevated cost pressures despite a composite of 54.6. Firmer growth and firmer energy prices are the wrong combination for a 10-year note over five sessions, even with the measured oil correlation weak at -0.139.",
-       true
+       false
       ],
       [
        "neu",
@@ -2592,8 +2592,8 @@
        null
       ]
      ],
-     "maturityClose": 105.578125,
-     "ret": -0.010978,
+     "maturityClose": 105.640625,
+     "ret": -0.010392,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5254,8 +5254,8 @@
        false
       ]
      ],
-     "maturityClose": 3665.300048828125,
-     "ret": 0.032828,
+     "maturityClose": 3659.699951171875,
+     "ret": 0.03125,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -7350,8 +7350,8 @@
        true
       ]
      ],
-     "maturityClose": 104.75800323486328,
-     "ret": 0.008763,
+     "maturityClose": 104.79100036621094,
+     "ret": 0.009081,
      "correct": true,
      "shadowCorrect": true,
      "preReversionCorrect": true,
@@ -9499,8 +9499,8 @@
        null
       ]
      ],
-     "maturityClose": 2770.0,
-     "ret": 0.031965,
+     "maturityClose": 2769.0,
+     "ret": 0.031592,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -11522,8 +11522,8 @@
        null
       ]
      ],
-     "maturityClose": 27435.25,
-     "ret": 0.047207,
+     "maturityClose": 27371.0,
+     "ret": 0.044754,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
