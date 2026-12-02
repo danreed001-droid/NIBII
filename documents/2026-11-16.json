@@ -1,7 +1,7 @@
 {
  "date": "2026-11-16",
  "basisDate": "2026-11-16",
- "scored": false,
+ "scored": true,
  "generatedAt": "2026-11-17T14:24:54Z",
  "generationLag": null,
  "schema": "multi-asset-v4",
@@ -554,13 +554,12 @@
        null
       ]
      ],
-     "maturityClose": 7387.0,
-     "ret": -0.007224,
+     "maturityClose": 7415.25,
+     "ret": -0.003427,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ES=F",
-     "provisional": true
+     "settlementNote": "graded against ES=F"
     }
    ],
    "structure": {
@@ -2713,13 +2712,12 @@
        false
       ]
      ],
-     "maturityClose": 105.90625,
-     "ret": 0.004595,
+     "maturityClose": 105.828125,
+     "ret": 0.003854,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ZN=F",
-     "provisional": true
+     "settlementNote": "graded against ZN=F"
     }
    ],
    "structure": {
@@ -5358,13 +5356,12 @@
        true
       ]
      ],
-     "maturityClose": 3659.699951171875,
-     "ret": -0.052112,
+     "maturityClose": 3627.699951171875,
+     "ret": -0.0604,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against GC=F",
-     "provisional": true
+     "settlementNote": "graded against GC=F"
     }
    ],
    "structure": {
@@ -7502,13 +7499,12 @@
        true
       ]
      ],
-     "maturityClose": 104.5479965209961,
-     "ret": 0.009287,
+     "maturityClose": 104.72000122070312,
+     "ret": 0.010947,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against DX-Y.NYB",
-     "provisional": true
+     "settlementNote": "graded against DX-Y.NYB"
     }
    ],
    "structure": {
@@ -9698,13 +9694,12 @@
        null
       ]
      ],
-     "maturityClose": 2751.0,
-     "ret": 0.001784,
+     "maturityClose": 2771.10009765625,
+     "ret": 0.009104,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against RTY=F",
-     "provisional": true
+     "settlementNote": "graded against RTY=F"
     }
    ],
    "structure": {
@@ -11713,13 +11708,12 @@
        null
       ]
      ],
-     "maturityClose": 27273.75,
-     "ret": -0.00065,
+     "maturityClose": 27563.25,
+     "ret": 0.009957,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against NQ=F",
-     "provisional": true
+     "settlementNote": "graded against NQ=F"
     }
    ],
    "structure": {

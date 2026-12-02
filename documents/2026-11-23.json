@@ -421,7 +421,7 @@
       [
        "bull",
        "The breadth reset is the most durable thing about the session: 417 advancers to 83 decliners with 10 of 11 sectors higher, two sessions after 376 decliners to 123 advancers with 10 of 11 lower, and equal-weight RSP up 2.59% so participation extended past the mega-caps even while trailing them (CappNotes Closing Look, 20 and 23 November). The first broad advance after an eight-session rout is a 5-session tailwind.",
-       false
+       true
       ],
       [
        "neu",
@@ -446,12 +446,12 @@
       [
        "bull",
        "The contrarian sentiment read is the cleanest bullish input at this horizon: CNN's Fear & Greed Index at 17 on 23 November is still in Extreme Fear after reading 14 on 20 November - reported as its lowest since 30 March - and AAII's survey for the week ending 18 November has bulls at about 33% against bears at about 42%. A gauge still in Extreme Fear after a 4.73% up-session has not unwound, and over five sessions that is a positive.",
-       false
+       true
       ],
       [
        "bull",
        "Goldman Sachs' desk estimates reported on 20 November have CTAs net short about $19 billion after selling roughly $57 billion of US equities in a month, with about $28.6 billion of modelled CTA buying if equities rise, and prime-brokerage hedge-fund net leverage at 42.3%. Fund flows had not turned either: equity funds took in $66.6 billion in the week to 18 November on EPFR data read by Deutsche Bank - a three-week low but still large - with US funds +$45.6 billion, and LSEG Lipper put global equity inflows at $59.23 billion, the largest since mid-June. Short systematic positioning plus continuing inflows is a 5-session tailwind.",
-       false
+       true
       ],
       [
        "neu",
@@ -466,26 +466,25 @@
       [
        "bull",
        "The 5-session window matures 1 December and so covers the balance of Thanksgiving week - 24, 25 and the shortened 27 November - which is the seasonally positive stretch in the dated statistics: BofA's Suttmeier has the S&P 500 up in about 60% of Thanksgiving weeks since 1928 at an average +0.28% and a median +0.46%, and a Yahoo Finance analysis has the week averaging +0.80% with 73% of returns positive since 2000. Modest, but dated and pointing one way.",
-       false
+       true
       ],
       [
        "bull",
        "Oil remains the dominant measured driver at corr -0.483 and it fell hard: WTI -3.88% to $80.17, its lowest close since 26 August, Brent -3.46% to $89.37, on Russia-Ukraine peace-deal progress. The cross-asset tape confirmed the liquidation phase ending rather than the reverse - gold +3.38%, silver +4.74%, copper +2.46%, natural gas +3.66% and bitcoin roughly flat at about $61,250 - which is the opposite of the forced-selling pattern Commerzbank's Carsten Fritsch and Saxo's Ole Hansen described on 20 November.",
-       false
+       true
       ],
       [
        "bull",
        "Weekly structure is uptrend - last labeled swings: HL/HH/HL/HH.",
-       false
+       true
       ]
      ],
-     "maturityClose": 7387.0,
-     "ret": 0.016478,
-     "correct": false,
-     "shadowCorrect": false,
-     "preReversionCorrect": false,
-     "settlementNote": "graded against ES=F",
-     "provisional": true
+     "maturityClose": 7415.25,
+     "ret": 0.020365,
+     "correct": true,
+     "shadowCorrect": true,
+     "preReversionCorrect": true,
+     "settlementNote": "graded against ES=F"
     },
     {
      "h": 10,
@@ -2593,13 +2592,12 @@
        null
       ]
      ],
-     "maturityClose": 105.90625,
-     "ret": -0.006595,
+     "maturityClose": 105.828125,
+     "ret": -0.007328,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ZN=F",
-     "provisional": true
+     "settlementNote": "graded against ZN=F"
     },
     {
      "h": 10,
@@ -5252,13 +5250,12 @@
        false
       ]
      ],
-     "maturityClose": 3659.699951171875,
-     "ret": 0.000601,
+     "maturityClose": 3627.699951171875,
+     "ret": -0.008148,
      "correct": true,
      "shadowCorrect": true,
      "preReversionCorrect": true,
-     "settlementNote": "graded against GC=F",
-     "provisional": true
+     "settlementNote": "graded against GC=F"
     },
     {
      "h": 10,
@@ -7355,13 +7352,12 @@
        false
       ]
      ],
-     "maturityClose": 104.5479965209961,
-     "ret": 0.00232,
+     "maturityClose": 104.72000122070312,
+     "ret": 0.003969,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against DX-Y.NYB",
-     "provisional": true
+     "settlementNote": "graded against DX-Y.NYB"
     },
     {
      "h": 10,
@@ -9511,13 +9507,12 @@
        null
       ]
      ],
-     "maturityClose": 2751.0,
-     "ret": 0.027336,
+     "maturityClose": 2771.10009765625,
+     "ret": 0.034842,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against RTY=F",
-     "provisional": true
+     "settlementNote": "graded against RTY=F"
     },
     {
      "h": 10,
@@ -11515,7 +11510,7 @@
       [
        "bull",
        "The contrarian read is intact and unspent: CNN's Fear & Greed Index at 17 on 23 November is still in Extreme Fear even after a 6.86% session, having read 14 on 20 November - reported as its lowest since 30 March after a 26-point fall in eight days - with AAII at about 33% bull / 42% bear for the week ending 18 November. A sentiment gauge that does not leave Extreme Fear on a 6.86% up day has not unwound, and over five sessions that is a positive.",
-       false
+       true
       ],
       [
        "neu",
@@ -11535,12 +11530,12 @@
       [
        "bull",
        "The 5-session window matures 1 December and covers the balance of Thanksgiving week, the positive stretch in the only dated seasonality statistics obtained: BofA's Suttmeier has the S&P 500 up about 60% of Thanksgiving weeks since 1928 at an average +0.28% and median +0.46%, and a Yahoo Finance analysis has the week averaging +0.80% with 73% positive since 2000. These are large-cap index figures used as a named proxy because no Nasdaq-specific seasonality study was obtained - a mild positive, flagged as borrowed.",
-       false
+       true
       ],
       [
        "bull",
        "Oil at corr -0.400 is one of two dominant measured drivers and it fell 3.88% to $80.17, its lowest close since 26 August, with Brent -3.46%. Behind it, the official support measures that landed on S are aimed squarely at this index's supply chain: Korea's finance ministry preparing a stabilisation fund of more than 10 trillion won, its first since 2008, Taiwan tightening short-selling rules and Chinese exchanges easing margin financing, with Taiwan's Taiex up 2.2-2.4% on TSMC and MediaTek (news log, 23 November). A 5-session tailwind, even with the Kospi still down about 3.3% on the day.",
-       false
+       true
       ],
       [
        "neu",
@@ -11548,13 +11543,12 @@
        null
       ]
      ],
-     "maturityClose": 27273.75,
-     "ret": 0.016577,
-     "correct": true,
-     "shadowCorrect": true,
-     "preReversionCorrect": true,
-     "settlementNote": "graded against NQ=F",
-     "provisional": true
+     "maturityClose": 27563.25,
+     "ret": 0.027368,
+     "correct": false,
+     "shadowCorrect": false,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against NQ=F"
     },
     {
      "h": 10,

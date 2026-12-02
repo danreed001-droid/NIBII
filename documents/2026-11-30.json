@@ -391,13 +391,12 @@
        false
       ]
      ],
-     "maturityClose": 7387.0,
-     "ret": 0.002511,
+     "maturityClose": 7415.25,
+     "ret": 0.006345,
      "correct": true,
      "shadowCorrect": true,
      "preReversionCorrect": true,
-     "settlementNote": "graded against ES=F",
-     "provisional": true
+     "settlementNote": "graded against ES=F"
     },
     {
      "h": 5,
@@ -2425,7 +2424,7 @@
       [
        "bear",
        "Credit turned risk-on and that reduces flight-to-quality demand for duration. The ICE BofA US high-yield option-adjusted spread tightened 9 basis points to 3.68% on 27 November from the 3.77% prints of 25 and 26 November, which fattail.ai records as the widest official closes since 1 May 2025; no observation dated 30 November exists, because FRED's next scheduled release for the series was that day and it had not published. On the session itself credit was inert in both directions - JNK +0.04%, HYG +0.01%, LQD -0.03% - so nothing in the price action adds to it. The channel here is indirect and is voted as such: a high-yield market that is tightening rather than widening is one where investors are being paid to take risk rather than to own government paper. The honest offset is the level, which at 3.68% is still 45bp wider than the 3.23% of 13 November. A weak 1-day negative.",
-       false
+       true
       ],
       [
        "bull",
@@ -2470,16 +2469,15 @@
       [
        "bear",
        "1H structure is downtrend - last labeled swings: LL/LH/LL/LH.",
-       false
+       true
       ]
      ],
-     "maturityClose": 105.90625,
-     "ret": -0.002942,
-     "correct": true,
-     "shadowCorrect": true,
-     "preReversionCorrect": true,
-     "settlementNote": "graded against ZN=F",
-     "provisional": true
+     "maturityClose": 105.828125,
+     "ret": -0.003678,
+     "correct": false,
+     "shadowCorrect": false,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against ZN=F"
     },
     {
      "h": 5,
@@ -5040,13 +5038,12 @@
        null
       ]
      ],
-     "maturityClose": 3659.699951171875,
-     "ret": 0.001039,
+     "maturityClose": 3627.699951171875,
+     "ret": -0.007714,
      "correct": true,
      "shadowCorrect": false,
      "preReversionCorrect": true,
-     "settlementNote": "graded against GC=F",
-     "provisional": true
+     "settlementNote": "graded against GC=F"
     },
     {
      "h": 5,
@@ -7114,13 +7111,12 @@
        null
       ]
      ],
-     "maturityClose": 104.5479965209961,
-     "ret": 0.001917,
+     "maturityClose": 104.72000122070312,
+     "ret": 0.003565,
      "correct": false,
      "shadowCorrect": true,
      "preReversionCorrect": false,
-     "settlementNote": "graded against DX-Y.NYB",
-     "provisional": true
+     "settlementNote": "graded against DX-Y.NYB"
     },
     {
      "h": 5,
@@ -9228,13 +9224,12 @@
        null
       ]
      ],
-     "maturityClose": 2751.0,
-     "ret": -0.003478,
+     "maturityClose": 2771.10009765625,
+     "ret": 0.003804,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against RTY=F",
-     "provisional": true
+     "settlementNote": "graded against RTY=F"
     },
     {
      "h": 5,
@@ -11171,12 +11166,12 @@
       [
        "bull",
        "This is the one asset where the session's narrowness is an argument FOR rather than against, and the cascade is monotonic in its favour. The Nasdaq Composite rose 1.45% (+349.71) to 24,479.21 and the Nasdaq-100 1.27% to 27,065.43, against the S&P 500's 0.65%, the Dow's 0.10% and the Russell 2000's 0.03%, with the equal-weight RSP down 0.31%, the MidCap 400 down 0.19% and the SmallCap 600 down 0.41%. The leadership was semiconductors and memory and it was broad WITHIN the complex: SOX +2.7%, Western Digital +10.11% to $321.83, Seagate +10.58%, Lattice Semiconductor +10.41%, Palo Alto Networks +10.14%, CoreWeave +8.63%, Coherent +8.42%, Micron +7.7%, Alphabet +6.42% to $292.60, Broadcom +4.7%. The honest offset is the one the news log itself names, dated to S and written pre-market: Nvidia closed just +0.3% after falling more than 2% early, so the single largest member did not lead, and the log's read is that 'the bid is in beta, not in the leader... short-covering and index repair rather than conviction in the biggest AI name'. Ten double-digit and high-single-digit gainers inside one complex is still a one-sided internal positive for this index. A 1-day positive.",
-       false
+       true
       ],
       [
        "bull",
        "Tech implied volatility came down on the day tech led, which is compression rather than a vol event. ^VXN closed at 30.46 on S - the engine's own fetch, dated to the scored session, against the 38.53 of 25 November that the previous board had to carry - and theweekendspread has it at 31.06 from 33.34 on Friday, with the VXN-VIX spread narrowing to 9.38 from 9.53 against a 20-day average of 9.36. The VIX itself fell 7.77% to 21.96, a second consecutive decline. Two honest offsets, both specific: that VXN-VIX spread was at the 83rd percentile of the last 60 days as of Friday, so the tech-specific premium is still historically elevated rather than cheap; and 30.46 is a high absolute level for this gauge. Note also the arithmetic consequence, which runs against the index - a smaller sigma makes the overlay's z50 larger in absolute terms, which is why extension50 still scores -1 at a VXN of 30.46 when it would have at 38.53 too. A 1-day positive on the vol regime itself.",
-       false
+       true
       ],
       [
        "neu",
@@ -11201,7 +11196,7 @@
       [
        "bull",
        "The dated flow and positioning evidence is the strongest single positive for this index. The flow table for the week ended 27 November has QQQ - this index's own fund - taking $5.4 billion alongside SPY's $5.4 billion, the two largest inflows of the week, with SOXL +$4.0 billion against a +8.29% price move; the outflows were TCAF -$3.2 billion, IBIT -$2.1 billion and GLD -$1.2 billion (CappNotes, dated to S). On the positioning side, Goldman Sachs' prime brokerage said on 29 November, via Vincent Lin, co-head of prime brokerage insights and analytics, that hedge fund equity exposure is at MULTI-YEAR LOWS and that funds are 'more likely in capital preservation mode than chasing the market' into year-end; the desk has CTAs net short about $19 billion of US equities as of 23 November after roughly $57 billion of selling over a month, with global CTA exposure about $80 billion net short as of 17 November. Washed-out trend-follower positioning plus the largest dated inflow of the week into this index's own fund is a positive. Two honest offsets, both in nullInputs: Goldman's scenarios put further CTA selling at $80.6 billion if the tape falls and $65.8 billion even if it is flat, against $28.6 billion of buying if it rises; and a 23 November secondary note puts Goldman's own sentiment indicator at the 75th percentile and asset managers' long equity futures at the 82nd percentile of the past decade - the opposite tail, unresolved. A 1-day positive.",
-       false
+       true
       ],
       [
        "neu",
@@ -11221,21 +11216,20 @@
       [
        "bull",
        "The channel the news log says is the only live one is precisely this index's channel, and it travelled. The Nasdaq-100's dominant measured drivers are the 10-year at +0.460 and oil at -0.409, both at or above the 0.40 cut; oil moved favourably (WTI -0.82% to $82.40, part of a 21% November decline that is the steepest monthly drop since March 2020) while the 10-year moved against it (-1bp). What tips this bullish rather than neutral is the overseas leadership and where it landed: the Kospi closed +6.21% at 5,221.17 after Korean financial authorities agreed to expand the roughly 10-11 trillion won Stock Market Stabilization Fund, Taiwan's Taiex +4.61% to 41,119.55, the Nikkei +2.32% to 60,070.75, the Nifty +2.12% and the Shanghai Composite +1.89% - while Europe's Stoxx 600 closed +0.01% at 643.92, not participating at all. The news log's own read on that divergence, dated to S, is that it was 'a Korea-specific liquidity backstop plus a semis bounce, not a global risk-on impulse, and it travels to the US tape only through chips'. Chips is what this index is made of, and the evidence it travelled is SOX +2.7% with ten semiconductor and memory names up high single to double digits. Honest offsets: the dollar closed at a new 252-session closing high, a translation headwind for an index with substantial overseas revenue and this document's most stretched reading at +4; and bitcoin fell 2.07% to about $58,494 after a 22-25% November with record spot-ETF outflows of $5.78 billion. A 1-day positive.",
-       false
+       true
       ],
       [
        "bull",
        "1H structure is uptrend - last labeled swings: HH/HL/HH/HL.",
-       false
+       true
       ]
      ],
-     "maturityClose": 27273.75,
-     "ret": 0.003016,
-     "correct": false,
-     "shadowCorrect": false,
-     "preReversionCorrect": false,
-     "settlementNote": "graded against NQ=F",
-     "provisional": true
+     "maturityClose": 27563.25,
+     "ret": 0.013662,
+     "correct": true,
+     "shadowCorrect": true,
+     "preReversionCorrect": true,
+     "settlementNote": "graded against NQ=F"
     },
     {
      "h": 5,
