@@ -384,8 +384,8 @@
        false
       ]
      ],
-     "maturityClose": 7427.0,
-     "ret": 0.001585,
+     "maturityClose": 7398.25,
+     "ret": -0.002293,
      "correct": true,
      "shadowCorrect": false,
      "preReversionCorrect": true,
@@ -2413,8 +2413,8 @@
        null
       ]
      ],
-     "maturityClose": 105.515625,
-     "ret": -0.002953,
+     "maturityClose": 105.609375,
+     "ret": -0.002067,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -4940,8 +4940,8 @@
        null
       ]
      ],
-     "maturityClose": 3675.800048828125,
-     "ret": 0.013259,
+     "maturityClose": 3668.60009765625,
+     "ret": 0.011274,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -6985,8 +6985,8 @@
        null
       ]
      ],
-     "maturityClose": 104.72799682617188,
-     "ret": 7.6e-05,
+     "maturityClose": 104.75700378417969,
+     "ret": 0.000353,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -9057,8 +9057,8 @@
        null
       ]
      ],
-     "maturityClose": 2787.5,
-     "ret": 0.005918,
+     "maturityClose": 2774.800048828125,
+     "ret": 0.001335,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -10985,7 +10985,7 @@
       [
        "bear",
        "For a horizon maturing on 2 December, the after-close tape on S is this index's own and it was three down to one up. Marvell BEAT on earnings at $1.11 against $1.09 expected, rose 6.03% in the regular session and then traded about 2% LOWER after hours - a beat that was sold. MongoDB rose 2.47% in session and fell more than 8% after hours on a gross margin of 74.6% against a 74.9% estimate. Okta fell 4.59% in session and about 8% more after hours on fourth-quarter EPS guidance of $0.97-0.99 against a $1.03 estimate. GitLab rose 2.92% and then more than 20%. The common thread in the three decliners is guidance and margins rather than top-line misses, which is the harder kind for a multiple-sensitive index to dismiss. In session, Rubrik fell 13.60% to $100.85 on weak fourth-quarter revenue guidance and Copart fell 5.38%. These are small index weights, which is precisely why this vote is bearish at one session and neutral beyond it. Bearish.",
-       false
+       true
       ],
       [
        "neu",
@@ -11008,8 +11008,8 @@
        false
       ]
      ],
-     "maturityClose": 27436.5,
-     "ret": -0.004599,
+     "maturityClose": 27307.0,
+     "ret": -0.009297,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
