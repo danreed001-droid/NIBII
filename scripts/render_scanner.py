@@ -438,7 +438,7 @@ tbody tr:last-child td { border-bottom: 0; }
 #call-status { font-size: 0.8rem; color: var(--ink-2); }
 #trk-card { margin-top: 28px; }
 #trk-card .btn { text-decoration: none; display: inline-block; }
-#y2-in { width: 100%; font: 0.9rem ui-monospace, monospace; border: 1px solid var(--hairline); border-radius: 8px; background: var(--surface-2); color: var(--ink); padding: 8px 10px; margin: 4px 0 8px; box-sizing: border-box; }
+#y2-in, #y2-mv-mix { width: 100%; font: 0.9rem ui-monospace, monospace; border: 1px solid var(--hairline); border-radius: 8px; background: var(--surface-2); color: var(--ink); padding: 8px 10px; margin: 4px 0 8px; box-sizing: border-box; }
 #y2-chart svg, #pp-chart svg { width: 100%; height: auto; display: block; }
 #y2-log { font-size: 0.82rem; color: var(--ink-2); margin-top: 6px; }
 .y2-mv-t { margin-top: 14px; } .y2-mv-row { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 0.84rem; color: var(--ink-2); margin: 4px 0 6px; }
@@ -613,8 +613,8 @@ __EVENTS__
       <p class="chart-title y2-mv-t">Your actual moves</p>
       <div class="y2-mv-row"><label>On <input type="date" id="y2-mv-date"></label><label>I moved to <select id="y2-mv-to">
         <option value="cash">cash</option><option value="stocks">my stocks</option><option value="GLD">gold (GLD)</option><option value="TLT">bonds (TLT)</option>
-        <option value="DBMF">managed futures (DBMF)</option><option value="mix">a mix (type it below)</option><option value="plan">back to the plan’s timing</option></select></label></div>
-      <input id="y2-mv-mix" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" hidden placeholder="TLT 50, MRNA 50" aria-label="Your mix: tickers and the share of the account in each">
+        <option value="DBMF">managed futures (DBMF)</option><option value="mix">a mix: stocks, bonds, gold… (type it below)</option><option value="plan">back to the plan’s timing</option></select></label></div>
+      <input id="y2-mv-mix" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" hidden placeholder="e.g. MRNA 40, TLT 30, GLD 20, MU 10" aria-label="Your mix: tickers and the share of the account in each">
       <textarea id="y2-mv-note" class="why-note" maxlength="300" placeholder="Why? (optional, e.g. sold everything Friday before the weekend)"></textarea>
       <div class="call-actions"><a class="btn" id="y2-mv-submit" target="_blank" rel="noopener">Save move ↗</a><span id="y2-mv-status" role="status"></span></div>
       <p class="note">Log what you actually did. A move counts from the close of the day you give: you trade on the day itself, unlike the plan, which trades at the next close. For a split, pick <b>a mix</b> and type each ticker with its share, e.g. <i>TLT 50, MRNA 50</i> (bought at that close and left to drift). The <b>You (actual)</b> line follows You-2 until your first move, then holds what you moved into; “back to the plan’s timing” hands it back to You-2.</p>
