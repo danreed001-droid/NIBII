@@ -377,8 +377,8 @@
        null
       ]
      ],
-     "maturityClose": 7420.75,
-     "ret": 0.000809,
+     "maturityClose": 7410.5,
+     "ret": -0.000573,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -2440,8 +2440,8 @@
        null
       ]
      ],
-     "maturityClose": 105.40625,
-     "ret": -0.002366,
+     "maturityClose": 105.53125,
+     "ret": -0.001183,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -4972,8 +4972,8 @@
        null
       ]
      ],
-     "maturityClose": 3768.800048828125,
-     "ret": 0.02427,
+     "maturityClose": 3782.5,
+     "ret": 0.027993,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7023,8 +7023,8 @@
        false
       ]
      ],
-     "maturityClose": 105.0250015258789,
-     "ret": 0.001765,
+     "maturityClose": 104.99500274658203,
+     "ret": 0.001479,
      "correct": true,
      "shadowCorrect": false,
      "preReversionCorrect": true,
@@ -9106,8 +9106,8 @@
        false
       ]
      ],
-     "maturityClose": 2781.800048828125,
-     "ret": -0.001328,
+     "maturityClose": 2780.699951171875,
+     "ret": -0.001723,
      "correct": true,
      "shadowCorrect": true,
      "preReversionCorrect": true,
@@ -11026,7 +11026,7 @@
       [
        "bull",
        "^VXN fell to 26.46 on S from 27.26 (the engine's own fetch) even as the index fell 0.57%: implied volatility compressing on a down day is orderly rotation rather than de-risking.",
-       true
+       false
       ],
       [
        "neu",
@@ -11079,8 +11079,8 @@
        null
       ]
      ],
-     "maturityClose": 27712.75,
-     "ret": 0.010861,
+     "maturityClose": 27622.75,
+     "ret": 0.007578,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
