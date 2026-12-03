@@ -195,6 +195,7 @@ AGPU,Industrial Specialties
 AGRO,Farming/Seeds/Milling
 AGRZ,Farming/Seeds/Milling
 AGX,Engineering & Construction
+AGXI,Environmental Services
 AGYS,EDP Services
 AHCO,Medical/Nursing Services
 AHG,Business Services
@@ -283,6 +284,7 @@ ALMS,Biotechnology: Pharmaceutical Preparations
 ALMU,Semiconductors
 ALNT,Electrical Products
 ALNY,Biotechnology: Pharmaceutical Preparations
+ALOVU,Blank Checks
 ALOY,Metal Mining
 ALP,Finance: Consumer Services
 ALPS,Medical/Nursing Services
@@ -896,7 +898,6 @@ BNKK,Package Goods/Cosmetics
 BNL,Real Estate Investment Trusts
 BNR,Medical Specialities
 BNS,Major Banks
-BNT,Property-Casualty Insurers
 BNTC,Biotechnology: Pharmaceutical Preparations
 BNTX,Biotechnology: Biological Products (No Diagnostic Substances)
 BNY,Major Banks
@@ -1050,7 +1051,6 @@ BZ,Computer Software: Programming Data Processing
 BZAI,Semiconductors
 BZAIW,Semiconductors
 BZFD,Telecommunications Equipment
-BZFDW,Telecommunications Equipment
 BZUN,Catalog/Specialty Distribution
 C,Major Banks
 CAAP,Aerospace
@@ -1085,7 +1085,7 @@ CANG,Finance: Consumer Services
 CAPL,Oil Refining/Marketing
 CAPNR,Blank Checks
 CAPR,Biotechnology: Pharmaceutical Preparations
-CAPS,Biotechnology: Pharmaceutical Preparations
+CAPS,RETAIL: Building Materials
 CAR,Rental/Leasing Companies
 CARE,Major Banks
 CARG,EDP Services
@@ -1279,7 +1279,6 @@ CIMO,Real Estate Investment Trusts
 CIMP,Real Estate Investment Trusts
 CINF,Property-Casualty Insurers
 CING,Biotechnology: Pharmaceutical Preparations
-CINGW,Biotechnology: Pharmaceutical Preparations
 CINT,EDP Services
 CION,Finance/Investors Services
 CIRC,Biotechnology: Laboratory Analytical Instruments
@@ -3077,9 +3076,6 @@ IPVVW,Blank Checks
 IPW,RETAIL: Building Materials
 IPWR,Semiconductors
 IPX,Other Metals and Minerals
-IPXG,Blank Checks
-IPXGU,Blank Checks
-IPXGW,Blank Checks
 IQ,Consumer Electronics/Video Chains
 IQI,Finance Companies
 IQMX,Computer Software: Prepackaged Software
@@ -3887,6 +3883,7 @@ MT,Steel/Iron Ore
 MTA,Precious Metals
 MTAKU,Blank Checks
 MTAL,Metal Mining
+MTAL-U,Metal Mining
 MTAL-WS,Metal Mining
 MTB,Major Banks
 MTC,Computer Software: Prepackaged Software
@@ -4635,7 +4632,6 @@ PI,Industrial Machinery/Components
 PICS,Finance: Consumer Services
 PII,Industrial Specialties
 PIII,Medical/Nursing Services
-PIIIW,Medical/Nursing Services
 PIM,Finance Companies
 PINE,Real Estate Investment Trusts
 PINS,Computer Software: Programming Data Processing
@@ -4697,6 +4693,7 @@ PMTV,Real Estate Investment Trusts
 PMTW,Real Estate Investment Trusts
 PMVP,Biotechnology: Pharmaceutical Preparations
 PN,Retail: Computer Software & Peripheral Equipment
+PNAQ-U,Blank Checks
 PNBK,Major Banks
 PNC,Major Banks
 PNFP,Major Banks
@@ -4796,6 +4793,7 @@ PSTL,Real Estate Investment Trusts
 PSX,Integrated oil Companies
 PTA,Trusts Except Educational Religious and Charitable
 PTAC,Blank Checks
+PTACW,Blank Checks
 PTC,Computer Software: Prepackaged Software
 PTCT,Biotechnology: Pharmaceutical Preparations
 PTEN,Oil & Gas Production
@@ -5202,6 +5200,7 @@ SBCWW,Medical/Nursing Services
 SBET,Computer Software: Prepackaged Software
 SBFG,Major Banks
 SBFM,Biotechnology: Pharmaceutical Preparations
+SBFMW,Biotechnology: Pharmaceutical Preparations
 SBGI,Broadcasting
 SBH,Other Specialty Stores
 SBI,Finance/Investors Services
@@ -5371,7 +5370,6 @@ SLDB,Biotechnology: Biological Products (No Diagnostic Substances)
 SLDE,Property-Casualty Insurers
 SLDP,Industrial Machinery/Components
 SLDPW,Industrial Machinery/Components
-SLE,EDP Services
 SLF,Life Insurance
 SLG,Real Estate Investment Trusts
 SLGB,Integrated Freight & Logistics
@@ -5729,7 +5727,6 @@ TDY,Industrial Machinery/Components
 TE,Semiconductors
 TEAD,Computer Software: Programming Data Processing
 TEAM,Computer Software: Prepackaged Software
-TECH,Biotechnology: Biological Products (No Diagnostic Substances)
 TECK,Mining & Quarrying of Nonmetallic Minerals (No Fuels)
 TECX,Biotechnology: Biological Products (No Diagnostic Substances)
 TEI,Finance Companies

@@ -1018,6 +1018,92 @@
     "Wed Dec 9: Fed rate decision (2pm ET)"
    ],
    "by": "script"
+  },
+  {
+   "date": "2026-12-03",
+   "headline": "Stocks little changed",
+   "tape": [
+    {
+     "t": "SPY",
+     "n": "S&P 500",
+     "pct": 0.0004,
+     "close": 739.18
+    },
+    {
+     "t": "QQQ",
+     "n": "Nasdaq-100",
+     "pct": 0.0089
+    },
+    {
+     "t": "RSP",
+     "n": "Equal-weight S&P",
+     "pct": 0.0015
+    }
+   ],
+   "facts": [
+    "SPY is 5.1% under its 1-year high (Tue Oct 6, 2026).",
+    "257 of 500 S&P 500 stocks rose."
+   ],
+   "up": [
+    {
+     "t": "BIIB",
+     "n": "Biogen",
+     "pct": 0.1871
+    },
+    {
+     "t": "FFIV",
+     "n": "F5, Inc.",
+     "pct": 0.1814
+    },
+    {
+     "t": "PANW",
+     "n": "Palo Alto Networks",
+     "pct": 0.1417
+    }
+   ],
+   "down": [
+    {
+     "t": "DXCM",
+     "n": "Dexcom",
+     "pct": -0.1592
+    },
+    {
+     "t": "HRL",
+     "n": "Hormel Foods",
+     "pct": -0.116
+    },
+    {
+     "t": "COIN",
+     "n": "Coinbase",
+     "pct": -0.0992
+    }
+   ],
+   "headlines": [
+    {
+     "src": "Reuters",
+     "t": "Wall Street ends mixed after US senators grill Nvidia CEO",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5"
+    },
+    {
+     "src": "Bloomberg.com",
+     "t": "Dangote’s Share Slump Pushes Ghana to Top Africa’s Stock Markets",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZllVZFlBV0FiSVdCa1B4YUZNWlJhT1lSYXhRQnVldWU0VkJINmtzSzY0NWh0ZnpreDV2cDB2VmIwY3lScjlEX0Y0SUpnLXg0ZHZXLVlLUHdOZWlWOGlWdUxoZnhpaFlVU0NxcDE3a00xMGdrV0QtTDlfQkJ5LVMwbU9fN3J6NnVzbTJXMGhFS2hXSk5zUU00ZzhpMlVsZzBMWGlyYUpJQjUyUFZsZVJHcDJHQWMwZw?oc=5"
+    },
+    {
+     "src": "Kiplinger",
+     "t": "Dow Snaps Winning Streak as Salesforce, Nvidia Tumble: Stock Market Today",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONkhoS2tPV2lFTW1wWi04b0o1eGduMWh2Vmo5UHp4dl9sR0p5ckkzMTR4ZEpjdWpUWGdWNEkxR2YyV1ZpUmM0bHdtTVRiY1lzNGFSdkdOMGtBVHUxeWdjaVQwdXRmY0pfTWJNMF9nRXNFQ0xjWmtNWTJIMlZJdW9JdWJwcjRubERISFpFX25ZRWE0RDhtOFdFWE1ybGhiYlNoNi12aVlZR3dmYUJjWUVSMDZOcE4?oc=5"
+    },
+    {
+     "src": "CNBC",
+     "t": "Our top 10 things to watch in the stock market Thursday",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQlUybWVKbmtaU09SVGlmY2M4LUpic05TZF80Mld3QVhYVUd4bDMwTjlla1RLanFhRHU2VEN0dWZrWGVkbkVSV254NE4xRk02a0FvdXQ0TGc5bG5Sc3NHanh2aWthNDY5Q2Zxa2puUHJlT2FIRzByQU9NcTJyLXdxWFN0bDlCcDNtdHNMTGlhYjc5ajBuRi1OMDMyVGpTZEd3YnRaRl9tS2xJZw?oc=5"
+    }
+   ],
+   "coming": [
+    "Wed Dec 9: Fed rate decision (2pm ET)"
+   ],
+   "by": "script"
   }
  ],
  "about": "Today's story on the scanner page (docs/scanner.html), built each weekday evening by scripts/story_build.py from the scanner's prices (docs/ohlc.json), the saved news headlines (data/headlines_log.json) and the exchange and Fed calendars - no AI writing. Oldest first, the last 60 sessions. Information only: never part of the plan."
