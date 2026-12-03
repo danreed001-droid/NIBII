@@ -6797,5 +6797,85 @@
       "time": "Pre-market",
       "vsExp": "Reaction ran against Buffett's 2017 prediction that shares would rise on his death: BRK.B -0.7% pre-market"
     }
+  },
+  {
+    "id": "2026-12-03-1-bitcoin-plunges-on-nsa-encryption-warning",
+    "data": {
+      "addedAt": "2026-12-03",
+      "category": "Market",
+      "date": "2026-12-03",
+      "day": "Thu",
+      "direction": "Bearish",
+      "event": "Bitcoin fell about 11-12% to roughly $52,000-53,000 - its lowest since August 2024 and about 40% down year to date - after the U.S. National Security Agency warned agencies and private firms to upgrade their encryption, citing concern that AI could find cryptographic weaknesses. The warning landed on a market already unsettled by AI-enabled research into weaknesses in cryptographic standards published earlier in the week; U.S. officials said recent AI advances pose no immediate, widespread threat to current cryptography. The risk-off move spilled into equity futures: S&P 500 futures -0.77%, Dow -0.86%, Nasdaq -0.58%, Russell 2000 -0.66%. Crypto-linked stocks fell 12-15% pre-market (Strategy -14.8%) while cybersecurity names rallied 7-10% (Palo Alto +8.8%, CrowdStrike +8.1%).",
+      "impact": "High",
+      "numbers": "BTC ~$52,795, -11.3% (low since Aug 2024; ~-40% YTD). ES 7,357.50 (-0.77%), YM 50,889 (-0.86%), NQ 27,256.75 (-0.58%), RTY 2,767 (-0.66%). MSTR -14.8%; COIN, CRCL -12% to -15%; PANW +8.8%, CRWD +8.1%, NET up. VIX 20.62 (+12%)",
+      "order": 1,
+      "reaction": "Crypto -11%, crypto equities -12-15%, cybersecurity +7-10%; index futures down 0.6-0.9% and VIX back above 20 ahead of the open",
+      "region": "US",
+      "source": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+      "tickers": "BTC, COIN, MSTR, CRCL, PANW, CRWD, NET, SPY, S&P, QQQ, Nasdaq, IWM, Russell",
+      "time": "Pre-market",
+      "vsExp": "Unscheduled shock; Saxo's ~05:00 CET snapshot had BTC at ~$59,255 (+0.65%) before the selloff"
+    }
+  },
+  {
+    "id": "2026-12-03-2-haven-bid-10y-503-gold-up-3pct",
+    "data": {
+      "addedAt": "2026-12-03",
+      "category": "Rates",
+      "date": "2026-12-03",
+      "day": "Thu",
+      "direction": "Mixed",
+      "event": "The crypto-led risk-off move pushed money into havens: the 10-year Treasury yield slipped about 5bp to 5.03% (from ~5.07% overnight per Saxo), still above 5% ahead of Friday's payrolls and next week's Dec 8-9 Fed meeting where a hike is widely expected. Gold futures jumped about 2.9% to ~$3,786. Oil fell about 2% (WTI ~$85-86, Brent ~$92) despite reports that Iran resumed attacks in the Strait of Hormuz. Data due today: jobless claims (8:30 ET), ISM services (10:00 ET, expected 54.7 vs 54.5 prior) and October factory orders.",
+      "impact": "High",
+      "numbers": "10Y 5.03% (-5bp); 2Y ~4.86% overnight. Gold futures 3,786.30 (+106.80, +2.9%). WTI Jan 85.17 (-2.1%); Brent ~$92. ISM services exp 54.7 (prior 54.5); claims n/a at time of writing",
+      "order": 2,
+      "reaction": "Bonds and gold bid, crude lower; 10Y holding just above the 5% line",
+      "region": "US",
+      "source": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+      "tickers": "TLT, 10Y, yield, Treasury, GLD, gold, USO, oil",
+      "time": "Pre-market",
+      "vsExp": "n/a - ISM services consensus 54.7; claims due 8:30 ET"
+    }
+  },
+  {
+    "id": "2026-12-03-3-salesforce-guide-miss-nvidia-huang-hearing",
+    "data": {
+      "addedAt": "2026-12-03",
+      "category": "Earnings",
+      "date": "2026-12-03",
+      "day": "Thu",
+      "direction": "Bearish",
+      "event": "Salesforce fell about 10.7% after hours: Q3 beat (revenue $11.63B, +13% y/y, vs $11.46B expected; adjusted EPS $4.14 vs $3.45) but Q4 guidance of $12.14-12.29B revenue and $3.39-3.41 EPS came in below consensus of $12.34B and $3.56. Snowflake rallied on strong product revenue growth. Separately, Nvidia was down 3-4% pre-market ahead of CEO Jensen Huang's public Senate Banking Committee testimony at 10:00 ET, after lawmakers said he acknowledged in closed-door testimony that some Nvidia chips were diverted to China. AMD, Broadcom and Intel fell more than 1%. Today's reporters include Kroger, Dollar General, Ulta, Veeva, DocuSign, RBC and TD.",
+      "impact": "Medium",
+      "numbers": "CRM Q3 rev $11.63B vs $11.46B est; EPS $4.14 vs $3.45 est; Q4 guide rev $12.14-12.29B vs $12.34B est, EPS $3.39-3.41 vs $3.56 est; CRM -10.7% AH. NVDA ~$147.61 (-2.7% to -4% pre-market)",
+      "order": 3,
+      "reaction": "Software and AI chip leaders weaker pre-market; Huang testimony a mid-morning event risk for semis",
+      "region": "US",
+      "source": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+      "tickers": "CRM, SNOW, NVDA, AMD, AVGO, INTC, QQQ, Nasdaq",
+      "time": "Pre-market",
+      "vsExp": "CRM beat on Q3, guided Q4 below on revenue and EPS"
+    }
+  },
+  {
+    "id": "2026-12-03-4-dollar-20-month-high-bessent-katayama-yen",
+    "data": {
+      "addedAt": "2026-12-03",
+      "category": "Policy",
+      "date": "2026-12-03",
+      "day": "Thu",
+      "direction": "Mixed",
+      "event": "The dollar index touched 105.00, its first time there since early 2025 (a 20-month high), with USD/JPY back above 160 and near or above 161 early Thursday, EUR/USD down to 1.0812 and GBP/USD below 1.30 for the first time since April 2025. Treasury Secretary Scott Bessent and Japanese Finance Minister Katayama are reportedly meeting today to discuss Japan's currency situation, raising the risk of yen intervention. Japan's 10-year JGB yield rose ~3bp to ~2.76% after a soft auction, with the 30-year above 4.01%.",
+      "impact": "Medium",
+      "numbers": "DXY 105.00 (first since early 2025); USD/JPY ~160-161; EUR/USD 1.0812; GBP/USD <1.3000; JGB 10Y ~2.76% (+3bp), 30Y >4.01% (+6bp)",
+      "order": 4,
+      "reaction": "Dollar strength persists; intervention headlines from the meeting could jolt USD/JPY and the broader dollar",
+      "region": "US/Japan",
+      "source": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---jensen-huang-senate-hearing-bessent-katayama-meeting-in-focus---3-december-2026-03122026",
+      "tickers": "DXY, USD, dollar, UUP, FXY, EWJ",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
   }
 ]
