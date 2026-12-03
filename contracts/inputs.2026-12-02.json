@@ -10,26 +10,26 @@
  ],
  "assets": {
   "equities": {
-   "name": "TODO: fill in before publish",
+   "name": "S&P 500",
    "instrument": "ES=F close",
-   "direction": "TODO: fill in before publish",
+   "direction": "Bullish = index higher",
    "close": 7414.75,
    "sigma": 18.3799991607666,
    "sigmaSource": "^VIX close 18.3799991607666 on 2026-12-02",
-   "driverNote": "TODO: fill in before publish",
+   "driverNote": "ES=F closed 7414.75 on Wednesday 2 December, essentially unchanged (-0.01%) from 7415.25, and the cash tape split sharply under a flat headline: CappNotes Closing Look (2 December): S&P 500 -0.04% to 7,401.26, Dow +0.63% to 51,257.32 (a seventh straight gain), Nasdaq Composite -0.45% to 24,689.01, Nasdaq-100 -0.57% to 27,367.55, Russell 2000 +0.55% to 2,781.24. The split was a rotation out of technology into defensives and the rest of the market: S&P 500 advancers beat decliners 323 to 176 (CappNotes), equal-weight RSP +0.47% against the cap-weighted index's -0.04%, S&P MidCap 400 +0.33%, SmallCap 600 +0.20%, and seven of eleven sectors green - Health Care +1.69%, Utilities +1.39%, Consumer Staples +1.27%, Energy +0.87%, Financials +0.65%, Real Estate +0.53%, Industrials +0.51% against Technology -0.89%, Communication Services -0.29%, Materials -0.27% and Consumer Discretionary -0.04%. That is the best advance/decline line of this recovery (after 254/248 on 1 December and 187/313 on 30 November) and the first session in three in which equal-weight beat cap-weight. The drag was the AI chip complex: Nvidia fell 3.16% to $151.72 after lawmakers said Jensen Huang acknowledged in closed-door testimony that some Nvidia chips were diverted to China, SOXX -2.55%, Astera Labs -8.30%, Intel -3.26%, MongoDB -19.38% on a slower-growth forecast; after the close Salesforce fell about 10% on Q4 guidance and C3.ai about 19%, against Snowflake up about 10% and Netskope up 11%. The rest of the session's news: ADP private payrolls +76,000 for November (about 80,000 expected) with October revised down to +67,000 from +86,000; the 2-year rose about 3bp to 4.86%, the 10-year about 2bp to 5.08% (investingLive had 5.068% at the European close and 5.075% at 3pm) and the 30-year about 1bp to 5.43%, 2s10s about 22bp - the 10-year's second consecutive close above 5%; CME FedWatch put a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5% (down from about 11.4% on 1 December), Polymarket about 95%, and the CNBC-relayed Reuters survey had all 93 economists expecting +25bp, with Governor Waller having floated a half-point. The VIX fell 4.57% to 18.38 (the engine's own ^VIX fetch), a third straight decline. HYG +0.12%, JNK +0.09%, LQD +0.06% on S (CappNotes), and the ICE BofA US high-yield OAS on FRED printed 3.51% on 1 December after 3.60% (30 Nov), 3.68% (27 Nov) and 3.77% (25-26 Nov) - 26bp of tightening across four consecutive observations. WTI settled +0.67% at $86.99 and Brent $95.33 (+0.57%) as Iran's Revolutionary Guards said four tankers hit mines near the Strait of Hormuz in 24 hours, despite an EIA crude build of 3.3 million barrels against 363,000 expected. DXY +0.12% to 104.84 (CappNotes; the engine's DX-Y.NYB close is 104.84, equal to its 252-session closing high), EUR/USD -0.16% to 1.0842, USD/JPY 160.83 after touching a four-month high of 161.47. Gold rose about 1.4% and silver 3.4%; bitcoin -0.9% to about $59,257. Europe was firm (Stoxx 600 +1.12% to a two-week high). Berkshire Hathaway announced on the evening of S that Warren Buffett had died at 96; succession was already complete and BRK.B had closed up less than 0.5% before the statement. Structure: the hourly read is CHOPPY (last break a lower low at 7375.5) and the weekly read is CHOPPY (last break a lower low at 6898.0 in the week of 16 November). ES=F is 0.32% above its 200-day (7391.33) and 2.59% below a falling 50-day (7611.75).",
    "categories": [
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
+    "Trend structure",
+    "Breadth",
+    "Volatility regime",
+    "Credit",
+    "Rates",
+    "Fed path",
+    "Sentiment, contrarian",
+    "Positioning and flows",
+    "Earnings catalysts",
+    "Macro calendar",
+    "Seasonality",
+    "Cross-asset",
     "Market structure (HH/HL)"
    ],
    "stretchInputs": {
@@ -1785,33 +1785,42 @@
    },
    "ticker": "ES=F",
    "volRegime": 0,
-   "crowd": 0,
-   "stretchDrivers": [],
+   "crowd": -1,
+   "stretchDrivers": [
+    "One measurable component fires and it points down: ES=F at 7414.75 is 2.59% under its 50-day (7611.745), which at a daily sigma of 1.1578% (VIX 18.38) is z50 -2.235 against the -2 threshold, so extension50 scores -1. It is barely through the trigger - and slightly deeper than 1 December's -2.216, because the VIX fell from 19.26 to 18.38 and shrank the denominator while the price was flat.",
+    "The other measurable components are silent: z200 is +0.274 (the close is 0.32% above the 200-day at 7391.33), RSI 48.83 is mid-range, and the close is 5.83% below the 252-session closing high and 16.07% above the low.",
+    "The crowd component is -1 on percentiles a source names: A Goldman Sachs positioning briefing dated 1 December - one session before S - puts prime-brokerage net leverage at 69.7% (2nd percentile of the past year), the long/short ratio at 1.569 (2nd percentile), fundamental L/S net leverage at 43.5% (3rd percentile) and beta-adjusted fundamental L/S gross leverage at 209.3% (1st percentile). Those are one-year lookbacks, not records or documented multi-year extremes, so the component is held at -1 rather than -2. The S-dated SPY outflow of $5.90bn is noted but does not change it.",
+    "Total score -2, stretched-down. All three cells came out no-call or flat, so the overlay had nothing to dampen."
+   ],
    "nullInputs": [
-    "TODO: fill in before publish"
+    "Two closing recaps disagree on S's index levels and the CappNotes/investingLive pair is used. The Weekend Spread's 'The Close' has the S&P 500 +0.19% to 7,418.40, the Dow +0.81% to 51,349.61 and the Composite -0.24%; CappNotes has -0.04% to 7,401.26, +0.63% to 51,257.32 and -0.45%, and investingLive independently matches CappNotes to the point (7,401.46, 51,263.14, 24,689.01). The ES=F close in this document is the engine's own fetch and depends on neither.",
+    "CNN's Fear and Greed index could not be dated to S, for a fifth consecutive board. The latest 2026 readings found were for 20 November (14 per Crypto Briefing, 9.7 per The Kobeissi Letter via 247wallst), which disagree with each other and are eight sessions stale.",
+    "The percentage of S&P 500 members above their 50- and 200-day moving averages could not be established for S. Breadth is voted on the measures that are dated to S: the 323/176 advance/decline line, RSP versus the cap-weighted index, and sector counts.",
+    "AAII's next survey is published 3 December, after S, and is not used; the 25/26 November reading is the latest dated at or before S. NAAIM remains subscription-only since 1 August 2026.",
+    "News-log entries dated 3 December (bitcoin's fall on an NSA encryption warning, a haven bid in Treasuries and gold, Salesforce's post-close detail, the dollar touching 105.00) postdate S and influenced nothing in this document."
    ]
   },
   "bonds": {
-   "name": "TODO: fill in before publish",
+   "name": "10-Year Treasury Note",
    "instrument": "ZN=F close",
-   "direction": "TODO: fill in before publish",
+   "direction": "Bullish = note price up, yields down",
    "close": 105.65625,
-   "sigma": null,
-   "sigmaSource": "TODO: fill in before publish",
-   "driverNote": "TODO: fill in before publish",
+   "sigma": 11.5,
+   "sigmaSource": "TLT 30-day option implied volatility 11.5% from OptionCharts, referenced to the 2 December 2026 close, against a one-year range of about 8.6% to 16.8% (IV rank roughly 35 by this board's own arithmetic, not a vendor figure). The value is unchanged from the figure the previous two boards carried from the 27 November close, now dated to S. Limits: TLT is the 20+ year Treasury ETF while the scored instrument is ZN=F, a materially shorter-duration 10-year note future; and OptionCharts also shows a 14.3% at-the-money figure for the 4 December weekly expiry, which is a short-dated event measure and is not used.",
+   "driverNote": "ZN=F closed 105.65625 on S, down 0.16% from 105.828125, as yields rose a second day from multi-decade highs: the 2-year rose about 3bp to 4.86%, the 10-year about 2bp to 5.08% (investingLive had 5.068% at the European close and 5.075% at 3pm) and the 30-year about 1bp to 5.43%, 2s10s about 22bp - the 10-year's second consecutive close above 5%. investingLive had the 2-year at 4.862% (+2.9bp), the 5-year 4.912% and the 10-year 5.068% (+1.4bp) at the European close, with the 10-year at 5.075% by 3pm. The front end led, which is the market pricing more Fed: CME FedWatch put a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5% (down from about 11.4% on 1 December), Polymarket about 95%, and the CNBC-relayed Reuters survey had all 93 economists expecting +25bp, with Governor Waller having floated a half-point. ADP's +76,000 did not move the needle. ECB chief economist Lane said on S it would be 'wise to raise interest rates at the next meeting'; eurozone unemployment unexpectedly rose to 6.6%. WTI settled +0.67% at $86.99 and Brent $95.33 (+0.57%) as Iran's Revolutionary Guards said four tankers hit mines near the Strait of Hormuz in 24 hours, despite an EIA crude build of 3.3 million barrels against 363,000 expected. The note sits essentially on its 50-day (105.6666), 2.90% below its 200-day (108.8063) and only 1.39% above its 252-session closing low (104.2031). Structure: hourly CHOPPY with no last break; weekly CHOPPY, last break a higher low at 105.078 in the week of 9 November. Ahead: 3-year auction 7 December, 10-year reopening 8 December, FOMC 9 December, 30-year reopening 10 December.",
    "categories": [
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
+    "Trend structure",
+    "Breadth",
+    "Volatility regime",
+    "Credit",
+    "Rates",
+    "Fed path",
+    "Sentiment, contrarian",
+    "Positioning and flows",
+    "Earnings catalysts",
+    "Macro calendar",
+    "Seasonality",
+    "Cross-asset",
     "Market structure (HH/HL)"
    ],
    "stretchInputs": {
@@ -4045,32 +4054,41 @@
    "ticker": "ZN=F",
    "volRegime": 0,
    "crowd": 0,
-   "stretchDrivers": [],
+   "stretchDrivers": [
+    "One component fires: ZN=F at 105.65625 is 1.39% above its 252-session closing low (104.2031), inside the range component's 2% trigger, so range scores -1 - slightly deeper than 1 December's 1.56%.",
+    "Nothing else scores. At a daily sigma of 0.7244% (TLT IV 11.5) z50 is -0.014 (the close is on the 50-day) and z200 is -3.996, inside the -6 that extension200 needs; RSI is 43.64.",
+    "The crowd and volRegime components are 0: no source names a percentile, record or documented multi-year extreme for Treasury positioning or rate volatility dated at or before S.",
+    "Total score -1, neutral. All three cells are no-calls on fewer than seven live points, so the overlay had nothing to act on."
+   ],
    "nullInputs": [
-    "TODO: fill in before publish"
+    "No dated Treasury fund-flow or CFTC Treasury futures positioning figure was obtainable for S. The only Treasury fund on CappNotes' S flow table is SGOV (0-3 month bills), -$1.34bn, which measures cash management rather than duration demand and is not voted.",
+    "The MOVE index remains unusable as this asset's sigma: no MOVE print dated inside this window was found.",
+    "No Treasury or rates seasonal statistic covering early December was obtainable; Seasonality is neutral at all three horizons.",
+    "The 10-year yield for S differs slightly between sources - CappNotes 5.08%, investingLive 5.068% at the European close and 5.075% at 3pm - and all agree on direction (+1 to +2bp). No vote depends on the difference.",
+    "OptionCharts shows TLT 30-day implied volatility at 11.5% referenced to the 2 December close - the same number carried from 27 November. Whether the vendor's 30-day figure truly updated or is a stale display could not be independently verified; it is used with that caveat."
    ]
   },
   "gold": {
-   "name": "TODO: fill in before publish",
+   "name": "Gold",
    "instrument": "GC=F close",
-   "direction": "TODO: fill in before publish",
+   "direction": "Bullish = gold higher",
    "close": 3679.5,
    "sigma": 28.260000228881836,
    "sigmaSource": "^GVZ close 28.260000228881836 on 2026-12-02",
-   "driverNote": "TODO: fill in before publish",
+   "driverNote": "GC=F closed 3679.5 on S, up 1.43% from 3627.70, rebounding after Tuesday's drop despite a firmer dollar and higher yields. COMEX gold settled +1.43% at $3,651.90 and silver +3.36% at $44.237 (CappNotes); investingLive had spot gold $3,659.41 (+1.5%) and silver $44.53 (+3.2%). This time the sources agree on the sign and broadly on size, unlike 1 December. ^GVZ fell to 28.26 from 29.30. The headwinds did not go away: DXY +0.12% to 104.84 (CappNotes; the engine's DX-Y.NYB close is 104.84, equal to its 252-session closing high), EUR/USD -0.16% to 1.0842, USD/JPY 160.83 after touching a four-month high of 161.47; the 10-year at 5.08% and 2-year 4.86%; and CME FedWatch put a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5% (down from about 11.4% on 1 December), Polymarket about 95%, and the CNBC-relayed Reuters survey had all 93 economists expecting +25bp, with Governor Waller having floated a half-point. WTI settled +0.67% at $86.99 and Brent $95.33 (+0.57%) as Iran's Revolutionary Guards said four tankers hit mines near the Strait of Hormuz in 24 hours, despite an EIA crude build of 3.3 million barrels against 363,000 expected - oil is gold's dominant measured driver at a 21-session correlation of -0.478. The latest dated ETF flow figure remains the World Gold Council's week to 20 November, about 20.7 tonnes out. GC=F is 8.13% below its 50-day (4004.95), 16.30% below its 200-day (4396.04), 30.82% below the 252-session closing high and 4.67% above the low. Structure: hourly CHOPPY with no last break; weekly DOWNTREND.",
    "categories": [
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
+    "Trend structure",
+    "Breadth",
+    "Volatility regime",
+    "Credit",
+    "Rates",
+    "Fed path",
+    "Sentiment, contrarian",
+    "Positioning and flows",
+    "Earnings catalysts",
+    "Macro calendar",
+    "Seasonality",
+    "Cross-asset",
     "Market structure (HH/HL)"
    ],
    "stretchInputs": {
@@ -5808,32 +5826,41 @@
    "ticker": "GC=F",
    "volRegime": 0,
    "crowd": 0,
-   "stretchDrivers": [],
+   "stretchDrivers": [
+    "Two components fire, both down, for a score of -3, extreme-down - the twelfth consecutive board with an extreme-down label on this asset. GC=F at 3679.5 is 8.13% below its 50-day (4004.954): z50 -4.565 at a daily sigma of 1.7802% (GVZ 28.26), so extension50 scores the full -2. It is 16.30% below its 200-day (4396.0425): z200 -9.156, past -6, so extension200 scores -1.",
+    "The other two components are silent: RSI rose to 40.9 (needs 30 or below) and the close is 4.67% above the 252-session closing low, outside the 2% range trigger. The 1.43% rally on S moved the close away from the low and both z-scores slightly toward zero.",
+    "The crowd and volRegime components are 0 by rule: the World Gold Council ETF outflow (about 20.7 tonnes in the week to 20 November, the largest since June) is a flow, not a named percentile or multi-year extreme.",
+    "The overlay acted at five and ten sessions. Both cells resolved bearish - riding the -3 reading - with margins of 8 and 9, far from the margin-4 veto case, so each was dampened one notch rather than vetoed. The one-session cell was a no-call."
+   ],
    "nullInputs": [
-    "TODO: fill in before publish"
+    "No gold-ETF flow figure fresher than the World Gold Council's week to 20 November (about 20.7 tonnes out) was obtainable at or before S.",
+    "No gold-specific sentiment or positioning percentile dated at or before S was found, so Sentiment is neutral at all three horizons; the drawdown itself is scored by the stretch overlay rather than voted twice.",
+    "News-log entry 2026-12-03-2 reports gold futures up about 2.9% to roughly $3,786 on the morning of 3 December. It postdates S and influenced nothing here.",
+    "No dated gold seasonal statistic for early December was obtainable.",
+    "Gold's price for S agrees across sources this time (COMEX settle $3,651.90 +1.43%; spot $3,659.41 +1.5%; engine GC=F 3679.5 +1.43%), unlike 1 December when five sources disagreed on the sign."
    ]
   },
   "dollar": {
-   "name": "TODO: fill in before publish",
+   "name": "US Dollar Index",
    "instrument": "DX-Y.NYB close",
-   "direction": "TODO: fill in before publish",
+   "direction": "Bullish = dollar index higher",
    "close": 104.83999633789062,
-   "sigma": null,
-   "sigmaSource": "TODO: fill in before publish",
-   "driverNote": "TODO: fill in before publish",
+   "sigma": 6.02,
+   "sigmaSource": "EUR/USD one-month at-the-money implied volatility 6.02% from the Saxo Bank FX options table stamped 30 November 2026 12:30 GMT, carried a second session because no value dated 1 or 2 December was obtainable. Limits: intraday stamp, two sessions before S, and EUR/USD is a proxy for the whole DXY basket. It remains by far the smallest sigma in the document (daily 0.3792%), which is why this asset's z-scores are several times larger than any other's.",
+   "driverNote": "DX-Y.NYB closed 104.84 on S, +0.12%, a new 252-session closing high and the highest since early 2025. The cross-section was mixed (investingLive, late NY): EUR/USD -0.16% to 1.0839, USD/CHF +0.26% to 0.8491, USD/JPY little changed at 160.83 after touching a four-month high of 161.47 (CappNotes), GBP/USD 1.3014 little changed, USD/CAD -0.27% to 1.4232, AUD/USD +0.32%, NZD/USD +0.17%. Support came from US rates (the 2-year rose about 3bp to 4.86%, the 10-year about 2bp to 5.08% (investingLive had 5.068% at the European close and 5.075% at 3pm) and the 30-year about 1bp to 5.43%, 2s10s about 22bp - the 10-year's second consecutive close above 5%) and Fed pricing (CME FedWatch put a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5% (down from about 11.4% on 1 December), Polymarket about 95%, and the CNBC-relayed Reuters survey had all 93 economists expecting +25bp, with Governor Waller having floated a half-point). The offsets, both dated to S: ECB chief economist Lane said it would be 'wise to raise interest rates at the next meeting', and reports said Japan's finance minister will meet Treasury Secretary Bessent to discuss the currency - no intervention was reported on S. Eurozone October unemployment rose to 6.6%. RSI is 71.32, the close is 2.32% above the 50-day (102.46) and 4.57% above the 200-day (100.26). Structure: hourly UPTREND and weekly UPTREND, neither with a recorded last break.",
    "categories": [
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
+    "Trend structure",
+    "Breadth",
+    "Volatility regime",
+    "Credit",
+    "Rates",
+    "Fed path",
+    "Sentiment, contrarian",
+    "Positioning and flows",
+    "Earnings catalysts",
+    "Macro calendar",
+    "Seasonality",
+    "Cross-asset",
     "Market structure (HH/HL)"
    ],
    "stretchInputs": {
@@ -7606,32 +7633,41 @@
    "ticker": "DX-Y.NYB",
    "volRegime": 0,
    "crowd": 0,
-   "stretchDrivers": [],
+   "stretchDrivers": [
+    "All four measurable components fire, all up, for a score of +5, extreme-up - the second consecutive board at that maximum. At a daily sigma of 0.3792% (EUR/USD 1M IV 6.02): DX-Y.NYB at 104.84 is 2.32% above its 50-day (102.4634), z50 +6.116 (extension50 +2); 4.57% above its 200-day (100.2622), z200 +12.040 (extension200 +1); AT its 252-session closing high of 104.84 (range +1); and RSI 71.32 (oscillator +1).",
+    "The reading depends heavily on the smallest sigma in the document, a two-session-stale proxy. Even at double that sigma z50 would be about +3.06, still scoring extension50 +1, and range and oscillator do not depend on sigma at all - so the label would stay extreme-up on any plausible substitute.",
+    "The crowd component is 0 by rule: no dated dollar-positioning percentile was obtainable.",
+    "The overlay vetoed both multi-session calls. The five- and ten-session cells resolved bullish with a margin of exactly 4, riding a +5 extreme-up reading, which is precisely the stretch-v1 veto case; both were set to flat. The one-session cell resolved flat on margin 3, so the overlay took no action there. On the previous board the margins were 5, 6 and 5 and all three bullish calls survived; this board's contrarian Macro calendar vote on yen-intervention risk is what moved the margins to the veto line."
+   ],
    "nullInputs": [
-    "TODO: fill in before publish"
+    "No dated dollar or FX positioning figure (CFTC or otherwise) was obtainable at or before S; Positioning is neutral and crowd is 0.",
+    "No FX implied-volatility figure dated 1 or 2 December was obtainable; the 30 November Saxo figure is carried and its staleness is the most leveraged uncertainty in this asset's stretch reading.",
+    "The Bessent-Katayama meeting is reported (investingLive, S) but its date and agenda were not confirmed at or before S; it is voted as dated intervention RISK, not as an event.",
+    "News-log entry 2026-12-03-4 reports DXY touching 105.00 and USD/JPY near 161 on 3 December. It postdates S and influenced nothing here.",
+    "No dollar seasonal statistic covering early December was obtainable."
    ]
   },
   "iwm": {
-   "name": "TODO: fill in before publish",
+   "name": "Russell 2000",
    "instrument": "RTY=F close",
-   "direction": "TODO: fill in before publish",
+   "direction": "Bullish = index higher",
    "close": 2785.5,
-   "sigma": null,
-   "sigmaSource": "TODO: fill in before publish",
-   "driverNote": "TODO: fill in before publish",
+   "sigma": 36.88,
+   "sigmaSource": "RVX (Cboe Russell 2000 Volatility Index) 36.88 at the 20 November close, now carried EIGHT sessions, and still the worst input in the document. No RVX value dated 23 November to 2 December was obtainable: Cboe's dashboard returned no data to this board's fetch, FRED's RVXCLS series has nothing recent, and RVX is not among the gauges the fetch layer pulls. With the VIX at 18.38 on S the implied RVX-VIX spread is about 18.5 points against a normal 4-to-8, so 36.88 almost certainly overstates small-cap implied volatility by roughly a factor of two. It is carried deliberately for comparability; the cost is bands about twice as wide as they should be and suppressed z-scores on this asset.",
+   "driverNote": "RTY=F closed 2785.5 on S, +0.52% from 2771.10, and the cash Russell 2000 rose 0.55% to 2,781.24 (CappNotes; investingLive 2,781.26) while the S&P 500 slipped 0.04% - a 59bp outperformance on a day of rotation out of technology. S&P 500 advancers beat decliners 323 to 176 (CappNotes), equal-weight RSP +0.47% against the cap-weighted index's -0.04%, S&P MidCap 400 +0.33%, SmallCap 600 +0.20%, and seven of eleven sectors green - Health Care +1.69%, Utilities +1.39%, Consumer Staples +1.27%, Energy +0.87%, Financials +0.65%, Real Estate +0.53%, Industrials +0.51% against Technology -0.89%, Communication Services -0.29%, Materials -0.27% and Consumer Discretionary -0.04%. Credit, the most relevant channel for small caps, improved again: HYG +0.12%, JNK +0.09%, LQD +0.06% on S (CappNotes), and the ICE BofA US high-yield OAS on FRED printed 3.51% on 1 December after 3.60% (30 Nov), 3.68% (27 Nov) and 3.77% (25-26 Nov) - 26bp of tightening across four consecutive observations. Against it: the 2-year rose about 3bp to 4.86%, the 10-year about 2bp to 5.08% (investingLive had 5.068% at the European close and 5.075% at 3pm) and the 30-year about 1bp to 5.43%, 2s10s about 22bp - the 10-year's second consecutive close above 5%, and this document measures the Russell's big-day correlation to the 2-year at -0.907, the highest of the six assets; WTI settled +0.67% at $86.99 and Brent $95.33 (+0.57%) as Iran's Revolutionary Guards said four tankers hit mines near the Strait of Hormuz in 24 hours, despite an EIA crude build of 3.3 million barrels against 363,000 expected - oil is this index's dominant measured driver (correlation -0.453). RTY=F is 0.19% below its 50-day (2790.87) and 1.40% below its 200-day (2825.12), mid-range at RSI 52.84. Structure: hourly UPTREND with no last break; weekly CHOPPY. The Russell reconstitution takes effect after the close on 11 December.",
    "categories": [
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
+    "Trend structure",
+    "Breadth",
+    "Volatility regime",
+    "Credit",
+    "Rates",
+    "Fed path",
+    "Sentiment, contrarian",
+    "Positioning and flows",
+    "Earnings catalysts",
+    "Macro calendar",
+    "Seasonality",
+    "Cross-asset",
     "Market structure (HH/HL)"
    ],
    "stretchInputs": {
@@ -9306,32 +9342,41 @@
    "ticker": "RTY=F",
    "volRegime": 0,
    "crowd": 0,
-   "stretchDrivers": [],
+   "stretchDrivers": [
+    "No component triggers, for the seventh consecutive board. RTY=F at 2785.5 is 0.19% below its 50-day (z50 -0.083) and 1.40% below its 200-day (z200 -0.604) at a daily sigma of 2.3232%; RSI 52.84; 9.41% below the 252-session closing high and 14.71% above the low.",
+    "The sigma is an eight-session carry of RVX at 36.88 and is almost certainly about twice too high. Halving it would roughly double both z-scores to about -0.17 and -1.21 - still nowhere near a trigger - so the stale input does not change the score, only the band widths.",
+    "Crowd and volRegime are 0: no small-cap positioning percentile or volatility record dated at or before S.",
+    "Total score 0, neutral. The overlay took no action at any horizon."
+   ],
    "nullInputs": [
-    "TODO: fill in before publish"
+    "RVX could not be dated to S by any route for an eighth consecutive session; Volatility regime is neutral at all three horizons as a direct consequence.",
+    "No small-cap-specific sentiment gauge dated at or before S was obtainable.",
+    "No small-cap fund appears on CappNotes' S flow table on either side; voted as an absence, not an outflow.",
+    "The Russell reconstitution (effective after the close on 11 December) is named as a dated calendar fact and its direction is deliberately not voted.",
+    "The first-half/second-half December statistic (46% vs 84%) is carried from the previous board's sourcing and was not re-verified on S."
    ]
   },
   "qqq": {
-   "name": "TODO: fill in before publish",
+   "name": "Nasdaq-100",
    "instrument": "NQ=F close",
-   "direction": "TODO: fill in before publish",
+   "direction": "Bullish = index higher",
    "close": 27415.0,
    "sigma": 26.459999084472656,
    "sigmaSource": "^VXN close 26.459999084472656 on 2026-12-02",
-   "driverNote": "TODO: fill in before publish",
+   "driverNote": "NQ=F closed 27415.0 on S, -0.54% from 27563.25; the cash Nasdaq-100 fell 0.57% to 27,367.55 and the Composite 0.45% to 24,689.01 (CappNotes, matched by investingLive). Technology was the worst sector (-0.89%) on a day the equal-weight S&P rose 0.47%. The catalyst was Nvidia: Nvidia fell 3.16% to $151.72 after lawmakers said Jensen Huang acknowledged in closed-door testimony that some Nvidia chips were diverted to China, SOXX -2.55%, Astera Labs -8.30%, Intel -3.26%, MongoDB -19.38% on a slower-growth forecast; after the close Salesforce fell about 10% on Q4 guidance and C3.ai about 19%, against Snowflake up about 10% and Netskope up 11%. Lawmakers' account of the closed-door testimony sets up Jensen Huang's public Senate Banking appearance at 10am on 3 December, following California's investigative subpoena of Nvidia dated 19 November. Flows went the same way: QQQ -$3.72bn on S. ^VXN fell to 26.46 from 27.26 regardless. Rates: the 2-year rose about 3bp to 4.86%, the 10-year about 2bp to 5.08% (investingLive had 5.068% at the European close and 5.075% at 3pm) and the 30-year about 1bp to 5.43%, 2s10s about 22bp - the 10-year's second consecutive close above 5%. NQ=F is 5.44% below its 50-day (28993.61) and 3.00% below its 200-day (28264.19), RSI 48.08. Structure: hourly CHOPPY and weekly CHOPPY, neither with a recorded last break.",
    "categories": [
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
+    "Trend structure",
+    "Breadth",
+    "Volatility regime",
+    "Credit",
+    "Rates",
+    "Fed path",
+    "Sentiment, contrarian",
+    "Positioning and flows",
+    "Earnings catalysts",
+    "Macro calendar",
+    "Seasonality",
+    "Cross-asset",
     "Market structure (HH/HL)"
    ],
    "stretchInputs": {
@@ -10977,10 +11022,19 @@
    },
    "ticker": "NQ=F",
    "volRegime": 0,
-   "crowd": 0,
-   "stretchDrivers": [],
+   "crowd": -1,
+   "stretchDrivers": [
+    "One measurable component fires and it points down: NQ=F at 27415.0 is 5.44% below its 50-day (28993.605), z50 -3.266 at a daily sigma of 1.6668% (VXN 26.46), so extension50 scores -1; deeper than 1 December as the index fell 0.54% and VXN eased.",
+    "The other measurable components are silent: z200 -1.803 (3.00% below the 200-day at 28264.19), RSI 48.08, 12.92% below the 252-session closing high.",
+    "The crowd component is -1 on the same named broad-equity percentiles as the S&P 500's: A Goldman Sachs positioning briefing dated 1 December - one session before S - puts prime-brokerage net leverage at 69.7% (2nd percentile of the past year), the long/short ratio at 1.569 (2nd percentile), fundamental L/S net leverage at 43.5% (3rd percentile) and beta-adjusted fundamental L/S gross leverage at 209.3% (1st percentile). No Nasdaq-100-specific version exists; QQQ's -$3.72bn outflow on S is consistent with de-risking but is not itself a percentile.",
+    "Total score -2, stretched-down. All three cells are flat or no-call, so the overlay took no action."
+   ],
    "nullInputs": [
-    "TODO: fill in before publish"
+    "Marvell's session move differs by source: CappNotes has +0.16% to $153.92, 24/7 Wall St. headlined a 6% fall earlier in the day. The close-based figure is used; no vote depends on it.",
+    "No Nasdaq-100-specific sentiment gauge exists; the broad AAII reading is used at multi-session horizons only.",
+    "No dated date for the next megacap report inside either multi-session window could be established at or before S.",
+    "The exact content of Huang's closed-door testimony is known only through lawmakers' accounts relayed on S; the public hearing on 3 December is after S and its content influenced nothing here.",
+    "News-log entry 2026-12-03-3 (Nvidia down 3-4% pre-market on 3 December) postdates S and influenced nothing here."
    ]
   }
  },
@@ -11073,7 +11127,14 @@
    }
   },
   "dataNotes": [
-   "TODO: fill in before publish"
+   "S is Wednesday 2 December 2026, a full session. The GitHub Actions pre-open fetch job had already settled matured horizons and drafted both contract files before this board was written, so every close, RSI, moving average, 52-week range, sigma for equities/gold/Nasdaq, driver correlation and structure read comes from that job's own fetch. The three hand-supplied sigmas are TLT 30-day IV 11.5% (OptionCharts, referenced to the 2 December close), EUR/USD 1M IV 6.02% (Saxo, 30 November) and RVX 36.88 (20 November).",
+   "The session was a rotation under a flat headline: Dow +0.63% (seventh straight gain), Russell 2000 +0.55%, equal-weight RSP +0.47%, S&P 500 -0.04%, Nasdaq-100 -0.57%, on a 323/176 advance/decline line with Health Care, Utilities and Staples leading and Technology last. The board reflects that dispersion: no directional equity call on the S&P 500, Nasdaq-100 or Russell at any horizon, with the Russell's one-session cell the most bullish-leaning (6-4, flat) and the Nasdaq-100's the most bearish-leaning (no-call on 1 bull vs 4 bear).",
+   "The headline reading is again the dollar at +5, extreme-up, now with all three cells flat. Both multi-session bullish calls were vetoed by the overlay because their margin was exactly 4 while riding an extreme reading. The difference from the previous board's three surviving bullish calls is one dated fact: reports on S that Japan's finance minister will meet Treasury Secretary Bessent about the yen, with USD/JPY having touched 161.47, voted bearish in Macro calendar as intervention risk.",
+   "Gold is the board's only directional asset: bearish at five and ten sessions (8-0 and 9-0 weighted, overlay-dampened to solid) on a weekly DOWNTREND structure, a dollar at its closing high, rates above 5% and a hiking FOMC on 9 December - despite gold's 1.43% rally on S, which the one-session cell (a no-call) is where it shows.",
+   "Bonds produced no-calls at all three horizons: the 12 judgment categories lean bearish (4-0, 5-1, 4-1) but choppy hourly and weekly structure sent category 13's three points to neutral, leaving fewer than the seven live points the engine requires.",
+   "Three reversals from the previous board, each named in its vote: equity Breadth moved to bullish at one session on the 323/176 line and RSP's outperformance; dollar Macro calendar moved to bearish on the reported Bessent-Katayama meeting; and the Nasdaq-100's Positioning moved from bullish to bearish/neutral on QQQ's $3.72bn outflow on S.",
+   "The 5-session horizon matures on 9 December, the FOMC decision day, and the 10-session horizon on 16 December. Inside them: Huang's public Senate testimony and ISM services on 3 December, November payrolls on 4 December (consensus +86,000, 4.1%), the 3-, 10- and 30-year auctions on 7, 8 and 10 December, and the Russell reconstitution after the close on 11 December.",
+   "One thing this board knows and has deliberately not used: the news log holds four entries dated 3 December - the day after S - including bitcoin's ~11% fall on an NSA encryption warning, equity futures down about 0.8%, a 5bp drop in the 10-year yield and gold futures up about 2.9%. Nothing dated after S influenced any vote, number or stretch component in this document."
   ]
  }
 }
