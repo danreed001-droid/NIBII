@@ -485,8 +485,8 @@
        false
       ]
      ],
-     "maturityClose": 7360.75,
-     "ret": 0.017064,
+     "maturityClose": 7356.5,
+     "ret": 0.016477,
      "correct": true,
      "shadowCorrect": false,
      "preReversionCorrect": true,
@@ -2531,7 +2531,7 @@
       [
        "bear",
        "A 25bp hike on 9 December is priced at 97.8% on CME FedWatch, 94% on Polymarket and 93% on Kalshi; Governor Waller has said he could back 50bp; October core PCE printed 3.3% year-on-year, a three-year high, against a 3.2% consensus; Q3 growth was revised to 4.3% annualised from 3.4%; and the Beige Book has input costs outrunning output prices with wage growth picking up in three districts. Vice Chair Jefferson named inflation as the key guide and declined to signal the December move, which removes a dovish tail rather than adding one. A five-session headwind for duration.",
-       false
+       true
       ],
       [
        "neu",
@@ -2569,8 +2569,8 @@
        null
       ]
      ],
-     "maturityClose": 105.71875,
-     "ret": -0.010385,
+     "maturityClose": 105.671875,
+     "ret": -0.010823,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5213,8 +5213,8 @@
        false
       ]
      ],
-     "maturityClose": 3772.699951171875,
-     "ret": 0.052005,
+     "maturityClose": 3775.89990234375,
+     "ret": 0.052897,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -7323,8 +7323,8 @@
        true
       ]
      ],
-     "maturityClose": 105.02400207519531,
-     "ret": 0.012192,
+     "maturityClose": 105.0530014038086,
+     "ret": 0.012471,
      "correct": false,
      "shadowCorrect": true,
      "preReversionCorrect": false,
@@ -9439,8 +9439,8 @@
        null
       ]
      ],
-     "maturityClose": 2766.699951171875,
-     "ret": 0.017918,
+     "maturityClose": 2763.89990234375,
+     "ret": 0.016887,
      "correct": true,
      "shadowCorrect": true,
      "preReversionCorrect": true,
@@ -11442,8 +11442,8 @@
        null
       ]
      ],
-     "maturityClose": 27283.0,
-     "ret": 0.038235,
+     "maturityClose": 27309.75,
+     "ret": 0.039253,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
