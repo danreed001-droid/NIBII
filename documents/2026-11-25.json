@@ -427,7 +427,7 @@
       [
        "bull",
        "Breadth has been the consistent signal through this drawdown rather than a one-session artefact. On S it was 370 advancers to 128 decliners with roughly three quarters of the S&P 500 higher, nine of eleven sectors up, equal-weight RSP +0.83% against the cap-weighted -0.25%, the MidCap 400 +1.23% and the SmallCap 600 +0.81%; on 24 November it was 346 to 154 with nine of eleven sectors higher and RSP 104bp better than the index. Two consecutive sessions in which the average stock beat the index by more than a full percentage point, with the damage confined to one industry, is a five-session positive.",
-       false
+       true
       ],
       [
        "bear",
@@ -452,12 +452,12 @@
       [
        "bull",
        "The contrarian extreme is dated and it is deep: CNN's Fear and Greed index in the 'extreme fear' band on 25 November, reported at 9 and described as its lowest since March by one tracker and at 14 and 15 by two others, against AAII's week-ending-19-November 33.3% bulls to 42.2% bears and a bull-bear spread below its historical average for an 18th consecutive week. Neither the overlay's oscillator nor its range component fires at RSI 40.71 and 8.09% below the 252-session closing high, so the engine is not already scoring this. Readings in that band have historically been a multi-week rather than a one-day signal, which is what makes this a five-session positive.",
-       false
+       true
       ],
       [
        "bull",
        "The positioning evidence is one-sided and percentile-based. Goldman's Sentiment and Positioning Indicator fell to the 36th percentile on 25 November, its lowest since April 2025; the 23-24 November prime-brokerage figures put fundamental long/short net leverage at 42.3%, in the 1st or 5th percentile of the past year depending on the account, and beta-adjusted net leverage at 48.2%, described as a five-year low; the largest weekly single-stock shorting flow since June 2022 is in the same material; and CTAs have sold about $57 billion of equities over the month to sit net short roughly $19 billion. US large-cap blend ETFs took in $6.57 billion on S. The named offset is the same desk's estimate that CTAs could sell up to $80.6 billion more if levels break. On balance, a five-session positive.",
-       false
+       true
       ],
       [
        "neu",
@@ -472,7 +472,7 @@
       [
        "bull",
        "The window spans Thanksgiving week's close and the first two sessions of December, and the dated statistics for both are positive: the S&P 500 has averaged a 0.54% gain in Thanksgiving week over the last 50 years and risen 68% of the time, has climbed 71% of the time from Thanksgiving to year-end for an average 1.46%, and December has been positive 73% of the time since 1957 - with the same source noting the most recent decade has been more mixed. These are general statistics pages rather than prints dated on S and some measure relative rather than raw returns, which is recorded in nullInputs. A five-session positive.",
-       false
+       true
       ],
       [
        "bear",
@@ -482,14 +482,14 @@
       [
        "bull",
        "Weekly structure is uptrend - last labeled swings: HL/HH/HL/HH.",
-       false
+       true
       ]
      ],
-     "maturityClose": 7356.5,
-     "ret": 0.016477,
-     "correct": true,
-     "shadowCorrect": false,
-     "preReversionCorrect": true,
+     "maturityClose": 7382.0,
+     "ret": 0.020001,
+     "correct": false,
+     "shadowCorrect": true,
+     "preReversionCorrect": false,
      "settlementNote": "graded against ES=F",
      "provisional": true
     },
@@ -2569,8 +2569,8 @@
        null
       ]
      ],
-     "maturityClose": 105.671875,
-     "ret": -0.010823,
+     "maturityClose": 105.5625,
+     "ret": -0.011847,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5213,8 +5213,8 @@
        false
       ]
      ],
-     "maturityClose": 3775.89990234375,
-     "ret": 0.052897,
+     "maturityClose": 3790.0,
+     "ret": 0.056829,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -7323,8 +7323,8 @@
        true
       ]
      ],
-     "maturityClose": 105.0530014038086,
-     "ret": 0.012471,
+     "maturityClose": 105.00399780273438,
+     "ret": 0.011999,
      "correct": false,
      "shadowCorrect": true,
      "preReversionCorrect": false,
@@ -9439,8 +9439,8 @@
        null
       ]
      ],
-     "maturityClose": 2763.89990234375,
-     "ret": 0.016887,
+     "maturityClose": 2769.10009765625,
+     "ret": 0.018801,
      "correct": true,
      "shadowCorrect": true,
      "preReversionCorrect": true,
@@ -11442,8 +11442,8 @@
        null
       ]
      ],
-     "maturityClose": 27309.75,
-     "ret": 0.039253,
+     "maturityClose": 27535.75,
+     "ret": 0.047853,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
