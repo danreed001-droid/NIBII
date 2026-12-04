@@ -58,6 +58,12 @@
    "src": "scan",
    "text": "1 of them skip a session or more (e.g. KVUE): the backup has only the latest close, so moves measured across the missing days are slightly off until Yahoo is back.",
    "at": "2026-11-04T23:38:01+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "src": "scan",
+   "text": "1 S&P 500 member stopped trading, most likely delisted after a buyout or merger: TECH (last close 2026-12-01). Left out of the ranking from then on; the S&P list drops it at its next refresh.",
+   "at": "2026-12-04T23:49:35+00:00"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "about": "News forward test: fixed guesses about what follows each day's news, written before the next open and scored afterwards (mtl/news_forward.py). Information only.",
- "updated": "2026-12-03T21:43:05+00:00",
+ "updated": "2026-12-04T23:55:02+00:00",
  "version": 1,
  "started": "2026-10-31",
  "minN": 20,
@@ -1390,7 +1390,9 @@
    "asset": "QQQ",
    "h": 2,
    "call": -1,
-   "at": "2026-12-02T22:03:45+00:00"
+   "at": "2026-12-02T22:03:45+00:00",
+   "res": -0.01779,
+   "hit": true
   },
   {
    "d": "2026-12-02",
@@ -1408,7 +1410,9 @@
    "asset": "TLT",
    "h": 1,
    "call": 1,
-   "at": "2026-12-03T21:43:05+00:00"
+   "at": "2026-12-03T21:43:05+00:00",
+   "res": 0.00801,
+   "hit": true
   },
   {
    "d": "2026-12-03",
@@ -1416,7 +1420,9 @@
    "asset": "GLD",
    "h": 1,
    "call": 1,
-   "at": "2026-12-03T21:43:05+00:00"
+   "at": "2026-12-03T21:43:05+00:00",
+   "res": 0.01193,
+   "hit": true
   },
   {
    "d": "2026-12-03",
@@ -1424,7 +1430,9 @@
    "asset": "SPY",
    "h": 1,
    "call": -1,
-   "at": "2026-12-03T21:43:05+00:00"
+   "at": "2026-12-03T21:43:05+00:00",
+   "res": -0.01502,
+   "hit": true
   },
   {
    "d": "2026-12-03",
@@ -1441,6 +1449,46 @@
    "h": 5,
    "call": 1,
    "at": "2026-12-03T21:43:05+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "id": "tone_tlt",
+   "asset": "TLT",
+   "h": 1,
+   "call": 1,
+   "at": "2026-12-04T23:55:02+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "id": "tone_gld",
+   "asset": "GLD",
+   "h": 1,
+   "call": 1,
+   "at": "2026-12-04T23:55:02+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "id": "tone_spy",
+   "asset": "SPY",
+   "h": 1,
+   "call": -1,
+   "at": "2026-12-04T23:55:02+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "id": "tone_qqq",
+   "asset": "QQQ",
+   "h": 2,
+   "call": -1,
+   "at": "2026-12-04T23:55:02+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "id": "bounce",
+   "asset": "SPY",
+   "h": 1,
+   "call": 1,
+   "at": "2026-12-04T23:55:02+00:00"
   }
  ],
  "days": [
@@ -1659,6 +1707,15 @@
    "bearHi": 1,
    "fedBear": false,
    "calls": 5
+  },
+  {
+   "d": "2026-12-04",
+   "at": "2026-12-04T23:55:02+00:00",
+   "n": 4,
+   "tone": -4,
+   "bearHi": 1,
+   "fedBear": false,
+   "calls": 5
   }
  ],
  "summary": {
@@ -1669,12 +1726,12 @@
     "text": "Upbeat news day → long Treasuries lower the next day (downbeat → higher)",
     "asset": "TLT",
     "h": 1,
-    "calls": 23,
-    "n": 22,
-    "hits": 13,
-    "rate": 0.591,
-    "p": 0.5235,
-    "avg": 0.00267,
+    "calls": 24,
+    "n": 23,
+    "hits": 14,
+    "rate": 0.609,
+    "p": 0.4049,
+    "avg": 0.0029,
     "verdict": "no edge so far"
    },
    {
@@ -1682,12 +1739,12 @@
     "text": "Upbeat news day → gold lower the next day (downbeat → higher)",
     "asset": "GLD",
     "h": 1,
-    "calls": 23,
-    "n": 22,
-    "hits": 17,
-    "rate": 0.773,
-    "p": 0.0169,
-    "avg": 0.00752,
+    "calls": 24,
+    "n": 23,
+    "hits": 18,
+    "rate": 0.783,
+    "p": 0.0106,
+    "avg": 0.00771,
     "verdict": "no edge so far"
    },
    {
@@ -1695,12 +1752,12 @@
     "text": "The news tone carries into the S&P 500 the next day",
     "asset": "SPY",
     "h": 1,
-    "calls": 23,
-    "n": 22,
-    "hits": 10,
-    "rate": 0.455,
-    "p": 0.8318,
-    "avg": -0.00612,
+    "calls": 24,
+    "n": 23,
+    "hits": 11,
+    "rate": 0.478,
+    "p": 1.0,
+    "avg": -0.0052,
     "verdict": "no edge so far"
    },
    {
@@ -1708,12 +1765,12 @@
     "text": "The news tone carries into the Nasdaq-100 over the next 2 days",
     "asset": "QQQ",
     "h": 2,
-    "calls": 23,
-    "n": 21,
-    "hits": 8,
-    "rate": 0.381,
-    "p": 0.3833,
-    "avg": -0.01096,
+    "calls": 24,
+    "n": 22,
+    "hits": 9,
+    "rate": 0.409,
+    "p": 0.5235,
+    "avg": -0.00965,
     "verdict": "no edge so far"
    },
    {
@@ -1773,7 +1830,7 @@
     "text": "S&P 500 down 1.5%+ on a day with high-impact bearish news → S&P higher the next day",
     "asset": "SPY",
     "h": 1,
-    "calls": 5,
+    "calls": 6,
     "n": 5,
     "hits": 2,
     "rate": 0.4,

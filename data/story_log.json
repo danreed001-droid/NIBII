@@ -1104,6 +1104,92 @@
     "Wed Dec 9: Fed rate decision (2pm ET)"
    ],
    "by": "script"
+  },
+  {
+   "date": "2026-12-04",
+   "headline": "Stocks fall 1.5%",
+   "tape": [
+    {
+     "t": "SPY",
+     "n": "S&P 500",
+     "pct": -0.015,
+     "close": 728.08
+    },
+    {
+     "t": "QQQ",
+     "n": "Nasdaq-100",
+     "pct": -0.0264
+    },
+    {
+     "t": "RSP",
+     "n": "Equal-weight S&P",
+     "pct": -0.0007
+    }
+   ],
+   "facts": [
+    "SPY is 6.5% under its 1-year high (Tue Oct 6, 2026).",
+    "277 of 501 S&P 500 stocks rose."
+   ],
+   "up": [
+    {
+     "t": "FTNT",
+     "n": "Fortinet",
+     "pct": 0.0831
+    },
+    {
+     "t": "AKAM",
+     "n": "Akamai Technologies",
+     "pct": 0.0728
+    },
+    {
+     "t": "ULTA",
+     "n": "Ulta Beauty",
+     "pct": 0.0588
+    }
+   ],
+   "down": [
+    {
+     "t": "COHR",
+     "n": "Coherent Corp.",
+     "pct": -0.0953
+    },
+    {
+     "t": "ORCL",
+     "n": "Oracle Corporation",
+     "pct": -0.0944
+    },
+    {
+     "t": "MPWR",
+     "n": "Monolithic Power Systems",
+     "pct": -0.0812
+    }
+   ],
+   "headlines": [
+    {
+     "src": "Reuters",
+     "t": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5"
+    },
+    {
+     "src": "Kiplinger",
+     "t": "Nasdaq Drops 586 Points as OpenAI Sinks Tech Stocks: Stock Market Today",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQU85YXB0WWtZR3hjRVZjVGFWbko5Vndhd0Q2QUpZcFhfX0Qxb1Q1MVRHWGVsNmhKS2E3M0FZdzl4T2VtLWlmODZNcGNqMzFyR2RNandGdU1ua2ZpenktWkd0T3A5OFhBYlFqb0RqTHR5Vm1qZHloS1g4R0RiVzR6Nmd6YkRuYjAyb1drYUJxaVU4U1FLcWU0dU43TVpSQVlySkltTXJEdkdXR3ZlUFdYZmZwTQ?oc=5"
+    },
+    {
+     "src": "Bloomberg.com",
+     "t": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5"
+    },
+    {
+     "src": "Barron's",
+     "t": "OpenAI Hits a Raw Nerve for the Stock Market",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaFp0aG9Lc0hkRnhlSU13VlFlczV2VC1fSk14ZE1uTUhqYzExQ1dOeDNGM0JfQndydTVmNXpwYVVST0x0TTkxM0k0R0RtdG9kTkJnUzlrSkw1eWhIZGFjTE9rMFJXQXowS0RtWGZWNUN0Y3RMczlUbmNTeHhCNXBGRQ?oc=5"
+    }
+   ],
+   "coming": [
+    "Wed Dec 9: Fed rate decision (2pm ET)"
+   ],
+   "by": "script"
   }
  ],
  "about": "Today's story on the scanner page (docs/scanner.html), built each weekday evening by scripts/story_build.py from the scanner's prices (docs/ohlc.json), the saved news headlines (data/headlines_log.json) and the exchange and Fed calendars - no AI writing. Oldest first, the last 60 sessions. Information only: never part of the plan."

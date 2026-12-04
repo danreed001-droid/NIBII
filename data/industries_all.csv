@@ -667,7 +667,6 @@ BATRK,Services-Misc. Amusement & Recreation
 BAX,Medical/Dental Instruments
 BB,Computer Software: Prepackaged Software
 BBAI,Computer Software: Prepackaged Software
-BBAI-WS,Computer Software: Prepackaged Software
 BBAR,Commercial Banks
 BBCI,Business Services
 BBCIW,Business Services
@@ -1085,7 +1084,7 @@ CANG,Finance: Consumer Services
 CAPL,Oil Refining/Marketing
 CAPNR,Blank Checks
 CAPR,Biotechnology: Pharmaceutical Preparations
-CAPS,RETAIL: Building Materials
+CAPS,Biotechnology: Pharmaceutical Preparations
 CAR,Rental/Leasing Companies
 CARE,Major Banks
 CARG,EDP Services
@@ -1140,7 +1139,6 @@ CCEL,Misc Health and Biotechnology Services
 CCEP,Beverages (Production/Distribution)
 CCG,Specialty Insurers
 CCGWW,Specialty Insurers
-CCHH,Restaurants
 CCI,Real Estate Investment Trusts
 CCIF,Finance/Investors Services
 CCJ,Other Metals and Minerals
@@ -1926,6 +1924,8 @@ ELOG,Integrated Freight & Logistics
 ELOX,Biotechnology: Biological Products (No Diagnostic Substances)
 ELPC,Electric Utilities: Central
 ELPW,Industrial Machinery/Components
+ELRY,Aerospace
+ELRYW,Aerospace
 ELS,Real Estate Investment Trusts
 ELTK,Electrical Products
 ELTX,Biotechnology: Pharmaceutical Preparations
@@ -2592,7 +2592,6 @@ GPGI,Finance: Consumer Services
 GPI,Retail-Auto Dealers and Gas Stations
 GPJA,Electric Utilities: Central
 GPK,Containers/Packaging
-GPMT,Real Estate Investment Trusts
 GPN,Business Services
 GPOR,Oil & Gas Production
 GPRE,Major Chemicals
@@ -3226,8 +3225,6 @@ KBONW,Blank Checks
 KBR,Military/Government/Technical
 KBSX,Recreational Games/Products/Toys
 KC,Computer Software: Prepackaged Software
-KCA-U,Major Chemicals
-KCAC-U,Blank Checks
 KCHVR,Blank Checks
 KD,EDP Services
 KDK,EDP Services
@@ -4459,7 +4456,6 @@ OXLCL,Finance Companies
 OXLCM,Investment Managers
 OXLCN,Investment Managers
 OXLCO,Investment Managers
-OXLCZ,Finance Companies
 OXM,Garments and Clothing
 OXSQ,Blank Checks
 OXSQG,Other Consumer Services
@@ -5339,7 +5335,6 @@ SIND,Precious Metals
 SINT,Medical/Dental Instruments
 SION,Biotechnology: Pharmaceutical Preparations
 SIRI,Broadcasting
-SITC,Real Estate Investment Trusts
 SITE,Professional and commerical equipment
 SITM,Semiconductors
 SJ,EDP Services
@@ -5610,6 +5605,7 @@ SUMAU,Blank Checks
 SUNB,Diversified Commercial Services
 SUNE,Engineering & Construction
 SUNS,Real Estate Investment Trusts
+SUPA,EDP Services
 SUPN,Biotechnology: Pharmaceutical Preparations
 SUPV,Commercial Banks
 SURG,Advertising
