@@ -159,3 +159,12 @@ def test_moves_of_reads_mixes_and_tickers_of_includes_them():
     assert mv == {'2026-11-23': ({'TLT': 0.5, 'MRNA': 0.5}, '')}
     assert {'TLT', 'MRNA'} <= you2.tickers_of(doc)
     assert you2.mix_label({'TLT': 0.5, 'MRNA': 0.5}) in ('50% TLT + 50% MRNA', '50% MRNA + 50% TLT')
+
+
+def test_block_carries_qqq_from_the_start():
+    q = {d: 100.0 + i for i, d in enumerate(CAL)}
+    b = you2.block(DOC, PX, GLD, CAL, {d: 'boost' for d in CAL}, {}, [[d, 1.0] for d in CAL], {d: 1.0 for d in CAL}, 6,
+                   start=CAL[1], qqq_px=q)
+    assert b['qqq'][0] == [CAL[1], 1.0] and b['qqq'][-1] == [CAL[6], round(106.0 / 101.0, 4)]
+    assert you2.block(DOC, PX, GLD, CAL, {d: 'boost' for d in CAL}, {}, [[d, 1.0] for d in CAL], {d: 1.0 for d in CAL}, 6,
+                      start=CAL[1])['qqq'] == []

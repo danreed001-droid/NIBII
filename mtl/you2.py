@@ -231,7 +231,7 @@ def holding(modes, half, calendar, k):
     return (h if WHIP_SHARE >= 1 else f'stocks+{h}') if h else 'stocks'
 
 
-def block(doc, prices, asset_px, calendar, modes, half, plan_curve, spy_px, k, start=YOU2_START, skip=None, why=None, name=None):
+def block(doc, prices, asset_px, calendar, modes, half, plan_curve, spy_px, k, start=YOU2_START, skip=None, why=None, name=None, qqq_px=None):
     """The dashboard's You-2 payload at calendar[k]: the entries, today's list, what it holds now and what it
     will hold after the next close, and its value since `start` next to the default plan's and SPY's.
     skip(t, k): the fading-energy filter (stocks on today's list it flags are listed under `fading`, with
@@ -284,6 +284,7 @@ def block(doc, prices, asset_px, calendar, modes, half, plan_curve, spy_px, k, s
                 ((half[day] if WHIP_SHARE >= 1 else 'stocks+' + half[day]) if nxt == 'boost' else ('cash' if nxt == CASH else nxt)),
                 curve=[[d, round(v, 4)] for d, v in curve], plan=pc,
                 spy=rebase([[d, spy_px[d]] for d in calendar if d in spy_px]),
+                qqq=rebase([[d, qqq_px[d]] for d in calendar if d in qqq_px]) if qqq_px else [],
                 missing=sorted({t for l in entries.values() for t in l if not prices.get(t, {}).get(day)}), fading=fading)
 
 
