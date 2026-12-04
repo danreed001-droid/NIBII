@@ -6877,5 +6877,85 @@
       "time": "Pre-market",
       "vsExp": "n/a"
     }
+  },
+  {
+    "id": "2026-12-04-1-nov-payrolls-fall-6k-unemployment-4pct",
+    "data": {
+      "addedAt": "2026-12-04",
+      "category": "Macro",
+      "date": "2026-12-04",
+      "day": "Fri",
+      "direction": "Mixed",
+      "event": "November nonfarm payrolls unexpectedly fell by 6,000 versus a ~90,000 gain expected, while the unemployment rate dipped to 4.0% from 4.1%. October was revised down to +144K from +165K and average hourly earnings rose a softer 0.2% m/m (prior +0.4%). The weak print lands days before the Dec 9 Fed meeting, where a hike has been priced; S&P 500 futures trimmed losses after the release.",
+      "impact": "High",
+      "numbers": "NFP -6K (exp +90K; Oct rev +144K from +165K); unemployment 4.0% (exp/prior 4.1%); AHE +0.2% m/m (exp +0.3%, prior +0.4%); 10Y ~5.04-5.07%; ES -0.41%, NQ -1.38%, YM +0.21% at 8:31 ET",
+      "order": 1,
+      "reaction": "Futures trimmed losses on hopes the soft data tempers Fed hike pressure; mixed signal with lower unemployment",
+      "region": "US",
+      "source": "https://www.investing.com/news/economy-news/sp-500-futures-trim-losses-after-november-jobs-data-5067431",
+      "tickers": "SPY, S&P, TLT, 10Y, yield, Treasury, DXY, USD, dollar, IWM, Russell",
+      "time": "Pre-market",
+      "vsExp": "Miss (payrolls); unemployment better than expected"
+    }
+  },
+  {
+    "id": "2026-12-04-2-openai-revenue-miss-nvidia-chips-slide",
+    "data": {
+      "addedAt": "2026-12-04",
+      "category": "Market",
+      "date": "2026-12-04",
+      "day": "Fri",
+      "direction": "Bearish",
+      "event": "A WSJ report that OpenAI's annualized revenue run rate ended November at about $50B, roughly flat over two months and ~20% below internal guidance, revived AI-spending fears. Nvidia fell ~4.8% pre-market as investors also weighed Jensen Huang's Senate Banking testimony on chip diversion to China (Chair Tim Scott asked Nvidia to preserve records back to Jan 2023). AMD, Micron, Oracle and Sandisk also slid, dragging Nasdaq 100 futures down ~1.4-1.6% while Dow futures held slightly higher.",
+      "impact": "High",
+      "numbers": "OpenAI run rate ~$50B (flat vs 2 months ago, ~20% below internal guidance); NVDA ~-4.8%; AMD ~-5.6%; MU ~-5.4%; ORCL ~-6.4%; SNDK ~-4.7%; ANT ~-3%; NQ -1.4% to -1.6%",
+      "order": 2,
+      "reaction": "AI/semis lead pre-market selling; Nasdaq underperforms while Dow edges up",
+      "region": "US",
+      "source": "https://sg.finance.yahoo.com/news/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+      "tickers": "QQQ, Nasdaq, NVDA, AMD, MU, ORCL, SNDK, ANT, SPY, S&P",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-04-3-asia-tech-rout-nikkei-kospi",
+    "data": {
+      "addedAt": "2026-12-04",
+      "category": "Market",
+      "date": "2026-12-04",
+      "day": "Fri",
+      "direction": "Bearish",
+      "event": "Asian tech stocks sold off overnight, with Japan's Nikkei 225 down 2.7% and South Korea's Kospi down about 5.0%; the Hang Seng fell 1.2%. European indexes were mostly higher, with the FTSE 100 up ~0.8%. The dollar firmed against most majors, with USD/JPY near 161.",
+      "impact": "Medium",
+      "numbers": "Nikkei 59,944.73 (-2.70%); Kospi ~-5.0%; Hang Seng 22,272.52 (-1.17%); FTSE 100 11,011.13 (+0.77%); USD/JPY ~161.04",
+      "order": 3,
+      "reaction": "Global tech de-risking sets a weak tone for US semis at the open",
+      "region": "Asia/Europe",
+      "source": "https://investinglive.com/technical-analysis/morning-kickstart-it-s-jobs-friday-nvidia-stocks-slide-after-huang-s-senate-hearing/",
+      "tickers": "EWJ, EWY, FXI, DXY, USD, dollar, QQQ, Nasdaq",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-04-4-oil-gold-slide-bitcoin-new-low",
+    "data": {
+      "addedAt": "2026-12-04",
+      "category": "Energy",
+      "date": "2026-12-04",
+      "day": "Fri",
+      "direction": "Bearish",
+      "event": "Commodities fell broadly before the jobs data: WTI dropped ~2.7% to about $82 and Brent ~2.7% to about $90.4, while gold gave back 2.3% to roughly $3,648 after Thursday's haven surge; silver fell 4.6% and copper 2.0%. Bitcoin slipped ~1.3% to around $52,000, breaking its November low.",
+      "impact": "Medium",
+      "numbers": "WTI ~$82.07 (-2.7%); Brent ~$90.44 (-2.7%); gold ~$3,648 (-2.3%); silver -4.6%; copper -2.0%; BTC ~$52,052 (-1.3%)",
+      "order": 4,
+      "reaction": "Oil and precious metals retreat; crypto weakness persists",
+      "region": "Global",
+      "source": "https://investinglive.com/technical-analysis/morning-kickstart-it-s-jobs-friday-nvidia-stocks-slide-after-huang-s-senate-hearing/",
+      "tickers": "USO, oil, GLD, gold, SLV, BTC",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
   }
 ]
