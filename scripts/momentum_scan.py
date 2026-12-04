@@ -1595,7 +1595,8 @@ def main():
             print(f"  You-2 price fetch failed: {e}", file=sys.stderr)
     you2_fade = fade_check(you2_px, volumes, calendar)
     you2 = you2_block(you2_doc, you2_px, whip_px, calendar, rot_modes, whip_half, plans['rotation'], prices['SPY'], K,
-                      skip=you2_fade, why=lambda t_, k_: fade_ratios(you2_px, volumes, calendar, t_, k_))
+                      skip=you2_fade, why=lambda t_, k_: fade_ratios(you2_px, volumes, calendar, t_, k_),
+                      qqq_px={b[0]: b[4] for b in bench.get('QQQ') or [] if b[4]})   # the Nasdaq-100 line on the You-2 chart
     # the viewer's own named plans (docs/my_calls.json "plans"): each a stock list timed like You-2, with the viewer's notes
     my_plans = plans_block(you2_doc, you2_px, whip_px, calendar, rot_modes, whip_half, plans['rotation'], prices['SPY'], K,
                            skip=you2_fade, why=lambda t_, k_: fade_ratios(you2_px, volumes, calendar, t_, k_))

@@ -621,7 +621,7 @@ __EVENTS__
     </div>
     <div class="card">
       <p class="chart-title">You-2 record</p>
-      <p class="chart-sub">$100 from Oct 14, 2026: You-2 vs the default plan and SPY</p>
+      <p class="chart-sub">$100 from Oct 14, 2026: You-2 vs the default plan, SPY and QQQ (Nasdaq-100)</p>
       <div id="y2-chart"></div>
       <div id="y2-log"></div>
     </div>
@@ -1642,10 +1642,10 @@ __ISSUES__
       inp.value = (Y.stocks || []).join(', ');
       var n = (Y.entries || []).length, last = function (c) { return c && c.length ? c[c.length - 1][1] : null; };
       $('y2-sub').textContent = 'Started ' + fmtDate(Y.start, { month: 'short', day: 'numeric', year: 'numeric' }) + ' · ' + n + ' list' + (n === 1 ? '' : 's') + ' so far';
-      var yv = last(Y.curve), pv = last(Y.plan), sv = last(Y.spy);
+      var yv = last(Y.curve), pv = last(Y.plan), sv = last(Y.spy), qv = last(Y.qqq);
       $('y2-now').innerHTML = '<p>Now holds <b>' + esc(hname(Y.holds)) + '</b>' + (Y.next && Y.next !== Y.holds ? '; after the next close: <b>' + esc(hname(Y.next)) + '</b>' : '') + '. Your list: <b>' + esc((Y.stocks || []).join(', ') || '–') + '</b>.' +
         (Y.missing && Y.missing.length ? ' <span class="neg">No price for ' + esc(Y.missing.join(', ')) + ': check the ticker.</span>' : '') +
-        (yv != null ? ' Since the start: You-2 ' + pct(yv - 1) + ', the default plan ' + pct(pv != null ? pv - 1 : null) + ', SPY ' + pct(sv != null ? sv - 1 : null) + '.' : '') + '</p>' +
+        (yv != null ? ' Since the start: You-2 ' + pct(yv - 1) + ', the default plan ' + pct(pv != null ? pv - 1 : null) + ', SPY ' + pct(sv != null ? sv - 1 : null) + (qv != null ? ', QQQ ' + pct(qv - 1) : '') + '.' : '') + '</p>' +
         (Y.mine && Y.mine.length ? (function () {
           var mv = Y.moves || [], lm = mv.length ? mv[mv.length - 1] : null, mvv = last(Y.mine);
           return '<p><b>You (actual)</b>: in <b>' + esc(hname(Y.mineHolds)) + '</b>' + (lm && lm[1] !== 'plan' ? ' since ' + fmtDate(lm[0], { month: 'short', day: 'numeric' }) : ' (on the plan’s timing)') +
@@ -1655,7 +1655,8 @@ __ISSUES__
       if (C.length < 2) $('y2-chart').innerHTML = '<p class="note">The chart starts after the first closes.</p>';
       else {
         $('y2-chart').innerHTML = miniLines([['You-2', C, 'var(--s-ccalls)']].concat(Y.mine && Y.mine.length ? [['You (actual)', Y.mine, 'var(--s-boost)']] : [])
-          .concat([['Default plan', Y.plan || [], 'var(--s-rot)'], ['SPY', Y.spy || [], 'var(--s-spy)']]), 'You-2 vs the default plan and SPY since the start');
+          .concat([['Default plan', Y.plan || [], 'var(--s-rot)'], ['SPY', Y.spy || [], 'var(--s-spy)']])
+          .concat(Y.qqq && Y.qqq.length ? [['QQQ', Y.qqq, 'var(--s-b100)']] : []), 'You-2 vs the default plan, SPY and QQQ (Nasdaq-100) since the start');
       }
       $('y2-log').innerHTML = 'Your lists: ' + (Y.entries || []).map(function (e) { return fmtDate(e[0], { month: 'short', day: 'numeric', year: 'numeric' }) + ': ' + esc(e[1].join(', ')) + (e[2] ? ' <i>(“' + esc(e[2]) + '”)</i>' : ''); }).join(' · ');
       if (Y.moves && Y.moves.length) $('y2-log').innerHTML += '<br>Your moves: ' + Y.moves.map(function (e) { return fmtDate(e[0], { month: 'short', day: 'numeric', year: 'numeric' }) + ': ' + esc(e[1] === 'plan' ? 'back to the plan’s timing' : hname(e[1] === 'cash' ? 'CASH' : e[1])) + (e[2] ? ' <i>(“' + esc(e[2]) + '”)</i>' : ''); }).join(' · ');
