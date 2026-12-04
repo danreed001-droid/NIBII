@@ -487,8 +487,8 @@
        false
       ]
      ],
-     "maturityClose": 7367.5,
-     "ret": 0.008107,
+     "maturityClose": 7332.25,
+     "ret": 0.003284,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -2542,8 +2542,8 @@
        null
       ]
      ],
-     "maturityClose": 105.78125,
-     "ret": -0.00704,
+     "maturityClose": 106.015625,
+     "ret": -0.00484,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5095,7 +5095,7 @@
       [
        "bull",
        "The washout evidence is dated and specific and five sessions is a reasonable horizon for it to work. Gold printed one-year lows this week with a spot low near $3,427, is about 8% below where November started and roughly 6% lower on the month, shed $1.9 billion from GLD in the week ended 25 November - the second-largest ETF redemption of that week - and then rose 2.30% on a session when the 10-year rose 9bp and the dollar index rose 0.36%, which is a market that has run out of sellers rather than found a reason. The news log's own reading of 27 November is that the November liquidation was positioning-driven and largely done. The overlay's oscillator does not fire at RSI 38.86 and its range component does not fire at 4.36% above the 252-session low, so this is not simply the stretch score again, though the extension components do describe the same drawdown and that overlap is stated. A 5-day positive. Bull.",
-       false
+       true
       ],
       [
        "bear",
@@ -5128,8 +5128,8 @@
        false
       ]
      ],
-     "maturityClose": 3740.699951171875,
-     "ret": 0.019681,
+     "maturityClose": 3775.199951171875,
+     "ret": 0.029085,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -7215,8 +7215,8 @@
        true
       ]
      ],
-     "maturityClose": 104.99500274658203,
-     "ret": 0.009431,
+     "maturityClose": 104.84500122070312,
+     "ret": 0.007989,
      "correct": true,
      "shadowCorrect": true,
      "preReversionCorrect": true,
@@ -9307,8 +9307,8 @@
        null
       ]
      ],
-     "maturityClose": 2785.300048828125,
-     "ret": 0.011218,
+     "maturityClose": 2784.89990234375,
+     "ret": 0.011073,
      "correct": true,
      "shadowCorrect": true,
      "preReversionCorrect": true,
@@ -11296,8 +11296,8 @@
        null
       ]
      ],
-     "maturityClose": 27175.5,
-     "ret": 0.015337,
+     "maturityClose": 27059.0,
+     "ret": 0.010984,
      "correct": true,
      "shadowCorrect": true,
      "preReversionCorrect": true,
