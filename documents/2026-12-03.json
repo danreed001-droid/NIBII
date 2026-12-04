@@ -312,62 +312,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read: structure.hourly is CHOPPY, no last break recorded; latest swings LH high 7424.75 (2026-12-02T23:00); LL low 7315.5 (2026-12-03T07:00); HH high 7432.25 (2026-12-03T12:00). Category 13 already carries that choppy read at weight 3. What it adds: ES=F swung from a 7315.5 low at 07:00 on the bitcoin/NSA scare to a 7432.25 high by noon and closed 7415.5 (+0.01%) - a full intraday reversal, but a lower low followed by a higher high is chop, not a trend. Neutral."
+       "The computed hourly read: structure.hourly is CHOPPY, no last break recorded; latest swings LH high 7424.75 (2026-12-02T23:00); LL low 7315.5 (2026-12-03T07:00); HH high 7432.25 (2026-12-03T12:00). Category 13 already carries that choppy read at weight 3. What it adds: ES=F swung from a 7315.5 low at 07:00 on the bitcoin/NSA scare to a 7432.25 high by noon and closed 7415.5 (+0.01%) - a full intraday reversal, but a lower low followed by a higher high is chop, not a trend. Neutral.",
+       null
       ],
       [
        "neu",
-       "Breadth was positive but thinner than the previous session: S&P 500 advancers beat decliners only 257 to 239 (CappNotes) after 323/176 on 2 December; equal-weight RSP +0.15% against the cap-weighted +0.06%; MidCap 400 +0.79%, SmallCap 600 +0.11%; six of eleven sectors green, led by Technology +1.84%, Materials +1.24% and Industrials +0.83% against Communication Services -1.75%, Energy -1.27% and Financials -1.07%. A narrow positive line on a flat index is not a one-session signal. Neutral."
+       "Breadth was positive but thinner than the previous session: S&P 500 advancers beat decliners only 257 to 239 (CappNotes) after 323/176 on 2 December; equal-weight RSP +0.15% against the cap-weighted +0.06%; MidCap 400 +0.79%, SmallCap 600 +0.11%; six of eleven sectors green, led by Technology +1.84%, Materials +1.24% and Industrials +0.83% against Communication Services -1.75%, Energy -1.27% and Financials -1.07%. A narrow positive line on a flat index is not a one-session signal. Neutral.",
+       null
       ],
       [
        "bull",
-       "The VIX absorbed a shock and gave it back: it was 20.62 (+12%) pre-market on the bitcoin rout (news log 2026-12-03-1) and closed at 18.46, +0.44% on the day (engine ^VIX fetch; CappNotes 18.46). A spike above 20 that fades inside the session is hedges being sold into the dip. Not a percentile or record, so volRegime stays 0."
+       "The VIX absorbed a shock and gave it back: it was 20.62 (+12%) pre-market on the bitcoin rout (news log 2026-12-03-1) and closed at 18.46, +0.44% on the day (engine ^VIX fetch; CappNotes 18.46). A spike above 20 that fades inside the session is hedges being sold into the dip. Not a percentile or record, so volRegime stays 0.",
+       false
       ],
       [
        "bull",
-       "The ICE BofA US high-yield OAS on FRED printed 3.48% on 2 December after 3.51% (1 Dec), 3.60% (30 Nov), 3.68% (27 Nov) and 3.77% (26 Nov) - five consecutive tightenings, 29bp in all; on S itself HYG was flat, JNK +0.05% and LQD +0.06% (CappNotes). High-yield spreads tightening five observations running is risk appetite inside credit."
+       "The ICE BofA US high-yield OAS on FRED printed 3.48% on 2 December after 3.51% (1 Dec), 3.60% (30 Nov), 3.68% (27 Nov) and 3.77% (26 Nov) - five consecutive tightenings, 29bp in all; on S itself HYG was flat, JNK +0.05% and LQD +0.06% (CappNotes). High-yield spreads tightening five observations running is risk appetite inside credit.",
+       false
       ],
       [
        "neu",
-       "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. With no meaningful change on the day, rates add no one-session impulse. Neutral."
+       "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. With no meaningful change on the day, rates add no one-session impulse. Neutral.",
+       null
       ],
       [
        "neu",
-       "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board. No Fed decision or scheduled Fed event falls inside one session. Neutral."
+       "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board. No Fed decision or scheduled Fed event falls inside one session. Neutral.",
+       null
       ],
       [
        "neu",
-       "AAII's survey for the week ended 2 December (published on S) swung to bulls 42.7%, neutral 22.6%, bears 34.7%, from 37.1/17.5/45.4 a week earlier - a bull-bear spread of +8.0 points, back above AAII's long-run average of about +6.5 after a run of at least 19 below-average weeks. The bear majority that previous boards voted as a contrarian positive has gone; a near-average spread carries no contrarian signal. Neutral."
+       "AAII's survey for the week ended 2 December (published on S) swung to bulls 42.7%, neutral 22.6%, bears 34.7%, from 37.1/17.5/45.4 a week earlier - a bull-bear spread of +8.0 points, back above AAII's long-run average of about +6.5 after a run of at least 19 below-average weeks. The bear majority that previous boards voted as a contrarian positive has gone; a near-average spread carries no contrarian signal. Neutral.",
+       null
       ],
       [
        "bull",
-       "CappNotes' ETF flow table on S: VOO +$7.37bn and SPY +$5.32bn in, IVV -$7.79bn out (the largest outflow), netting about +$4.9bn into the three S&P 500 trackers - reversing the roughly -$2.1bn net of the previous table. (VOO is labelled Wednesday, so the netting mixes days.) Net demand into the index on S."
+       "CappNotes' ETF flow table on S: VOO +$7.37bn and SPY +$5.32bn in, IVV -$7.79bn out (the largest outflow), netting about +$4.9bn into the three S&P 500 trackers - reversing the roughly -$2.1bn net of the previous table. (VOO is labelled Wednesday, so the netting mixes days.) Net demand into the index on S.",
+       false
       ],
       [
        "neu",
-       "The post-close slate on S is two-sided and small-weight: SentinelOne +10% after hours, DocuSign about +3%, Ulta about +1% against Veeva about -7%, UiPath about -9% and Guidewire about -12% (CappNotes). Nvidia's delayed 10-Q is due 4 December (The Weekend Spread). Neutral."
+       "The post-close slate on S is two-sided and small-weight: SentinelOne +10% after hours, DocuSign about +3%, Ulta about +1% against Veeva about -7%, UiPath about -9% and Guidewire about -12% (CappNotes). Nvidia's delayed 10-Q is due 4 December (The Weekend Spread). Neutral.",
+       null
       ],
       [
        "neu",
-       "S's data ran hot on activity and soft on hiring: initial jobless claims 181,000 (-10,000) against about 195,000 expected, the lowest since May 1969, with continuing claims up 44,000 to 1.73 million; ISM services 55.8 against about 54.6-54.7 expected (54.5 prior), new orders 61.9, prices paid 68.5 (easing) but employment 48.9, in contraction; and Challenger November announced job cuts 75,321, the most in six months and +6% year on year. Payrolls on 4 December (consensus +86,000 to +90,000) is the next-session event, and S's data point in opposite directions for it (record-low claims against an ISM employment contraction and rising Challenger cuts). Neutral."
+       "S's data ran hot on activity and soft on hiring: initial jobless claims 181,000 (-10,000) against about 195,000 expected, the lowest since May 1969, with continuing claims up 44,000 to 1.73 million; ISM services 55.8 against about 54.6-54.7 expected (54.5 prior), new orders 61.9, prices paid 68.5 (easing) but employment 48.9, in contraction; and Challenger November announced job cuts 75,321, the most in six months and +6% year on year. Payrolls on 4 December (consensus +86,000 to +90,000) is the next-session event, and S's data point in opposite directions for it (record-low claims against an ISM employment contraction and rising Challenger cuts). Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated one-session seasonal statistic for the fourth trading day of December. Neutral."
+       "No dated one-session seasonal statistic for the fourth trading day of December. Neutral.",
+       null
       ],
       [
        "bull",
-       "Oil is this index's dominant measured driver (21-session correlation -0.451) and it fell hard on S: WTI fell 3.02% to $84.36 and Brent 2.51% to $92.94 on S (CappNotes), giving back part of the two-day Hormuz move even as CENTCOM said 163 vessels had been redirected under the US blockade of Iran. That channel was a tailwind on S, and the index held flat through a ~10% bitcoin crash."
+       "Oil is this index's dominant measured driver (21-session correlation -0.451) and it fell hard on S: WTI fell 3.02% to $84.36 and Brent 2.51% to $92.94 on S (CappNotes), giving back part of the two-day Hormuz move even as CENTCOM said 163 vessels had been redirected under the US blockade of Iran. That channel was a tailwind on S, and the index held flat through a ~10% bitcoin crash.",
+       false
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 7367.5,
+     "ret": -0.006473,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against ES=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -2346,62 +2361,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read: structure.hourly is CHOPPY, no last break recorded; latest swings HH high 106 (2026-12-03T07:00); LL low 105.375 (2026-12-03T11:00); LH high 105.594 (2026-12-03T14:00). ZN=F traded 106.0 at 07:00 on the haven bid, fell to 105.375 by 11:00 and closed 105.640625 (-0.01%). Category 13 carries the choppy read; neutral."
+       "The computed hourly read: structure.hourly is CHOPPY, no last break recorded; latest swings HH high 106 (2026-12-03T07:00); LL low 105.375 (2026-12-03T11:00); LH high 105.594 (2026-12-03T14:00). ZN=F traded 106.0 at 07:00 on the haven bid, fell to 105.375 by 11:00 and closed 105.640625 (-0.01%). Category 13 carries the choppy read; neutral.",
+       null
       ],
       [
        "neu",
-       "Breadth has no direct Treasury analogue; the curve was essentially unchanged (2s10s about 22bp per CappNotes). Neutral."
+       "Breadth has no direct Treasury analogue; the curve was essentially unchanged (2s10s about 22bp per CappNotes). Neutral.",
+       null
       ],
       [
        "neu",
-       "TLT 30-day implied volatility rose to 12.0% on S (OptionCharts) from 11.5%, and the MOVE index rose 2.56% to 91.72 (The Weekend Spread). Rising rate volatility at unremarkable levels; no direction for the note. Neutral."
+       "TLT 30-day implied volatility rose to 12.0% on S (OptionCharts) from 11.5%, and the MOVE index rose 2.56% to 91.72 (The Weekend Spread). Rising rate volatility at unremarkable levels; no direction for the note. Neutral.",
+       null
       ],
       [
        "neu",
-       "The ICE BofA US high-yield OAS on FRED printed 3.48% on 2 December after 3.51% (1 Dec), 3.60% (30 Nov), 3.68% (27 Nov) and 3.77% (26 Nov) - five consecutive tightenings, 29bp in all; on S itself HYG was flat, JNK +0.05% and LQD +0.06% (CappNotes). Tighter credit is a risk-on signal but has no clean read-through to 10-year note prices. Neutral."
+       "The ICE BofA US high-yield OAS on FRED printed 3.48% on 2 December after 3.51% (1 Dec), 3.60% (30 Nov), 3.68% (27 Nov) and 3.77% (26 Nov) - five consecutive tightenings, 29bp in all; on S itself HYG was flat, JNK +0.05% and LQD +0.06% (CappNotes). Tighter credit is a risk-on signal but has no clean read-through to 10-year note prices. Neutral.",
+       null
       ],
       [
        "bear",
-       "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. The failed haven rally matters for one session: a crypto rout and an S&P drop of up to 0.8% early could not keep the 10-year under 5.05%."
+       "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. The failed haven rally matters for one session: a crypto rout and an S&P drop of up to 0.8% early could not keep the 10-year under 5.05%.",
+       false
       ],
       [
        "neu",
-       "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board. No Fed event inside one session. Neutral."
+       "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board. No Fed event inside one session. Neutral.",
+       null
       ],
       [
        "neu",
-       "ZN=F is 1.38% above its 252-session closing low (104.2031) - already scored by the stretch range component - and no Treasury sentiment survey dated to S was found. Neutral at one session."
+       "ZN=F is 1.38% above its 252-session closing low (104.2031) - already scored by the stretch range component - and no Treasury sentiment survey dated to S was found. Neutral at one session.",
+       null
       ],
       [
        "neu",
-       "SGOV took +$1.89bn on S (CappNotes) - 0-3 month bills, cash management rather than duration demand. No CFTC Treasury figure dated to S. Neutral."
+       "SGOV took +$1.89bn on S (CappNotes) - 0-3 month bills, cash management rather than duration demand. No CFTC Treasury figure dated to S. Neutral.",
+       null
       ],
       [
        "neu",
-       "Not applicable to a Treasury note. Neutral."
+       "Not applicable to a Treasury note. Neutral.",
+       null
       ],
       [
        "neu",
-       "S's data ran hot on activity and soft on hiring: initial jobless claims 181,000 (-10,000) against about 195,000 expected, the lowest since May 1969, with continuing claims up 44,000 to 1.73 million; ISM services 55.8 against about 54.6-54.7 expected (54.5 prior), new orders 61.9, prices paid 68.5 (easing) but employment 48.9, in contraction; and Challenger November announced job cuts 75,321, the most in six months and +6% year on year. Into payrolls the signals conflict (claims hot, ISM employment and Challenger soft). Neutral."
+       "S's data ran hot on activity and soft on hiring: initial jobless claims 181,000 (-10,000) against about 195,000 expected, the lowest since May 1969, with continuing claims up 44,000 to 1.73 million; ISM services 55.8 against about 54.6-54.7 expected (54.5 prior), new orders 61.9, prices paid 68.5 (easing) but employment 48.9, in contraction; and Challenger November announced job cuts 75,321, the most in six months and +6% year on year. Into payrolls the signals conflict (claims hot, ISM employment and Challenger soft). Neutral.",
+       null
       ],
       [
        "neu",
-       "No Treasury seasonal statistic covering early December was obtainable. Neutral."
+       "No Treasury seasonal statistic covering early December was obtainable. Neutral.",
+       null
       ],
       [
        "neu",
-       "WTI fell 3.02% to $84.36 and Brent 2.51% to $92.94 on S (CappNotes), giving back part of the two-day Hormuz move even as CENTCOM said 163 vessels had been redirected under the US blockade of Iran - an inflation-friendly move for the note - but Japan's 10-year JGB rose about 3bp to 2.76% after a soft auction and the 30-year topped 4.01% (news log 2026-12-03-4, Saxo). Offsetting. Neutral."
+       "WTI fell 3.02% to $84.36 and Brent 2.51% to $92.94 on S (CappNotes), giving back part of the two-day Hormuz move even as CENTCOM said 163 vessels had been redirected under the US blockade of Iran - an inflation-friendly move for the note - but Japan's 10-year JGB rose about 3bp to 2.76% after a soft auction and the 30-year topped 4.01% (news log 2026-12-03-4, Saxo). Offsetting. Neutral.",
+       null
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 105.78125,
+     "ret": 0.001331,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against ZN=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -4869,62 +4899,77 @@
      "votes": [
       [
        "bull",
-       "The computed hourly read: structure.hourly is UPTREND, no last break recorded; latest swings HH high 3704.5 (2026-12-02T21:00); HL low 3670.2 (2026-12-03T01:00); HH high 3803.6 (2026-12-03T08:00). GC=F closed 3770.9, +2.48%, after a higher low at 3670.2 and a higher high at 3803.6 on S - a clean hourly uptrend into the close."
+       "The computed hourly read: structure.hourly is UPTREND, no last break recorded; latest swings HH high 3704.5 (2026-12-02T21:00); HL low 3670.2 (2026-12-03T01:00); HH high 3803.6 (2026-12-03T08:00). GC=F closed 3770.9, +2.48%, after a higher low at 3670.2 and a higher high at 3803.6 on S - a clean hourly uptrend into the close.",
+       false
       ],
       [
        "bull",
-       "Silver confirmed: COMEX silver +3.82% to $45.926 alongside gold +2.52% to $3,743.80 (CappNotes); The Weekend Spread had silver +4.3%. Metals moved together on S."
+       "Silver confirmed: COMEX silver +3.82% to $45.926 alongside gold +2.52% to $3,743.80 (CappNotes); The Weekend Spread had silver +4.3%. Metals moved together on S.",
+       false
       ],
       [
        "neu",
-       "GVZ rose to 29.18 from 28.26 (engine fetch) on an up-move - volatility rising with price, which cuts both ways for one session. Neutral."
+       "GVZ rose to 29.18 from 28.26 (engine fetch) on an up-move - volatility rising with price, which cuts both ways for one session. Neutral.",
+       null
       ],
       [
        "neu",
-       "No credit channel to gold. Neutral."
+       "No credit channel to gold. Neutral.",
+       null
       ],
       [
        "neu",
-       "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. Real-rate pressure is unchanged rather than worse on the day. Neutral at one session."
+       "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. Real-rate pressure is unchanged rather than worse on the day. Neutral at one session.",
+       null
       ],
       [
        "neu",
-       "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board. No Fed event in one session. Neutral."
+       "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board. No Fed event in one session. Neutral.",
+       null
       ],
       [
        "neu",
-       "Gold is 29.10% below its 252-session closing high and 7.27% above its low; the stretch overlay already scores the drawdown. No gold sentiment percentile dated at or before S. Neutral."
+       "Gold is 29.10% below its 252-session closing high and 7.27% above its low; the stretch overlay already scores the drawdown. No gold sentiment percentile dated at or before S. Neutral.",
+       null
       ],
       [
        "neu",
-       "No gold-ETF flow figure dated to S was obtainable. Neutral at one session."
+       "No gold-ETF flow figure dated to S was obtainable. Neutral at one session.",
+       null
       ],
       [
        "neu",
-       "Not applicable to a commodity. Neutral."
+       "Not applicable to a commodity. Neutral.",
+       null
       ],
       [
        "neu",
-       "Payrolls on 4 December can move gold either way depending on the dollar response. Neutral."
+       "Payrolls on 4 December can move gold either way depending on the dollar response. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated gold seasonal statistic for early December. Neutral."
+       "No dated gold seasonal statistic for early December. Neutral.",
+       null
       ],
       [
        "bull",
-       "Oil is gold's dominant measured driver (21-session correlation -0.503) and it fell 3%: WTI fell 3.02% to $84.36 and Brent 2.51% to $92.94 on S (CappNotes), giving back part of the two-day Hormuz move even as CENTCOM said 163 vessels had been redirected under the US blockade of Iran. Add the haven bid from the crypto rout: Bitcoin fell about 9.5-12% on S to roughly $52,000-53,500 (low about $50,900, the lowest since August 2024) after an NSA warning to upgrade encryption against AI-found weaknesses, with over $2bn of liquidations (news log 2026-12-03-1; CappNotes). Both measured channels favoured gold on S, and it rallied 2.48% even with the dollar at a new high."
+       "Oil is gold's dominant measured driver (21-session correlation -0.503) and it fell 3%: WTI fell 3.02% to $84.36 and Brent 2.51% to $92.94 on S (CappNotes), giving back part of the two-day Hormuz move even as CENTCOM said 163 vessels had been redirected under the US blockade of Iran. Add the haven bid from the crypto rout: Bitcoin fell about 9.5-12% on S to roughly $52,000-53,500 (low about $50,900, the lowest since August 2024) after an NSA warning to upgrade encryption against AI-found weaknesses, with over $2bn of liquidations (news log 2026-12-03-1; CappNotes). Both measured channels favoured gold on S, and it rallied 2.48% even with the dollar at a new high.",
+       false
       ],
       [
        "bull",
-       "1H structure is uptrend - last labeled swings: HL/HH/HL/HH."
+       "1H structure is uptrend - last labeled swings: HL/HH/HL/HH.",
+       false
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 3740.699951171875,
+     "ret": -0.008009,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against GC=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -6882,62 +6927,77 @@
      "votes": [
       [
        "bull",
-       "The computed hourly read: structure.hourly is UPTREND, no last break recorded; latest swings HH high 105.098 (2026-12-03T04:00); HL low 104.824 (2026-12-03T05:00); HH high 105.101 (2026-12-03T09:00). DX-Y.NYB closed 105.04, +0.19%, its first close at that level since early 2025."
+       "The computed hourly read: structure.hourly is UPTREND, no last break recorded; latest swings HH high 105.098 (2026-12-03T04:00); HL low 104.824 (2026-12-03T05:00); HH high 105.101 (2026-12-03T09:00). DX-Y.NYB closed 105.04, +0.19%, its first close at that level since early 2025.",
+       false
       ],
       [
        "bull",
-       "Broad-based on S: EUR/USD -0.20% to 1.0820, GBP/USD about -0.3% to 1.2968 (below 1.30 for the first time since April 2025), USD/BRL +1.77%, USD/JPY flat at 160.80 (CappNotes; news log 2026-12-03-4)."
+       "Broad-based on S: EUR/USD -0.20% to 1.0820, GBP/USD about -0.3% to 1.2968 (below 1.30 for the first time since April 2025), USD/BRL +1.77%, USD/JPY flat at 160.80 (CappNotes; news log 2026-12-03-4).",
+       false
       ],
       [
        "neu",
-       "No FX implied-volatility figure dated to S was obtainable (the latest at or before S is Saxo's 30 November EUR/USD 1M at 6.02%). Neutral."
+       "No FX implied-volatility figure dated to S was obtainable (the latest at or before S is Saxo's 30 November EUR/USD 1M at 6.02%). Neutral.",
+       null
       ],
       [
        "neu",
-       "No credit channel to the dollar index. Neutral."
+       "No credit channel to the dollar index. Neutral.",
+       null
       ],
       [
        "neu",
-       "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. The 10-year is this asset's dominant measured driver (correlation +0.447) but it did not move meaningfully on S, while Japan's 10-year rose about 3bp. Neutral at one session."
+       "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. The 10-year is this asset's dominant measured driver (correlation +0.447) but it did not move meaningfully on S, while Japan's 10-year rose about 3bp. Neutral at one session.",
+       null
       ],
       [
        "neu",
-       "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board. No Fed event in one session. Neutral."
+       "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board. No Fed event in one session. Neutral.",
+       null
       ],
       [
        "bear",
-       "The index is at its 252-session closing high (105.04) with RSI 72.79. The stretch overlay already scores +5; this is the category's contrarian reading and is voted as such."
+       "The index is at its 252-session closing high (105.04) with RSI 72.79. The stretch overlay already scores +5; this is the category's contrarian reading and is voted as such.",
+       false
       ],
       [
        "neu",
-       "No dated dollar positioning figure was obtainable for S. Neutral."
+       "No dated dollar positioning figure was obtainable for S. Neutral.",
+       null
       ],
       [
        "neu",
-       "Not applicable to a currency index."
+       "Not applicable to a currency index.",
+       null
       ],
       [
        "bear",
-       "Treasury Secretary Bessent and Japan's Finance Minister Katayama met on S and reaffirmed close currency cooperation (CappNotes; news log 2026-12-03-4) with USD/JPY at 160.80 - the standard language that keeps intervention live - and payrolls land on 4 December. Intervention risk is a skewed downside for the index."
+       "Treasury Secretary Bessent and Japan's Finance Minister Katayama met on S and reaffirmed close currency cooperation (CappNotes; news log 2026-12-03-4) with USD/JPY at 160.80 - the standard language that keeps intervention live - and payrolls land on 4 December. Intervention risk is a skewed downside for the index.",
+       false
       ],
       [
        "neu",
-       "No dated dollar seasonal statistic for early December. Neutral."
+       "No dated dollar seasonal statistic for early December. Neutral.",
+       null
       ],
       [
        "neu",
-       "Gold rose 2.5% with the dollar on S and oil fell 3%; no confirming cross-asset pattern. Neutral."
+       "Gold rose 2.5% with the dollar on S and oil fell 3%; no confirming cross-asset pattern. Neutral.",
+       null
       ],
       [
        "bull",
-       "1H structure is uptrend - last labeled swings: HH/HH/HL/HH."
+       "1H structure is uptrend - last labeled swings: HH/HH/HL/HH.",
+       false
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 104.99500274658203,
+     "ret": -0.000428,
+     "correct": true,
+     "shadowCorrect": false,
+     "preReversionCorrect": true,
+     "settlementNote": "graded against DX-Y.NYB",
+     "provisional": true
     },
     {
      "h": 5,
@@ -8925,62 +8985,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read: structure.hourly is CHOPPY, no last break recorded; latest swings HL low 2775.2 (2026-12-03T15:00); LH high 2785.2 (2026-12-03T16:00); unlabelled high 2785.2 (2026-12-03T18:00). RTY=F closed 2782.6, -0.10%. Category 13 carries the choppy read; neutral."
+       "The computed hourly read: structure.hourly is CHOPPY, no last break recorded; latest swings HL low 2775.2 (2026-12-03T15:00); LH high 2785.2 (2026-12-03T16:00); unlabelled high 2785.2 (2026-12-03T18:00). RTY=F closed 2782.6, -0.10%. Category 13 carries the choppy read; neutral.",
+       null
       ],
       [
        "neu",
-       "Small-cap breadth was split: Russell 2000 -0.09% to 2,778.70 while the S&P SmallCap 600 rose 0.11% and MidCap 400 0.79% (CappNotes). Neutral."
+       "Small-cap breadth was split: Russell 2000 -0.09% to 2,778.70 while the S&P SmallCap 600 rose 0.11% and MidCap 400 0.79% (CappNotes). Neutral.",
+       null
       ],
       [
        "bull",
-       "RVX has compressed five sessions running: 27.75 (25 Nov), 25.36, 23.40, 21.35, 20.16 (2 Dec) on FRED's RVXCLS. The value for S itself was not yet published, so this is one session stale, but falling small-cap implied volatility into S is supportive."
+       "RVX has compressed five sessions running: 27.75 (25 Nov), 25.36, 23.40, 21.35, 20.16 (2 Dec) on FRED's RVXCLS. The value for S itself was not yet published, so this is one session stale, but falling small-cap implied volatility into S is supportive.",
+       false
       ],
       [
        "bull",
-       "The ICE BofA US high-yield OAS on FRED printed 3.48% on 2 December after 3.51% (1 Dec), 3.60% (30 Nov), 3.68% (27 Nov) and 3.77% (26 Nov) - five consecutive tightenings, 29bp in all; on S itself HYG was flat, JNK +0.05% and LQD +0.06% (CappNotes). High-yield tightening matters most for the most leveraged index."
+       "The ICE BofA US high-yield OAS on FRED printed 3.48% on 2 December after 3.51% (1 Dec), 3.60% (30 Nov), 3.68% (27 Nov) and 3.77% (26 Nov) - five consecutive tightenings, 29bp in all; on S itself HYG was flat, JNK +0.05% and LQD +0.06% (CappNotes). High-yield tightening matters most for the most leveraged index.",
+       false
       ],
       [
        "neu",
-       "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. The 2-year - this index's largest big-day sensitivity (correlation -0.982) - was unchanged at 4.86%. Neutral at one session."
+       "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. The 2-year - this index's largest big-day sensitivity (correlation -0.982) - was unchanged at 4.86%. Neutral at one session.",
+       null
       ],
       [
        "neu",
-       "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board. No Fed event in one session. Neutral."
+       "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board. No Fed event in one session. Neutral.",
+       null
       ],
       [
        "neu",
-       "No small-cap sentiment gauge; AAII's broad swing to bulls (42.7/34.7, week ended 2 December) is voted on the S&P 500. Neutral."
+       "No small-cap sentiment gauge; AAII's broad swing to bulls (42.7/34.7, week ended 2 December) is voted on the S&P 500. Neutral.",
+       null
       ],
       [
        "neu",
-       "No small-cap fund appears on CappNotes' S flow table on either side. Neutral."
+       "No small-cap fund appears on CappNotes' S flow table on either side. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated Russell-specific earnings catalyst. Neutral."
+       "No dated Russell-specific earnings catalyst. Neutral.",
+       null
       ],
       [
        "neu",
-       "S's data ran hot on activity and soft on hiring: initial jobless claims 181,000 (-10,000) against about 195,000 expected, the lowest since May 1969, with continuing claims up 44,000 to 1.73 million; ISM services 55.8 against about 54.6-54.7 expected (54.5 prior), new orders 61.9, prices paid 68.5 (easing) but employment 48.9, in contraction; and Challenger November announced job cuts 75,321, the most in six months and +6% year on year. The next-session payrolls signal is two-sided. Neutral."
+       "S's data ran hot on activity and soft on hiring: initial jobless claims 181,000 (-10,000) against about 195,000 expected, the lowest since May 1969, with continuing claims up 44,000 to 1.73 million; ISM services 55.8 against about 54.6-54.7 expected (54.5 prior), new orders 61.9, prices paid 68.5 (easing) but employment 48.9, in contraction; and Challenger November announced job cuts 75,321, the most in six months and +6% year on year. The next-session payrolls signal is two-sided. Neutral.",
+       null
       ],
       [
        "bear",
-       "First-half December seasonality: the Russell 2000 has advanced only 46% of the time in the first half against 84% in the second half (carried from earlier boards, not re-verified on S). S+1 is 4 December."
+       "First-half December seasonality: the Russell 2000 has advanced only 46% of the time in the first half against 84% in the second half (carried from earlier boards, not re-verified on S). S+1 is 4 December.",
+       false
       ],
       [
        "bull",
-       "Oil is this index's dominant measured driver (correlation -0.445) and it fell 3%: WTI fell 3.02% to $84.36 and Brent 2.51% to $92.94 on S (CappNotes), giving back part of the two-day Hormuz move even as CENTCOM said 163 vessels had been redirected under the US blockade of Iran."
+       "Oil is this index's dominant measured driver (correlation -0.445) and it fell 3%: WTI fell 3.02% to $84.36 and Brent 2.51% to $92.94 on S (CappNotes), giving back part of the two-day Hormuz move even as CENTCOM said 163 vessels had been redirected under the US blockade of Iran.",
+       false
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 2785.300048828125,
+     "ret": 0.00097,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against RTY=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -10890,62 +10965,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read: structure.hourly is CHOPPY, no last break recorded; latest swings LL low 27012 (2026-12-03T07:00); HH high 27792.8 (2026-12-03T12:00); HL low 27542.5 (2026-12-03T14:00). NQ=F closed 27656.5, +0.88%. A lower low at 27012 then a higher high and higher low is chop turning up, not yet a trend. Neutral."
+       "The computed hourly read: structure.hourly is CHOPPY, no last break recorded; latest swings LL low 27012 (2026-12-03T07:00); HH high 27792.8 (2026-12-03T12:00); HL low 27542.5 (2026-12-03T14:00). NQ=F closed 27656.5, +0.88%. A lower low at 27012 then a higher high and higher low is chop turning up, not yet a trend. Neutral.",
+       null
       ],
       [
        "bull",
-       "The chip complex reversed hard: the Philadelphia semiconductor index +3.90% (SOXX +4.35%) after -2.55% the day before, AMD +7.14%, Micron +5.78% (Goldman upgrade), Intel +4.23%, and cybersecurity surged on the NSA warning - Palo Alto +14.17%, CrowdStrike +13.53%, Cloudflare +13.23%. Microsoft -1.98%, Meta -2.91% and Nvidia -0.76% lagged, but the Nasdaq-100's +0.89% was broad inside tech (CappNotes)."
+       "The chip complex reversed hard: the Philadelphia semiconductor index +3.90% (SOXX +4.35%) after -2.55% the day before, AMD +7.14%, Micron +5.78% (Goldman upgrade), Intel +4.23%, and cybersecurity surged on the NSA warning - Palo Alto +14.17%, CrowdStrike +13.53%, Cloudflare +13.23%. Microsoft -1.98%, Meta -2.91% and Nvidia -0.76% lagged, but the Nasdaq-100's +0.89% was broad inside tech (CappNotes).",
+       false
       ],
       [
        "neu",
-       "VXN: the engine's ^VXN fetch gives 26.46 for S, while The Weekend Spread has 27.15, up from 26.46, with the VXN-VIX spread widening to 8.75. Implied vol rising on an up day is not a clean signal. Neutral."
+       "VXN: the engine's ^VXN fetch gives 26.46 for S, while The Weekend Spread has 27.15, up from 26.46, with the VXN-VIX spread widening to 8.75. Implied vol rising on an up day is not a clean signal. Neutral.",
+       null
       ],
       [
        "neu",
-       "The ICE BofA US high-yield OAS on FRED printed 3.48% on 2 December after 3.51% (1 Dec), 3.60% (30 Nov), 3.68% (27 Nov) and 3.77% (26 Nov) - five consecutive tightenings, 29bp in all; on S itself HYG was flat, JNK +0.05% and LQD +0.06% (CappNotes). No direct one-session read-through to megacap tech. Neutral."
+       "The ICE BofA US high-yield OAS on FRED printed 3.48% on 2 December after 3.51% (1 Dec), 3.60% (30 Nov), 3.68% (27 Nov) and 3.77% (26 Nov) - five consecutive tightenings, 29bp in all; on S itself HYG was flat, JNK +0.05% and LQD +0.06% (CappNotes). No direct one-session read-through to megacap tech. Neutral.",
+       null
       ],
       [
        "neu",
-       "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. No meaningful rate change on the day. Neutral."
+       "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. No meaningful rate change on the day. Neutral.",
+       null
       ],
       [
        "neu",
-       "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board. No Fed event in one session. Neutral."
+       "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board. No Fed event in one session. Neutral.",
+       null
       ],
       [
        "neu",
-       "AAII's survey for the week ended 2 December (published on S) swung to bulls 42.7%, neutral 22.6%, bears 34.7%, from 37.1/17.5/45.4 a week earlier - a bull-bear spread of +8.0 points, back above AAII's long-run average of about +6.5 after a run of at least 19 below-average weeks. No contrarian extreme. Neutral."
+       "AAII's survey for the week ended 2 December (published on S) swung to bulls 42.7%, neutral 22.6%, bears 34.7%, from 37.1/17.5/45.4 a week earlier - a bull-bear spread of +8.0 points, back above AAII's long-run average of about +6.5 after a run of at least 19 below-average weeks. No contrarian extreme. Neutral.",
+       null
       ],
       [
        "bear",
-       "QQQ lost $3.22bn on CappNotes' S flow table, its second large outflow running after $3.72bn on 2 December, and SOXX lost $992.2mn even as it rose 4.35%. Holders sold into the bounce."
+       "QQQ lost $3.22bn on CappNotes' S flow table, its second large outflow running after $3.72bn on 2 December, and SOXX lost $992.2mn even as it rose 4.35%. Holders sold into the bounce.",
+       true
       ],
       [
        "bear",
-       "Jensen Huang testified publicly for more than three hours before Senate Banking on S, denied lying but acknowledged Nvidia chips were smuggled into restricted places; the committee authorised a subpoena for Commerce Secretary Lutnick dated 17 December, and Nvidia's delayed 10-Q is due 4 December (The Weekend Spread). After the bell, UiPath fell about 9%, Veeva about 7% and Guidewire about 12% on guidance (CappNotes). The next-session catalyst slate leans negative."
+       "Jensen Huang testified publicly for more than three hours before Senate Banking on S, denied lying but acknowledged Nvidia chips were smuggled into restricted places; the committee authorised a subpoena for Commerce Secretary Lutnick dated 17 December, and Nvidia's delayed 10-Q is due 4 December (The Weekend Spread). After the bell, UiPath fell about 9%, Veeva about 7% and Guidewire about 12% on guidance (CappNotes). The next-session catalyst slate leans negative.",
+       true
       ],
       [
        "neu",
-       "S's data ran hot on activity and soft on hiring: initial jobless claims 181,000 (-10,000) against about 195,000 expected, the lowest since May 1969, with continuing claims up 44,000 to 1.73 million; ISM services 55.8 against about 54.6-54.7 expected (54.5 prior), new orders 61.9, prices paid 68.5 (easing) but employment 48.9, in contraction; and Challenger November announced job cuts 75,321, the most in six months and +6% year on year. Next-session payrolls signal is two-sided. Neutral."
+       "S's data ran hot on activity and soft on hiring: initial jobless claims 181,000 (-10,000) against about 195,000 expected, the lowest since May 1969, with continuing claims up 44,000 to 1.73 million; ISM services 55.8 against about 54.6-54.7 expected (54.5 prior), new orders 61.9, prices paid 68.5 (easing) but employment 48.9, in contraction; and Challenger November announced job cuts 75,321, the most in six months and +6% year on year. Next-session payrolls signal is two-sided. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated one-session seasonal statistic. Neutral."
+       "No dated one-session seasonal statistic. Neutral.",
+       null
       ],
       [
        "bull",
-       "Asian chip markets led: Kospi +3.17% to 5,518.27 and Nikkei 225 +1.61% (CappNotes); oil fell 3%. Both point the same way as S's semis rebound."
+       "Asian chip markets led: Kospi +3.17% to 5,518.27 and Nikkei 225 +1.61% (CappNotes); oil fell 3%. Both point the same way as S's semis rebound.",
+       false
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 27175.5,
+     "ret": -0.017392,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against NQ=F",
+     "provisional": true
     },
     {
      "h": 5,
