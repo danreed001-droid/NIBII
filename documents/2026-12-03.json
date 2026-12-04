@@ -376,8 +376,8 @@
        null
       ]
      ],
-     "maturityClose": 7332.25,
-     "ret": -0.011226,
+     "maturityClose": 7299.0,
+     "ret": -0.01571,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -2425,8 +2425,8 @@
        null
       ]
      ],
-     "maturityClose": 106.015625,
-     "ret": 0.00355,
+     "maturityClose": 105.90625,
+     "ret": 0.002514,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -4900,12 +4900,12 @@
       [
        "bull",
        "The computed hourly read: structure.hourly is UPTREND, no last break recorded; latest swings HH high 3704.5 (2026-12-02T21:00); HL low 3670.2 (2026-12-03T01:00); HH high 3803.6 (2026-12-03T08:00). GC=F closed 3770.9, +2.48%, after a higher low at 3670.2 and a higher high at 3803.6 on S - a clean hourly uptrend into the close.",
-       false
+       true
       ],
       [
        "bull",
        "Silver confirmed: COMEX silver +3.82% to $45.926 alongside gold +2.52% to $3,743.80 (CappNotes); The Weekend Spread had silver +4.3%. Metals moved together on S.",
-       false
+       true
       ],
       [
        "neu",
@@ -4955,16 +4955,16 @@
       [
        "bull",
        "Oil is gold's dominant measured driver (21-session correlation -0.503) and it fell 3%: WTI fell 3.02% to $84.36 and Brent 2.51% to $92.94 on S (CappNotes), giving back part of the two-day Hormuz move even as CENTCOM said 163 vessels had been redirected under the US blockade of Iran. Add the haven bid from the crypto rout: Bitcoin fell about 9.5-12% on S to roughly $52,000-53,500 (low about $50,900, the lowest since August 2024) after an NSA warning to upgrade encryption against AI-found weaknesses, with over $2bn of liquidations (news log 2026-12-03-1; CappNotes). Both measured channels favoured gold on S, and it rallied 2.48% even with the dollar at a new high.",
-       false
+       true
       ],
       [
        "bull",
        "1H structure is uptrend - last labeled swings: HL/HH/HL/HH.",
-       false
+       true
       ]
      ],
-     "maturityClose": 3775.199951171875,
-     "ret": 0.00114,
+     "maturityClose": 3809.199951171875,
+     "ret": 0.010157,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -6991,8 +6991,8 @@
        false
       ]
      ],
-     "maturityClose": 104.84500122070312,
-     "ret": -0.001856,
+     "maturityClose": 104.93599700927734,
+     "ret": -0.00099,
      "correct": true,
      "shadowCorrect": false,
      "preReversionCorrect": true,
@@ -9049,8 +9049,8 @@
        null
       ]
      ],
-     "maturityClose": 2784.89990234375,
-     "ret": 0.000826,
+     "maturityClose": 2772.0,
+     "ret": -0.003809,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11029,8 +11029,8 @@
        null
       ]
      ],
-     "maturityClose": 27059.0,
-     "ret": -0.021604,
+     "maturityClose": 26913.25,
+     "ret": -0.026874,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
