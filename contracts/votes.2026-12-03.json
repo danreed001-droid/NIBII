@@ -3,51 +3,51 @@
   "1": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed hourly read: structure.hourly is CHOPPY, no last break recorded; latest swings LH high 7424.75 (2026-12-02T23:00); LL low 7315.5 (2026-12-03T07:00); HH high 7432.25 (2026-12-03T12:00). Category 13 already carries that choppy read at weight 3. What it adds: ES=F swung from a 7315.5 low at 07:00 on the bitcoin/NSA scare to a 7432.25 high by noon and closed 7415.5 (+0.01%) - a full intraday reversal, but a lower low followed by a higher high is chop, not a trend. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Breadth was positive but thinner than the previous session: S&P 500 advancers beat decliners only 257 to 239 (CappNotes) after 323/176 on 2 December; equal-weight RSP +0.15% against the cap-weighted +0.06%; MidCap 400 +0.79%, SmallCap 600 +0.11%; six of eleven sectors green, led by Technology +1.84%, Materials +1.24% and Industrials +0.83% against Communication Services -1.75%, Energy -1.27% and Financials -1.07%. A narrow positive line on a flat index is not a one-session signal. Neutral."
+   ],
+   [
+    "bull",
+    "The VIX absorbed a shock and gave it back: it was 20.62 (+12%) pre-market on the bitcoin rout (news log 2026-12-03-1) and closed at 18.46, +0.44% on the day (engine ^VIX fetch; CappNotes 18.46). A spike above 20 that fades inside the session is hedges being sold into the dip. Not a percentile or record, so volRegime stays 0."
+   ],
+   [
+    "bull",
+    "The ICE BofA US high-yield OAS on FRED printed 3.48% on 2 December after 3.51% (1 Dec), 3.60% (30 Nov), 3.68% (27 Nov) and 3.77% (26 Nov) - five consecutive tightenings, 29bp in all; on S itself HYG was flat, JNK +0.05% and LQD +0.06% (CappNotes). High-yield spreads tightening five observations running is risk appetite inside credit."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. With no meaningful change on the day, rates add no one-session impulse. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board. No Fed decision or scheduled Fed event falls inside one session. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "AAII's survey for the week ended 2 December (published on S) swung to bulls 42.7%, neutral 22.6%, bears 34.7%, from 37.1/17.5/45.4 a week earlier - a bull-bear spread of +8.0 points, back above AAII's long-run average of about +6.5 after a run of at least 19 below-average weeks. The bear majority that previous boards voted as a contrarian positive has gone; a near-average spread carries no contrarian signal. Neutral."
+   ],
+   [
+    "bull",
+    "CappNotes' ETF flow table on S: VOO +$7.37bn and SPY +$5.32bn in, IVV -$7.79bn out (the largest outflow), netting about +$4.9bn into the three S&P 500 trackers - reversing the roughly -$2.1bn net of the previous table. (VOO is labelled Wednesday, so the netting mixes days.) Net demand into the index on S."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The post-close slate on S is two-sided and small-weight: SentinelOne +10% after hours, DocuSign about +3%, Ulta about +1% against Veeva about -7%, UiPath about -9% and Guidewire about -12% (CappNotes). Nvidia's delayed 10-Q is due 4 December (The Weekend Spread). Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "S's data ran hot on activity and soft on hiring: initial jobless claims 181,000 (-10,000) against about 195,000 expected, the lowest since May 1969, with continuing claims up 44,000 to 1.73 million; ISM services 55.8 against about 54.6-54.7 expected (54.5 prior), new orders 61.9, prices paid 68.5 (easing) but employment 48.9, in contraction; and Challenger November announced job cuts 75,321, the most in six months and +6% year on year. Payrolls on 4 December (consensus +86,000 to +90,000) is the next-session event, and S's data point in opposite directions for it (record-low claims against an ISM employment contraction and rising Challenger cuts). Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated one-session seasonal statistic for the fourth trading day of December. Neutral."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "bull",
+    "Oil is this index's dominant measured driver (21-session correlation -0.451) and it fell hard on S: WTI fell 3.02% to $84.36 and Brent 2.51% to $92.94 on S (CappNotes), giving back part of the two-day Hormuz move even as CENTCOM said 163 vessels had been redirected under the US blockade of Iran. That channel was a tailwind on S, and the index held flat through a ~10% bitcoin crash."
    ],
    [
     "neu",
@@ -57,51 +57,51 @@
   "5": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed weekly read: structure.weekly is CHOPPY, last break a LL low at 6898 (2026-11-16); latest swings HL low 7509.25 (2026-09-14T00:00); HH high 7897.5 (2026-10-05T00:00); LL low 6898 (2026-11-16T00:00). ES=F at 7415.5 sits 0.29% above its 200-day (7393.94) and 2.49% below a falling 50-day (7604.61); the November low has not been retaken as a higher-low sequence. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Two sessions of positive advance/decline lines (323/176, then 257/239) with equal-weight beating cap-weight both days is constructive, but the percentage of members above their 50- and 200-day averages could not be dated to S. Neutral over a week."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The VIX at 18.46 is unremarkable as a level, and the window holds payrolls and a hiking FOMC; the MOVE index rose 2.56% to 91.72 on S (The Weekend Spread). Neutral."
+   ],
+   [
+    "bull",
+    "The ICE BofA US high-yield OAS on FRED printed 3.48% on 2 December after 3.51% (1 Dec), 3.60% (30 Nov), 3.68% (27 Nov) and 3.77% (26 Nov) - five consecutive tightenings, 29bp in all; on S itself HYG was flat, JNK +0.05% and LQD +0.06% (CappNotes). The spread series has momentum toward tighter across a week."
+   ],
+   [
+    "bear",
+    "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. The level is the headwind: a 5% 10-year with the 3-year auction (7 December) and 10-year reopening (8 December) inside the window."
+   ],
+   [
+    "bear",
+    "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board; the decision is inside this window. A hike into a market 2.49% below its 50-day is a headwind."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "AAII's survey for the week ended 2 December (published on S) swung to bulls 42.7%, neutral 22.6%, bears 34.7%, from 37.1/17.5/45.4 a week earlier - a bull-bear spread of +8.0 points, back above AAII's long-run average of about +6.5 after a run of at least 19 below-average weeks. The contrarian support is removed rather than reversed: bulls at 42.7% are above average but nowhere near an extreme. Neutral."
+   ],
+   [
+    "bull",
+    "A Goldman Sachs positioning briefing dated 1 December (two sessions before S) puts prime-brokerage net leverage at 69.7% (2nd percentile of the past year), the long/short ratio at 1.569 (2nd percentile) and beta-adjusted fundamental L/S gross leverage at 209.3% (1st percentile), with CTAs about $14bn net short the S&P 500. Those are percentiles a source names; under-positioning that deep is fuel over a week."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Earnings inside the window are not index-moving on any dated evidence; Nvidia's delayed 10-Q (due 4 December) is a risk event without a direction. Neutral."
+   ],
+   [
+    "bear",
+    "Inside the five-session window (matures 10 December), all scheduled at or before S: November payrolls on 4 December (consensus about +86,000 to +90,000, unemployment 4.1%), UMich sentiment 4 December, the 3-year auction 7 December, the 10-year reopening and SPCX lockup expiry 8 December, and the FOMC decision 9 December. S's data ran hot on activity and soft on hiring: initial jobless claims 181,000 (-10,000) against about 195,000 expected, the lowest since May 1969, with continuing claims up 44,000 to 1.73 million; ISM services 55.8 against about 54.6-54.7 expected (54.5 prior), new orders 61.9, prices paid 68.5 (easing) but employment 48.9, in contraction; and Challenger November announced job cuts 75,321, the most in six months and +6% year on year. Strong activity data feed the hike case; the calendar is hawkish-skewed for equities."
+   ],
+   [
+    "bear",
+    "This window matures 10 December, the sixth trading day of the month, inside the historically weaker first half: StoneX's note dated 1 December puts the strongest S&P 500 futures December gains only from around the 17th trading day and Nationwide says December gains cluster after the 15th (both carried from the previous board, not re-verified on S)."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "WTI fell 3.02% to $84.36 and Brent 2.51% to $92.94 on S (CappNotes), giving back part of the two-day Hormuz move even as CENTCOM said 163 vessels had been redirected under the US blockade of Iran - but Hormuz supply risk remains live and the dollar made a new 252-session closing high (105.04). Bitcoin fell about 9.5-12% on S to roughly $52,000-53,500 (low about $50,900, the lowest since August 2024) after an NSA warning to upgrade encryption against AI-found weaknesses, with over $2bn of liquidations (news log 2026-12-03-1; CappNotes). Mixed channels. Neutral."
    ],
    [
     "neu",
@@ -111,51 +111,51 @@
   "10": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed weekly read: structure.weekly is CHOPPY, last break a LL low at 6898 (2026-11-16); latest swings HL low 7509.25 (2026-09-14T00:00); HH high 7897.5 (2026-10-05T00:00); LL low 6898 (2026-11-16T00:00). A choppy weekly read straddling the 200-day gives no trend to lean on over ten sessions. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated breadth thrust or participation measure covering ten sessions. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No volatility-regime percentile dated at or before S covers ten sessions. Neutral."
+   ],
+   [
+    "bull",
+    "The ICE BofA US high-yield OAS on FRED printed 3.48% on 2 December after 3.51% (1 Dec), 3.60% (30 Nov), 3.68% (27 Nov) and 3.77% (26 Nov) - five consecutive tightenings, 29bp in all; on S itself HYG was flat, JNK +0.05% and LQD +0.06% (CappNotes). Credit has not confirmed the equity drawdown's November low; it is still repairing."
+   ],
+   [
+    "bear",
+    "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. The 10-year has held above 5% for three sessions; two auctions and the FOMC fall inside this window."
+   ],
+   [
+    "bear",
+    "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board; the decision and its guidance fall inside this window."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "AAII's survey for the week ended 2 December (published on S) swung to bulls 42.7%, neutral 22.6%, bears 34.7%, from 37.1/17.5/45.4 a week earlier - a bull-bear spread of +8.0 points, back above AAII's long-run average of about +6.5 after a run of at least 19 below-average weeks. No sentiment extreme to fade in either direction. CNN Fear & Greed could not be dated to S. Neutral."
+   ],
+   [
+    "bull",
+    "A Goldman Sachs positioning briefing dated 1 December (two sessions before S) puts prime-brokerage net leverage at 69.7% (2nd percentile of the past year), the long/short ratio at 1.569 (2nd percentile) and beta-adjusted fundamental L/S gross leverage at 209.3% (1st percentile), with CTAs about $14bn net short the S&P 500. Positioning at one-year lows is a multi-session support, two sessions stale."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No megacap report date inside ten sessions could be established at or before S. Neutral."
+   ],
+   [
+    "bear",
+    "Inside the ten-session window (matures 17 December), all scheduled at or before S: November payrolls on 4 December (consensus about +86,000 to +90,000, unemployment 4.1%), UMich sentiment 4 December, the 3-year auction 7 December, the 10-year reopening and SPCX lockup expiry 8 December, and the FOMC decision 9 December; beyond it, the Russell reconstitution after the close on 11 December and the Senate Banking Committee's authorised subpoena for Commerce Secretary Lutnick dated 17 December. The calendar is hawkish-skewed for equities."
+   ],
+   [
+    "bear",
+    "This window matures 17 December, the thirteenth trading day of December - still short of the 15th-to-17th-day zone where StoneX (1 December) and Nationwide place the month's gains (carried from the previous board, not re-verified on S). The favourable whole-month statistics mostly describe days after this window."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "Oil's fall helps, a dollar at a 20-month high and a crypto rout hurt; no single cross-asset channel dominates ten sessions. Neutral."
    ],
    [
     "neu",
@@ -167,51 +167,51 @@
   "1": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed hourly read: structure.hourly is CHOPPY, no last break recorded; latest swings HH high 106 (2026-12-03T07:00); LL low 105.375 (2026-12-03T11:00); LH high 105.594 (2026-12-03T14:00). ZN=F traded 106.0 at 07:00 on the haven bid, fell to 105.375 by 11:00 and closed 105.640625 (-0.01%). Category 13 carries the choppy read; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Breadth has no direct Treasury analogue; the curve was essentially unchanged (2s10s about 22bp per CappNotes). Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "TLT 30-day implied volatility rose to 12.0% on S (OptionCharts) from 11.5%, and the MOVE index rose 2.56% to 91.72 (The Weekend Spread). Rising rate volatility at unremarkable levels; no direction for the note. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The ICE BofA US high-yield OAS on FRED printed 3.48% on 2 December after 3.51% (1 Dec), 3.60% (30 Nov), 3.68% (27 Nov) and 3.77% (26 Nov) - five consecutive tightenings, 29bp in all; on S itself HYG was flat, JNK +0.05% and LQD +0.06% (CappNotes). Tighter credit is a risk-on signal but has no clean read-through to 10-year note prices. Neutral."
+   ],
+   [
+    "bear",
+    "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. The failed haven rally matters for one session: a crypto rout and an S&P drop of up to 0.8% early could not keep the 10-year under 5.05%."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board. No Fed event inside one session. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "ZN=F is 1.38% above its 252-session closing low (104.2031) - already scored by the stretch range component - and no Treasury sentiment survey dated to S was found. Neutral at one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "SGOV took +$1.89bn on S (CappNotes) - 0-3 month bills, cash management rather than duration demand. No CFTC Treasury figure dated to S. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Not applicable to a Treasury note. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "S's data ran hot on activity and soft on hiring: initial jobless claims 181,000 (-10,000) against about 195,000 expected, the lowest since May 1969, with continuing claims up 44,000 to 1.73 million; ISM services 55.8 against about 54.6-54.7 expected (54.5 prior), new orders 61.9, prices paid 68.5 (easing) but employment 48.9, in contraction; and Challenger November announced job cuts 75,321, the most in six months and +6% year on year. Into payrolls the signals conflict (claims hot, ISM employment and Challenger soft). Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No Treasury seasonal statistic covering early December was obtainable. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "WTI fell 3.02% to $84.36 and Brent 2.51% to $92.94 on S (CappNotes), giving back part of the two-day Hormuz move even as CENTCOM said 163 vessels had been redirected under the US blockade of Iran - an inflation-friendly move for the note - but Japan's 10-year JGB rose about 3bp to 2.76% after a soft auction and the 30-year topped 4.01% (news log 2026-12-03-4, Saxo). Offsetting. Neutral."
    ],
    [
     "neu",
@@ -221,51 +221,51 @@
   "5": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed weekly read: structure.weekly is CHOPPY, last break a HL low at 105.078 (2026-11-09); latest swings LL low 103.891 (2026-09-28T00:00); LH high 107.5 (2026-11-02T00:00); HL low 105.078 (2026-11-09T00:00). The note sits on its 50-day (105.6787) and 2.88% under its 200-day (108.7697). Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No curve-breadth signal over five sessions. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Rate volatility at 12.0% TLT IV sits about 41% of the way up its one-year range (8.6%-16.8%, OptionCharts) - not an extreme. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No credit channel to the note over five sessions. Neutral."
+   ],
+   [
+    "bear",
+    "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. Yields are holding a multi-decade high with two coupon auctions inside the window."
+   ],
+   [
+    "bear",
+    "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board; the hike is inside this window."
+   ],
+   [
+    "bull",
+    "The contrarian case is dated and holds over a week: ZN=F is 1.38% above its 252-session closing low, and Bloomberg reported on 1 December that swaps price at least three more quarter-point hikes through end-2027 on top of a fully priced December move (carried from the previous board). A lot of hawkishness is priced."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated Treasury positioning figure for this window. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Not applicable; no dated issuance forecast for this window. Neutral."
+   ],
+   [
+    "bear",
+    "Inside the five-session window (matures 10 December), all scheduled at or before S: November payrolls on 4 December (consensus about +86,000 to +90,000, unemployment 4.1%), UMich sentiment 4 December, the 3-year auction 7 December, the 10-year reopening and SPCX lockup expiry 8 December, and the FOMC decision 9 December. Two auctions plus a hike are hawkish-skewed for the note."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No Treasury seasonal statistic covering early December was obtainable. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "Oil easing and JGB yields rising pull in opposite directions over a week. Neutral."
    ],
    [
     "neu",
@@ -275,51 +275,51 @@
   "10": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed weekly read: structure.weekly is CHOPPY, last break a HL low at 105.078 (2026-11-09); latest swings LL low 103.891 (2026-09-28T00:00); LH high 107.5 (2026-11-02T00:00); HL low 105.078 (2026-11-09T00:00). No trend over ten sessions. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No curve-breadth signal over ten sessions. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No rate-volatility percentile or record dated at or before S. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No credit channel to the note over ten sessions. Neutral."
+   ],
+   [
+    "bear",
+    "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. Three closes above 5% with the 3-, 10- and 30-year supply (7, 8, 10 December) inside the window."
+   ],
+   [
+    "bear",
+    "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board; the hike and its guidance are inside this window."
+   ],
+   [
+    "bull",
+    "Same contrarian case over ten sessions: the note is near its closing low with a heavily priced hiking path (Bloomberg, 1 December)."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated Treasury positioning figure for this window. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Not applicable. Neutral."
+   ],
+   [
+    "bear",
+    "Inside the ten-session window (matures 17 December), all scheduled at or before S: November payrolls on 4 December (consensus about +86,000 to +90,000, unemployment 4.1%), UMich sentiment 4 December, the 3-year auction 7 December, the 10-year reopening and SPCX lockup expiry 8 December, and the FOMC decision 9 December; beyond it, the Russell reconstitution after the close on 11 December and the Senate Banking Committee's authorised subpoena for Commerce Secretary Lutnick dated 17 December. Supply plus a hike are hawkish-skewed for the note."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No Treasury seasonal statistic covering mid-December was obtainable. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "No dominant cross-asset channel over ten sessions. Neutral."
    ],
    [
     "neu",
@@ -330,52 +330,52 @@
  "gold": {
   "1": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bull",
+    "The computed hourly read: structure.hourly is UPTREND, no last break recorded; latest swings HH high 3704.5 (2026-12-02T21:00); HL low 3670.2 (2026-12-03T01:00); HH high 3803.6 (2026-12-03T08:00). GC=F closed 3770.9, +2.48%, after a higher low at 3670.2 and a higher high at 3803.6 on S - a clean hourly uptrend into the close."
+   ],
+   [
+    "bull",
+    "Silver confirmed: COMEX silver +3.82% to $45.926 alongside gold +2.52% to $3,743.80 (CappNotes); The Weekend Spread had silver +4.3%. Metals moved together on S."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "GVZ rose to 29.18 from 28.26 (engine fetch) on an up-move - volatility rising with price, which cuts both ways for one session. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No credit channel to gold. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. Real-rate pressure is unchanged rather than worse on the day. Neutral at one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board. No Fed event in one session. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Gold is 29.10% below its 252-session closing high and 7.27% above its low; the stretch overlay already scores the drawdown. No gold sentiment percentile dated at or before S. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No gold-ETF flow figure dated to S was obtainable. Neutral at one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Not applicable to a commodity. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Payrolls on 4 December can move gold either way depending on the dollar response. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated gold seasonal statistic for early December. Neutral."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "bull",
+    "Oil is gold's dominant measured driver (21-session correlation -0.503) and it fell 3%: WTI fell 3.02% to $84.36 and Brent 2.51% to $92.94 on S (CappNotes), giving back part of the two-day Hormuz move even as CENTCOM said 163 vessels had been redirected under the US blockade of Iran. Add the haven bid from the crypto rout: Bitcoin fell about 9.5-12% on S to roughly $52,000-53,500 (low about $50,900, the lowest since August 2024) after an NSA warning to upgrade encryption against AI-found weaknesses, with over $2bn of liquidations (news log 2026-12-03-1; CappNotes). Both measured channels favoured gold on S, and it rallied 2.48% even with the dollar at a new high."
    ],
    [
     "bull",
@@ -384,52 +384,52 @@
   ],
   "5": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The computed weekly read: structure.weekly is DOWNTREND, no last break recorded; latest swings LL low 3955.4 (2026-06-29T00:00); LH high 4755 (2026-08-24T00:00); LH high 4157.7 (2026-11-09T00:00). Lower weekly highs at 4755.0 and 4157.7; the close is 5.59% under the 50-day (3994.00) and 14.10% under the 200-day (4389.85). One haven day does not break a weekly sequence."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Two sessions of metals moving together (2 and 3 December) are not a multi-session breadth read. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "GVZ 29.18 is not tied to any source-named percentile. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No credit channel to gold. Neutral."
+   ],
+   [
+    "bear",
+    "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. A 5% 10-year keeps the opportunity cost of a zero-yield asset high across the window."
+   ],
+   [
+    "bear",
+    "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board; the hike is inside this window."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No independent gold sentiment gauge dated at or before S. Neutral."
+   ],
+   [
+    "bear",
+    "The latest dated flow series is one-directional: global gold ETFs lost about 20.7 tonnes in the week to 20 November (World Gold Council), the largest weekly outflow since June. Nothing fresher was obtainable at or before S."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Not applicable. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Inside the five-session window (matures 10 December), all scheduled at or before S: November payrolls on 4 December (consensus about +86,000 to +90,000, unemployment 4.1%), UMich sentiment 4 December, the 3-year auction 7 December, the 10-year reopening and SPCX lockup expiry 8 December, and the FOMC decision 9 December. Whether a hike helps or hurts gold depends on the dollar reaction; no measurable skew. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated gold seasonal statistic for early December. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "Oil's fall helps gold but the dollar made a new 252-session closing high at 105.04 with an hourly and weekly uptrend; the channels offset over a week. Neutral."
    ],
    [
     "bear",
@@ -438,52 +438,52 @@
   ],
   "10": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The computed weekly read: structure.weekly is DOWNTREND, no last break recorded; latest swings LL low 3955.4 (2026-06-29T00:00); LH high 4755 (2026-08-24T00:00); LH high 4157.7 (2026-11-09T00:00). The weekly downtrend is intact over ten sessions."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No multi-session metals-breadth signal. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No gold volatility-regime percentile dated at or before S. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No credit channel to gold. Neutral."
+   ],
+   [
+    "bear",
+    "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. The opportunity-cost headwind persists over ten sessions."
+   ],
+   [
+    "bear",
+    "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board; the hike and guidance are inside this window."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No independent gold sentiment gauge dated at or before S. Neutral."
+   ],
+   [
+    "bear",
+    "Same World Gold Council outflow (about 20.7 tonnes, week to 20 November); no fresher reading."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Not applicable. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Inside the ten-session window (matures 17 December), all scheduled at or before S: November payrolls on 4 December (consensus about +86,000 to +90,000, unemployment 4.1%), UMich sentiment 4 December, the 3-year auction 7 December, the 10-year reopening and SPCX lockup expiry 8 December, and the FOMC decision 9 December; beyond it, the Russell reconstitution after the close on 11 December and the Senate Banking Committee's authorised subpoena for Commerce Secretary Lutnick dated 17 December. No measurable skew for gold. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated gold seasonal statistic for mid-December. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "Offsetting channels (oil down, dollar up) over ten sessions. Neutral."
    ],
    [
     "bear",
@@ -494,52 +494,52 @@
  "dollar": {
   "1": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bull",
+    "The computed hourly read: structure.hourly is UPTREND, no last break recorded; latest swings HH high 105.098 (2026-12-03T04:00); HL low 104.824 (2026-12-03T05:00); HH high 105.101 (2026-12-03T09:00). DX-Y.NYB closed 105.04, +0.19%, its first close at that level since early 2025."
+   ],
+   [
+    "bull",
+    "Broad-based on S: EUR/USD -0.20% to 1.0820, GBP/USD about -0.3% to 1.2968 (below 1.30 for the first time since April 2025), USD/BRL +1.77%, USD/JPY flat at 160.80 (CappNotes; news log 2026-12-03-4)."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No FX implied-volatility figure dated to S was obtainable (the latest at or before S is Saxo's 30 November EUR/USD 1M at 6.02%). Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No credit channel to the dollar index. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. The 10-year is this asset's dominant measured driver (correlation +0.447) but it did not move meaningfully on S, while Japan's 10-year rose about 3bp. Neutral at one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board. No Fed event in one session. Neutral."
+   ],
+   [
+    "bear",
+    "The index is at its 252-session closing high (105.04) with RSI 72.79. The stretch overlay already scores +5; this is the category's contrarian reading and is voted as such."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated dollar positioning figure was obtainable for S. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Not applicable to a currency index."
+   ],
+   [
+    "bear",
+    "Treasury Secretary Bessent and Japan's Finance Minister Katayama met on S and reaffirmed close currency cooperation (CappNotes; news log 2026-12-03-4) with USD/JPY at 160.80 - the standard language that keeps intervention live - and payrolls land on 4 December. Intervention risk is a skewed downside for the index."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated dollar seasonal statistic for early December. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "Gold rose 2.5% with the dollar on S and oil fell 3%; no confirming cross-asset pattern. Neutral."
    ],
    [
     "bull",
@@ -548,52 +548,52 @@
   ],
   "5": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bull",
+    "The computed weekly read: structure.weekly is UPTREND, no last break recorded; latest swings HL low 98.6 (2026-09-08T00:00); HH high 102.95 (2026-10-12T00:00); HL low 101.1 (2026-11-02T00:00). Higher weekly highs and lows since September."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Breadth across the basket is one session's read; no multi-session FX breadth measure. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No FX vol percentile dated at or before S. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No credit channel. Neutral."
+   ],
+   [
+    "bull",
+    "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. The US rate advantage persists across the window."
+   ],
+   [
+    "bull",
+    "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board; a hike inside the window supports the dollar."
+   ],
+   [
+    "bear",
+    "At a 20-month high with RSI 72.79 the contrarian reading points down over a week."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated dollar positioning figure. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Not applicable to a currency index."
+   ],
+   [
+    "bear",
+    "The Bessent-Katayama reaffirmation of currency cooperation (S) keeps yen-intervention risk live across the window, with payrolls (4 December) and the FOMC (9 December) inside it."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated dollar seasonal statistic. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "No dominant cross-asset channel. Neutral."
    ],
    [
     "bull",
@@ -602,52 +602,52 @@
   ],
   "10": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bull",
+    "The computed weekly read: structure.weekly is UPTREND, no last break recorded; latest swings HL low 98.6 (2026-09-08T00:00); HH high 102.95 (2026-10-12T00:00); HL low 101.1 (2026-11-02T00:00). The weekly uptrend is intact."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No multi-session FX breadth measure. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No FX vol percentile dated at or before S. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No credit channel. Neutral."
+   ],
+   [
+    "bull",
+    "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. The rate advantage persists over ten sessions."
+   ],
+   [
+    "bull",
+    "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board; the hike and guidance are inside this window."
+   ],
+   [
+    "bear",
+    "Contrarian reading against a closing high and RSI above 70 over ten sessions."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated dollar positioning figure. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Not applicable to a currency index."
+   ],
+   [
+    "bear",
+    "Intervention risk after the Bessent-Katayama meeting (S) persists over ten sessions, with USD/JPY near 161."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated dollar seasonal statistic. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "No dominant cross-asset channel. Neutral."
    ],
    [
     "bull",
@@ -659,51 +659,51 @@
   "1": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed hourly read: structure.hourly is CHOPPY, no last break recorded; latest swings HL low 2775.2 (2026-12-03T15:00); LH high 2785.2 (2026-12-03T16:00); unlabelled high 2785.2 (2026-12-03T18:00). RTY=F closed 2782.6, -0.10%. Category 13 carries the choppy read; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Small-cap breadth was split: Russell 2000 -0.09% to 2,778.70 while the S&P SmallCap 600 rose 0.11% and MidCap 400 0.79% (CappNotes). Neutral."
+   ],
+   [
+    "bull",
+    "RVX has compressed five sessions running: 27.75 (25 Nov), 25.36, 23.40, 21.35, 20.16 (2 Dec) on FRED's RVXCLS. The value for S itself was not yet published, so this is one session stale, but falling small-cap implied volatility into S is supportive."
+   ],
+   [
+    "bull",
+    "The ICE BofA US high-yield OAS on FRED printed 3.48% on 2 December after 3.51% (1 Dec), 3.60% (30 Nov), 3.68% (27 Nov) and 3.77% (26 Nov) - five consecutive tightenings, 29bp in all; on S itself HYG was flat, JNK +0.05% and LQD +0.06% (CappNotes). High-yield tightening matters most for the most leveraged index."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. The 2-year - this index's largest big-day sensitivity (correlation -0.982) - was unchanged at 4.86%. Neutral at one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board. No Fed event in one session. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No small-cap sentiment gauge; AAII's broad swing to bulls (42.7/34.7, week ended 2 December) is voted on the S&P 500. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No small-cap fund appears on CappNotes' S flow table on either side. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated Russell-specific earnings catalyst. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "S's data ran hot on activity and soft on hiring: initial jobless claims 181,000 (-10,000) against about 195,000 expected, the lowest since May 1969, with continuing claims up 44,000 to 1.73 million; ISM services 55.8 against about 54.6-54.7 expected (54.5 prior), new orders 61.9, prices paid 68.5 (easing) but employment 48.9, in contraction; and Challenger November announced job cuts 75,321, the most in six months and +6% year on year. The next-session payrolls signal is two-sided. Neutral."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "First-half December seasonality: the Russell 2000 has advanced only 46% of the time in the first half against 84% in the second half (carried from earlier boards, not re-verified on S). S+1 is 4 December."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "bull",
+    "Oil is this index's dominant measured driver (correlation -0.445) and it fell 3%: WTI fell 3.02% to $84.36 and Brent 2.51% to $92.94 on S (CappNotes), giving back part of the two-day Hormuz move even as CENTCOM said 163 vessels had been redirected under the US blockade of Iran."
    ],
    [
     "neu",
@@ -713,51 +713,51 @@
   "5": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed weekly read: structure.weekly is CHOPPY, no last break recorded; latest swings HH high 3079.9 (2026-08-17T00:00); LH high 2888.7 (2026-11-02T00:00); LL low 2578.9 (2026-11-16T00:00). The futures sit 0.24% under the 50-day (2789.32) and 1.53% under the 200-day (2825.72). Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated small-cap participation measure covering a week. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "RVX at 20.16 (2 December) is not a source-named percentile; a week holds payrolls and the FOMC. Neutral."
+   ],
+   [
+    "bull",
+    "The ICE BofA US high-yield OAS on FRED printed 3.48% on 2 December after 3.51% (1 Dec), 3.60% (30 Nov), 3.68% (27 Nov) and 3.77% (26 Nov) - five consecutive tightenings, 29bp in all; on S itself HYG was flat, JNK +0.05% and LQD +0.06% (CappNotes). Spread momentum favours small caps over a week."
+   ],
+   [
+    "bear",
+    "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. Front-end rates are this index's largest measured sensitivity and a hike is inside the window."
+   ],
+   [
+    "bear",
+    "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board; the decision is inside this window."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No small-cap sentiment gauge. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No small-cap flow figure dated at or before S. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated Russell-specific earnings catalyst inside the window. Neutral."
+   ],
+   [
+    "bear",
+    "Inside the five-session window (matures 10 December), all scheduled at or before S: November payrolls on 4 December (consensus about +86,000 to +90,000, unemployment 4.1%), UMich sentiment 4 December, the 3-year auction 7 December, the 10-year reopening and SPCX lockup expiry 8 December, and the FOMC decision 9 December. Hawkish-skewed for the most rate-sensitive index."
+   ],
+   [
+    "bear",
+    "This window ends 10 December, inside the weak first half (46% vs 84%, carried, not re-verified)."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "Oil's fall helps, but the dollar at a 20-month high and the crypto rout weigh on the riskiest equities. Neutral."
    ],
    [
     "neu",
@@ -767,51 +767,51 @@
   "10": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed weekly read: structure.weekly is CHOPPY, no last break recorded; latest swings HH high 3079.9 (2026-08-17T00:00); LH high 2888.7 (2026-11-02T00:00); LL low 2578.9 (2026-11-16T00:00). No trend over ten sessions. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated small-cap participation measure. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No small-cap volatility percentile dated at or before S. Neutral."
+   ],
+   [
+    "bull",
+    "The ICE BofA US high-yield OAS on FRED printed 3.48% on 2 December after 3.51% (1 Dec), 3.60% (30 Nov), 3.68% (27 Nov) and 3.77% (26 Nov) - five consecutive tightenings, 29bp in all; on S itself HYG was flat, JNK +0.05% and LQD +0.06% (CappNotes). Credit is repairing into the window."
+   ],
+   [
+    "bear",
+    "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. Front-end pressure persists over ten sessions."
+   ],
+   [
+    "bear",
+    "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board; the decision and guidance are inside this window."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No small-cap sentiment gauge. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No small-cap flow figure dated at or before S. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated Russell-specific earnings catalyst inside the window. Neutral."
+   ],
+   [
+    "bear",
+    "Inside the ten-session window (matures 17 December), all scheduled at or before S: November payrolls on 4 December (consensus about +86,000 to +90,000, unemployment 4.1%), UMich sentiment 4 December, the 3-year auction 7 December, the 10-year reopening and SPCX lockup expiry 8 December, and the FOMC decision 9 December; beyond it, the Russell reconstitution after the close on 11 December and the Senate Banking Committee's authorised subpoena for Commerce Secretary Lutnick dated 17 December. The reconstitution's direction is deliberately not voted; the hike is."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "This window ends 17 December and straddles the first-half/second-half split (46% vs 84%, carried, not re-verified); the statistic does not settle a direction. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "No dominant cross-asset channel over ten sessions. Neutral."
    ],
    [
     "neu",
@@ -823,51 +823,51 @@
   "1": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed hourly read: structure.hourly is CHOPPY, no last break recorded; latest swings LL low 27012 (2026-12-03T07:00); HH high 27792.8 (2026-12-03T12:00); HL low 27542.5 (2026-12-03T14:00). NQ=F closed 27656.5, +0.88%. A lower low at 27012 then a higher high and higher low is chop turning up, not yet a trend. Neutral."
+   ],
+   [
+    "bull",
+    "The chip complex reversed hard: the Philadelphia semiconductor index +3.90% (SOXX +4.35%) after -2.55% the day before, AMD +7.14%, Micron +5.78% (Goldman upgrade), Intel +4.23%, and cybersecurity surged on the NSA warning - Palo Alto +14.17%, CrowdStrike +13.53%, Cloudflare +13.23%. Microsoft -1.98%, Meta -2.91% and Nvidia -0.76% lagged, but the Nasdaq-100's +0.89% was broad inside tech (CappNotes)."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "VXN: the engine's ^VXN fetch gives 26.46 for S, while The Weekend Spread has 27.15, up from 26.46, with the VXN-VIX spread widening to 8.75. Implied vol rising on an up day is not a clean signal. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The ICE BofA US high-yield OAS on FRED printed 3.48% on 2 December after 3.51% (1 Dec), 3.60% (30 Nov), 3.68% (27 Nov) and 3.77% (26 Nov) - five consecutive tightenings, 29bp in all; on S itself HYG was flat, JNK +0.05% and LQD +0.06% (CappNotes). No direct one-session read-through to megacap tech. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. No meaningful rate change on the day. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board. No Fed event in one session. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "AAII's survey for the week ended 2 December (published on S) swung to bulls 42.7%, neutral 22.6%, bears 34.7%, from 37.1/17.5/45.4 a week earlier - a bull-bear spread of +8.0 points, back above AAII's long-run average of about +6.5 after a run of at least 19 below-average weeks. No contrarian extreme. Neutral."
+   ],
+   [
+    "bear",
+    "QQQ lost $3.22bn on CappNotes' S flow table, its second large outflow running after $3.72bn on 2 December, and SOXX lost $992.2mn even as it rose 4.35%. Holders sold into the bounce."
+   ],
+   [
+    "bear",
+    "Jensen Huang testified publicly for more than three hours before Senate Banking on S, denied lying but acknowledged Nvidia chips were smuggled into restricted places; the committee authorised a subpoena for Commerce Secretary Lutnick dated 17 December, and Nvidia's delayed 10-Q is due 4 December (The Weekend Spread). After the bell, UiPath fell about 9%, Veeva about 7% and Guidewire about 12% on guidance (CappNotes). The next-session catalyst slate leans negative."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "S's data ran hot on activity and soft on hiring: initial jobless claims 181,000 (-10,000) against about 195,000 expected, the lowest since May 1969, with continuing claims up 44,000 to 1.73 million; ISM services 55.8 against about 54.6-54.7 expected (54.5 prior), new orders 61.9, prices paid 68.5 (easing) but employment 48.9, in contraction; and Challenger November announced job cuts 75,321, the most in six months and +6% year on year. Next-session payrolls signal is two-sided. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated one-session seasonal statistic. Neutral."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "bull",
+    "Asian chip markets led: Kospi +3.17% to 5,518.27 and Nikkei 225 +1.61% (CappNotes); oil fell 3%. Both point the same way as S's semis rebound."
    ],
    [
     "neu",
@@ -877,51 +877,51 @@
   "5": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed weekly read: structure.weekly is CHOPPY, no last break recorded; latest swings HL low 28763.8 (2026-09-14T00:00); HH high 31616.5 (2026-10-05T00:00); LL low 24976.5 (2026-11-16T00:00). NQ=F is 4.41% under the 50-day (28931.44) and 2.20% under the 200-day (28277.70). Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "One strong session of semis breadth after a weak one; no multi-session participation measure. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No VXN percentile dated at or before S. Neutral."
+   ],
+   [
+    "bull",
+    "The ICE BofA US high-yield OAS on FRED printed 3.48% on 2 December after 3.51% (1 Dec), 3.60% (30 Nov), 3.68% (27 Nov) and 3.77% (26 Nov) - five consecutive tightenings, 29bp in all; on S itself HYG was flat, JNK +0.05% and LQD +0.06% (CappNotes). Tightening credit supports risk appetite across a week."
+   ],
+   [
+    "bear",
+    "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. The 10-year is a dominant measured driver here (correlation +0.435 to yields' daily change) and the window holds two auctions and a hike."
+   ],
+   [
+    "bear",
+    "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board; the decision is inside this window."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "AAII's survey for the week ended 2 December (published on S) swung to bulls 42.7%, neutral 22.6%, bears 34.7%, from 37.1/17.5/45.4 a week earlier - a bull-bear spread of +8.0 points, back above AAII's long-run average of about +6.5 after a run of at least 19 below-average weeks. The contrarian bear-majority support previous boards voted is gone. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "A Goldman Sachs positioning briefing dated 1 December (two sessions before S) puts prime-brokerage net leverage at 69.7% (2nd percentile of the past year), the long/short ratio at 1.569 (2nd percentile) and beta-adjusted fundamental L/S gross leverage at 209.3% (1st percentile), with CTAs about $14bn net short the S&P 500 - supportive - against two sessions of QQQ outflows totalling about $6.9bn. Neutral."
+   ],
+   [
+    "bear",
+    "Nvidia's delayed 10-Q (4 December) and the Lutnick subpoena path keep a dated legal overhang on the index's largest weight inside the window, and Salesforce closed -4.93% after its Q4 guidance miss (The Weekend Spread)."
+   ],
+   [
+    "bear",
+    "Inside the five-session window (matures 10 December), all scheduled at or before S: November payrolls on 4 December (consensus about +86,000 to +90,000, unemployment 4.1%), UMich sentiment 4 December, the 3-year auction 7 December, the 10-year reopening and SPCX lockup expiry 8 December, and the FOMC decision 9 December. Hawkish-skewed for long-duration growth."
+   ],
+   [
+    "bear",
+    "This window matures 10 December, the sixth trading day of the month, inside the historically weaker first half: StoneX's note dated 1 December puts the strongest S&P 500 futures December gains only from around the 17th trading day and Nationwide says December gains cluster after the 15th (both carried from the previous board, not re-verified on S)."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "A 20-month dollar high and a crypto rout offset firm Asian tech over a week. Neutral."
    ],
    [
     "neu",
@@ -931,51 +931,51 @@
   "10": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed weekly read: structure.weekly is CHOPPY, no last break recorded; latest swings HL low 28763.8 (2026-09-14T00:00); HH high 31616.5 (2026-10-05T00:00); LL low 24976.5 (2026-11-16T00:00). No trend over ten sessions. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No multi-session participation measure. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No VXN percentile dated at or before S. Neutral."
+   ],
+   [
+    "bull",
+    "The ICE BofA US high-yield OAS on FRED printed 3.48% on 2 December after 3.51% (1 Dec), 3.60% (30 Nov), 3.68% (27 Nov) and 3.77% (26 Nov) - five consecutive tightenings, 29bp in all; on S itself HYG was flat, JNK +0.05% and LQD +0.06% (CappNotes)."
+   ],
+   [
+    "bear",
+    "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held."
+   ],
+   [
+    "bear",
+    "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board; the decision and guidance are inside this window."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No sentiment extreme dated at or before S. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "A Goldman Sachs positioning briefing dated 1 December (two sessions before S) puts prime-brokerage net leverage at 69.7% (2nd percentile of the past year), the long/short ratio at 1.569 (2nd percentile) and beta-adjusted fundamental L/S gross leverage at 209.3% (1st percentile), with CTAs about $14bn net short the S&P 500. Supportive positioning against fund outflows. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The Lutnick subpoena is dated 17 December, this window's maturity day; its market effect cannot be signed. No megacap report date inside the window. Neutral."
+   ],
+   [
+    "bear",
+    "Inside the ten-session window (matures 17 December), all scheduled at or before S: November payrolls on 4 December (consensus about +86,000 to +90,000, unemployment 4.1%), UMich sentiment 4 December, the 3-year auction 7 December, the 10-year reopening and SPCX lockup expiry 8 December, and the FOMC decision 9 December; beyond it, the Russell reconstitution after the close on 11 December and the Senate Banking Committee's authorised subpoena for Commerce Secretary Lutnick dated 17 December."
+   ],
+   [
+    "bear",
+    "This window matures 17 December, the thirteenth trading day of December - still short of the 15th-to-17th-day zone where StoneX (1 December) and Nationwide place the month's gains (carried from the previous board, not re-verified on S). The favourable whole-month statistics mostly describe days after this window."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "No dominant cross-asset channel over ten sessions. Neutral."
    ],
    [
     "neu",
