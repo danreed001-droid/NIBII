@@ -10,6 +10,11 @@ name: Calls intake
 on:
   issues:
     types: [opened]
+  workflow_dispatch:   # the intake sweep (scripts/intake_sweep.py) starts it when GitHub dropped the opened event
+    inputs:
+      issue:
+        description: Issue number to read
+        required: true
 
 permissions:
   contents: write
@@ -21,8 +26,10 @@ concurrency:
 
 jobs:
   intake:
-    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'calls')
+    if: github.event_name == 'workflow_dispatch' || (github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'calls'))
     runs-on: ubuntu-latest
+    env:
+      ISSUE_NUMBER: ${{ github.event.issue.number || inputs.issue }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -32,10 +39,14 @@ jobs:
         with:
           python-version: '3.13'
 
+      - name: Load the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT_BODY: ${{ github.event.issue.body }}
+        run: python scripts/load_issue.py
+
       - name: Merge the submitted calls
         id: merge
-        env:
-          ISSUE_BODY: ${{ github.event.issue.body }}
         run: echo "changed=$(python scripts/intake_calls.py)" >> "$GITHUB_OUTPUT"
 
       - name: Commit and push
@@ -44,7 +55,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/my_calls.json
-          git commit -m "My calls: from issue #${{ github.event.issue.number }}"
+          git commit -m "My calls: from issue #$ISSUE_NUMBER"
           for i in 1 2 3; do
             git pull --rebase origin main && git push && exit 0
             sleep 5
@@ -55,21 +66,19 @@ jobs:
         if: ${{ failure() || cancelled() }}
         env:
           GH_TOKEN: ${{ github.token }}
-          NUMBER: ${{ github.event.issue.number }}
         run: |
-          gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" \
+          gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" \
             --body "The calls weren't saved: the update failed. Run log: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
 
       - name: Reply and close
         env:
           GH_TOKEN: ${{ github.token }}
           CHANGED: ${{ steps.merge.outputs.changed }}
-          NUMBER: ${{ github.event.issue.number }}
         run: |
           if [ "$CHANGED" = "0" ]; then
             msg="Nothing new to record - these calls were already in the repo (or the block below was empty)."
           else
             msg="Recorded $CHANGED call(s) in docs/my_calls.json. They're scored by the next daily update (weekdays ~5:20pm ET) and appear on every device after the page refreshes."
           fi
-          gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body "$msg"
-          gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY"
+          gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body "$msg"
+          gh issue close "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY"

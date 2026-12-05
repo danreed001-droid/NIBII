@@ -1,0 +1,36 @@
+name: Intake sweep
+
+# The safety net under the issue-form intakes (Calls intake, Market event from issue form, News event from issue
+# form), which each run when an issue is opened. GitHub sometimes drops that event; hourly, this starts the matching
+# intake for any of the owner's submissions still unanswered after 30 minutes (scripts/intake_sweep.py), and closes
+# the automatic alert issues older than 14 days, as the scanner page's issues list drops them.
+
+on:
+  schedule:
+    - cron: '11 * * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  issues: write
+  actions: write
+
+concurrency:
+  group: intake-sweep
+  cancel-in-progress: false
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Start the intakes GitHub missed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/intake_sweep.py
