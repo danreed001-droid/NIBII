@@ -6957,5 +6957,65 @@
       "time": "Pre-market",
       "vsExp": "n/a"
     }
+  },
+  {
+    "id": "2026-12-04-5-close-sp-dow-nasdaq-10y",
+    "data": {
+      "addedAt": "2026-12-04",
+      "category": "Market",
+      "date": "2026-12-04",
+      "day": "Fri",
+      "direction": "Bearish",
+      "event": "US stocks closed sharply lower as the weak November jobs report and renewed AI-spending fears (OpenAI revenue growth, Nvidia disclosure concerns) drove a broad tech-led selloff that deepened into the close. The S&P 500 and Nasdaq posted their worst days in weeks; the Dow held up relatively better on rotation into defensive/non-tech names.",
+      "impact": "High",
+      "numbers": "S&P 500 7,297.07 (-109.17, -1.47%); Nasdaq Composite 24,186.78 (-586.24, -2.37%); Dow Jones Industrial Average 50,760.79 (-396.08/-397.21, -0.77% to -0.78%); Russell 2000 ~2,774 (-0.17%); VIX ~21.2 (+~15%); 10-year Treasury yield eased from premarket highs near 5.05-5.07% as the soft payrolls print tempered Fed-hike bets (exact closing print n/a)",
+      "order": 5,
+      "reaction": "Broad risk-off into the close; megacap tech/semis led losses (Nvidia, AMD, Oracle, Micron) while Dow components outperformed",
+      "region": "US",
+      "source": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+      "tickers": "SPY, QQQ, DIA, IWM, VIX, TLT, 10Y",
+      "time": "Market hours",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-04-6-nvidia-10q-deadline-selloff-deepens",
+    "data": {
+      "addedAt": "2026-12-04",
+      "category": "Earnings",
+      "date": "2026-12-04",
+      "day": "Fri",
+      "direction": "Bearish",
+      "event": "Nvidia shares extended their slide into the close as the company's SEC Form 10-Q quarterly filing deadline fell today (40 days after the Oct 25 quarter-end), amid an ongoing internal investigation tied to former CEO Jensen Huang's departure and a reported SEC probe into Nvidia's disclosures. The overhang compounded Friday's broader AI-spending worries (OpenAI revenue growth concerns logged earlier today) and this week's Senate Banking testimony from Huang on chip diversion to China; other AI-linked names (Microsoft, AMD, Oracle, Micron) also fell.",
+      "impact": "High",
+      "numbers": "NVDA roughly -7.8% to -8.2% on the day; MSFT ~-3.7%; QQQ -2.4% to -2.6% from Thursday's close; Nvidia 10-Q SEC deadline: Dec 4, 2026 (a Form 12b-25 notice could extend it to Dec 9)",
+      "order": 6,
+      "reaction": "AI/semis selling deepens into the close on compounding disclosure and spending-growth concerns",
+      "region": "US",
+      "source": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-04",
+      "tickers": "NVDA, MSFT, AMD, ORCL, MU, QQQ, SMH",
+      "time": "Market hours",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-04-7-bitcoin-crypto-slide-below-50k",
+    "data": {
+      "addedAt": "2026-12-04",
+      "category": "Market",
+      "date": "2026-12-04",
+      "day": "Fri",
+      "direction": "Bearish",
+      "event": "Cryptocurrencies extended losses through the session, with bitcoin falling below $50,000 for the first time in weeks, down roughly 7% on the day; Ether also fell sharply. The crypto slide tracked the broader risk-off tone from weak jobs data and AI-spending fears, while gold caught a haven bid and oil eased.",
+      "impact": "Medium",
+      "numbers": "Bitcoin ~$48,740-$52,000 (-7.3% area, broke below $50K); Ether ~$1,535 (-5.2%); Gold ~$3,748-3,813/oz (+1% to +1.3%); WTI crude ~$82-83/bbl",
+      "order": 7,
+      "reaction": "Risk-off deepens in digital assets while gold and Treasuries catch a haven bid",
+      "region": "Global",
+      "source": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-04",
+      "tickers": "BTC, ETH, GLD, gold, USO, oil",
+      "time": "Market hours",
+      "vsExp": "n/a"
+    }
   }
 ]
