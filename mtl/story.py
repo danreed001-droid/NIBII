@@ -18,7 +18,7 @@ from mtl import calendar_nyse, resistline
 def _next(d):
     return calendar_nyse.next_trading_day(d).isoformat()
 
-KEEP = 30            # stories shown on the page (newest first)
+KEEP = 20            # stories shown on the page (newest first): today plus 19 earlier days (Dec 5, 2026: was 30)
 SPY_N = 70           # sessions of SPY closes kept for the card's chart
 AHEAD = 8            # sessions of the back-in level shown ahead
 
