@@ -207,6 +207,10 @@ __DOMCSS__
 .swchart .strip text { font: 700 9px "Space Grotesk", system-ui, sans-serif; }
 .swnote { font-size: 0.78rem; color: var(--muted); margin: 8px 0 0; }
 .hold::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; background: linear-gradient(90deg, var(--gold), transparent); }
+.why { margin: 10px 0 0; font-size: 0.78rem; line-height: 1.45; }
+.why summary { cursor: pointer; font-weight: 600; color: var(--accent); padding: 6px 0; }
+.why ul { margin: 4px 0 0; padding-left: 18px; }
+.why li { margin: 2px 0; }
 .hold-top { display: flex; justify-content: space-between; align-items: center; }
 .rank { font-family: ui-monospace, monospace; font-size: 0.74rem; color: var(--gold); font-weight: 600; }
 .tk { font-family: "Fraunces", Georgia, serif; font-size: 1.6rem; font-weight: 600; line-height: 1.05; }
@@ -1286,6 +1290,27 @@ __ISSUES__
       ((C.past.rows || []).length ? ' (' + C.past.rows.map(function (r) { return f(r.decision) + ' ' + pc(r.edge); }).join(' · ') + ')' : '') + '.' : '';
     return '<br><span class="muted"><b>Probation check</b> (since ' + f(C.since) + '): ' + (rows || 'it has not acted yet') + '. ' + v + bt + '</span>';
   }
+  function whyOut(RT, W, out) {   // short bullet reasons for the out-of-stocks pick on the plan card
+    var li = [], f = function (d) { return fmtDate(d, { weekday: 'short', month: 'short', day: 'numeric' }); };
+    var nm = { TLT: 'Treasuries (TLT)', GLD: 'gold (GLD)', CASH: 'cash', DBMF: 'managed futures (DBMF)', BIL: 'T-bills' };
+    if (RT.mode === 'boost' && W && W.half) {
+      if (W.n != null) li.push('<b>Choppy market:</b> ' + W.lost + ' of the last ' + W.n + ' stock sales (6 months) lost money, ' + Math.round((W.share || 0) * 100) + '%; ' + Math.round(W.loss * 100) + '% or more turns the whipsaw switch on.');
+      var bad = (W.sales || []).slice(0, 8).filter(function (r) { return r[4] != null && r[4] < 0; }).sort(function (a, b) { return a[4] - b[4]; }).slice(0, 3);
+      if (bad.length) li.push('<b>Recent losers:</b> ' + bad.map(function (r) { return esc(r[1]) + ' <span class="neg">' + pct(r[4]) + '</span>'; }).join(', ') + '.');
+      if (W.chg) li.push('<b>Why ' + esc(out) + ':</b> over 3 months ' + W.assets.map(function (t) { return esc(t) + ' ' + (W.chg[t] == null ? '–' : pct(W.chg[t])) + (W.weekly && W.weekly[t] === 'down' ? ' (downtrend)' : ''); }).join(', ') +
+        (out === 'DBMF' ? ': neither is up, so ' + nm.DBMF + ', which can make money in a trend either way, instead of cash (no T-bills).' : out === 'CASH' ? ': none is up, so cash.' : ': ' + esc(out) + ' is the strongest one that is up.'));
+      li.push('<b>Back to stocks:</b> when a Friday check finds under ' + Math.round(W.loss * 100) + '% of recent sales lost money' + (W.previewOn === false ? ' (it would already today)' : '') + '.');
+    } else {
+      var last = (RT.log || [])[0], why = { rotate: 'SPY is in a daily downtrend and ' + esc(RT.mode) + ' has been leading', exit: 'SPY is below its 150-day average in a weekly downtrend', 'switch': 'SPY is below its 150-day average in a weekly downtrend', pricebreak: 'SPY broke below a falling 100-day average', stretchwarn: 'warning signs while SPY is stretched far above its trend', jobwarn: 'unemployment is rising while SPY is under its 150-day average', resist: 'SPY was turned back at a falling resistance line' };
+      li.push('<b>Out of stocks:</b> ' + (last && why[last[3]] || 'the rotation rules say so') + '.');
+      var B = RT.noBills;
+      if (B && B.pct && (out === 'DBMF' || out === 'CASH')) li.push('<b>Why ' + esc(out) + ':</b> over 3 months ' + B.assets.map(function (t) { return esc(t) + ' ' + pct(B.pct[t]); }).join(', ') + '; bonds or gold only if up, else ' + nm.DBMF + ', never T-bills.');
+      li.push('<b>Back to stocks:</b> when that rule ends.');
+    }
+    var td = (W && W.trade) || RT.trade;
+    if (td) li.push('<b>Trade:</b> ' + f(td) + ', 3:30–4:00 pm ET, at the close.');
+    return '<details class="why"><summary>Why ' + esc(out) + '? (' + li.length + ' reasons)</summary><ul>' + li.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul></details>';
+  }
   function whipNote(RT) {   // the whipsaw switch: rule, reading now, recent sales, log
     var W = RT && RT.whip;
     if (!W) return '';
@@ -1845,7 +1870,7 @@ __ISSUES__
     if (out) {
       hint.textContent = 'decided at the last close, traded at the next close';
       box.innerHTML = '<article class="hold"><div class="hold-top"><span class="rank">100%</span></div><div><div class="tk">' + esc(out) + '</div><div class="nm">' + (ROTN[out] || esc(out)) + '</div></div>' +
-        '<p class="small" style="margin:8px 0 0">The default plan is out of stocks' + (RT.mode === 'boost' ? ' (whipsaw switch)' : '') + ': the whole account in ' + (ROTN[out] || esc(out)) + '. Its stock list comes back when the rules say so.</p></article>';
+        '<p class="small" style="margin:8px 0 0">The default plan is out of stocks' + (RT.mode === 'boost' ? ' (whipsaw switch)' : '') + ': the whole account in ' + (ROTN[out] || esc(out)) + '.</p>' + whyOut(RT, W, out) + '</article>';
       return;
     }
     var tot = PH.reduce(function (a, h) { return a + (h.w || 0); }, 0) * PART, rest = Math.max(0, 1 - tot);
