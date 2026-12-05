@@ -207,7 +207,9 @@ __DOMCSS__
 .swchart .strip text { font: 700 9px "Space Grotesk", system-ui, sans-serif; }
 .swnote { font-size: 0.78rem; color: var(--muted); margin: 8px 0 0; }
 .hold::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; background: linear-gradient(90deg, var(--gold), transparent); }
-.why { margin: 8px 0 0; padding-left: 18px; font-size: 0.78rem; line-height: 1.45; }
+.why { margin: 10px 0 0; font-size: 0.78rem; line-height: 1.45; }
+.why summary { cursor: pointer; font-weight: 600; color: var(--accent); padding: 6px 0; }
+.why ul { margin: 4px 0 0; padding-left: 18px; }
 .why li { margin: 2px 0; }
 .hold-top { display: flex; justify-content: space-between; align-items: center; }
 .rank { font-family: ui-monospace, monospace; font-size: 0.74rem; color: var(--gold); font-weight: 600; }
@@ -1307,7 +1309,7 @@ __ISSUES__
     }
     var td = (W && W.trade) || RT.trade;
     if (td) li.push('<b>Trade:</b> ' + f(td) + ', 3:30–4:00 pm ET, at the close.');
-    return '<ul class="why">' + li.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>';
+    return '<details class="why"><summary>Why ' + esc(out) + '? (' + li.length + ' reasons)</summary><ul>' + li.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul></details>';
   }
   function whipNote(RT) {   // the whipsaw switch: rule, reading now, recent sales, log
     var W = RT && RT.whip;
