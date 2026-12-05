@@ -117,3 +117,8 @@ def test_card_and_whatsapp(tmp_path):
 def test_the_log_in_the_repo_is_script_built():
     items = story.load(os.path.join(ROOT, 'data', 'story_log.json'))
     assert items and all(x.get('by') == 'script' and x.get('tape') for x in items)
+
+
+def test_page_shows_20_days():
+    from mtl import story as st
+    assert st.KEEP == 20
