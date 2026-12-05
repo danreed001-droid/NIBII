@@ -9,6 +9,11 @@ name: News event from issue form
 on:
   issues:
     types: [opened]
+  workflow_dispatch:   # the intake sweep (scripts/intake_sweep.py) starts it when GitHub dropped the opened event
+    inputs:
+      issue:
+        description: Issue number to read
+        required: true
 
 permissions:
   contents: write
@@ -21,10 +26,13 @@ concurrency:
 jobs:
   add:
     if: >-
+      github.event_name == 'workflow_dispatch' || (
       contains(github.event.issue.body, '### Tickers') &&
       contains(github.event.issue.body, '### Direction') &&
-      github.event.issue.user.login == github.repository_owner
+      github.event.issue.user.login == github.repository_owner)
     runs-on: ubuntu-latest
+    env:
+      ISSUE_NUMBER: ${{ github.event.issue.number || inputs.issue }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -34,11 +42,14 @@ jobs:
         with:
           python-version: '3.13'
 
+      - name: Load the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT_BODY: ${{ github.event.issue.body }}
+        run: python scripts/load_issue.py
+
       - name: Add the event to the news log
         id: add
-        env:
-          ISSUE_BODY: ${{ github.event.issue.body }}
-          ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: |
           set +e
           out=$(python scripts/add_news_from_issue.py)
@@ -60,7 +71,6 @@ jobs:
       - name: Commit and push
         env:
           RESULT: ${{ steps.add.outputs.result }}
-          ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -76,7 +86,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           RESULT: ${{ steps.add.outputs.result }}
-          ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: |
           gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" \
             --body "Added to the news log as \`$RESULT\` - the report page is re-rendered with it (GitHub Pages takes about a minute)."
@@ -86,7 +95,6 @@ jobs:
         if: ${{ (failure() || cancelled()) && steps.add.outcome == 'success' }}
         env:
           GH_TOKEN: ${{ github.token }}
-          ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: |
           gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" \
             --body "The event was read but not published: a later step failed. Run log: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
@@ -96,7 +104,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           RESULT: ${{ steps.add.outputs.result }}
-          ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: |
           gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" \
             --body "Not added: $RESULT. Edit and resubmit as a new issue."

@@ -8,6 +8,11 @@ name: Market event from issue form
 on:
   issues:
     types: [opened]
+  workflow_dispatch:   # the intake sweep (scripts/intake_sweep.py) starts it when GitHub dropped the opened event
+    inputs:
+      issue:
+        description: Issue number to read
+        required: true
 
 permissions:
   contents: write
@@ -20,10 +25,13 @@ concurrency:
 jobs:
   add:
     if: >-
+      github.event_name == 'workflow_dispatch' || (
       contains(github.event.issue.body, '### What happened') &&
       contains(github.event.issue.body, '### Add or remove') &&
-      github.event.issue.user.login == github.repository_owner
+      github.event.issue.user.login == github.repository_owner)
     runs-on: ubuntu-latest
+    env:
+      ISSUE_NUMBER: ${{ github.event.issue.number || inputs.issue }}
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
@@ -34,11 +42,14 @@ jobs:
         with:
           python-version: '3.13'
 
+      - name: Load the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT_BODY: ${{ github.event.issue.body }}
+        run: python scripts/load_issue.py
+
       - name: Read the form
         id: add
-        env:
-          ISSUE_BODY: ${{ github.event.issue.body }}
-          ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: |
           set +e
           out=$(python scripts/add_event_from_issue.py)
@@ -56,9 +67,6 @@ jobs:
       - name: Publish
         # Re-applied on a fresh main each try, so a nightly push in between never loses it. SPY's move needs
         # Yahoo; if that fails the item still goes up and its move fills in on the nightly run.
-        env:
-          ISSUE_BODY: ${{ github.event.issue.body }}
-          ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -78,7 +86,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           RESULT: ${{ steps.add.outputs.result }}
-          ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: |
           gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" \
             --body "Done: $RESULT. It shows on the market events page in a minute or two."
@@ -88,7 +95,6 @@ jobs:
         if: ${{ (failure() || cancelled()) && steps.add.outcome == 'success' }}
         env:
           GH_TOKEN: ${{ github.token }}
-          ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: |
           gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" \
             --body "The form was read but the page wasn't updated: a later step failed. Run log: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
@@ -98,7 +104,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           RESULT: ${{ steps.add.outputs.result }}
-          ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: |
           gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" \
             --body "Not added: $RESULT. Fix it and send the form again."
