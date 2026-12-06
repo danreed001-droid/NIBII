@@ -47,6 +47,29 @@ def recovery(elapsed):
     return [(m, sum(1 for x in alive if x <= elapsed + h), len(alive)) for m, h in RECOVER_H]
 
 
+# the plan's jumpiness (Dec 6, 2026 study, research test 352; the default plan's own value, strict test 2000 to Nov 25, 2026): its
+# day-to-day swings over the last 21 sessions as a yearly figure, in fifths of the days a 10% fall in the plan could start
+# (it was at or back near a high), with the share of those days followed within a month by a 10% fall in the plan.
+# Stepping aside or scaling down on it cost more than it saved (all 7 versions made less), so it is a heads-up only.
+JUMPY = ((0, 0.16, 'calm', 0.11), (0.16, 0.20, 'steady', 0.14), (0.20, 0.25, 'lively', 0.29), (0.25, 0.34, 'jumpy', 0.30),
+         (0.34, 99, 'wild', 0.35))
+JUMPY_N = 21
+
+
+def jumpiness(plan_values, n=JUMPY_N):
+    """{'date', 'vol', 'lo', 'hi', 'level', 'fall1m'} from the plan's daily values ([[date, value], ...], oldest first),
+    or None with too few."""
+    pts = [(d, v) for d, v in (plan_values or []) if v]
+    if len(pts) < n + 1:
+        return None
+    lr = [math.log(pts[i][1] / pts[i - 1][1]) for i in range(len(pts) - n, len(pts))]
+    mu = sum(lr) / n
+    vol = (sum((x - mu) ** 2 for x in lr) / (n - 1)) ** 0.5 * 252 ** 0.5
+    lo, hi, level, f = next(b for b in JUMPY if b[0] <= vol < b[1] or b[1] == 99)
+    return dict(date=pts[-1][0], vol=round(vol, 4), lo=lo, hi=hi, level=level, fall1m=f,
+                flat=sum(1 for x in lr if abs(x) < 1e-9))
+
+
 PAST = (('2000', -0.34), ('2008', -0.51), ('2010', -0.16), ('2011', -0.19), ('2015', -0.13), ('2018', -0.10),
         ('2018', -0.19), ('2020', -0.34), ('2022', -0.24), ('2025', -0.19), ('2026', -0.11))   # 11 drops, worst fall
 
