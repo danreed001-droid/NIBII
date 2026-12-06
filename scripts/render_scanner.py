@@ -14,7 +14,7 @@ import html
 import json
 import os
 import sys
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_PATH = os.path.join(ROOT, 'data', 'momentum_scan.json')
@@ -520,6 +520,7 @@ footer li { margin-bottom: 6px; }
 <div class="wrap">
   <div class="banner" id="banner"></div>
 __STORY__
+__DROPODDS__
 
   <p class="section-label" id="plan-hold-label">Holdings: the default plan <span class="hint" id="plan-hold-hint"></span></p>
   <div class="holdings" id="plan-holdings"></div>
@@ -5888,10 +5889,93 @@ def render(scan, growth=None):
     page = page.replace('__CLOCK__', clock_html(scan), 1)
     page = page.replace('__EVENTS__', events_html(), 1)
     page = page.replace('__STORY__', story_html(scan), 1)
+    page = page.replace('__DROPODDS__', dropodds_html(scan), 1)
     sys.path.insert(0, ROOT)
     from mtl.events import ADD_URL   # the events page's "Add news" form
     page = page.replace('__ADD_URL__', ADD_URL, 1)
     return page.replace('__DATA__', json.dumps(scan, separators=(',', ':')).replace('</', '<\\/'))
+
+
+DROPODDS_CSS = '''
+.dropodds { padding: 16px 20px; }
+.dropodds .do-head { margin: 0 0 10px; line-height: 1.5; }
+.dropodds .do-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 10px 0; }
+.dropodds .do-tile { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; min-width: 0; }
+.dropodds .do-tile .k { font-size: .72rem; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+.dropodds .do-tile .v { font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.dropodds .do-tile .s { font-size: .75rem; color: var(--muted); }
+.dropodds .do-state { display: inline-block; font-size: .75rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; }
+.dropodds .do-state.on { background: rgba(236, 70, 71, .14); color: var(--down, #ec4647); }
+.dropodds .do-state.wait { background: rgba(37, 125, 224, .14); color: var(--accent); }
+.dropodds details { margin-top: 8px; font-size: .82rem; }
+.dropodds summary { cursor: pointer; font-weight: 600; color: var(--accent); padding: 6px 0; }
+.dropodds ul { margin: 6px 0 0 18px; padding: 0; }
+.dropodds li { margin: 4px 0; line-height: 1.45; }
+.dropodds .do-past { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.dropodds .do-past span { border: 1px solid var(--border); border-radius: 6px; padding: 2px 7px; font-variant-numeric: tabular-nums; }
+@media (max-width: 520px) { .dropodds .do-tiles { gap: 6px; } .dropodds .do-tile { padding: 8px; } .dropodds .do-tile .v { font-size: 1.2rem; } }
+'''
+
+
+def dropodds_html(scan):
+    """The "Odds of a 10% SPY drop" card under Today's market (mtl/dropodds.py; information only)."""
+    sys.path.insert(0, ROOT)
+    from mtl import dropodds as dz
+    R = (scan or {}).get('dropOdds')
+    if not R:
+        return ''
+
+    def day(d):
+        try:
+            return datetime.strptime(d, '%Y-%m-%d').strftime('%b %-d, %Y')
+        except (TypeError, ValueError):
+            return _e(d)
+
+    def p(x):
+        return f'{x * 100:.0f}%'
+    dd, odds = R['dd'], {int(k): v for k, v in R['odds'].items()}
+    where = f'SPY closed at ${R["close"]:,.2f} on {day(R["date"])}, ' + (
+        'at its 52-week high' if dd >= 0 else f'{-dd * 100:.1f}% below its 52-week high of ${R["high"]:,.2f} ({day(R["highDate"])})')
+    if R['armed']:
+        tag = '<span class="do-state on">Counting: SPY is in a stretch where a 10% drop can start</span>'
+        line = (f'{where}. A 10% drop would mean a close under ${R["high"] * 0.9:,.2f}. Since 2000 these drops have come about '
+                f'{R["rate"]:.2f} times a year while SPY was in this state, at random times. The chance of at least one:')
+        lead = ''
+    else:
+        depth = f' (it fell as far as {-R["lastDropDepth"] * 100:.1f}% below the high)' if R.get('lastDropDepth') is not None else ''
+        tag = '<span class="do-state wait">Waiting: the count restarts at SPY’s next 52-week high</span>'
+        line = (f'{where}. SPY already had its 10% drop on {day(R["lastDrop"])}{depth}, so the next one only counts after SPY closes '
+                f'at a new 52-week high (${R["high"]:,.2f}, {R["toNewHigh"] * 100:.1f}% above this close). From that day on, the chance of '
+                f'another 10% drop is:')
+        lead = 'from the new high: '
+    tiles = ''.join(
+        f'<div class="do-tile"><div class="k">{lead}within {m} months</div><div class="v">{p(odds[m])}</div>'
+        f'<div class="s">it happened {p(dz.HIST[m])} of the time</div></div>' for m, _ in dz.HORIZONS)
+    vix = ''
+    if R['armed'] and R.get('vix') is not None and R.get('vix6') is not None:
+        band = next(f'{lo}–{hi}' if hi < 999 else f'{lo}+' for lo, hi, x in dz.VIX6 if lo <= R['vix'] < hi)
+        vix = (f'<p class="do-head muted">VIX {R["vix"]:.1f}. On near-high days with the VIX at {band}, a 10% drop followed within '
+               f'6 months {p(R["vix6"])} of the time (all near-high days: {p(dz.HIST[6])}). That rests on about 11 drops, so treat it as a hint.</p>')
+    past = ''.join(f'<span>{y} <b class="neg">−{-x * 100:.0f}%</b></span>' for y, x in dz.PAST)
+    vtab = ', '.join((f'under {hi}' if lo == 0 else f'{lo}–{hi}' if hi < 999 else f'{lo}+') + f': {p(x)}' for lo, hi, x in dz.VIX6)
+    how = ('<details><summary>How this works and its limits (Poisson model)</summary><ul>'
+           '<li><b>What counts:</b> the first close 10% or more below SPY’s 52-week closing high. After one, the next only counts once '
+           'SPY makes a fresh 52-week high, so a long bear market is one drop, not several.</li>'
+           '<li><b>Why Poisson:</b> since 2000 there were 11 drops. Counted by year they match a Poisson distribution, the math for '
+           'events that arrive at a steady average rate with no memory: 17 years with none (17.7 expected), 8 with one (6.8), '
+           '1 with two (1.3). The odds above are 1 − e<sup>−0.64 × years</sup>.</li>'
+           f'<li><b>Checked against history:</b> from every day SPY was within 2% of its high, the model said {p(dz.poisson(3))} / '
+           f'{p(dz.poisson(6))} / {p(dz.poisson(12))} within 3 / 6 / 12 months; what happened was {p(dz.HIST[3])} / {p(dz.HIST[6])} / '
+           f'{p(dz.HIST[12])}. A 10% fall below that day’s own close was rarer: {p(dz.HIST_CLOSE[3])} / {p(dz.HIST_CLOSE[6])} / '
+           f'{p(dz.HIST_CLOSE[12])}.</li>'
+           '<li><b>Odds, not timing:</b> a steady rate means it can’t say when. It also isn’t “overdue” after a quiet stretch: '
+           'near-high days 4+ years after the last drop saw one within 6 months only 8% of the time.</li>'
+           f'<li><b>VIX on near-high days</b> (6 months): {vtab}. Higher fear helped a little; few drops, so weak.</li>'
+           '<li><b>How far the 11 drops went</b> (worst close below the high):<div class="do-past">' + past + '</div></li>'
+           '<li>Information only: the plan doesn’t read this. Research test 337 (Dec 6, 2026), SPY closes Jan 2000 to Dec 4, 2026.</li>'
+           '</ul></details>')
+    return (f'<style>{DROPODDS_CSS}</style><p class="section-label">Odds of a 10% SPY drop <span class="hint">Poisson model on SPY since 2000 · '
+            f'information only</span></p><div class="card dropodds"><p class="do-head">{tag}</p><p class="do-head">{line}</p><div class="do-tiles">{tiles}</div>{vix}{how}</div>')
 
 
 STORY_PATH = os.path.join(ROOT, 'data', 'story_log.json')
