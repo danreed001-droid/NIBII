@@ -100,3 +100,28 @@ def test_jumpiness():
     r['jumpy'] = dict(calm, flat=15)
     h = rs.dropodds_html({'dropOdds': r})
     assert 'Plan jumpiness: calm' in h and 'under 16%' in h and 'sat out most of that month' in h
+
+
+def test_volfade_and_plan_clock():
+    c = cal(300)
+    assert dropodds.volfade({d: 100 for d in c[:50]}, c, 299) is None
+    up = [[d, 100 * 1.001 ** i] for i, d in enumerate(c)]
+    assert dropodds.plan_clock(up)['since'] == 299
+    fell = up[:200] + [[d, up[199][1] * 0.85] for d in c[200:]]
+    assert dropodds.plan_clock(fell)['since'] is None and dropodds.plan_clock(fell)['dd'] == -0.15
+    back = fell + [[d, up[199][1] * 1.01 ** (i + 1)] for i, d in enumerate(cal(400)[300:])]
+    assert dropodds.plan_clock(back)['since'] == 99
+    vol = {d: (100 if i < 280 else 50) for i, d in enumerate(c)}
+    v = dropodds.volfade(vol, c, 299, up)
+    assert v['fading'] and abs(v['ratio'] - 50 / 90) < 0.01 and v['clock']['since'] == 299
+    assert not dropodds.volfade({d: 100 for d in c}, c, 299, up)['fading']
+    from scripts import render_scanner as rs
+    r = dropodds.reading({d: 100 * 1.001 ** i for i, d in enumerate(cal(400))}, {}, cal(400), 399)
+    r['volFade'] = v
+    h = rs.dropodds_html({'dropOdds': r})
+    assert 'SPY volume: fading' in h and '56% of its 100-day' in h and 'beyond the 2½-month mark' in h and '+0.7%' in h
+    r['volFade'] = dict(v, fading=False, ratio=0.95, clock=dict(since=None, dd=-0.2))
+    h = rs.dropodds_html({'dropOdds': r})
+    assert 'SPY volume: normal' in h and 'still below its high' in h
+    r['volFade'] = dict(v, clock=dict(since=30, dd=0))
+    assert 'comes in 22 sessions' in rs.dropodds_html({'dropOdds': r})

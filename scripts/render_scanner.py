@@ -5982,6 +5982,23 @@ def dropodds_html(scan):
                  '<span class="muted">(calmest fifth, under 16%: 11%; wildest, 34%+: 35%). Stepping aside or scaling down on it cost '
                  'more than it saved in every version tested, because the wild spells carry the big gains too, so it is a heads-up only.</span>'
                  f'{cash}</p>')
+    vfade = ''
+    V = R.get('volFade')
+    if V:
+        C_ = V.get('clock') or {}
+        if C_.get('since') is None:
+            clock = ('The plan is still below its high after its last 10% fall, so the 2½-month clock starts at its next new high.')
+        elif C_['since'] < dz.VFADE_CLOCK:
+            clock = (f'The plan is {C_["since"]} sessions past its first new high after its last 10% fall; the 2½-month mark '
+                     f'(the typical wait to its next 10% fall) comes in {dz.VFADE_CLOCK - C_["since"]} sessions.')
+        else:
+            clock = (f'The plan is {C_["since"]} sessions past its first new high after its last 10% fall, beyond the 2½-month mark '
+                     '(the typical wait to its next 10% fall).')
+        state = 'fading' if V['fading'] else 'normal'
+        vfade = (f'<p class="do-head"><b>SPY volume: {state}</b> (its 20-day average is {V["ratio"] * 100:.0f}% of its 100-day; '
+                 f'fading means under {dz.VFADE_TH * 100:.0f}%). {clock} <span class="muted">Past the 2½-month mark, the plan’s next month '
+                 f'was {dz.VFADE_NEXT[0] * 100:+.1f}% (middle case) when volume was fading and {dz.VFADE_NEXT[1] * 100:+.1f}% when it wasn’t. '
+                 'Getting out on it made less in every version tested, so it is a heads-up only.</span></p>')
     past = ''.join(f'<span>{y} <b class="neg">−{-x * 100:.0f}%</b></span>' for y, x in dz.PAST)
     vtab = ', '.join((f'under {hi}' if lo == 0 else f'{lo}–{hi}' if hi < 999 else f'{lo}+') + f': {p(x)}' for lo, hi, x in dz.VIX6)
     how = ('<details><summary>How this works and its limits (Poisson model)</summary><ul>'
@@ -6001,7 +6018,7 @@ def dropodds_html(scan):
            '<li>Information only: the plan doesn’t read this. Research test 337 (Dec 6, 2026), SPY closes Jan 2000 to Dec 4, 2026.</li>'
            '</ul></details>')
     return (f'<style>{DROPODDS_CSS}</style><p class="section-label">Odds of a 10% SPY drop <span class="hint">Poisson model on SPY since 2000 · '
-            f'information only</span></p><div class="card dropodds"><p class="do-head">{tag}</p><p class="do-head">{line}</p><div class="do-tiles">{tiles}</div>{vix}{storm}{jumpy}{how}</div>')
+            f'information only</span></p><div class="card dropodds"><p class="do-head">{tag}</p><p class="do-head">{line}</p><div class="do-tiles">{tiles}</div>{vix}{storm}{jumpy}{vfade}{how}</div>')
 
 
 STORY_PATH = os.path.join(ROOT, 'data', 'story_log.json')

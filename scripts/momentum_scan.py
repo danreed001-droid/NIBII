@@ -1748,6 +1748,7 @@ def main():
         payload['dropOdds'] = dropodds.reading(prices['SPY'], vix_px, calendar, K)
         if payload['dropOdds'] is not None:   # the plan's own jumpiness (research test 352)
             payload['dropOdds']['jumpy'] = dropodds.jumpiness(plans['rotation'])
+            payload['dropOdds']['volFade'] = dropodds.volfade(volumes.get('SPY') or {}, calendar, K, plans['rotation'])   # research tests 353-354
     except Exception as e:
         print(f"  drop odds failed: {e}", file=sys.stderr)
     try:   # sector and theme RSI, shown above the news on the scanner page (information only, mtl/sector_rsi.py)
