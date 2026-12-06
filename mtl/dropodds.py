@@ -111,6 +111,20 @@ PAST = (('2000', -0.34), ('2008', -0.51), ('2010', -0.16), ('2011', -0.19), ('20
         ('2018', -0.19), ('2020', -0.34), ('2022', -0.24), ('2025', -0.19), ('2026', -0.11))   # 11 drops, worst fall
 
 
+# short windows (Dec 6, 2026 check): Poisson vs what happened on every day a drop could start, 2000 to Nov 25, 2026.
+# SPY 10% drop (52-week high, 0.63 a year): 1 week 1.3% vs 1.2%, 1 month 5.2% vs 4.9%. The plan's 10% fall from its own high
+# (3.11 a year while it could start one, strict test): 1 week 6.0% vs 6.2%, 1 month 22.8% vs 23.8%.
+SHORT = (('1 week', 5), ('1 month', 21))
+SHORT_HIST = {5: 0.012, 21: 0.049}
+PLAN_RATE = 3.11
+PLAN_SHORT_HIST = {5: 0.062, 21: 0.238}
+
+
+def poisson_days(sessions, rate=RATE):
+    """Chance of at least one event within `sessions` trading days at `rate` a year."""
+    return 1 - math.exp(-rate * sessions / 252)
+
+
 def poisson(months, rate=RATE):
     """Chance of at least one drop within `months`."""
     return 1 - math.exp(-rate * months / 12)

@@ -125,3 +125,19 @@ def test_volfade_and_plan_clock():
     assert 'SPY volume: normal' in h and 'still below its high' in h
     r['volFade'] = dict(v, clock=dict(since=30, dd=0))
     assert 'comes in 22 sessions' in rs.dropodds_html({'dropOdds': r})
+
+
+def test_short_window_tiles():
+    assert round(dropodds.poisson_days(5), 3) == 0.013 and round(dropodds.poisson_days(21), 3) == 0.052
+    assert round(dropodds.poisson_days(21, dropodds.PLAN_RATE), 3) == 0.228
+    from scripts import render_scanner as rs
+    c = cal(400)
+    r = dropodds.reading({d: 100 * 1.001 ** i for i, d in enumerate(c)}, {}, c, 399)
+    h = rs.dropodds_html({'dropOdds': r})
+    assert 'SPY 10% drop: within 1 week' in h and '1.3%' in h and '5.2%' in h and 'Plan 10% fall' not in h
+    r['plan'] = dict(since=None, dd=-0.2)
+    h = rs.dropodds_html({'dropOdds': r})
+    assert 'Plan 10% fall (from its next high): within 1 month' in h and '22.8%' in h and '20% below its high' in h
+    r['plan'] = dict(since=40, dd=-0.01)
+    h = rs.dropodds_html({'dropOdds': r})
+    assert 'Plan 10% fall: within 1 week' in h and '6.0%' in h and 'restarts' not in h
