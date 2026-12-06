@@ -13,7 +13,8 @@ the fading-energy filter, the rotation into TLT / GLD, the lower-high exit, the 
 half-switch (counting sales with the fading-energy filter off), the narrow-market cash week,
 the rebound rule, no T-bills (gold or bonds if up over 3 months, else DBMF managed futures
 from its start in May 2019, plain cash before), the price-break rule and the two-scale buy rules
-(buy freeze and green light; mtl/fractal.py). They differ only in which stocks may be
+(buy freeze and green light; mtl/fractal.py) and rule 27 (the weekly-candle buy skip, any other empty slot
+in the strongest of TLT / GLD / DBMF / UUP that is up over 3 months; mtl/weekcandle.py). They differ only in which stocks may be
 bought (or jump the queue):
 
 - Current: Top 5            - the dashboard rule.
@@ -52,7 +53,7 @@ import pandas as pd
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from momentum_scan import blocked_dates, fetch, plan_exits, plan_overlay, plan_rules  # noqa: E402
-from mtl import earnjump, fallgroup, fractal  # noqa: E402
+from mtl import earnjump, fallgroup, fractal, weekcandle  # noqa: E402
 from mtl import ignition as ig  # noqa: E402
 from mtl.backtest import curve_stats  # noqa: E402
 from mtl.momentum import run_momentum  # noqa: E402
@@ -205,7 +206,7 @@ def main():
     rules = plan_rules(bench['SPY'], cal, min(STARTS.values()))   # the two-scale buy rules (mtl/fractal.py, Oct 24, 2026)
     # rules 23 and 24 (mtl/earnsell.py, mtl/fallgroup.py, since Nov 14, 2026), as the live plan
     earn_ = earnjump.load()
-    exits = plan_exits(universe, D['vols'], cal, rules=rules, earn=earn_, group=(bars, fallgroup.load_industries(ROOT)))
+    exits = plan_exits(universe, D['vols'], cal, rules=rules, earn=earn_, group=(bars, fallgroup.load_industries(ROOT)), week=bars)
 
     spy_c = [prices['SPY'].get(d) for d in cal]
     above = {}
@@ -264,8 +265,10 @@ def main():
                 whip = run_momentum(universe, cal, start, look=126, skip=21, top_n=5, exec_next='close', **kw)['picks']
                 ov = plan_overlay(bench['SPY'], A, whip_px, whip, universe, cal, start, D['rate'], D['rsp'], D['vix'],
                                   green=rules['green'], spy_vol=D['vols'].get('SPY'))
-                stock = fractal.slot_haven(stock, r['picks'], rules['frozen'], whip_px, cal, start,
-                                           lambda k_: bills_pick(whip_px, cal, k_))   # empty slots inside a buy freeze: the haven pick
+                fz_pick_ = lambda k_: bills_pick(whip_px, cal, k_)   # empty slots inside a buy freeze: the haven pick ...
+                fill_ = weekcandle.slot_fill(r['picks'], rules['frozen'], cal, start, fz_pick_,
+                                             lambda k_: weekcandle.pos_pick(whip_px, cal, k_))   # ... the others: rule 27's
+                stock = fractal.slot_haven(stock, r['picks'], rules['frozen'], whip_px, cal, start, fz_pick_, fill=fill_)
                 curve = rotation_curve(stock, whip_px, cal, ov['modes'], half=ov['half'])
             rows[name] = summary(curve, holds=r['picks'][-1][1] if r.get('picks') else [])
             log(f"{label} {name:26} {rows[name]['annual']:+6.1%}/yr  after tax {rows[name]['afterTax']:+6.1%}  maxDD {rows[name]['maxDD']:6.0%}")

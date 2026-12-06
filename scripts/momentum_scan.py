@@ -55,6 +55,7 @@ from mtl.rebound import apply_rebound, rebound_days, rebound_state  # noqa: E402
 from mtl.reentry import apply_reentry, reentry_days, reentry_state  # noqa: E402
 from mtl import candle, candlepat, fedday, fedday_check, reentry_note, resistline, story, stretchwarn  # noqa: E402
 from mtl import crashrank, earnjump, earnsell, fallgroup, hotcomm, jobwarn, marketclock, nearhigh, runup, sector_rsi, volbreak, volsell, volweight, volweight_check  # noqa: E402
+from mtl import weekcandle  # noqa: E402
 from mtl.you2 import YOU2_START, block as you2_block, entries_of as you2_entries, plans_block, tickers_of as you2_tickers  # noqa: E402
 from mtl import backup_prices, health, paper as paper_rec  # noqa: E402
 from mtl.phase import market_phase  # noqa: E402
@@ -508,7 +509,7 @@ def plan_rules(spy_bars, calendar, start):
     return dict(frozen=frozen, green=green, log=log)
 
 
-def plan_exits(prices, volumes, cal_, fade=True, rules=None, hot=None, earn=None, group=None):
+def plan_exits(prices, volumes, cal_, fade=True, rules=None, hot=None, earn=None, group=None, week=None):
     """The default plan's stock part on top of the Boost list (scripts/backtest_strategies.py runs the same): the
     blow-off exit (a holding whose last month's gain is more than BLOWOFF times the 5 months before it is sold and
     barred for 4 weeks, only while SPY is below its BLOWOFF_MA-session average), the surge exit (a 5%+ up close on
@@ -520,7 +521,9 @@ def plan_exits(prices, volumes, cal_, fade=True, rules=None, hot=None, earn=None
     energy buy while copper / oil is up 50%+ over 6 months, applied with the fading filter (the green light sets both aside).
     earn: report dates {ticker: [[date, 'bmo'|'amc']]} for the near-high earnings sell (mtl/earnsell.py, rule 23, since Nov 14,
     2026; it sells in the whipsaw's list too, as the other exits); group: (bars, industries) for the falling stock-and-industry
-    skip (mtl/fallgroup.py, rule 24, since Nov 14, 2026), a buy filter, so only with `fade`."""
+    skip (mtl/fallgroup.py, rule 24, since Nov 14, 2026), a buy filter, so only with `fade`; week: daily bars for the
+    weekly-candle buy skip (mtl/weekcandle.py, rule 27, since Dec 7, 2026), applied with the fading filter (the green
+    light sets it aside), so only with `fade`."""
     blow_, surge_ = blowoff_exit(prices, cal_, BLOWOFF, market='SPY', ma=BLOWOFF_MA), surge_exit(prices, volumes, cal_, SURGE_UP, SURGE_VOL, SURGE_DELAY)
     # ... and the heavy-volume selling rule (mtl/volsell.py, since Nov 3, 2026, on probation): a holding that closes 6%+
     # down on 4x+ its 50-day volume is sold at the next close; no new buy after a 4x+ volume down close in the last 5
@@ -538,6 +541,10 @@ def plan_exits(prices, volumes, cal_, fade=True, rules=None, hot=None, earn=None
         bw = fade_buy_ok(prices, volumes, cal_)
         if hot and hot[1]:
             bw = hotcomm.HotComm(hot[0], hot[1], cal_).buy_ok(bw)
+        # ... and the weekly-candle buy skip (mtl/weekcandle.py, rule 27, since Dec 7, 2026, on probation): no new buy of a
+        # stock whose last completed week was red when today's close is under that week's low; the slot stays empty
+        if week:
+            bw = weekcandle.WeekCandle(week, cal_).buy_ok(bw)
         if rules:
             bw = fractal.buy_rule(bw, rules['frozen'], rules['green'])
         bw = vs_.buy_ok(bw)
@@ -1011,7 +1018,8 @@ def main():
     hot_in = (hotcomm.themes(), comm_px) if comm_px else None
     # ... and rules 23 and 24 (mtl/earnsell.py, mtl/fallgroup.py, since Nov 14, 2026, on probation)
     fg_in = (bars, fallgroup.load_industries(ROOT))
-    rbx, hold_bx, after_bx = boost_run(lambda cal_: dict(plan_exits(prices, volumes, cal_, rules=fz_rules, hot=hot_in, earn=ej_dates, group=fg_in), weighting=vw.fn(cal_)))
+    # ... and rule 27's weekly-candle buy skip (mtl/weekcandle.py, since Dec 7, 2026, on probation)
+    rbx, hold_bx, after_bx = boost_run(lambda cal_: dict(plan_exits(prices, volumes, cal_, rules=fz_rules, hot=hot_in, earn=ej_dates, group=fg_in, week=bars), weighting=vw.fn(cal_)))
     picks_bx = rbx['picks']
     # the whipsaw half-switch reads the same list with the fading-energy filter off (since Oct 16, 2026): a stock the filter
     # skipped counts as if it had been bought and later sold, so the filter changes which stocks are bought, never when
@@ -1123,10 +1131,13 @@ def main():
     fd_held = ov['fd_held']
     sw_held = ov['sw_held']
     jw_held = ov['jw_held']
-    # a slot left empty at a trade inside a buy freeze holds the haven pick until the next trade (mtl/fractal.py)
+    # a slot left empty at a trade inside a buy freeze holds the haven pick until the next trade (mtl/fractal.py); any
+    # other empty slot (or a freeze's where that pick is cash) the strongest of TLT / GLD / DBMF / UUP that is up over 63
+    # sessions, else cash (mtl/weekcandle.py, rule 27, since Dec 7, 2026, on probation)
     fz_pick = lambda k_: bills_pick(whip_px, calendar, k_)
-    fz_fill = fractal.slot_fill(picks_bx, fz_rules['frozen'], calendar, START, fz_pick)
-    strat_rot = fractal.slot_haven(strat_bx, picks_bx, fz_rules['frozen'], whip_px, calendar, START, fz_pick)
+    open_pick = lambda k_: weekcandle.pos_pick(whip_px, calendar, k_)
+    fz_fill = weekcandle.slot_fill(picks_bx, fz_rules['frozen'], calendar, START, fz_pick, open_pick)
+    strat_rot = fractal.slot_haven(strat_bx, picks_bx, fz_rules['frozen'], whip_px, calendar, START, fz_pick, fill=fz_fill)
     plans['rotation'] = rotation_curve(strat_rot, whip_px, calendar, rot_modes, half=whip_half)
     for x in PLAN_SPLITS:
         plans[split_key(x)] = plan_curve_dynamic(strat, sl_curve, calendar, lambda d_, x=x: x)
@@ -1349,6 +1360,14 @@ def main():
     fg_read = {t_: fg_now.reading(t_, K) for t_, _ in now[:15]}
     auto['boostx']['fallgroup'] = dict(since=fallgroup.START, blocked=[t_ for t_, r_ in fg_read.items() if r_ and r_['skip']],
                                        passed={t_: r_['why'] for t_, r_ in fg_read.items() if r_ and not r_['skip']})
+    # rule 27 (mtl/weekcandle.py): the stocks near the top of the list the weekly-candle buy skip keeps out (red last week,
+    # today's close under its low), and what an empty slot would hold tonight
+    wc_now = weekcandle.WeekCandle(bars, calendar)
+    wc_read = {t_: wc_now.reading(t_, K) for t_, _ in now[:15]}
+    auto['boostx']['weekcandle'] = dict(since=weekcandle.START, look=weekcandle.LOOK, assets=list(weekcandle.ASSETS),
+                                        blocked=[dict(t=t_, low=round(r_['low'], 2), close=round(r_['now'], 2), week=r_['week'])
+                                                 for t_, r_ in wc_read.items() if r_ and r_['skip']],
+                                        pick=weekcandle.pos_pick(whip_px, calendar, K))
     # the run-up skip (mtl/runup.py, rule 20): SPY's 6-month change, and the stocks near the top of the list it keeps out
     ru_ = runup.RunUp(prices, calendar)
     auto['boostx']['runup'] = ru_.info(K, [t_ for t_, _ in now[:15]])
@@ -1477,6 +1496,7 @@ def main():
     auto['rotation']['crashrank'] = auto['boostx'].get('crashrank')   # the crash-rebound ranking (rule 21), for the rules note
     auto['rotation']['earnsell'] = auto['boostx'].get('earnsell')     # the near-high earnings sell (rule 23), for the rules note
     auto['rotation']['fallgroup'] = auto['boostx'].get('fallgroup')   # the falling stock-and-industry skip (rule 24), for the rules note
+    auto['rotation']['weekcandle'] = auto['boostx'].get('weekcandle')   # the weekly-candle buy skip and empty-slot haven (rule 27)
     # the re-entry note (information only): back into stocks after 10+ sessions out - is the list it buys concentrated
     # in one sector (past re-entries like that beat the haven 22 of 23 times) or spread out (a coin flip)?
     auto['rotation']['renote'] = reentry_note.note(rot_modes, calendar, K, picks_bx, prices, sector_px) if sector_px else dict(show=False)
@@ -1629,8 +1649,15 @@ def main():
         return paper_rec.decision(d_, rot_modes.get(d_, 'boost'), whip_half.get(d_), p_list(calendar[i_ + 1]),
                                   slot=(fz_fill.get(calendar[i_ + 1]) or (None,))[0], sw=vw_traded(calendar[i_ + 1]))
     p_stocks = after_bx if signal_day else (list(pend_bx) if pend_bx is not None else hold_bx)
-    # tonight's empty slots: the haven pick when the next trade falls inside a buy freeze, else what the last trade put there
-    p_slot = (fz_pick(K) if K + 1 in fz_rules['frozen'] else (fz_fill.get(as_of) or (None,))[0]) if len(p_stocks) < TOP_N else None
+    # tonight's empty slots: on a trade night, the haven pick when the next trade falls inside a buy freeze, else (or where
+    # that is cash) rule 27's pick; between trades, what the last trade put there
+    if len(p_stocks) >= TOP_N:
+        p_slot = None
+    elif signal_day or set(p_stocks) != set(hold_bx):   # a trade at the next close (the weekly one or a sale)
+        p_slot = fz_pick(K) if K + 1 in fz_rules['frozen'] else None
+        p_slot = p_slot if p_slot not in (None, CASH) else open_pick(K)
+    else:
+        p_slot = (fz_fill.get(as_of) or (None,))[0]
     # tonight's stock weights: a Friday's (or a mid-week sale's) new trade is weighted at today's close, else the trade in force
     p_sw = vw.weights(list(p_stocks), calendar, K) if signal_day or set(p_stocks) != set(hold_bx) else vw_traded(as_of)
     p_now = paper_rec.decision(as_of, rot_modes.get(as_of, 'boost'), whip_half.get(as_of), p_stocks,

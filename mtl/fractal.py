@@ -88,11 +88,13 @@ def buy_rule(base, frozen, green):
     return ok
 
 
-def slot_haven(stock_curve, picks, frozen, closes, calendar, start, pick, top_n=5, cost=0.0015):
+def slot_haven(stock_curve, picks, frozen, closes, calendar, start, pick, top_n=5, cost=0.0015, fill=None):
     """The stock-list curve with each slot left empty at a trade inside a buy freeze held in pick(k) (the haven pick
     read at the close before the trade, or 'CASH'/None) until the next trade. stock_curve [[date, value]], picks
-    [[date, holdings]] (trade days), closes {asset: {date: close}}. Costs `cost` on each change of that share."""
-    fill = slot_fill(picks, frozen, calendar, start, pick, top_n)
+    [[date, holdings]] (trade days), closes {asset: {date: close}}. Costs `cost` on each change of that share.
+    fill: a ready {date: (asset, share)} instead (mtl/weekcandle.slot_fill: rule 27 fills the other empty slots too)."""
+    if fill is None:
+        fill = slot_fill(picks, frozen, calendar, start, pick, top_n)
     if not fill or not stock_curve:
         return [list(x) for x in stock_curve]
     out = [list(stock_curve[0])]

@@ -52,7 +52,7 @@ def states(D):
     d = copy.deepcopy(D)
     for k in ('story', 'volBreak', 'sectorRsi', 'marketClock', 'track', 'human', 'option'):
         d.pop(k, None)
-    for k in ('earnsell', 'resist', 'candle', 'reentry', 'credit', 'fallgroup', 'crashrank'):
+    for k in ('earnsell', 'resist', 'candle', 'reentry', 'credit', 'fallgroup', 'crashrank', 'weekcandle'):
         rot(d).pop(k, None)
     out['missing extras'] = d
     d = copy.deepcopy(D)

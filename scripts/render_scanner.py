@@ -1254,6 +1254,17 @@ __ISSUES__
       '<span class="muted"> No new buy of a stock whose daily chart makes lower highs and lower lows while its industry (an equal-weight index of its S&amp;P 500 peers) does the same and is down over 2 months, unless the stock is at an extreme low (14-day RSI under 30, or 10%+ under its 20-day average), at its channel low (the line through its last two swing lows), or has closed above its down channel (the line through its last two swing highs); the next stock in the ranking is bought instead. A stock already held is kept. ' +
       'Your reading of the plan’s losing buys (AMD 2001, NVDA 2022) and of the ones that should still be bought (Wells Fargo in Mar 2009 after it broke its down channel; Royal Caribbean in Jan 2023 at a low). See rule 23 for the figures with both; alone it was 62.0% vs 61.5% from 2000 with only 13 skips: on probation.' + (pn.length ? ' Near the top of the list, falling but buyable: ' + pn.map(function (t) { return esc(t) + ' (' + esc(ps[t]) + ')'; }).join(' · ') + '.' : '') + '</span>';
   }
+  function weekcandleNote(RT) {   // the weekly-candle buy skip and the empty-slot haven (rule 27)
+    var C = RT && RT.weekcandle;
+    if (!C) return '';
+    var bl = C.blocked || [];
+    var st = bl.length ? '<b>not buyable now: ' + bl.map(function (b) { return esc(b.t) + ' (' + b.close.toFixed(2) + ' under ' + b.low.toFixed(2) + ')'; }).join(', ') + '</b>' : 'no stock near the top of the list is skipped';
+    var pk = C.pick && C.pick !== 'CASH' ? esc(C.pick) : 'cash (none of them is up)';
+    return '<br><span class="' + (bl.length ? 'pos' : 'muted') + '"><b>27. Weekly-candle skip and empty-slot haven</b> (default since Dec 7, 2026, on probation): ' + st + '; an empty slot would hold <b>' + pk + '</b> tonight.</span>' +
+      '<span class="muted"> No new buy of a stock whose last completed week was red (closed under its open) while its close is under that week’s low: a weekly chart already breaking down. The slot stays empty (the next stock in the ranking is not bought instead) and a stock already held is kept; the green light sets it aside, as it does the fading filter. ' +
+      'Any slot left empty at a trade, by this or another buy filter, holds the strongest of ' + (C.assets || []).map(esc).join(' / ') + ' that is up over the last ' + (C.look || 63) + ' sessions until the next trade, else cash; inside a buy freeze the freeze’s own pick comes first. ' +
+      'Your idea: skip buys a red weekly candle is breaking, and hold a haven that is going up rather than cash. __WC_TEST__</span>';
+  }
   function volsellNote(RT) {   // the heavy-volume selling rule (rule 18)
     var V = RT && RT.volsell;
     if (!V) return '';
@@ -1447,7 +1458,7 @@ __ISSUES__
     return '<br><br><b>The plan’s rules in five groups</b> <span class="muted">(each rule’s number is the order it was added; nothing here changes what the plan does)</span>' +
       fam('A. Pick', 'the strongest S&amp;P 500 stocks by their 6-month gain (leaving out the last month), checked each week: bought when in the top 5 and kept while they stay in the top 10 (the Boost list above); right after a crash, the stocks most likely to rebound first (rule 21).', crashrankNote(RT)) +
       fam('B. Weight', 'how the money is split among the five: more for strong buying volume, an earnings jump, or a stock near its high in a rising market; no stock above 50% (40% until Nov 7, 2026).', vwNote(RT) + earnNote(RT) + nearNote(RT)) +
-      fam('C. Don’t buy', 'filters on new buys only (a stock already held is kept): fading runs, buy freezes, overheated commodity themes, stocks just hit by heavy selling (rule 18, below), in a falling market stocks that just shot up (rule 20), and stocks falling with their whole industry (rule 24).', fadeNote(A) + fractalNote(RT) + hotcommNote(RT) + runupNote(RT) + fallgroupNote(RT)) +
+      fam('C. Don’t buy', 'filters on new buys only (a stock already held is kept): fading runs, buy freezes, overheated commodity themes, stocks just hit by heavy selling (rule 18, below), in a falling market stocks that just shot up (rule 20), and stocks falling with their whole industry (rule 24), and stocks under a red week’s low (rule 27).', fadeNote(A) + fractalNote(RT) + hotcommNote(RT) + runupNote(RT) + fallgroupNote(RT) + weekcandleNote(RT)) +
       fam('D. Sell early', 'a held stock sold before it drops out of the top 10: the blow-off and surge exits (the Boost list above), heavy-volume selling, and a confirmed earnings drop near the high (rule 23).', volsellNote(RT) + earnsellNote(RT)) +
       fam('E. Step out of stocks', 'when the market turns, the plan moves out of stocks into gold, bonds or managed futures, never T-bills, and back (rules 1 and 2 above, and these).', whipNote(RT) + narrowNote(RT) + lowerhighNote(RT) + noBillsNote(RT) + reboundNote(RT) + pricebreakNote(RT) + reentryNote(RT) + feddayNote(RT) + stretchwarnNote(RT) + jobwarnNote(RT) + candleNote(RT) + crashCandleNote(RT) + resistNote(RT));
   }
