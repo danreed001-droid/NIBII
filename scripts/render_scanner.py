@@ -5962,6 +5962,15 @@ def dropodds_html(scan):
         vix = (f'<p class="do-head muted">How long until that new high? The {len(dz.RECOVER)} past 10% drops took {min(dz.RECOVER)} to '
                f'{max(dz.RECOVER)} sessions (median about {med / 21:.0f} months; the bear markets 15 to 40 months). Of the past drops still short of a new high '
                f'{R["sinceDrop"]} sessions after the drop day, how many made one within: {rec}. Ten drops is a small sample.</p>')
+    storm = ''
+    if R.get('storm') and R.get('vix') is not None:
+        W = R['storm']
+        band = f'{W["lo"]}–{W["hi"]}' if W['hi'] < 999 else f'{W["lo"]}+'
+        level = 'calm' if R['vix'] < 16 else 'unsettled' if R['vix'] < 20 else 'stormy' if R['vix'] < 30 else 'very stormy'
+        storm = (f'<p class="do-head"><b>Storm level: {level}</b> (VIX {R["vix"]:.1f}). Since 1990, days with the VIX at {band} were followed '
+                 f'within a month by a −5% day {W["day5"] * 100:.1f}% of the time and by a 10% fall {W["fall10"] * 100:.1f}% of the time '
+                 '<span class="muted">(VIX under 13: 0% and 0.5%; above 40: 33% and 31%). Every −5% day since 1990 came with the VIX '
+                 'already 23 or higher the day before, so the crash days come in storms; the first leg down can still start from calm.</span></p>')
     past = ''.join(f'<span>{y} <b class="neg">−{-x * 100:.0f}%</b></span>' for y, x in dz.PAST)
     vtab = ', '.join((f'under {hi}' if lo == 0 else f'{lo}–{hi}' if hi < 999 else f'{lo}+') + f': {p(x)}' for lo, hi, x in dz.VIX6)
     how = ('<details><summary>How this works and its limits (Poisson model)</summary><ul>'
@@ -5981,7 +5990,7 @@ def dropodds_html(scan):
            '<li>Information only: the plan doesn’t read this. Research test 337 (Dec 6, 2026), SPY closes Jan 2000 to Dec 4, 2026.</li>'
            '</ul></details>')
     return (f'<style>{DROPODDS_CSS}</style><p class="section-label">Odds of a 10% SPY drop <span class="hint">Poisson model on SPY since 2000 · '
-            f'information only</span></p><div class="card dropodds"><p class="do-head">{tag}</p><p class="do-head">{line}</p><div class="do-tiles">{tiles}</div>{vix}{how}</div>')
+            f'information only</span></p><div class="card dropodds"><p class="do-head">{tag}</p><p class="do-head">{line}</p><div class="do-tiles">{tiles}</div>{vix}{storm}{how}</div>')
 
 
 STORY_PATH = os.path.join(ROOT, 'data', 'story_log.json')

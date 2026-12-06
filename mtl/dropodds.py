@@ -22,6 +22,19 @@ HORIZONS = ((3, 63), (6, 126), (12, 252))           # months, sessions
 HIST = {3: 0.12, 6: 0.26, 12: 0.49}                 # what happened from near-high days, 2000-2026
 HIST_CLOSE = {3: 0.08, 6: 0.18, 12: 0.30}           # 10% below that day's own close
 VIX6 = ((0, 13, 0.22), (13, 16, 0.25), (16, 20, 0.33), (20, 999, 0.32))   # 6-month odds by VIX, near-high days
+# storm level (Dec 6, 2026 study, research test 347; S&P 500 1990-2026): by the VIX at a close, the share of days followed
+# within 21 sessions by a -5% day and by a 10% fall. Every -5% day since 1990 came with the VIX already 23+ the day before.
+STORM = ((0, 13, 0.000, 0.005), (13, 16, 0.005, 0.012), (16, 20, 0.010, 0.022), (20, 25, 0.032, 0.062),
+         (25, 30, 0.046, 0.067), (30, 40, 0.074, 0.098), (40, 999, 0.332, 0.312))
+
+
+def storm(vix):
+    """{'lo', 'hi', 'day5', 'fall10'} for a VIX level, or None."""
+    if vix is None:
+        return None
+    return next(({'lo': lo, 'hi': hi, 'day5': a, 'fall10': b} for lo, hi, a, b in STORM if lo <= vix < hi), None)
+
+
 # sessions from each past drop day to SPY's next close at a new 52-week high (Dec 6, 2026 study, research test 344)
 RECOVER = (846, 443, 117, 126, 163, 123, 81, 114, 321, 72)
 RECOVER_H = ((1, 21), (3, 63), (6, 126), (12, 252))
@@ -84,6 +97,7 @@ def reading(spy_px, vix_px, calendar, k):
                 lastDrop=None if last_drop is None else calendar[last_drop],
                 lastDropDepth=None if drop_low is None else round(drop_low / peak_before - 1, 4),
                 toNewHigh=round(hi / c[k] - 1, 4),
+                storm=storm(None if v is None else round(v, 2)),
                 sinceDrop=None if last_drop is None or armed else k - last_drop,
                 recover=None if last_drop is None or armed else recovery(k - last_drop),
                 odds={m: round(poisson(m), 3) for m, _ in HORIZONS}, hist=HIST, histClose=HIST_CLOSE, rate=RATE)
