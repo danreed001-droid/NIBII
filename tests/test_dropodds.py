@@ -54,7 +54,7 @@ def test_card_renders_both_states():
     assert 'Counting' in h and '27%' in h and '16–20' in h
     r.update(armed=False, lastDrop=c[300], lastDropDepth=-0.115, dd=-0.06)
     h = rs.dropodds_html({'dropOdds': r})
-    assert 'Waiting' in h and '11.5% below the high' in h and 'VIX 17' not in h
+    assert 'Waiting' in h and '11.5% below the high' in h and 'On near-high days' not in h and 'Storm level: unsettled' in h
     assert rs.dropodds_html({}) == ''
 
 
@@ -71,3 +71,14 @@ def test_card_shows_recovery_when_waiting():
     r.update(armed=False, lastDrop=c[390], lastDropDepth=-0.115, dd=-0.06, sinceDrop=9, recover=dropodds.recovery(9))
     h = rs.dropodds_html({'dropOdds': r})
     assert '6 months 6 of 10' in h and 'How long until that new high' in h
+
+
+def test_storm_level():
+    assert dropodds.storm(None) is None
+    assert dropodds.storm(12.0)['day5'] == 0.0 and dropodds.storm(29.7)['fall10'] == 0.067 and dropodds.storm(55)['day5'] == 0.332
+    from scripts import render_scanner as rs
+    c = cal(400)
+    px = {d: 100 * 1.001 ** i for i, d in enumerate(c)}
+    r = dropodds.reading(px, {c[-1]: 29.7}, c, 399)
+    h = rs.dropodds_html({'dropOdds': r})
+    assert 'Storm level: stormy' in h and '4.6%' in h and '6.7%' in h
