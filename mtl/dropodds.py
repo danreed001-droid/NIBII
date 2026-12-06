@@ -70,6 +70,43 @@ def jumpiness(plan_values, n=JUMPY_N):
                 flat=sum(1 for x in lr if abs(x) < 1e-9))
 
 
+# SPY volume fading late in a run (Dec 6, 2026 study, research tests 353-354; the default plan, strict test 2000 to Nov 25,
+# 2026): SPY's 20-day average volume under 80% of its 100-day. From 52 sessions (2.5 months, the typical wait to the plan's
+# next 10% fall) after the plan's first new high following a 10% fall, the plan's next month was +0.7% (median) on fading days
+# vs +3.5% on the others. Getting out on it made less in every version (best 59.9% vs 60.6% a year), so a heads-up only.
+VFADE_TH = 0.80
+VFADE_CLOCK = 52
+VFADE_NEXT = (0.007, 0.035)   # plan's median next month in the clock window: volume fading, not fading
+
+
+def plan_clock(plan_values, fall=DROP):
+    """Where the plan is on the clock: {'since': sessions since its first new high after its last 10% fall (None while it
+    is still below that fall's high), 'dd': its fall from its high} from [[date, value], ...] (oldest first)."""
+    pk, armed, start, n = None, True, None, 0
+    for i, (_, v) in enumerate(p for p in (plan_values or []) if p[1]):
+        n = i
+        if pk is None or v >= pk:
+            pk = v
+            if not armed or start is None:
+                armed, start = True, i
+        if armed and v <= pk * (1 - fall):
+            armed, start = False, None
+        last = v
+    if pk is None:
+        return None
+    return dict(since=(n - start) if armed and start is not None else None, dd=round(last / pk - 1, 4))
+
+
+def volfade(spy_vol, calendar, k, plan_values=None):
+    """{'ratio': SPY's 20-day average volume over its 100-day, 'fading', 'clock' (plan_clock)} at calendar[k], or None."""
+    vs = [spy_vol.get(d) for d in calendar[max(0, k - 99):k + 1]]
+    vs = [v for v in vs if v]
+    if len(vs) < 80:
+        return None
+    a, b = sum(vs[-20:]) / len(vs[-20:]), sum(vs) / len(vs)
+    return dict(ratio=round(a / b, 3), fading=a < VFADE_TH * b, clock=plan_clock(plan_values))
+
+
 PAST = (('2000', -0.34), ('2008', -0.51), ('2010', -0.16), ('2011', -0.19), ('2015', -0.13), ('2018', -0.10),
         ('2018', -0.19), ('2020', -0.34), ('2022', -0.24), ('2025', -0.19), ('2026', -0.11))   # 11 drops, worst fall
 
