@@ -56,3 +56,18 @@ def test_card_renders_both_states():
     h = rs.dropodds_html({'dropOdds': r})
     assert 'Waiting' in h and '11.5% below the high' in h and 'VIX 17' not in h
     assert rs.dropodds_html({}) == ''
+
+
+def test_recovery_odds_condition_on_time_elapsed():
+    assert dropodds.recovery(9) == [(1, 0, 10), (3, 1, 10), (6, 6, 10), (12, 7, 10)]
+    assert dropodds.recovery(130)[0][2] == 4   # 846, 443, 163, 321 still waiting at 130 sessions
+
+
+def test_card_shows_recovery_when_waiting():
+    from scripts import render_scanner as rs
+    c = cal(400)
+    px = {d: 100 * 1.001 ** i for i, d in enumerate(c)}
+    r = dropodds.reading(px, {}, c, 399)
+    r.update(armed=False, lastDrop=c[390], lastDropDepth=-0.115, dd=-0.06, sinceDrop=9, recover=dropodds.recovery(9))
+    h = rs.dropodds_html({'dropOdds': r})
+    assert '6 months 6 of 10' in h and 'How long until that new high' in h

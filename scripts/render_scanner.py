@@ -5956,6 +5956,12 @@ def dropodds_html(scan):
         band = next(f'{lo}–{hi}' if hi < 999 else f'{lo}+' for lo, hi, x in dz.VIX6 if lo <= R['vix'] < hi)
         vix = (f'<p class="do-head muted">VIX {R["vix"]:.1f}. On near-high days with the VIX at {band}, a 10% drop followed within '
                f'6 months {p(R["vix6"])} of the time (all near-high days: {p(dz.HIST[6])}). That rests on about 11 drops, so treat it as a hint.</p>')
+    if not R['armed'] and R.get('recover'):
+        rec = ' · '.join(f'{m} month{"s" if m > 1 else ""} {h} of {n}' for m, h, n in R['recover'])
+        med = sorted(dz.RECOVER)[len(dz.RECOVER) // 2]
+        vix = (f'<p class="do-head muted">How long until that new high? The {len(dz.RECOVER)} past 10% drops took {min(dz.RECOVER)} to '
+               f'{max(dz.RECOVER)} sessions (median about {med / 21:.0f} months; the bear markets 15 to 40 months). Of the past drops still short of a new high '
+               f'{R["sinceDrop"]} sessions after the drop day, how many made one within: {rec}. Ten drops is a small sample.</p>')
     past = ''.join(f'<span>{y} <b class="neg">−{-x * 100:.0f}%</b></span>' for y, x in dz.PAST)
     vtab = ', '.join((f'under {hi}' if lo == 0 else f'{lo}–{hi}' if hi < 999 else f'{lo}+') + f': {p(x)}' for lo, hi, x in dz.VIX6)
     how = ('<details><summary>How this works and its limits (Poisson model)</summary><ul>'
