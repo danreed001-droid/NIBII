@@ -69,6 +69,7 @@ from mtl.structure import structure_signal  # noqa: E402
 from mtl.universe import load_added, load_sp500, momentum_universe  # noqa: E402
 from mtl.widenet import WIDE_NET, scan as wide_net_scan  # noqa: E402
 from mtl import crowding  # noqa: E402
+from mtl import dropodds  # noqa: E402
 from mtl import stress  # noqa: E402
 from mtl.credit import BANKS as CREDIT_BANKS, JUNK as CREDIT_JUNK, watch as credit_watch  # noqa: E402
 
@@ -1743,6 +1744,10 @@ def main():
         option=option_check(held_rows, bars, as_of, calendar, signal_day),
         plan=dict(splits=['rotation', 'boost100', 'cushion', 'boost', 'auto', 'guard', 'steps', 'mine'] + [split_key(x) for x in PLAN_SPLITS], default='rotation', stats=plan_stats, auto=auto, you2=you2, myPlans=my_plans, myCalls=my_calls, paper=paper),
         dataIssues=data_issues)
+    try:   # the odds of a 10% SPY drop (information only, mtl/dropodds.py; owner's ask, Dec 6, 2026)
+        payload['dropOdds'] = dropodds.reading(prices['SPY'], vix_px, calendar, K)
+    except Exception as e:
+        print(f"  drop odds failed: {e}", file=sys.stderr)
     try:   # sector and theme RSI, shown above the news on the scanner page (information only, mtl/sector_rsi.py)
         payload['sectorRsi'] = sector_rsi.build(sector_px, prices, fallgroup.load_industries(ROOT), calendar, universe=[t for t in prices if t in sp])
     except Exception as e:

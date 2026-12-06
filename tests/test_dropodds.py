@@ -1,0 +1,58 @@
+"""mtl/dropodds.py: the 10% SPY drop odds card (information only)."""
+import math
+import os
+import sys
+from datetime import date, timedelta
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from mtl import dropodds  # noqa: E402
+
+
+def cal(n):
+    d, out = date(2020, 1, 1), []
+    while len(out) < n:
+        if d.weekday() < 5:
+            out.append(d.isoformat())
+        d += timedelta(days=1)
+    return out
+
+
+def test_poisson_formula():
+    assert abs(dropodds.poisson(12) - (1 - math.exp(-dropodds.RATE))) < 1e-12
+    assert round(dropodds.poisson(6), 2) == 0.27 and round(dropodds.poisson(12), 2) == 0.47
+
+
+def test_short_history_gives_none():
+    c = cal(100)
+    assert dropodds.reading({d: 100.0 for d in c}, {}, c, 99) is None
+
+
+def test_rising_market_is_counting():
+    c = cal(400)
+    px = {d: 100 * 1.001 ** i for i, d in enumerate(c)}
+    r = dropodds.reading(px, {c[-1]: 14.0}, c, 399)
+    assert r['armed'] and r['near'] and r['dd'] == 0 and r['lastDrop'] is None and r['vix6'] == 0.25
+
+
+def test_drop_waits_for_new_high_then_counts_again():
+    c = cal(500)
+    px = {}
+    for i, d in enumerate(c):
+        px[d] = 100 + i * 0.1 if i < 300 else (100 + 29.9) * (0.88 if i < 400 else 1.2)
+    r = dropodds.reading(px, {}, c, 350)
+    assert not r['armed'] and r['lastDrop'] == c[300] and round(r['lastDropDepth'], 2) == -0.12
+    r2 = dropodds.reading(px, {}, c, 450)   # back above the old high: a new 52-week high re-arms the count
+    assert r2['armed'] and r2['lastDrop'] == c[300]
+
+
+def test_card_renders_both_states():
+    from scripts import render_scanner as rs
+    c = cal(400)
+    px = {d: 100 * 1.001 ** i for i, d in enumerate(c)}
+    r = dropodds.reading(px, {c[-1]: 17.0}, c, 399)
+    h = rs.dropodds_html({'dropOdds': r})
+    assert 'Counting' in h and '27%' in h and '16–20' in h
+    r.update(armed=False, lastDrop=c[300], lastDropDepth=-0.115, dd=-0.06)
+    h = rs.dropodds_html({'dropOdds': r})
+    assert 'Waiting' in h and '11.5% below the high' in h and 'VIX 17' not in h
+    assert rs.dropodds_html({}) == ''

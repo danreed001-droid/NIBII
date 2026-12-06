@@ -1,0 +1,75 @@
+"""Odds of a 10% SPY drop (information only: no plan rule reads it; owner's ask, Dec 6, 2026).
+
+A drop counts on the first close 10%+ below SPY's 52-week (252-session) closing high. After one, the next can only
+count once SPY closes at a fresh 52-week high again (so one long fall is one drop, not several). Between a drop and
+that new high the count is "waiting".
+
+Study (Dec 6, 2026, SPY closes Jan 2000 to Dec 4, 2026, research test 337): 11 drops (2000, 2008, 2010, 2011, 2015,
+2018 twice, 2020, 2022, 2025, Nov 20 2026). The yearly counts fit a Poisson distribution (years with no drop 17 vs
+17.7 expected, one drop 8 vs 6.8, two 1 vs 1.3), so drops come at a steady average rate with no memory: about 0.64 a
+year counted over the time a drop could start (SPY was 'armed' 64% of days). Poisson then gives the chance of at least
+one in t years as 1 - exp(-0.64 t). From days within 2% of the high it said 15% / 27% / 47% within 3 / 6 / 12
+months; what happened was 12% / 26% / 49%. A 10% fall below that day's own close: 8% / 18% / 30%. It gives the
+odds, not the timing. By VIX on near-high days, 6 months: under 13 22%, 13-16 25%, 16-20 33%, 20+ 32% (few
+episodes, so weak). Time since the last drop did not raise the odds (4+ years: 8%): no 'overdue' effect.
+"""
+import math
+
+RATE = 0.636          # drops a year while armed (11 over 17.3 armed years, 2000-2026)
+DROP = 0.10
+NEAR = 0.02
+HORIZONS = ((3, 63), (6, 126), (12, 252))           # months, sessions
+HIST = {3: 0.12, 6: 0.26, 12: 0.49}                 # what happened from near-high days, 2000-2026
+HIST_CLOSE = {3: 0.08, 6: 0.18, 12: 0.30}           # 10% below that day's own close
+VIX6 = ((0, 13, 0.22), (13, 16, 0.25), (16, 20, 0.33), (20, 999, 0.32))   # 6-month odds by VIX, near-high days
+PAST = (('2000', -0.34), ('2008', -0.51), ('2010', -0.16), ('2011', -0.19), ('2015', -0.13), ('2018', -0.10),
+        ('2018', -0.19), ('2020', -0.34), ('2022', -0.24), ('2025', -0.19), ('2026', -0.11))   # 11 drops, worst fall
+
+
+def poisson(months, rate=RATE):
+    """Chance of at least one drop within `months`."""
+    return 1 - math.exp(-rate * months / 12)
+
+
+def _filled(px, calendar):
+    out, last = [], None
+    for d in calendar:
+        v = px.get(d)
+        if v:
+            last = v
+        out.append(last)
+    return out
+
+
+def reading(spy_px, vix_px, calendar, k):
+    """The state at calendar[k] ({date: close} inputs), or None with under a year of SPY closes."""
+    c = _filled(spy_px, calendar[:k + 1])
+    first = next((i for i, x in enumerate(c) if x), None)
+    if first is None or k - first < 251:
+        return None
+    armed, last_drop, last_hi = True, None, None
+    for i in range(first + 251, k + 1):
+        hi = max(c[max(first, i - 251):i + 1])
+        if c[i] >= hi:
+            last_hi = i
+        if armed and c[i] <= hi * (1 - DROP):
+            armed, last_drop = False, i
+        elif not armed and c[i] >= hi:
+            armed = True
+    win = c[k - 251:k + 1]
+    hi = max(win)
+    hi_k = k - 251 + max(i for i, x in enumerate(win) if x == hi)
+    dd = c[k] / hi - 1
+    v = vix_px.get(calendar[k]) if vix_px else None
+    if v is None and vix_px:
+        prior = [d for d in vix_px if d <= calendar[k]]
+        v = vix_px[max(prior)] if prior else None
+    v6 = next((p for lo, hi_, p in VIX6 if v is not None and lo <= v < hi_), None)
+    drop_low = min(c[last_drop:k + 1]) if last_drop is not None else None
+    peak_before = max(c[max(first, last_drop - 251):last_drop + 1]) if last_drop is not None else None
+    return dict(date=calendar[k], close=round(c[k], 2), high=round(hi, 2), highDate=calendar[hi_k], dd=round(dd, 4),
+                armed=armed, near=dd >= -NEAR, vix=None if v is None else round(v, 2), vix6=v6,
+                lastDrop=None if last_drop is None else calendar[last_drop],
+                lastDropDepth=None if drop_low is None else round(drop_low / peak_before - 1, 4),
+                toNewHigh=round(hi / c[k] - 1, 4),
+                odds={m: round(poisson(m), 3) for m, _ in HORIZONS}, hist=HIST, histClose=HIST_CLOSE, rate=RATE)
