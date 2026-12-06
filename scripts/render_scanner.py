@@ -5900,6 +5900,7 @@ DROPODDS_CSS = '''
 .dropodds { padding: 16px 20px; }
 .dropodds .do-head { margin: 0 0 10px; line-height: 1.5; }
 .dropodds .do-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 10px 0; }
+.dropodds .do-tiles.short { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .dropodds .do-tile { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; min-width: 0; }
 .dropodds .do-tile .k { font-size: .72rem; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
 .dropodds .do-tile .v { font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; }
@@ -5913,7 +5914,7 @@ DROPODDS_CSS = '''
 .dropodds li { margin: 4px 0; line-height: 1.45; }
 .dropodds .do-past { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
 .dropodds .do-past span { border: 1px solid var(--border); border-radius: 6px; padding: 2px 7px; font-variant-numeric: tabular-nums; }
-@media (max-width: 520px) { .dropodds .do-tiles { gap: 6px; } .dropodds .do-tile { padding: 8px; } .dropodds .do-tile .v { font-size: 1.2rem; } }
+@media (max-width: 520px) { .dropodds .do-tiles.short { grid-template-columns: repeat(2, minmax(0, 1fr)); } .dropodds .do-tiles { gap: 6px; } .dropodds .do-tile { padding: 8px; } .dropodds .do-tile .v { font-size: 1.2rem; } }
 '''
 
 
@@ -5951,6 +5952,24 @@ def dropodds_html(scan):
     tiles = ''.join(
         f'<div class="do-tile"><div class="k">{lead}within {m} months</div><div class="v">{p(odds[m])}</div>'
         f'<div class="s">it happened {p(dz.HIST[m])} of the time</div></div>' for m, _ in dz.HORIZONS)
+    def p1(x):
+        return f'{x * 100:.1f}%'
+    PL = R.get('plan') or None
+    short_t = [(f'SPY 10% drop{"" if R["armed"] else " (from its new high)"}: within {nm}', p1(dz.poisson_days(n)),
+                f'it happened {p1(dz.SHORT_HIST[n])}') for nm, n in dz.SHORT]
+    if PL:
+        wait_ = PL.get('since') is None
+        short_t += [(f'Plan 10% fall{" (from its next high)" if wait_ else ""}: within {nm}', p1(dz.poisson_days(n, dz.PLAN_RATE)),
+                     f'it happened {p1(dz.PLAN_SHORT_HIST[n])}') for nm, n in dz.SHORT]
+    short = ''.join(f'<div class="do-tile"><div class="k">{_e(k)}</div><div class="v">{v}</div><div class="s">{t}</div></div>' for k, v, t in short_t)
+    short = f'<div class="do-tiles short">{short}</div>'
+    if PL and PL.get('since') is None:
+        short += (f'<p class="do-head muted">The plan is {-PL["dd"] * 100:.0f}% below its high after a 10% fall, so its count restarts at its next '
+                  'new high. Short odds come from the same steady rates (SPY 0.63 a year, the plan 3.1 a year while a new fall can start); '
+                  'right at a high they ran lower (SPY 0.2% / 2.8%, the plan 2.4% / 18% for 1 week / 1 month).</p>')
+    else:
+        short += ('<p class="do-head muted">Short odds come from the same steady rates (SPY 0.63 a year, the plan 3.1 a year while a new fall '
+                  'can start); right at a high they ran lower (SPY 0.2% / 2.8%, the plan 2.4% / 18% for 1 week / 1 month).</p>')
     vix = ''
     if R['armed'] and R.get('vix') is not None and R.get('vix6') is not None:
         band = next(f'{lo}–{hi}' if hi < 999 else f'{lo}+' for lo, hi, x in dz.VIX6 if lo <= R['vix'] < hi)
@@ -6018,7 +6037,7 @@ def dropodds_html(scan):
            '<li>Information only: the plan doesn’t read this. Research test 337 (Dec 6, 2026), SPY closes Jan 2000 to Dec 4, 2026.</li>'
            '</ul></details>')
     return (f'<style>{DROPODDS_CSS}</style><p class="section-label">Odds of a 10% SPY drop <span class="hint">Poisson model on SPY since 2000 · '
-            f'information only</span></p><div class="card dropodds"><p class="do-head">{tag}</p><p class="do-head">{line}</p><div class="do-tiles">{tiles}</div>{vix}{storm}{jumpy}{vfade}{how}</div>')
+            f'information only</span></p><div class="card dropodds"><p class="do-head">{tag}</p><p class="do-head">{line}</p><div class="do-tiles">{tiles}</div>{short}{vix}{storm}{jumpy}{vfade}{how}</div>')
 
 
 STORY_PATH = os.path.join(ROOT, 'data', 'story_log.json')
