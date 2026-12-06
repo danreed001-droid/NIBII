@@ -22,6 +22,18 @@ HORIZONS = ((3, 63), (6, 126), (12, 252))           # months, sessions
 HIST = {3: 0.12, 6: 0.26, 12: 0.49}                 # what happened from near-high days, 2000-2026
 HIST_CLOSE = {3: 0.08, 6: 0.18, 12: 0.30}           # 10% below that day's own close
 VIX6 = ((0, 13, 0.22), (13, 16, 0.25), (16, 20, 0.33), (20, 999, 0.32))   # 6-month odds by VIX, near-high days
+# sessions from each past drop day to SPY's next close at a new 52-week high (Dec 6, 2026 study, research test 344)
+RECOVER = (846, 443, 117, 126, 163, 123, 81, 114, 321, 72)
+RECOVER_H = ((1, 21), (3, 63), (6, 126), (12, 252))
+
+
+def recovery(elapsed):
+    """[(months, hits, of)]: of the past drops still short of a new high `elapsed` sessions after the drop day, how many
+    reached one within each horizon from here."""
+    alive = [x for x in RECOVER if x > elapsed]
+    return [(m, sum(1 for x in alive if x <= elapsed + h), len(alive)) for m, h in RECOVER_H]
+
+
 PAST = (('2000', -0.34), ('2008', -0.51), ('2010', -0.16), ('2011', -0.19), ('2015', -0.13), ('2018', -0.10),
         ('2018', -0.19), ('2020', -0.34), ('2022', -0.24), ('2025', -0.19), ('2026', -0.11))   # 11 drops, worst fall
 
@@ -72,4 +84,6 @@ def reading(spy_px, vix_px, calendar, k):
                 lastDrop=None if last_drop is None else calendar[last_drop],
                 lastDropDepth=None if drop_low is None else round(drop_low / peak_before - 1, 4),
                 toNewHigh=round(hi / c[k] - 1, 4),
+                sinceDrop=None if last_drop is None or armed else k - last_drop,
+                recover=None if last_drop is None or armed else recovery(k - last_drop),
                 odds={m: round(poisson(m), 3) for m, _ in HORIZONS}, hist=HIST, histClose=HIST_CLOSE, rate=RATE)
