@@ -82,3 +82,21 @@ def test_storm_level():
     r = dropodds.reading(px, {c[-1]: 29.7}, c, 399)
     h = rs.dropodds_html({'dropOdds': r})
     assert 'Storm level: stormy' in h and '4.6%' in h and '6.7%' in h
+
+
+def test_jumpiness():
+    c = cal(60)
+    assert dropodds.jumpiness([[d, 100.0] for d in c[:10]]) is None
+    calm = dropodds.jumpiness([[d, 100 * 1.001 ** i] for i, d in enumerate(c)])
+    assert calm['level'] == 'calm' and calm['fall1m'] == 0.11 and calm['vol'] < 0.01
+    wild = dropodds.jumpiness([[d, 100 * (1.05 if i % 2 else 1.0)] for i, d in enumerate(c)])
+    assert wild['level'] == 'wild' and wild['fall1m'] == 0.35 and wild['flat'] == 0
+    from scripts import render_scanner as rs
+    px = {d: 100 * 1.001 ** i for i, d in enumerate(cal(400))}
+    r = dropodds.reading(px, {}, cal(400), 399)
+    r['jumpy'] = dict(wild, vol=0.38)
+    h = rs.dropodds_html({'dropOdds': r})
+    assert 'Plan jumpiness: wild' in h and '38% a year' in h and '34%+' in h and 'sat out' not in h
+    r['jumpy'] = dict(calm, flat=15)
+    h = rs.dropodds_html({'dropOdds': r})
+    assert 'Plan jumpiness: calm' in h and 'under 16%' in h and 'sat out most of that month' in h

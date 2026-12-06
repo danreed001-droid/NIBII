@@ -5971,6 +5971,17 @@ def dropodds_html(scan):
                  f'within a month by a −5% day {W["day5"] * 100:.1f}% of the time and by a 10% fall {W["fall10"] * 100:.1f}% of the time '
                  '<span class="muted">(VIX under 13: 0% and 0.5%; above 40: 33% and 31%). Every −5% day since 1990 came with the VIX '
                  'already 23 or higher the day before, so the crash days come in storms; the first leg down can still start from calm.</span></p>')
+    jumpy = ''
+    J = R.get('jumpy')
+    if J:
+        band = f'under {J["hi"] * 100:.0f}%' if J['lo'] == 0 else f'{J["lo"] * 100:.0f}–{J["hi"] * 100:.0f}%' if J['hi'] < 99 else f'{J["lo"] * 100:.0f}%+'
+        cash = (' <span class="muted">The plan sat out most of that month (in cash or a haven), so its swings are small now; the odds were '
+                'measured while it was in stocks.</span>') if J.get('flat', 0) >= dz.JUMPY_N // 2 else ''
+        jumpy = (f'<p class="do-head"><b>Plan jumpiness: {J["level"]}</b> (its daily swings over the last month, {J["vol"] * 100:.0f}% a year). '
+                 f'When the plan’s swings were {band}, a 10% fall in the plan followed within a month {p(J["fall1m"])} of the time '
+                 '<span class="muted">(calmest fifth, under 16%: 11%; wildest, 34%+: 35%). Stepping aside or scaling down on it cost '
+                 'more than it saved in every version tested, because the wild spells carry the big gains too, so it is a heads-up only.</span>'
+                 f'{cash}</p>')
     past = ''.join(f'<span>{y} <b class="neg">−{-x * 100:.0f}%</b></span>' for y, x in dz.PAST)
     vtab = ', '.join((f'under {hi}' if lo == 0 else f'{lo}–{hi}' if hi < 999 else f'{lo}+') + f': {p(x)}' for lo, hi, x in dz.VIX6)
     how = ('<details><summary>How this works and its limits (Poisson model)</summary><ul>'
@@ -5990,7 +6001,7 @@ def dropodds_html(scan):
            '<li>Information only: the plan doesn’t read this. Research test 337 (Dec 6, 2026), SPY closes Jan 2000 to Dec 4, 2026.</li>'
            '</ul></details>')
     return (f'<style>{DROPODDS_CSS}</style><p class="section-label">Odds of a 10% SPY drop <span class="hint">Poisson model on SPY since 2000 · '
-            f'information only</span></p><div class="card dropodds"><p class="do-head">{tag}</p><p class="do-head">{line}</p><div class="do-tiles">{tiles}</div>{vix}{storm}{how}</div>')
+            f'information only</span></p><div class="card dropodds"><p class="do-head">{tag}</p><p class="do-head">{line}</p><div class="do-tiles">{tiles}</div>{vix}{storm}{jumpy}{how}</div>')
 
 
 STORY_PATH = os.path.join(ROOT, 'data', 'story_log.json')

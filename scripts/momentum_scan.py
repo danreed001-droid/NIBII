@@ -1746,6 +1746,8 @@ def main():
         dataIssues=data_issues)
     try:   # the odds of a 10% SPY drop (information only, mtl/dropodds.py; owner's ask, Dec 6, 2026)
         payload['dropOdds'] = dropodds.reading(prices['SPY'], vix_px, calendar, K)
+        if payload['dropOdds'] is not None:   # the plan's own jumpiness (research test 352)
+            payload['dropOdds']['jumpy'] = dropodds.jumpiness(plans['rotation'])
     except Exception as e:
         print(f"  drop odds failed: {e}", file=sys.stderr)
     try:   # sector and theme RSI, shown above the news on the scanner page (information only, mtl/sector_rsi.py)
