@@ -141,3 +141,24 @@ def test_short_window_tiles():
     r['plan'] = dict(since=40, dd=-0.01)
     h = rs.dropodds_html({'dropOdds': r})
     assert 'Plan 10% fall: within 1 week' in h and '6.0%' in h and 'restarts' not in h
+
+
+def test_distance_close_and_up_lines():
+    assert dropodds.dist_odds(-0.07) == (0.110, 0.225, 0.399, 0.514) and dropodds.dist_odds(-0.12) is None
+    assert dropodds.up_odds(35)['m3'] == 0.553 and dropodds.up_odds(12)['m5'] == 0.0 and dropodds.up_odds(None) is None
+    from scripts import render_scanner as rs
+    c = cal(400)
+    px = {d: 100 * 1.001 ** i for i, d in enumerate(c)}
+    px[c[-1]] = px[c[-2]] * 0.93   # 7% under the high, still counting
+    r = dropodds.reading(px, {c[-1]: 35.0}, c, 399)
+    assert r['armed'] and r['dist'][1] == 0.225 and r['up']['lo'] == 30 and r['rally'] is None
+    h = rs.dropodds_html({'dropOdds': r})
+    assert 'From where SPY is now' in h and '6–8%' in h and '22.5%' in h
+    assert '10% below today’s close' in h and '12 months 37.4%' in h
+    assert 'Big up days' in h and '55.3%' in h and '9.5%' in h and '52-week low' not in h
+    # a fall to a new 52-week low arms the rally odds
+    down = {d: 100 * 0.999 ** i for i, d in enumerate(c)}
+    r = dropodds.reading(down, {c[-1]: 45.0}, c, 399)
+    assert r['rally'] and r['rally']['lowDate'] == c[-1] and r['dist'] is None
+    h = rs.dropodds_html({'dropOdds': r})
+    assert 'a 10% rally means a close above' in h and '1 month 47%' in h

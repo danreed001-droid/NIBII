@@ -120,6 +120,37 @@ PLAN_RATE = 3.11
 PLAN_SHORT_HIST = {5: 0.062, 21: 0.238}
 
 
+# distance-aware odds (Dec 6, 2026 check, SPY 2000 to Nov 25, 2026): on days a drop could start, by how far SPY already was
+# below its 52-week high, the share that reached the 10% mark within 1 week / 1 month / 3 months / 6 months
+DIST = ((0.00, 0.02, (0.002, 0.028, 0.113, 0.255)), (0.02, 0.04, (0.004, 0.049, 0.153, 0.246)),
+        (0.04, 0.06, (0.019, 0.079, 0.230, 0.344)), (0.06, 0.08, (0.110, 0.225, 0.399, 0.514)),
+        (0.08, 0.10, (0.250, 0.429, 0.643, 0.679)))
+DIST_H = ('1 week', '1 month', '3 months', '6 months')
+# a close 10% below today's close (any day, SPY 2000 to Nov 25, 2026), within 1 week / 1 month / 3 / 6 / 12 months
+FROM_CLOSE = (('1 week', 0.006), ('1 month', 0.049), ('3 months', 0.164), ('6 months', 0.262), ('12 months', 0.374))
+# big up days (Dec 6, 2026 study, research test 357; S&P 500 and VIX 1990-2026): by the VIX at a close, the share of days
+# followed within 1 week / 1 month by a +3% day and by a +5% day. Not a steady-rate (Poisson) event: they bunch up in storms.
+UP = ((0, 13, 0.000, 0.004, 0.000, 0.000), (13, 16, 0.000, 0.013, 0.000, 0.003), (16, 20, 0.001, 0.030, 0.001, 0.005),
+      (20, 25, 0.027, 0.136, 0.003, 0.022), (25, 30, 0.090, 0.289, 0.009, 0.057), (30, 40, 0.231, 0.553, 0.027, 0.095),
+      (40, 999, 0.692, 0.981, 0.308, 0.543))
+# a 10% rally: the first close 10%+ above the lowest close since a new 52-week low (15 since 1991, Poisson fit: 15% / 48% / 86%
+# within 1 week / 1 month / 3 months vs 15% / 47% / 86% actual; 6 of 15 saw a lower low within 6 months)
+RALLY = (('1 week', 0.15), ('1 month', 0.47), ('3 months', 0.86))
+
+
+def dist_odds(dd):
+    """The DIST row for a fall of `dd` (negative) below the high, or None at 10%+ below."""
+    x = -dd
+    return next((r for lo, hi, r in DIST if lo <= x < hi), None)
+
+
+def up_odds(vix):
+    """{'lo', 'hi', 'w3', 'm3', 'w5', 'm5'} for a VIX level, or None."""
+    if vix is None:
+        return None
+    return next((dict(lo=lo, hi=hi, w3=a, m3=b, w5=c, m5=d) for lo, hi, a, b, c, d in UP if lo <= vix < hi), None)
+
+
 def poisson_days(sessions, rate=RATE):
     """Chance of at least one event within `sessions` trading days at `rate` a year."""
     return 1 - math.exp(-rate * sessions / 252)
@@ -147,10 +178,18 @@ def reading(spy_px, vix_px, calendar, k):
     if first is None or k - first < 251:
         return None
     armed, last_drop, last_hi = True, None, None
+    r_armed, r_low, r_low_i = False, None, None
     for i in range(first + 251, k + 1):
         hi = max(c[max(first, i - 251):i + 1])
         if c[i] >= hi:
             last_hi = i
+        if c[i] <= min(c[max(first, i - 251):i + 1]):
+            r_armed = True
+        if r_armed:
+            if r_low is None or c[i] <= r_low:
+                r_low, r_low_i = c[i], i
+            if c[i] >= r_low * 1.10:
+                r_armed, r_low, r_low_i = False, None, None
         if armed and c[i] <= hi * (1 - DROP):
             armed, last_drop = False, i
         elif not armed and c[i] >= hi:
@@ -174,4 +213,7 @@ def reading(spy_px, vix_px, calendar, k):
                 storm=storm(None if v is None else round(v, 2)),
                 sinceDrop=None if last_drop is None or armed else k - last_drop,
                 recover=None if last_drop is None or armed else recovery(k - last_drop),
-                odds={m: round(poisson(m), 3) for m, _ in HORIZONS}, hist=HIST, histClose=HIST_CLOSE, rate=RATE)
+                odds={m: round(poisson(m), 3) for m, _ in HORIZONS}, hist=HIST, histClose=HIST_CLOSE, rate=RATE,
+                dist=dist_odds(dd) if armed else None, up=up_odds(None if v is None else round(v, 2)),
+                rally=dict(low=round(r_low, 2), lowDate=calendar[r_low_i], target=round(r_low * 1.10, 2),
+                           toTarget=round(r_low * 1.10 / c[k] - 1, 4)) if r_armed else None)

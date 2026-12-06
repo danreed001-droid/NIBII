@@ -5970,6 +5970,29 @@ def dropodds_html(scan):
     else:
         short += ('<p class="do-head muted">Short odds come from the same steady rates (SPY 0.63 a year, the plan 3.1 a year while a new fall '
                   'can start); right at a high they ran lower (SPY 0.2% / 2.8%, the plan 2.4% / 18% for 1 week / 1 month).</p>')
+    near = ''
+    if R.get('dist'):
+        band = next((f'{lo * 100:.0f}–{hi * 100:.0f}%' for lo, hi, _ in dz.DIST if lo <= -dd < hi), '')
+        near = (f'<p class="do-head"><b>From where SPY is now</b> ({-dd * 100:.1f}% below the high, a 10% drop needs a close under '
+                f'${R["high"] * 0.9:,.2f}). On past days {band} below the high, that close came within '
+                + ' / '.join(dz.DIST_H) + ': ' + ' / '.join(p1(x) for x in R['dist']) + '.</p>')
+    fc = (f'<p class="do-head"><b>10% below today’s close</b> (under ${R["close"] * 0.9:,.2f}): since 2000 a close that low came within '
+          + ', '.join(f'{nm} {p1(x)}' for nm, x in dz.FROM_CLOSE) + ' <span class="muted">(every day counted, wherever SPY stood).</span></p>')
+    near += fc
+    upl = ''
+    U_ = R.get('up')
+    if U_ and R.get('vix') is not None:
+        band = f'{U_["lo"]}–{U_["hi"]}' if U_['hi'] < 999 else f'{U_["lo"]}+'
+        upl = (f'<p class="do-head"><b>Big up days</b> (VIX {R["vix"]:.1f}). Since 1990, days with the VIX at {band} were followed by a +3% day '
+               f'within 1 week {p1(U_["w3"])} and 1 month {p1(U_["m3"])} of the time, and by a +5% day {p1(U_["w5"])} and {p1(U_["m5"])}. '
+               '<span class="muted">They bunch up in storms rather than coming at a steady rate: 80% of +3% days came within a month of a −3% day, '
+               'and every +5% day had the VIX at 26 or higher the day before.</span>')
+        if R.get('rally'):
+            Q = R['rally']
+            upl += (f' SPY set a new 52-week low on {day(Q["lowDate"])} (${Q["low"]:,.2f}); a 10% rally means a close above ${Q["target"]:,.2f} '
+                    f'({Q["toTarget"] * 100:.1f}% above this close). After a new low that came within '
+                    + ', '.join(f'{nm} {p(x)}' for nm, x in dz.RALLY) + ' of the time <span class="muted">(15 since 1991; 6 of them saw a lower low within 6 months).</span>')
+        upl += '</p>'
     vix = ''
     if R['armed'] and R.get('vix') is not None and R.get('vix6') is not None:
         band = next(f'{lo}–{hi}' if hi < 999 else f'{lo}+' for lo, hi, x in dz.VIX6 if lo <= R['vix'] < hi)
@@ -6037,7 +6060,7 @@ def dropodds_html(scan):
            '<li>Information only: the plan doesn’t read this. Research test 337 (Dec 6, 2026), SPY closes Jan 2000 to Dec 4, 2026.</li>'
            '</ul></details>')
     return (f'<style>{DROPODDS_CSS}</style><p class="section-label">Odds of a 10% SPY drop <span class="hint">Poisson model on SPY since 2000 · '
-            f'information only</span></p><div class="card dropodds"><p class="do-head">{tag}</p><p class="do-head">{line}</p><div class="do-tiles">{tiles}</div>{short}{vix}{storm}{jumpy}{vfade}{how}</div>')
+            f'information only</span></p><div class="card dropodds"><p class="do-head">{tag}</p><p class="do-head">{line}</p><div class="do-tiles">{tiles}</div>{short}{near}{vix}{storm}{upl}{jumpy}{vfade}{how}</div>')
 
 
 STORY_PATH = os.path.join(ROOT, 'data', 'story_log.json')
