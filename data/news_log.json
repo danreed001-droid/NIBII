@@ -7017,5 +7017,85 @@
       "time": "Market hours",
       "vsExp": "n/a"
     }
+  },
+  {
+    "id": "2026-12-07-1-futures-slide-tesla-spacex-talks-end-nvidia",
+    "data": {
+      "addedAt": "2026-12-07",
+      "category": "Market",
+      "date": "2026-12-07",
+      "day": "Mon",
+      "direction": "Bearish",
+      "event": "US stock futures extended Friday's AI/tech sell-off: Nasdaq 100 futures fell ~1.2% and S&P 500 futures ~0.5% by 8:41 AM ET. Tesla dropped ~9% after ending merger talks with SpaceX (special committees could not agree on terms including valuation); Nvidia fell as much as 4.2% on a CBS News report of a DOJ probe tied to a former Megaspeed executive, on top of its delayed earnings filing citing material weaknesses; CoreWeave -6% on a shelf offering.",
+      "impact": "High",
+      "numbers": "NQ fut -1.2%; ES fut -0.5%; Dow fut -28 pts (-0.1%) at 8:41 ET; TSLA ~-9%; NVDA up to -4.2% premarket; CRWV ~-6%; Fri close S&P 7,297.07 (-1.47%), Nasdaq 24,186.78 (-2.37%)",
+      "order": 1,
+      "reaction": "Tech-led weakness carries into a second session; Dow holds up better than Nasdaq",
+      "region": "US",
+      "source": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+      "tickers": "SPY, S&P, QQQ, Nasdaq, TSLA, NVDA, CRWV",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-07-2-fed-meeting-week-hike-priced-cpi-thursday",
+    "data": {
+      "addedAt": "2026-12-07",
+      "category": "Fed",
+      "date": "2026-12-07",
+      "day": "Mon",
+      "direction": "Bearish",
+      "event": "Fed's two-day meeting concludes Wednesday with traders overwhelmingly pricing a quarter-point rate hike to 4.00%-4.25% (CME FedWatch), despite last week's weaker-than-expected November jobs report; President Trump posted Sunday calling for a 'giant' rate cut instead. November CPI is due Thursday and $119B of Treasury note/bond auctions are scheduled this week. Long yields hover near 5%.",
+      "impact": "High",
+      "numbers": "10Y ~5.024% (flat); 2Y ~4.804% (unch); 30Y ~5.382% (+1bp); hike to 4.00-4.25% priced; $119B auctions",
+      "order": 2,
+      "reaction": "Rates pinned near 5% ahead of an expected hike and Thursday CPI; political pressure on the Fed adds noise",
+      "region": "US",
+      "source": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+      "tickers": "TLT, 10Y, yield, Treasury, DXY, USD, dollar",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-07-3-oil-rises-us-disables-tanker-gulf-of-oman",
+    "data": {
+      "addedAt": "2026-12-07",
+      "category": "Energy",
+      "date": "2026-12-07",
+      "day": "Mon",
+      "direction": "Bearish",
+      "event": "Crude rose overnight after the U.S. disabled a commercial tanker in the Gulf of Oman, adding a geopolitical supply-risk premium.",
+      "impact": "Medium",
+      "numbers": "Brent $93.03/bbl (+1.67%); WTI $84.37/bbl (+1.77%) (overnight quotes)",
+      "order": 3,
+      "reaction": "Oil bid on Gulf shipping risk; adds to inflation worries ahead of the Fed and CPI",
+      "region": "Middle East",
+      "source": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+      "tickers": "USO, oil, XLE",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-07-4-brighthouse-terminates-4-1b-take-private",
+    "data": {
+      "addedAt": "2026-12-07",
+      "category": "Deals",
+      "date": "2026-12-07",
+      "day": "Mon",
+      "direction": "Bearish",
+      "event": "Brighthouse Financial terminated its $4.1B take-private deal with an Aquarian Capital affiliate after the buyer failed to provide binding financing commitments by the Dec. 6 deadline; the board saw 'no clear path to completing the transaction.' Other premarket movers: Capri -2.5% (Wells Fargo downgrade to Underweight), Bath & Body Works -4% (JPMorgan downgrade), GE Vernova ~-5% (JPMorgan downgrade), Eli Lilly ~+2% (obesity drug beat Zepbound head-to-head).",
+      "impact": "Low",
+      "numbers": "BHF ~-14% to $39.50; CPRI -2.5% to $16.92; BBWI -4%; GEV ~-5%; LLY ~+2%",
+      "order": 4,
+      "reaction": "Deal-break hits BHF; analyst downgrades weigh on single names",
+      "region": "US",
+      "source": "https://www.investing.com/news/stock-market-news/premarket-movers-tesla-drops-nvidia-anthropic-slides-5070738",
+      "tickers": "BHF, CPRI, BBWI, GEV, LLY",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
   }
 ]
