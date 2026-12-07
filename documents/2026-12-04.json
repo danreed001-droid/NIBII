@@ -371,7 +371,7 @@
       [
        "bear",
        "The VIX closed 21.67, +17.4% (engine ^VIX fetch; Ringside), closing near the session's highs rather than fading as it did on 3 December. A volatility spike into the weekend ahead of a hiking FOMC is a one-session headwind. Not a percentile or record, so volRegime stays 0.",
-       false
+       true
       ],
       [
        "neu",
@@ -401,7 +401,7 @@
       [
        "bear",
        "AI-spending fears drove the session: a WSJ report that OpenAI's annualised revenue run rate ended November near $50bn, flat over two months and about 20% below internal guidance (news log 2026-12-04-2), then Nvidia's 10-Q deadline passing amid its Huang-related investigation (news log 2026-12-04-6) - Nvidia -7.81% to $138.81, AMD -8.01%, Broadcom -7.82%, Oracle -9.44%, Microsoft -3.66% (Ringside Post-Bell); a late-filing (NT 10-Q) notice was reported filed after the close, which under Rule 12b-25 gives Nvidia until 9 December. The NT 10-Q lands after the close, so Monday's session opens with Nvidia's filing unresolved and the AI-spending question unanswered.",
-       false
+       true
       ],
       [
        "neu",
@@ -416,7 +416,7 @@
       [
        "bear",
        "Bitcoin fell about 7.3% to roughly $48,700, below $50,000 for the first time in two years, Ether -5.2% (news log 2026-12-04-7; MarketAlleys); Overnight the Kospi fell about 5.0% and the Nikkei 2.7% in an Asian tech rout (news log 2026-12-04-3). Risk assets outside equities broke lower together on S, and bitcoin set a two-year low - a risk-off tone carried into the weekend. Oil's fall (WTI January fell 1.43% to $83.15 and Brent February 1.41% to $91.63 (Ringside Post-Bell)) is a small offset (ES=F correlation with oil -0.39).",
-       false
+       true
       ],
       [
        "neu",
@@ -424,8 +424,8 @@
        null
       ]
      ],
-     "maturityClose": 7271.0,
-     "ret": -0.004007,
+     "maturityClose": 7228.25,
+     "ret": -0.009863,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -2490,8 +2490,8 @@
        null
       ]
      ],
-     "maturityClose": 105.90625,
-     "ret": -0.000148,
+     "maturityClose": 106.015625,
+     "ret": 0.000885,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5078,8 +5078,8 @@
        null
       ]
      ],
-     "maturityClose": 3788.39990234375,
-     "ret": -0.008298,
+     "maturityClose": 3802.0,
+     "ret": -0.004738,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7114,8 +7114,8 @@
        null
       ]
      ],
-     "maturityClose": 104.6989974975586,
-     "ret": -0.002344,
+     "maturityClose": 104.66999816894531,
+     "ret": -0.00262,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -9152,7 +9152,7 @@
       [
        "bear",
        "The VIX closed 21.67, +17.4% (engine ^VIX fetch; Ringside); RVX closed 20.87 on 3 December (FRED RVXCLS), up from 20.16. Index-level volatility jumping into the weekend is a one-session headwind for all equities.",
-       false
+       true
       ],
       [
        "neu",
@@ -9205,8 +9205,8 @@
        null
       ]
      ],
-     "maturityClose": 2764.5,
-     "ret": -0.003532,
+     "maturityClose": 2727.0,
+     "ret": -0.017049,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11199,8 +11199,8 @@
        null
       ]
      ],
-     "maturityClose": 26615.25,
-     "ret": -0.011504,
+     "maturityClose": 26477.0,
+     "ret": -0.016639,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,

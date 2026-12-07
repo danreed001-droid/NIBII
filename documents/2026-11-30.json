@@ -433,7 +433,7 @@
       [
        "bear",
        "Narrow breadth is the more informative reading over a week, and it is one-sided. The session produced 313 decliners to 187 advancers on a 0.65% index gain, with the equal-weight RSP down 0.31%, the MidCap 400 down 0.19% and the SmallCap 600 down 0.41%, and six of eleven sectors red. The 27 November session was the mirror image - 406 advancers to 94 decliners, all eleven sectors green - which is precisely the point: two consecutive up sessions with opposite internals, the more recent one being the narrow one. The measure that would resolve this over five sessions - the percentage of members above their 50- and 200-day averages - is in open vendor conflict and is not voted: ChartRow has 53% above the 200-day on 23 November, StreetStats 59.6% above the 50-day and 58.2% above the 200-day on 25 November, and CondorEdge 5% and 34% on 26 November for a different universe, with no reading dated 30 November. That conflict is recorded in nullInputs. What is datable is a cap-size cascade running Nasdaq Composite +1.45%, S&P 500 +0.65%, Dow +0.10%, Russell 2000 +0.03%, RSP -0.31%, SmallCap 600 -0.41%, and an index that fell 3.1% over the month. A 5-day negative.",
-       false
+       true
       ],
       [
        "bull",
@@ -473,7 +473,7 @@
       [
        "bear",
        "The 5-session window is the densest first-tier data block of the quarter and it is voted as an event-risk negative rather than a forecast. Inside it: the final S&P Global Manufacturing PMI, ISM Manufacturing, JOLTS and Construction Spending on 1 December; ADP on 2 December; ISM Services and jobless claims on 3 December; the November employment report at 8:30am on 4 December, with a consensus of 90,000 against October's 165,000 and unemployment expected unchanged at 4.1% on an LSEG poll of economists; and a 3-year note auction on Monday 7 December, the maturity date, announced on 3 December (Treasury tentative auction schedule). Four first-tier releases and new front-end supply in five sessions, with a payrolls consensus that has been halved from October's print and a 25bp hike roughly fully priced for the following week. The reason this is a negative rather than a neutral is that not one member of that set is a potential easing of the policy path: a hot print adds to a January probability already at 54%, and a soft one reads as the first crack in an economy the Fed is hiking into. Bear.",
-       false
+       true
       ],
       [
        "bull",
@@ -491,11 +491,11 @@
        null
       ]
      ],
-     "maturityClose": 7271.0,
-     "ret": -0.013232,
-     "correct": true,
+     "maturityClose": 7228.25,
+     "ret": -0.019034,
+     "correct": false,
      "shadowCorrect": false,
-     "preReversionCorrect": true,
+     "preReversionCorrect": false,
      "settlementNote": "graded against ES=F",
      "provisional": true
     },
@@ -2582,8 +2582,8 @@
        null
       ]
      ],
-     "maturityClose": 105.90625,
-     "ret": -0.002942,
+     "maturityClose": 106.015625,
+     "ret": -0.001912,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5168,8 +5168,8 @@
        false
       ]
      ],
-     "maturityClose": 3788.39990234375,
-     "ret": 0.036243,
+     "maturityClose": 3802.0,
+     "ret": 0.039963,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -7255,8 +7255,8 @@
        false
       ]
      ],
-     "maturityClose": 104.6989974975586,
-     "ret": 0.003364,
+     "maturityClose": 104.66999816894531,
+     "ret": 0.003086,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -9385,8 +9385,8 @@
        null
       ]
      ],
-     "maturityClose": 2764.5,
-     "ret": 0.001413,
+     "maturityClose": 2727.0,
+     "ret": -0.012171,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -11351,7 +11351,7 @@
       [
        "bear",
        "Credit has not confirmed the move and over a week the level is the informative reading, even for the least credit-sensitive index here. The ICE BofA US high-yield option-adjusted spread at 3.68% on 27 November is 45 basis points wider than 13 November's 3.23%, and the 25 and 26 November prints of 3.77% were the widest official closes since 1 May 2025; no observation dated 30 November exists. On the session high yield moved four hundredths of a percent (JNK +0.04%, HYG +0.01%) against a 1.45% Nasdaq Composite gain, and investment grade was flat at LQD -0.03%. This is deliberately a weak vote rather than a strong one: the Nasdaq-100's members are overwhelmingly net cash, so high-yield spreads are a risk-appetite proxy here rather than a funding cost, and the honest offset is that the 27 November observation was taken after the 5.60% equity week and tightened 9bp. A weak 5-day negative.",
-       false
+       true
       ],
       [
        "neu",
@@ -11399,8 +11399,8 @@
        null
       ]
      ],
-     "maturityClose": 26615.25,
-     "ret": -0.021201,
+     "maturityClose": 26477.0,
+     "ret": -0.026286,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
