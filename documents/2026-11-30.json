@@ -491,8 +491,8 @@
        null
       ]
      ],
-     "maturityClose": 7295.5,
-     "ret": -0.009907,
+     "maturityClose": 7271.75,
+     "ret": -0.01313,
      "correct": true,
      "shadowCorrect": false,
      "preReversionCorrect": true,
@@ -2582,8 +2582,8 @@
        null
       ]
      ],
-     "maturityClose": 105.859375,
-     "ret": -0.003383,
+     "maturityClose": 105.96875,
+     "ret": -0.002354,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5168,8 +5168,8 @@
        false
       ]
      ],
-     "maturityClose": 3794.199951171875,
-     "ret": 0.037829,
+     "maturityClose": 3779.300048828125,
+     "ret": 0.033754,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -7197,7 +7197,7 @@
       [
        "bull",
        "The dollar rose against six of seven majors on S and the exception is explained by a named domestic policy action, which makes this the cleanest cross-sectional fact available for the asset. EUR/USD -0.49% to 1.0885, touching 1.0881, its weakest in roughly 20 months; GBP/USD -0.10% to 1.3086; USD/JPY +0.01% to 159.57; USD/BRL +0.97% to 5.568. The exception is USD/KRW at -0.98% to 1,324.8, on Korea's agreement to expand its roughly 10-11 trillion won Stock Market Stabilization Fund and a 6.21% Kospi session. Over five sessions, broad participation matters more than any single pair: a dollar rally carried by the whole basket rather than by one cross is harder to unwind than one driven by a single idiosyncratic move. A 5-day positive.",
-       true
+       false
       ],
       [
        "neu",
@@ -7212,12 +7212,12 @@
       [
        "bull",
        "The rate configuration favours the dollar over this horizon and the dollar is the one asset here with a positive big-day sign. The 2-year is at 4.74% after rising 5bp on S and 15bp over November, and on the big-2Y-day subset the dollar carries +0.407, the only positive of the six assets. The window carries the November employment report on 4 December and the 3-year note auction on Monday 7 December - the maturity date - announced 3 December from the Treasury's own tentative schedule, both of which act on the front end the dollar is most sensitive to. Two honest offsets: the dollar's dominant measured driver is the 10-year at +0.470 and the 10-year FELL 1bp on S while the 30-year fell 2bp, so the dominant channel is not confirming; and 2s10s at 19bp from 25bp is a flattening curve, which if it continued to inversion would eventually argue the other way for a carry trade. A 5-day positive.",
-       true
+       false
       ],
       [
        "bull",
        "The policy case survives this window because the part of it that can still move is inside the window. A December hike is fully priced - CME FedWatch at no room above at least 25bp with 1.6% odds of 50bp, Kalshi 97% hike / 2% hold / 1% cut on 30 November - so December itself has no upside left. January, by contrast, sits at 54% on Polymarket, with room in both directions, and everything inside this window feeds it: ISM Manufacturing and JOLTS, ADP, ISM Services, and the November employment report on 4 December. The September median dot put year-end 2026 at 4.1%, exactly one more hike, so a second hike is not yet in the dots. CNBC attributes the index's 2.4% November gain, its strongest since July 2025, directly to tighter-Fed bets. Two honest offsets: the asymmetry cuts both ways, since a soft payroll print lowers a January probability that is the only live source of further carry; and no ECB or Bank of Japan information dated at or before S was obtainable, so the divergence half of the trade is not asserted here (nullInputs). A 5-day positive.",
-       true
+       false
       ],
       [
        "bear",
@@ -7247,19 +7247,19 @@
       [
        "bull",
        "The whole tape dated to S is consistent with dollar strength, across currencies, commodities and crypto. EUR/USD at a roughly 20-month low near 1.0881 and USD/JPY at 159.57 just under 160 with the Japanese 10-year at 2.675%; gold -0.34% in futures, silver -0.58%, copper -1.00% and WTI -0.82% to $82.40, part of a 21% November decline that is the steepest monthly drop since March 2020; bitcoin -2.07% to about $58,494 after a 22-25% November with record spot-ETF outflows of $5.78 billion. Over five sessions, a commodity complex that falls while the dollar rises and a crypto complex in record outflow are the pattern a strengthening reserve currency produces. Two honest offsets: US equities rose on the session, which does not fit a pure risk-off dollar bid; and the dollar's measured oil correlation is only +0.167, well below the 0.40 dominance cut, so the commodity leg is a pattern rather than a measured channel - the one measured dominant driver, the 10-year at +0.470, moved against the dollar on S. A 5-day positive.",
-       true
+       false
       ],
       [
        "bull",
        "Weekly structure is uptrend - last labeled swings: HL/HL/HH/HL.",
-       true
+       false
       ]
      ],
-     "maturityClose": 104.93000030517578,
-     "ret": 0.005577,
-     "correct": true,
-     "shadowCorrect": true,
-     "preReversionCorrect": true,
+     "maturityClose": 104.6780014038086,
+     "ret": 0.003163,
+     "correct": false,
+     "shadowCorrect": false,
+     "preReversionCorrect": false,
      "settlementNote": "graded against DX-Y.NYB",
      "provisional": true
     },
@@ -9385,8 +9385,8 @@
        null
       ]
      ],
-     "maturityClose": 2768.60009765625,
-     "ret": 0.002898,
+     "maturityClose": 2764.699951171875,
+     "ret": 0.001485,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -11399,8 +11399,8 @@
        null
       ]
      ],
-     "maturityClose": 26846.25,
-     "ret": -0.012706,
+     "maturityClose": 26627.5,
+     "ret": -0.020751,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
