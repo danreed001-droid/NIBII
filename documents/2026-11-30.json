@@ -491,13 +491,12 @@
        null
       ]
      ],
-     "maturityClose": 7228.25,
-     "ret": -0.019034,
+     "maturityClose": 7239.5,
+     "ret": -0.017507,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against ES=F",
-     "provisional": true
+     "settlementNote": "graded against ES=F"
     },
     {
      "h": 10,
@@ -2582,13 +2581,12 @@
        null
       ]
      ],
-     "maturityClose": 106.015625,
-     "ret": -0.001912,
+     "maturityClose": 106.109375,
+     "ret": -0.00103,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ZN=F",
-     "provisional": true
+     "settlementNote": "graded against ZN=F"
     },
     {
      "h": 10,
@@ -5168,13 +5166,12 @@
        false
       ]
      ],
-     "maturityClose": 3802.0,
-     "ret": 0.039963,
+     "maturityClose": 3800.0,
+     "ret": 0.039416,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against GC=F",
-     "provisional": true
+     "settlementNote": "graded against GC=F"
     },
     {
      "h": 10,
@@ -7255,13 +7252,12 @@
        false
       ]
      ],
-     "maturityClose": 104.66999816894531,
-     "ret": 0.003086,
+     "maturityClose": 104.70999908447266,
+     "ret": 0.003469,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against DX-Y.NYB",
-     "provisional": true
+     "settlementNote": "graded against DX-Y.NYB"
     },
     {
      "h": 10,
@@ -9385,13 +9381,12 @@
        null
       ]
      ],
-     "maturityClose": 2727.0,
-     "ret": -0.012171,
+     "maturityClose": 2728.5,
+     "ret": -0.011628,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against RTY=F",
-     "provisional": true
+     "settlementNote": "graded against RTY=F"
     },
     {
      "h": 10,
@@ -11351,7 +11346,7 @@
       [
        "bear",
        "Credit has not confirmed the move and over a week the level is the informative reading, even for the least credit-sensitive index here. The ICE BofA US high-yield option-adjusted spread at 3.68% on 27 November is 45 basis points wider than 13 November's 3.23%, and the 25 and 26 November prints of 3.77% were the widest official closes since 1 May 2025; no observation dated 30 November exists. On the session high yield moved four hundredths of a percent (JNK +0.04%, HYG +0.01%) against a 1.45% Nasdaq Composite gain, and investment grade was flat at LQD -0.03%. This is deliberately a weak vote rather than a strong one: the Nasdaq-100's members are overwhelmingly net cash, so high-yield spreads are a risk-appetite proxy here rather than a funding cost, and the honest offset is that the 27 November observation was taken after the 5.60% equity week and tightened 9bp. A weak 5-day negative.",
-       true
+       false
       ],
       [
        "neu",
@@ -11399,13 +11394,12 @@
        null
       ]
      ],
-     "maturityClose": 26477.0,
-     "ret": -0.026286,
+     "maturityClose": 26631.0,
+     "ret": -0.020622,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against NQ=F",
-     "provisional": true
+     "settlementNote": "graded against NQ=F"
     },
     {
      "h": 10,
