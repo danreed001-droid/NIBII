@@ -7097,5 +7097,65 @@
       "time": "Pre-market",
       "vsExp": "n/a"
     }
+  },
+  {
+    "id": "2026-12-08-1-futures-rebound-chips-lead-ahead-of-fomc",
+    "data": {
+      "addedAt": "2026-12-08",
+      "category": "Market",
+      "date": "2026-12-08",
+      "day": "Tue",
+      "direction": "Bullish",
+      "event": "US stock futures rebounded after two straight tech-led selloffs (S&P -1.5% Fri, -1.0% Mon), with chip and memory names leading a short-covering bounce: SK Hynix +4%, AMD/Micron/SanDisk ~+3%, Nvidia ~+1% after a 16%+ four-session slide on its delayed 10-Q (due Wednesday). Europe opened higher (Euro STOXX 50 ~+0.8%, DAX ~+0.6%); Shanghai +1.1%, Hong Kong +0.9%.",
+      "impact": "High",
+      "numbers": "S&P 500 fut +0.55%; Nasdaq 100 fut +0.89%; Dow fut +0.27% (early snapshot); S&P closed Mon 7,222.54, Nasdaq 23,826.04",
+      "order": 1,
+      "reaction": "Relief bounce in tech/semis ahead of Fed decision",
+      "region": "US",
+      "source": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-futures-rise-before-the-fed-meeting-after-two-tech-sell-offs/",
+      "tickers": "SPY, S&P, QQQ, Nasdaq, NVDA, AMD, MU, SNDK",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-08-2-fomc-begins-hike-expected-10y-above-5pct",
+    "data": {
+      "addedAt": "2026-12-08",
+      "category": "Fed",
+      "date": "2026-12-08",
+      "day": "Tue",
+      "direction": "Bearish",
+      "event": "The Fed's final two-day FOMC meeting of 2026 begins today; markets widely expect a 25 bp hike to 4.00%-4.25% Wednesday with new projections/dot plot. Treasury yields rose across the curve with the 10-year holding above 5%. Data today: NFIB small-business optimism, October trade balance, ADP weekly; November CPI due Thursday.",
+      "impact": "High",
+      "numbers": "2Y 4.82%; 10Y ~5.02%; 30Y 5.38%; expected target range 4.00%-4.25%",
+      "order": 2,
+      "reaction": "Yields edge higher into decision",
+      "region": "US",
+      "source": "https://tradingkey.com/analysis/stocks/us-stocks/262339538-us-pre-market-spcx-anthropic-nvidia-ai-fomc-tradingkey",
+      "tickers": "TLT, 10Y, yield, Treasury, DXY, USD",
+      "time": "Pre-market",
+      "vsExp": "25 bp hike priced (CME FedWatch leading outcome)"
+    }
+  },
+  {
+    "id": "2026-12-08-3-oil-falls-fourth-session-brent-89",
+    "data": {
+      "addedAt": "2026-12-08",
+      "category": "Energy",
+      "date": "2026-12-08",
+      "day": "Tue",
+      "direction": "Mixed",
+      "event": "Crude fell for a fourth straight session, with Brent at its lowest since Nov. 24 and WTI at its lowest since Nov. 25, easing some inflation pressure ahead of the Fed and CPI.",
+      "impact": "Medium",
+      "numbers": "Brent $89.34 (-0.61%, -55c); WTI $81.01 (-0.71%, -58c); Mon settle Brent $89.89, WTI $81.59",
+      "order": 3,
+      "reaction": "Energy prices drift lower",
+      "region": "Global",
+      "source": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-futures-rise-before-the-fed-meeting-after-two-tech-sell-offs/",
+      "tickers": "Brent, WTI, USO, XLE",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
   }
 ]
