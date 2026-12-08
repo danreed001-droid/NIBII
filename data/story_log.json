@@ -1190,6 +1190,92 @@
     "Wed Dec 9: Fed rate decision (2pm ET)"
    ],
    "by": "script"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Stocks slip 1.0%",
+   "tape": [
+    {
+     "t": "SPY",
+     "n": "S&P 500",
+     "pct": -0.0095,
+     "close": 721.14
+    },
+    {
+     "t": "QQQ",
+     "n": "Nasdaq-100",
+     "pct": -0.0157
+    },
+    {
+     "t": "RSP",
+     "n": "Equal-weight S&P",
+     "pct": -0.0091
+    }
+   ],
+   "facts": [
+    "SPY is 7.4% under its 1-year high (Tue Oct 6, 2026).",
+    "134 of 503 S&P 500 stocks rose."
+   ],
+   "up": [
+    {
+     "t": "COIN",
+     "n": "Coinbase",
+     "pct": 0.0792
+    },
+    {
+     "t": "CHTR",
+     "n": "Charter Communications",
+     "pct": 0.0647
+    },
+    {
+     "t": "DASH",
+     "n": "DoorDash",
+     "pct": 0.0537
+    }
+   ],
+   "down": [
+    {
+     "t": "SNDK",
+     "n": "Sandisk",
+     "pct": -0.1135
+    },
+    {
+     "t": "TSLA",
+     "n": "Tesla, Inc.",
+     "pct": -0.1036
+    },
+    {
+     "t": "BE",
+     "n": "Bloom Energy",
+     "pct": -0.0939
+    }
+   ],
+   "headlines": [
+    {
+     "src": "WSJ",
+     "t": "The Feedback Loops and Risky Bets Driving the Stock Market’s Wild Swings",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFJnVzNhUWdEalotZE85SG9uWlRiNVY0aVJIbV8tcWUzTjJLMFVKLTY4SFJIWGpZc25LRTdHaTlBMTZmdlVvQ1d0WWtreWktWDQwcHhGdkVkU0hZOXZQQVpadzhQOWRLc1BwWUktQi1BbVlfckFORWhMQzBvRlhBVU1fT202OGJIYWdNVjE4eWZYRFhrTTlmcVBxSHpHWWJXVHc?oc=5"
+    },
+    {
+     "src": "Reuters",
+     "t": "Wall Street extends the trading day, faces test of overnight liquidity",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYmNoYVFYNUZLNExjdkptakF3ZG56TTdFN0Rkck8wY2JqVENNZF9GSnZvdEw4UmtKQmc0NDlVWkNwN1Z6X01wb2h2MmJMdGx5bXh3WFVUbmVEN2M4empIQkNFSi1fSG51U053eHdfOGlzT0NGMFpJWWdaZFVqcFdmalAtRHVKOTE2azJFMzBFU1VLTGJoeDlaSWpOckxWOU1G?oc=5"
+    },
+    {
+     "src": "AP News",
+     "t": "Wall Street is staying open nearly 24 hours a day during the week",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZnRTRGpHZUN2TUhuQ3lmZWJuZ2FpTUNNMDh2cDRuRXVXTnUyNnh1NVJaMDU5WXJHbDZ5Wi1sWGRPVjdHR1c4MmYzaDMySDNDS0dseW1UZXM4Q0pqdkZrV2hLRFR3NGd0TWpacXFKenBhd0lJZWVhTGFHeDJKdWhoakJWRm1FR0NvLW41eno2SnR1TExDSVI1WXVR?oc=5"
+    },
+    {
+     "src": "Bloomberg.com",
+     "t": "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkltcHZPbzdfblRtWFl6XzlkMlNDbTJXc3hUc3VvMzFaRmR3Rko2MlZ2QjFmb3JVanFDVUZISDZKcW5zcUE1QU9XSTNVQnc5TnJWRVY5MXhlcVpTVHd4Qk5RYVJlRmthcUFXUnJNcEJkcjF5bkNlUW5XdzdvcUJfeEctU3dnOGNxclJpTFlnTXpmcE5mRVJzSXA1RVBHT2ZpNnpickFXdm5MN1JYUzRoZTEwQ1o?oc=5"
+    }
+   ],
+   "coming": [
+    "Wed Dec 9: Fed rate decision (2pm ET)"
+   ],
+   "by": "script"
   }
  ],
  "about": "Today's story on the scanner page (docs/scanner.html), built each weekday evening by scripts/story_build.py from the scanner's prices (docs/ohlc.json), the saved news headlines (data/headlines_log.json) and the exchange and Fed calendars - no AI writing. Oldest first, the last 60 sessions. Information only: never part of the plan."

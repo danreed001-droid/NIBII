@@ -1,6 +1,6 @@
 {
  "about": "Major market events since 2000 and SPY's move that day and over the next 21 sessions (mtl/events.py). Curated through Oct 2026; new ones are added nightly by scripts/major_events.py. Information only.",
- "updated": "2026-12-04T23:54:47+00:00",
+ "updated": "2026-12-08T03:07:05+00:00",
  "events": [
   {
    "d": "2000-03-10",
@@ -582,7 +582,7 @@
    },
    "bonds": {
     "day": -0.0317,
-    "month": -0.022
+    "month": -0.0221
    },
    "plan": {
     "day": -0.0317,
@@ -1169,7 +1169,7 @@
     "month": 0.0506
    },
    "bonds": {
-    "day": -0.0167,
+    "day": -0.0166,
     "month": -0.0419
    },
    "plan": {
@@ -3324,20 +3324,20 @@
    "what": "S&P 500 −4.2% in a day: Asian markets split after the US midterms: AI/chip stocks sold off hard in Japan and South Korea while Hong Kong rallied on hopes a Democratic-led Congress could ease tariffs. (news log)",
    "src": "auto: big move",
    "day": -0.0441,
-   "month": null,
+   "month": -0.0596,
    "type": "Trade war / China",
    "trend": "above",
    "gold": {
     "day": 0.0081,
-    "month": null
+    "month": -0.0701
    },
    "bonds": {
     "day": 0.0021,
-    "month": null
+    "month": -0.0138
    },
    "plan": {
     "day": -0.1119,
-    "month": null
+    "month": -0.0917
    }
   },
   {
