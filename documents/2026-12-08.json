@@ -308,7 +308,7 @@
       [
        "bear",
        "ICE BofA US high-yield OAS was 3.63% on 7 December, up from 3.55% on 4 December and 3.48% on 3 December (FRED BAMLH0A0HYM2, fetched this run); no print for S itself was published yet. A 15bp widening over two sessions with regional banks (KRE) down a seventh straight day (Vista) is a one-session headwind.",
-       false
+       true
       ],
       [
        "neu",
@@ -356,8 +356,8 @@
        null
       ]
      ],
-     "maturityClose": 7242.25,
-     "ret": 0.001037,
+     "maturityClose": 7176.5,
+     "ret": -0.008051,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -2335,7 +2335,7 @@
       [
        "bull",
        "The computed hourly read: structure.hourly is UPTREND; hourly UPTREND (higher high 106.188 at 20:00 on 7 December, higher low 105.891 at 08:00 and higher high 106.234 at 11:00 on S). A run of higher highs and higher lows into the close of S; bullish for one session (category 13 carries the same read at weight 3).",
-       false
+       true
       ],
       [
        "neu",
@@ -2355,7 +2355,7 @@
       [
        "bull",
        "The $39bn 10-year reopening stopped at 4.977%, 0.9bp through the 4.986% when-issued, bid-to-cover 2.64 (2.60 average), indirects 73.4% (76.2% average), dealers left with 4.0% (7.1% average); the lowest 10-year auction yield since September and down from 5.020% in November (Helious; FXBrokerTrust; Fixed Income News Australia; CNBC/BMO called it strong). A stop-through with dealers left only 4% (7.1% average) is real demand for duration at 5%; a one-session tailwind even though yields ended a couple of basis points higher (CNBC).",
-       false
+       true
       ],
       [
        "neu",
@@ -2380,7 +2380,7 @@
       [
        "bull",
        "Data on S: NFIB small-business optimism 95.2 for November, a two-year low below the 98 long-run average (Vista Partners; not independently confirmed); Q3 nonfarm productivity +4.9% with unit labor costs -2% (Vista); October trade deficit $120.3bn from $104.5bn (Swingfolio). Ahead: November CPI on Thursday 10 December - Bank of America expects headline -0.1% m/m (3.7% y/y) and core +0.3% (2.9% y/y) (CNBC). Productivity +4.9% with unit labor costs -2% and a two-year-low NFIB lean disinflationary and growth-softening; a one-session tailwind for notes.",
-       false
+       true
       ],
       [
        "neu",
@@ -2395,11 +2395,11 @@
       [
        "bull",
        "1H structure is uptrend - last labeled swings: HL/HH/HL/HH.",
-       false
+       true
       ]
      ],
-     "maturityClose": 106.1875,
-     "ret": 0.002508,
+     "maturityClose": 106.484375,
+     "ret": 0.005311,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -4987,8 +4987,8 @@
        null
       ]
      ],
-     "maturityClose": 3809.10009765625,
-     "ret": 0.009194,
+     "maturityClose": 3788.0,
+     "ret": 0.003603,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7044,8 +7044,8 @@
        false
       ]
      ],
-     "maturityClose": 104.59600067138672,
-     "ret": -0.001499,
+     "maturityClose": 104.75,
+     "ret": -2.9e-05,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -9121,8 +9121,8 @@
        null
       ]
      ],
-     "maturityClose": 2718.300048828125,
-     "ret": 0.002101,
+     "maturityClose": 2704.39990234375,
+     "ret": -0.003023,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11094,8 +11094,8 @@
        null
       ]
      ],
-     "maturityClose": 26583.75,
-     "ret": 0.000329,
+     "maturityClose": 26434.5,
+     "ret": -0.005287,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
