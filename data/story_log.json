@@ -1276,6 +1276,92 @@
     "Wed Dec 9: Fed rate decision (2pm ET)"
    ],
    "by": "script"
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Stocks edge up 0.4%",
+   "tape": [
+    {
+     "t": "SPY",
+     "n": "S&P 500",
+     "pct": 0.0045,
+     "close": 724.36
+    },
+    {
+     "t": "QQQ",
+     "n": "Nasdaq-100",
+     "pct": 0.0086
+    },
+    {
+     "t": "RSP",
+     "n": "Equal-weight S&P",
+     "pct": 0.0
+    }
+   ],
+   "facts": [
+    "SPY is 7.0% under its 1-year high (Tue Oct 6, 2026).",
+    "223 of 503 S&P 500 stocks rose."
+   ],
+   "up": [
+    {
+     "t": "CHTR",
+     "n": "Charter Communications",
+     "pct": 0.1148
+    },
+    {
+     "t": "APP",
+     "n": "AppLovin",
+     "pct": 0.114
+    },
+    {
+     "t": "FTNT",
+     "n": "Fortinet",
+     "pct": 0.096
+    }
+   ],
+   "down": [
+    {
+     "t": "AZO",
+     "n": "AutoZone",
+     "pct": -0.0674
+    },
+    {
+     "t": "JKHY",
+     "n": "Jack Henry & Associates",
+     "pct": -0.0647
+    },
+    {
+     "t": "ALB",
+     "n": "Albemarle Corporation",
+     "pct": -0.0558
+    }
+   ],
+   "headlines": [
+    {
+     "src": "WSJ",
+     "t": "The AI Drag on the Stock Market Is Even Worse Than It Looks",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS0l5eExyR3lMZ0NYLXp0eUhydFF4RE9LY1YzRWVfLVA0bEJuRDFWU0x6Q1FvZ2VzX0U1a2lETk9HY3hueUhwZzhoS1dEWHRpVy1RNHBkYmF3VVEwcVlzMzlhS0JfeGdWdmV3SUN4YmNfckRVaUdpa2tGcjFfWUxEdFR5b1NDTGRNOERVNFBqRXN5N1B0el9lWDRaWjd6X3pDU0RsOTh3?oc=5"
+    },
+    {
+     "src": "Reuters",
+     "t": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5"
+    },
+    {
+     "src": "Kiplinger",
+     "t": "Stocks Rise as Fed Prepares for Rate Hike: Stock Market Today",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX1duZ3hWTjhQcFljZFRBVkJLYXFSaFBlbUJIQVZZWGh5OThPZHVmWmM0MWpBTjJpMXhTUHhxeDVnMnY0YVhLYzYtMm50RkQtckhzckhPUC1wX1NfMF9JamFMTE5CNXpnbkhFcUpFS3NtbjI2R2Ixb0lsVlVlNWc4ZjVPTmRDVDhPVUtWMzVWX1h5cTRwMnRXZjNPRG1mS1Vpa1pYd1dR?oc=5"
+    },
+    {
+     "src": "Bloomberg.com",
+     "t": "Wells Fargo Investment Institute Sees Earnings Driving Stock Market Gains in 2027",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM25pYlpVWnlqRG9ES0hRQy1fLW5xdktpeUxVZFNWQ1VxX3Y3SHE1SWZhYlUyVzZ3NklwWmNWbjJOZTZEcjl1NE1GVkJzOUwwekZSVEt1dWsxbFpzX29RckE1alFhemt6NnFXVF9YbXdJcmtDa0ZiNGUyeGswTTNjcEtGRHdILTRjczZIRW1TUnZIbm0tTnUtaDRNdGFrUzc0UFQtbXhXSkJDdThSTzdicmJmQ3lXVlJhMmFfWGVNUkRxSFVLM1p6cg?oc=5"
+    }
+   ],
+   "coming": [
+    "Wed Dec 9: Fed rate decision (2pm ET)"
+   ],
+   "by": "script"
   }
  ],
  "about": "Today's story on the scanner page (docs/scanner.html), built each weekday evening by scripts/story_build.py from the scanner's prices (docs/ohlc.json), the saved news headlines (data/headlines_log.json) and the exchange and Fed calendars - no AI writing. Oldest first, the last 60 sessions. Information only: never part of the plan."
