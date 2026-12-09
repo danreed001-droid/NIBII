@@ -292,62 +292,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read: structure.hourly is CHOPPY; hourly CHOPPY (lower low 7209.5 at 14:00 on 7 December, lower high 7273.25 at 04:00, higher high 7277.5 at 09:00, higher low 7212.75 at 11:00 on S). The swings do not form a consistent run; neutral (category 13 carries the same choppy read at weight 3)."
+       "The computed hourly read: structure.hourly is CHOPPY; hourly CHOPPY (lower low 7209.5 at 14:00 on 7 December, lower high 7273.25 at 04:00, higher high 7277.5 at 09:00, higher low 7212.75 at 11:00 on S). The swings do not form a consistent run; neutral (category 13 carries the same choppy read at weight 3).",
+       null
       ],
       [
        "neu",
-       "S&P 500 advancers barely outnumbered decliners, 259 to 237, and equal-weight RSP closed flat (Swingfolio). Leadership was narrow: software IGV +3.94%, cybersecurity +5.33%, Communication Services +1.69%, Technology +1.48%, Microsoft +3.99%; Materials -1.14%, Utilities -1.00%, Staples -0.51%; the SOX fell 0.65% (Swingfolio). A positive day on barely positive breadth and a flat equal-weight index is narrow, not broad, participation. Neutral."
+       "S&P 500 advancers barely outnumbered decliners, 259 to 237, and equal-weight RSP closed flat (Swingfolio). Leadership was narrow: software IGV +3.94%, cybersecurity +5.33%, Communication Services +1.69%, Technology +1.48%, Microsoft +3.99%; Materials -1.14%, Utilities -1.00%, Staples -0.51%; the SOX fell 0.65% (Swingfolio). A positive day on barely positive breadth and a flat equal-weight index is narrow, not broad, participation. Neutral.",
+       null
       ],
       [
        "bull",
-       "The VIX closed 21.83, -6.15%, after two straight rises (engine ^VIX fetch; Swingfolio; Vista has 21.73). Implied volatility eased into the decision; a one-session tailwind. Not a percentile or record, so volRegime stays 0."
+       "The VIX closed 21.83, -6.15%, after two straight rises (engine ^VIX fetch; Swingfolio; Vista has 21.73). Implied volatility eased into the decision; a one-session tailwind. Not a percentile or record, so volRegime stays 0.",
+       false
       ],
       [
        "bear",
-       "ICE BofA US high-yield OAS was 3.63% on 7 December, up from 3.55% on 4 December and 3.48% on 3 December (FRED BAMLH0A0HYM2, fetched this run); no print for S itself was published yet. A 15bp widening over two sessions with regional banks (KRE) down a seventh straight day (Vista) is a one-session headwind."
+       "ICE BofA US high-yield OAS was 3.63% on 7 December, up from 3.55% on 4 December and 3.48% on 3 December (FRED BAMLH0A0HYM2, fetched this run); no print for S itself was published yet. A 15bp widening over two sessions with regional banks (KRE) down a seventh straight day (Vista) is a one-session headwind.",
+       false
       ],
       [
        "neu",
-       "Treasury yields rose modestly: CNBC (updated 4:08pm ET) had the 10-year at 5.026% (+2bp), the 2-year 4.832% (+3bp), the 30-year 5.391% (+2bp); Serrari Group has the 2-year 4.821% and 10-year 5.005%, Vista the 10-year 5.00% unchanged. ZN=F -0.18% (engine fetch). ES=F's 21-session correlation with the 10-year is +0.444 (engine driver regime), so a 2bp rise is no headwind in this regime. Neutral."
+       "Treasury yields rose modestly: CNBC (updated 4:08pm ET) had the 10-year at 5.026% (+2bp), the 2-year 4.832% (+3bp), the 30-year 5.391% (+2bp); Serrari Group has the 2-year 4.821% and 10-year 5.005%, Vista the 10-year 5.00% unchanged. ZN=F -0.18% (engine fetch). ES=F's 21-session correlation with the 10-year is +0.444 (engine driver regime), so a 2bp rise is no headwind in this regime. Neutral.",
+       null
       ],
       [
        "neu",
-       "Futures priced about 95% on a 25bp hike to 4.00-4.25% at the FOMC decision on Wednesday 9 December, about 5% on 50bp (Kitco; Vista; CNBC citing CME FedWatch; news log 2026-12-08-2). Deutsche Bank expects the hike and a dot plot signalling more tightening, with 50bp more via January and March 2027 hikes in its baseline (CNBC). The decision and new projections fall inside the one-session cell (matures 9 December); the 25bp hike itself is priced and the direction of any dot-plot surprise is not knowable at S. Neutral."
+       "Futures priced about 95% on a 25bp hike to 4.00-4.25% at the FOMC decision on Wednesday 9 December, about 5% on 50bp (Kitco; Vista; CNBC citing CME FedWatch; news log 2026-12-08-2). Deutsche Bank expects the hike and a dot plot signalling more tightening, with 50bp more via January and March 2027 hikes in its baseline (CNBC). The decision and new projections fall inside the one-session cell (matures 9 December); the 25bp hike itself is priced and the direction of any dot-plot surprise is not knowable at S. Neutral.",
+       null
       ],
       [
        "neu",
-       "AAII's latest survey (week ended 2 December: bulls 42.7%, bears 34.7%) is not at a contrarian extreme, and CNN's Fear & Greed could not be dated to S (pages disagree, 31-45, undated). Neutral."
+       "AAII's latest survey (week ended 2 December: bulls 42.7%, bears 34.7%) is not at a contrarian extreme, and CNN's Fear & Greed could not be dated to S (pages disagree, 31-45, undated). Neutral.",
+       null
       ],
       [
        "bull",
-       "Goldman Sachs Prime Brokerage, published 8 December for the window 27 November-3 December (Tickmill 'Institutional Insights'): overall net leverage 71.4%, 8th percentile of the past year; US fundamental long/short gross leverage 203.0%, 3rd percentile; global beta-adjusted gross 3rd percentile; US TMT net buying +1.4 SD while four-week selling of US financials ranks in the 99th percentile over ten years (fastest since May 2018). Leverage that light is more fuel for a bounce than for forced selling."
+       "Goldman Sachs Prime Brokerage, published 8 December for the window 27 November-3 December (Tickmill 'Institutional Insights'): overall net leverage 71.4%, 8th percentile of the past year; US fundamental long/short gross leverage 203.0%, 3rd percentile; global beta-adjusted gross 3rd percentile; US TMT net buying +1.4 SD while four-week selling of US financials ranks in the 99th percentile over ten years (fastest since May 2018). Leverage that light is more fuel for a bounce than for forced selling.",
+       false
       ],
       [
        "neu",
-       "The DOJ unsealed a superseding indictment (SDNY) on S charging three men, including Megaspeed-linked Chinese executive Shuwei 'Sam' Shao, with diverting about $2.5bn of servers containing Nvidia technology to China; Nvidia itself is not charged (CNBC; Fortune; Washington Post). Nvidia -0.77% on S (Swingfolio) after four straight falls; its delayed 10-Q is due 9 December (news log 2026-12-08-1). After the close Synopsys rose more than 8% on record revenue and guidance well above consensus, while Lululemon fell more than 7% on an EPS guide of $3.03-3.29 against $4.05 expected (Swingfolio). During the session Toll Brothers -5.48% on its miss, AutoZone -6.74% after dropping detailed guidance. Broadcom and Adobe report after the close on 9 December. Mixed. Neutral."
+       "The DOJ unsealed a superseding indictment (SDNY) on S charging three men, including Megaspeed-linked Chinese executive Shuwei 'Sam' Shao, with diverting about $2.5bn of servers containing Nvidia technology to China; Nvidia itself is not charged (CNBC; Fortune; Washington Post). Nvidia -0.77% on S (Swingfolio) after four straight falls; its delayed 10-Q is due 9 December (news log 2026-12-08-1). After the close Synopsys rose more than 8% on record revenue and guidance well above consensus, while Lululemon fell more than 7% on an EPS guide of $3.03-3.29 against $4.05 expected (Swingfolio). During the session Toll Brothers -5.48% on its miss, AutoZone -6.74% after dropping detailed guidance. Broadcom and Adobe report after the close on 9 December. Mixed. Neutral.",
+       null
       ],
       [
        "neu",
-       "Data on S: NFIB small-business optimism 95.2 for November, a two-year low below the 98 long-run average (Vista Partners; not independently confirmed); Q3 nonfarm productivity +4.9% with unit labor costs -2% (Vista); October trade deficit $120.3bn from $104.5bn (Swingfolio). Ahead: November CPI on Thursday 10 December - Bank of America expects headline -0.1% m/m (3.7% y/y) and core +0.3% (2.9% y/y) (CNBC). The one-session cell matures 9 December: FOMC decision and projections at 2pm ET, Nvidia's extended 10-Q deadline. Mixed growth (NFIB low) and inflation-friendly (ULC -2%) data. Neutral."
+       "Data on S: NFIB small-business optimism 95.2 for November, a two-year low below the 98 long-run average (Vista Partners; not independently confirmed); Q3 nonfarm productivity +4.9% with unit labor costs -2% (Vista); October trade deficit $120.3bn from $104.5bn (Swingfolio). Ahead: November CPI on Thursday 10 December - Bank of America expects headline -0.1% m/m (3.7% y/y) and core +0.3% (2.9% y/y) (CNBC). The one-session cell matures 9 December: FOMC decision and projections at 2pm ET, Nvidia's extended 10-Q deadline. Mixed growth (NFIB low) and inflation-friendly (ULC -2%) data. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated seasonal statistic for a single early-December Wednesday. Neutral."
+       "No dated seasonal statistic for a single early-December Wednesday. Neutral.",
+       null
       ],
       [
        "neu",
-       "Oil: Brent $89.34 and WTI $81.01 pre-market on a fourth straight decline (news log 2026-12-08-3), but crude futures closed about $82.21, +0.76% by Vista's table, and Kitco put WTI near $82 and Brent near $90 intraday - the sources disagree on the day's sign; no settlement print was found. Bitcoin about $47,400-47,500, -0.4 to -0.5% (Vista; MarketAlleys/CoinGecko). The SOX fell 0.65% while software rallied (Swingfolio). Mixed cross-asset signals. Neutral."
+       "Oil: Brent $89.34 and WTI $81.01 pre-market on a fourth straight decline (news log 2026-12-08-3), but crude futures closed about $82.21, +0.76% by Vista's table, and Kitco put WTI near $82 and Brent near $90 intraday - the sources disagree on the day's sign; no settlement print was found. Bitcoin about $47,400-47,500, -0.4 to -0.5% (Vista; MarketAlleys/CoinGecko). The SOX fell 0.65% while software rallied (Swingfolio). Mixed cross-asset signals. Neutral.",
+       null
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 7242.25,
+     "ret": 0.001037,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against ES=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -2319,62 +2334,77 @@
      "votes": [
       [
        "bull",
-       "The computed hourly read: structure.hourly is UPTREND; hourly UPTREND (higher high 106.188 at 20:00 on 7 December, higher low 105.891 at 08:00 and higher high 106.234 at 11:00 on S). A run of higher highs and higher lows into the close of S; bullish for one session (category 13 carries the same read at weight 3)."
+       "The computed hourly read: structure.hourly is UPTREND; hourly UPTREND (higher high 106.188 at 20:00 on 7 December, higher low 105.891 at 08:00 and higher high 106.234 at 11:00 on S). A run of higher highs and higher lows into the close of S; bullish for one session (category 13 carries the same read at weight 3).",
+       false
       ],
       [
        "neu",
-       "Breadth has no direct read-through to the 10-year note. Neutral."
+       "Breadth has no direct read-through to the 10-year note. Neutral.",
+       null
       ],
       [
        "neu",
-       "TLT 30-day implied volatility 11.2% on S, down from 11.6% on 9 November (OptionCharts); calm rate-vol into the decision. Not a percentile. Neutral."
+       "TLT 30-day implied volatility 11.2% on S, down from 11.6% on 9 November (OptionCharts); calm rate-vol into the decision. Not a percentile. Neutral.",
+       null
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.63% on 7 December, up from 3.55% on 4 December and 3.48% on 3 December (FRED BAMLH0A0HYM2, fetched this run); no print for S itself was published yet. Widening high-yield spreads are a mild haven bid but small. Neutral."
+       "ICE BofA US high-yield OAS was 3.63% on 7 December, up from 3.55% on 4 December and 3.48% on 3 December (FRED BAMLH0A0HYM2, fetched this run); no print for S itself was published yet. Widening high-yield spreads are a mild haven bid but small. Neutral.",
+       null
       ],
       [
        "bull",
-       "The $39bn 10-year reopening stopped at 4.977%, 0.9bp through the 4.986% when-issued, bid-to-cover 2.64 (2.60 average), indirects 73.4% (76.2% average), dealers left with 4.0% (7.1% average); the lowest 10-year auction yield since September and down from 5.020% in November (Helious; FXBrokerTrust; Fixed Income News Australia; CNBC/BMO called it strong). A stop-through with dealers left only 4% (7.1% average) is real demand for duration at 5%; a one-session tailwind even though yields ended a couple of basis points higher (CNBC)."
+       "The $39bn 10-year reopening stopped at 4.977%, 0.9bp through the 4.986% when-issued, bid-to-cover 2.64 (2.60 average), indirects 73.4% (76.2% average), dealers left with 4.0% (7.1% average); the lowest 10-year auction yield since September and down from 5.020% in November (Helious; FXBrokerTrust; Fixed Income News Australia; CNBC/BMO called it strong). A stop-through with dealers left only 4% (7.1% average) is real demand for duration at 5%; a one-session tailwind even though yields ended a couple of basis points higher (CNBC).",
+       false
       ],
       [
        "neu",
-       "Futures priced about 95% on a 25bp hike to 4.00-4.25% at the FOMC decision on Wednesday 9 December, about 5% on 50bp (Kitco; Vista; CNBC citing CME FedWatch; news log 2026-12-08-2). Deutsche Bank expects the hike and a dot plot signalling more tightening, with 50bp more via January and March 2027 hikes in its baseline (CNBC). The decision and new projections fall inside the one-session cell (matures 9 December); the 25bp hike itself is priced and the direction of any dot-plot surprise is not knowable at S. Neutral."
+       "Futures priced about 95% on a 25bp hike to 4.00-4.25% at the FOMC decision on Wednesday 9 December, about 5% on 50bp (Kitco; Vista; CNBC citing CME FedWatch; news log 2026-12-08-2). Deutsche Bank expects the hike and a dot plot signalling more tightening, with 50bp more via January and March 2027 hikes in its baseline (CNBC). The decision and new projections fall inside the one-session cell (matures 9 December); the 25bp hike itself is priced and the direction of any dot-plot surprise is not knowable at S. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated Treasury sentiment survey was obtainable for S. Neutral."
+       "No dated Treasury sentiment survey was obtainable for S. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated Treasury positioning (CFTC or otherwise) was obtainable for S. Neutral."
+       "No dated Treasury positioning (CFTC or otherwise) was obtainable for S. Neutral.",
+       null
       ],
       [
        "neu",
-       "No earnings bear on the 10-year note. Neutral."
+       "No earnings bear on the 10-year note. Neutral.",
+       null
       ],
       [
        "bull",
-       "Data on S: NFIB small-business optimism 95.2 for November, a two-year low below the 98 long-run average (Vista Partners; not independently confirmed); Q3 nonfarm productivity +4.9% with unit labor costs -2% (Vista); October trade deficit $120.3bn from $104.5bn (Swingfolio). Ahead: November CPI on Thursday 10 December - Bank of America expects headline -0.1% m/m (3.7% y/y) and core +0.3% (2.9% y/y) (CNBC). Productivity +4.9% with unit labor costs -2% and a two-year-low NFIB lean disinflationary and growth-softening; a one-session tailwind for notes."
+       "Data on S: NFIB small-business optimism 95.2 for November, a two-year low below the 98 long-run average (Vista Partners; not independently confirmed); Q3 nonfarm productivity +4.9% with unit labor costs -2% (Vista); October trade deficit $120.3bn from $104.5bn (Swingfolio). Ahead: November CPI on Thursday 10 December - Bank of America expects headline -0.1% m/m (3.7% y/y) and core +0.3% (2.9% y/y) (CNBC). Productivity +4.9% with unit labor costs -2% and a two-year-low NFIB lean disinflationary and growth-softening; a one-session tailwind for notes.",
+       false
       ],
       [
        "neu",
-       "No dated seasonal statistic for a single early-December Wednesday. Neutral."
+       "No dated seasonal statistic for a single early-December Wednesday. Neutral.",
+       null
       ],
       [
        "neu",
-       "Oil: Brent $89.34 and WTI $81.01 pre-market on a fourth straight decline (news log 2026-12-08-3), but crude futures closed about $82.21, +0.76% by Vista's table, and Kitco put WTI near $82 and Brent near $90 intraday - the sources disagree on the day's sign; no settlement print was found. The dollar index held about 104.6-104.8 (Kitco); ECB fixings had EUR/USD 1.0846 (-0.17%) and USD/JPY 160.66 (+0.14%) (MarketAlleys). DX-Y.NYB closed 104.753, +0.04% (engine fetch). Mixed. Neutral."
+       "Oil: Brent $89.34 and WTI $81.01 pre-market on a fourth straight decline (news log 2026-12-08-3), but crude futures closed about $82.21, +0.76% by Vista's table, and Kitco put WTI near $82 and Brent near $90 intraday - the sources disagree on the day's sign; no settlement print was found. The dollar index held about 104.6-104.8 (Kitco); ECB fixings had EUR/USD 1.0846 (-0.17%) and USD/JPY 160.66 (+0.14%) (MarketAlleys). DX-Y.NYB closed 104.753, +0.04% (engine fetch). Mixed. Neutral.",
+       null
       ],
       [
        "bull",
-       "1H structure is uptrend - last labeled swings: HL/HH/HL/HH."
+       "1H structure is uptrend - last labeled swings: HL/HH/HL/HH.",
+       false
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 106.1875,
+     "ret": 0.002508,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against ZN=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -4893,62 +4923,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read: structure.hourly is CHOPPY; hourly CHOPPY (lower low 3781.5 at 08:00 then higher high 3826.3 at 09:00 on S). The swings do not form a consistent run; neutral (category 13 carries the same choppy read at weight 3)."
+       "The computed hourly read: structure.hourly is CHOPPY; hourly CHOPPY (lower low 3781.5 at 08:00 then higher high 3826.3 at 09:00 on S). The swings do not form a consistent run; neutral (category 13 carries the same choppy read at weight 3).",
+       null
       ],
       [
        "neu",
-       "Equity breadth has no direct read-through to gold. Neutral."
+       "Equity breadth has no direct read-through to gold. Neutral.",
+       null
       ],
       [
        "neu",
-       "GVZ 30.28 (engine fetch, dated 7 December - no S print was returned). No percentile. Neutral."
+       "GVZ 30.28 (engine fetch, dated 7 December - no S print was returned). No percentile. Neutral.",
+       null
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.63% on 7 December, up from 3.55% on 4 December and 3.48% on 3 December (FRED BAMLH0A0HYM2, fetched this run); no print for S itself was published yet. Neutral for gold."
+       "ICE BofA US high-yield OAS was 3.63% on 7 December, up from 3.55% on 4 December and 3.48% on 3 December (FRED BAMLH0A0HYM2, fetched this run); no print for S itself was published yet. Neutral for gold.",
+       null
       ],
       [
        "neu",
-       "Treasury yields rose modestly: CNBC (updated 4:08pm ET) had the 10-year at 5.026% (+2bp), the 2-year 4.832% (+3bp), the 30-year 5.391% (+2bp); Serrari Group has the 2-year 4.821% and 10-year 5.005%, Vista the 10-year 5.00% unchanged. ZN=F -0.18% (engine fetch). Gold's 21-session correlation with the 10-year is +0.20, not dominant (engine). Neutral."
+       "Treasury yields rose modestly: CNBC (updated 4:08pm ET) had the 10-year at 5.026% (+2bp), the 2-year 4.832% (+3bp), the 30-year 5.391% (+2bp); Serrari Group has the 2-year 4.821% and 10-year 5.005%, Vista the 10-year 5.00% unchanged. ZN=F -0.18% (engine fetch). Gold's 21-session correlation with the 10-year is +0.20, not dominant (engine). Neutral.",
+       null
       ],
       [
        "neu",
-       "Futures priced about 95% on a 25bp hike to 4.00-4.25% at the FOMC decision on Wednesday 9 December, about 5% on 50bp (Kitco; Vista; CNBC citing CME FedWatch; news log 2026-12-08-2). Deutsche Bank expects the hike and a dot plot signalling more tightening, with 50bp more via January and March 2027 hikes in its baseline (CNBC). The decision and new projections fall inside the one-session cell (matures 9 December); the 25bp hike itself is priced and the direction of any dot-plot surprise is not knowable at S. Neutral. Gold's big-rate-day correlation is -0.662 (engine), but the priced hike gives no direction."
+       "Futures priced about 95% on a 25bp hike to 4.00-4.25% at the FOMC decision on Wednesday 9 December, about 5% on 50bp (Kitco; Vista; CNBC citing CME FedWatch; news log 2026-12-08-2). Deutsche Bank expects the hike and a dot plot signalling more tightening, with 50bp more via January and March 2027 hikes in its baseline (CNBC). The decision and new projections fall inside the one-session cell (matures 9 December); the 25bp hike itself is priced and the direction of any dot-plot surprise is not knowable at S. Neutral. Gold's big-rate-day correlation is -0.662 (engine), but the priced hike gives no direction.",
+       null
       ],
       [
        "neu",
-       "No dated gold sentiment gauge was obtainable. Neutral."
+       "No dated gold sentiment gauge was obtainable. Neutral.",
+       null
       ],
       [
        "neu",
-       "Kitco notes continued Chinese central-bank gold purchases, but no dated tonnage or ETF-flow figure for S was obtainable. Neutral."
+       "Kitco notes continued Chinese central-bank gold purchases, but no dated tonnage or ETF-flow figure for S was obtainable. Neutral.",
+       null
       ],
       [
        "neu",
-       "No earnings bear on gold. Neutral."
+       "No earnings bear on gold. Neutral.",
+       null
       ],
       [
        "neu",
-       "Data on S: NFIB small-business optimism 95.2 for November, a two-year low below the 98 long-run average (Vista Partners; not independently confirmed); Q3 nonfarm productivity +4.9% with unit labor costs -2% (Vista); October trade deficit $120.3bn from $104.5bn (Swingfolio). Ahead: November CPI on Thursday 10 December - Bank of America expects headline -0.1% m/m (3.7% y/y) and core +0.3% (2.9% y/y) (CNBC). Neutral for gold for one session."
+       "Data on S: NFIB small-business optimism 95.2 for November, a two-year low below the 98 long-run average (Vista Partners; not independently confirmed); Q3 nonfarm productivity +4.9% with unit labor costs -2% (Vista); October trade deficit $120.3bn from $104.5bn (Swingfolio). Ahead: November CPI on Thursday 10 December - Bank of America expects headline -0.1% m/m (3.7% y/y) and core +0.3% (2.9% y/y) (CNBC). Neutral for gold for one session.",
+       null
       ],
       [
        "neu",
-       "No dated seasonal statistic for a single early-December Wednesday. Neutral."
+       "No dated seasonal statistic for a single early-December Wednesday. Neutral.",
+       null
       ],
       [
        "neu",
-       "Oil: Brent $89.34 and WTI $81.01 pre-market on a fourth straight decline (news log 2026-12-08-3), but crude futures closed about $82.21, +0.76% by Vista's table, and Kitco put WTI near $82 and Brent near $90 intraday - the sources disagree on the day's sign; no settlement print was found. Gold's dominant driver is oil (corr -0.447, engine), and the day's oil sign is disputed between sources. The dollar index held about 104.6-104.8 (Kitco); ECB fixings had EUR/USD 1.0846 (-0.17%) and USD/JPY 160.66 (+0.14%) (MarketAlleys). DX-Y.NYB closed 104.753, +0.04% (engine fetch). Neutral."
+       "Oil: Brent $89.34 and WTI $81.01 pre-market on a fourth straight decline (news log 2026-12-08-3), but crude futures closed about $82.21, +0.76% by Vista's table, and Kitco put WTI near $82 and Brent near $90 intraday - the sources disagree on the day's sign; no settlement print was found. Gold's dominant driver is oil (corr -0.447, engine), and the day's oil sign is disputed between sources. The dollar index held about 104.6-104.8 (Kitco); ECB fixings had EUR/USD 1.0846 (-0.17%) and USD/JPY 160.66 (+0.14%) (MarketAlleys). DX-Y.NYB closed 104.753, +0.04% (engine fetch). Neutral.",
+       null
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 3809.10009765625,
+     "ret": 0.009194,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against GC=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -6935,62 +6980,77 @@
      "votes": [
       [
        "bull",
-       "The computed hourly read: structure.hourly is UPTREND; hourly UPTREND (higher lows 104.61 and 104.62, higher high 104.943 at 07:00, higher low 104.643 at 11:00 on S). A run of higher highs and higher lows into the close of S; bullish for one session (category 13 carries the same read at weight 3)."
+       "The computed hourly read: structure.hourly is UPTREND; hourly UPTREND (higher lows 104.61 and 104.62, higher high 104.943 at 07:00, higher low 104.643 at 11:00 on S). A run of higher highs and higher lows into the close of S; bullish for one session (category 13 carries the same read at weight 3).",
+       false
       ],
       [
        "neu",
-       "Breadth has no direct read-through to the dollar. Neutral."
+       "Breadth has no direct read-through to the dollar. Neutral.",
+       null
       ],
       [
        "neu",
-       "No FX implied-volatility figure dated S was obtainable (the Saxo table found is stamped 9 December, after S, and was not used). Neutral."
+       "No FX implied-volatility figure dated S was obtainable (the Saxo table found is stamped 9 December, after S, and was not used). Neutral.",
+       null
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.63% on 7 December, up from 3.55% on 4 December and 3.48% on 3 December (FRED BAMLH0A0HYM2, fetched this run); no print for S itself was published yet. Neutral for the dollar."
+       "ICE BofA US high-yield OAS was 3.63% on 7 December, up from 3.55% on 4 December and 3.48% on 3 December (FRED BAMLH0A0HYM2, fetched this run); no print for S itself was published yet. Neutral for the dollar.",
+       null
       ],
       [
        "neu",
-       "Treasury yields rose modestly: CNBC (updated 4:08pm ET) had the 10-year at 5.026% (+2bp), the 2-year 4.832% (+3bp), the 30-year 5.391% (+2bp); Serrari Group has the 2-year 4.821% and 10-year 5.005%, Vista the 10-year 5.00% unchanged. ZN=F -0.18% (engine fetch). The dollar's 21-session correlation with the 10-year is +0.449 (engine), but sources disagree on whether the 10-year rose 2bp or was unchanged. Neutral."
+       "Treasury yields rose modestly: CNBC (updated 4:08pm ET) had the 10-year at 5.026% (+2bp), the 2-year 4.832% (+3bp), the 30-year 5.391% (+2bp); Serrari Group has the 2-year 4.821% and 10-year 5.005%, Vista the 10-year 5.00% unchanged. ZN=F -0.18% (engine fetch). The dollar's 21-session correlation with the 10-year is +0.449 (engine), but sources disagree on whether the 10-year rose 2bp or was unchanged. Neutral.",
+       null
       ],
       [
        "neu",
-       "Futures priced about 95% on a 25bp hike to 4.00-4.25% at the FOMC decision on Wednesday 9 December, about 5% on 50bp (Kitco; Vista; CNBC citing CME FedWatch; news log 2026-12-08-2). Deutsche Bank expects the hike and a dot plot signalling more tightening, with 50bp more via January and March 2027 hikes in its baseline (CNBC). The decision and new projections fall inside the one-session cell (matures 9 December); the 25bp hike itself is priced and the direction of any dot-plot surprise is not knowable at S. Neutral."
+       "Futures priced about 95% on a 25bp hike to 4.00-4.25% at the FOMC decision on Wednesday 9 December, about 5% on 50bp (Kitco; Vista; CNBC citing CME FedWatch; news log 2026-12-08-2). Deutsche Bank expects the hike and a dot plot signalling more tightening, with 50bp more via January and March 2027 hikes in its baseline (CNBC). The decision and new projections fall inside the one-session cell (matures 9 December); the 25bp hike itself is priced and the direction of any dot-plot surprise is not knowable at S. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated dollar sentiment gauge. Neutral."
+       "No dated dollar sentiment gauge. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated dollar positioning figure was obtainable. Neutral."
+       "No dated dollar positioning figure was obtainable. Neutral.",
+       null
       ],
       [
        "neu",
-       "No earnings bear on the dollar. Neutral."
+       "No earnings bear on the dollar. Neutral.",
+       null
       ],
       [
        "neu",
-       "Data on S: NFIB small-business optimism 95.2 for November, a two-year low below the 98 long-run average (Vista Partners; not independently confirmed); Q3 nonfarm productivity +4.9% with unit labor costs -2% (Vista); October trade deficit $120.3bn from $104.5bn (Swingfolio). Ahead: November CPI on Thursday 10 December - Bank of America expects headline -0.1% m/m (3.7% y/y) and core +0.3% (2.9% y/y) (CNBC). Neutral for the dollar for one session."
+       "Data on S: NFIB small-business optimism 95.2 for November, a two-year low below the 98 long-run average (Vista Partners; not independently confirmed); Q3 nonfarm productivity +4.9% with unit labor costs -2% (Vista); October trade deficit $120.3bn from $104.5bn (Swingfolio). Ahead: November CPI on Thursday 10 December - Bank of America expects headline -0.1% m/m (3.7% y/y) and core +0.3% (2.9% y/y) (CNBC). Neutral for the dollar for one session.",
+       null
       ],
       [
        "neu",
-       "No dated seasonal statistic for a single early-December Wednesday. Neutral."
+       "No dated seasonal statistic for a single early-December Wednesday. Neutral.",
+       null
       ],
       [
        "neu",
-       "The dollar index held about 104.6-104.8 (Kitco); ECB fixings had EUR/USD 1.0846 (-0.17%) and USD/JPY 160.66 (+0.14%) (MarketAlleys). DX-Y.NYB closed 104.753, +0.04% (engine fetch). USD/JPY above 160 keeps yen-intervention risk live (Bessent and Katayama reaffirmed cooperation on 3 December), against a broadly firm dollar. Neutral."
+       "The dollar index held about 104.6-104.8 (Kitco); ECB fixings had EUR/USD 1.0846 (-0.17%) and USD/JPY 160.66 (+0.14%) (MarketAlleys). DX-Y.NYB closed 104.753, +0.04% (engine fetch). USD/JPY above 160 keeps yen-intervention risk live (Bessent and Katayama reaffirmed cooperation on 3 December), against a broadly firm dollar. Neutral.",
+       null
       ],
       [
        "bull",
-       "1H structure is uptrend - last labeled swings: HL/HL/HH/HL."
+       "1H structure is uptrend - last labeled swings: HL/HL/HH/HL.",
+       false
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 104.59600067138672,
+     "ret": -0.001499,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against DX-Y.NYB",
+     "provisional": true
     },
     {
      "h": 5,
@@ -8997,62 +9057,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read: structure.hourly is CHOPPY; hourly CHOPPY (lower high 2740.1 at 04:00 and a fresh lower low 2703.8 at 11:00 on S, below 7 December's 2720.8). The swings do not form a consistent run; neutral (category 13 carries the same choppy read at weight 3)."
+       "The computed hourly read: structure.hourly is CHOPPY; hourly CHOPPY (lower high 2740.1 at 04:00 and a fresh lower low 2703.8 at 11:00 on S, below 7 December's 2720.8). The swings do not form a consistent run; neutral (category 13 carries the same choppy read at weight 3).",
+       null
       ],
       [
        "bear",
-       "The Russell 2000 fell 0.32% to 2,716.49 while the S&P 500 rose 0.48% - the only major index lower (Swingfolio; Vista); RSP flat and KRE down a seventh session (Vista). Small caps did not join the rebound; a one-session headwind."
+       "The Russell 2000 fell 0.32% to 2,716.49 while the S&P 500 rose 0.48% - the only major index lower (Swingfolio; Vista); RSP flat and KRE down a seventh session (Vista). Small caps did not join the rebound; a one-session headwind.",
+       false
       ],
       [
        "neu",
-       "RVX 23.99 on 7 December (FRED RVXCLS), up from 22.51 on 4 December; S's own print not yet published. Neutral."
+       "RVX 23.99 on 7 December (FRED RVXCLS), up from 22.51 on 4 December; S's own print not yet published. Neutral.",
+       null
       ],
       [
        "bear",
-       "ICE BofA US high-yield OAS was 3.63% on 7 December, up from 3.55% on 4 December and 3.48% on 3 December (FRED BAMLH0A0HYM2, fetched this run); no print for S itself was published yet. Small caps are the most credit-sensitive of the equity sleeves; a one-session headwind."
+       "ICE BofA US high-yield OAS was 3.63% on 7 December, up from 3.55% on 4 December and 3.48% on 3 December (FRED BAMLH0A0HYM2, fetched this run); no print for S itself was published yet. Small caps are the most credit-sensitive of the equity sleeves; a one-session headwind.",
+       false
       ],
       [
        "neu",
-       "Treasury yields rose modestly: CNBC (updated 4:08pm ET) had the 10-year at 5.026% (+2bp), the 2-year 4.832% (+3bp), the 30-year 5.391% (+2bp); Serrari Group has the 2-year 4.821% and 10-year 5.005%, Vista the 10-year 5.00% unchanged. ZN=F -0.18% (engine fetch). RTY=F has no dominant rate driver in the 21-session regime (engine). Neutral."
+       "Treasury yields rose modestly: CNBC (updated 4:08pm ET) had the 10-year at 5.026% (+2bp), the 2-year 4.832% (+3bp), the 30-year 5.391% (+2bp); Serrari Group has the 2-year 4.821% and 10-year 5.005%, Vista the 10-year 5.00% unchanged. ZN=F -0.18% (engine fetch). RTY=F has no dominant rate driver in the 21-session regime (engine). Neutral.",
+       null
       ],
       [
        "neu",
-       "Futures priced about 95% on a 25bp hike to 4.00-4.25% at the FOMC decision on Wednesday 9 December, about 5% on 50bp (Kitco; Vista; CNBC citing CME FedWatch; news log 2026-12-08-2). Deutsche Bank expects the hike and a dot plot signalling more tightening, with 50bp more via January and March 2027 hikes in its baseline (CNBC). The decision and new projections fall inside the one-session cell (matures 9 December); the 25bp hike itself is priced and the direction of any dot-plot surprise is not knowable at S. Neutral."
+       "Futures priced about 95% on a 25bp hike to 4.00-4.25% at the FOMC decision on Wednesday 9 December, about 5% on 50bp (Kitco; Vista; CNBC citing CME FedWatch; news log 2026-12-08-2). Deutsche Bank expects the hike and a dot plot signalling more tightening, with 50bp more via January and March 2027 hikes in its baseline (CNBC). The decision and new projections fall inside the one-session cell (matures 9 December); the 25bp hike itself is priced and the direction of any dot-plot surprise is not knowable at S. Neutral.",
+       null
       ],
       [
        "neu",
-       "AAII's latest survey (week ended 2 December: bulls 42.7%, bears 34.7%) is not at a contrarian extreme, and CNN's Fear & Greed could not be dated to S (pages disagree, 31-45, undated). Neutral."
+       "AAII's latest survey (week ended 2 December: bulls 42.7%, bears 34.7%) is not at a contrarian extreme, and CNN's Fear & Greed could not be dated to S (pages disagree, 31-45, undated). Neutral.",
+       null
       ],
       [
        "neu",
-       "No small-cap-specific positioning figure dated S; Goldman's percentiles are for the whole prime book. Neutral."
+       "No small-cap-specific positioning figure dated S; Goldman's percentiles are for the whole prime book. Neutral.",
+       null
       ],
       [
        "neu",
-       "After the close Synopsys rose more than 8% on record revenue and guidance well above consensus, while Lululemon fell more than 7% on an EPS guide of $3.03-3.29 against $4.05 expected (Swingfolio). During the session Toll Brothers -5.48% on its miss, AutoZone -6.74% after dropping detailed guidance. Broadcom and Adobe report after the close on 9 December. Neutral for small caps."
+       "After the close Synopsys rose more than 8% on record revenue and guidance well above consensus, while Lululemon fell more than 7% on an EPS guide of $3.03-3.29 against $4.05 expected (Swingfolio). During the session Toll Brothers -5.48% on its miss, AutoZone -6.74% after dropping detailed guidance. Broadcom and Adobe report after the close on 9 December. Neutral for small caps.",
+       null
       ],
       [
        "bear",
-       "November NFIB small-business optimism fell to 95.2, a two-year low below the 98 long-run average, with owners citing uncertainty, borrowing costs and labour shortages (Vista Partners; not independently confirmed). A small-business-specific headwind for one session."
+       "November NFIB small-business optimism fell to 95.2, a two-year low below the 98 long-run average, with owners citing uncertainty, borrowing costs and labour shortages (Vista Partners; not independently confirmed). A small-business-specific headwind for one session.",
+       false
       ],
       [
        "neu",
-       "No dated seasonal statistic for a single early-December Wednesday. Neutral."
+       "No dated seasonal statistic for a single early-December Wednesday. Neutral.",
+       null
       ],
       [
        "neu",
-       "Oil: Brent $89.34 and WTI $81.01 pre-market on a fourth straight decline (news log 2026-12-08-3), but crude futures closed about $82.21, +0.76% by Vista's table, and Kitco put WTI near $82 and Brent near $90 intraday - the sources disagree on the day's sign; no settlement print was found. Neutral."
+       "Oil: Brent $89.34 and WTI $81.01 pre-market on a fourth straight decline (news log 2026-12-08-3), but crude futures closed about $82.21, +0.76% by Vista's table, and Kitco put WTI near $82 and Brent near $90 intraday - the sources disagree on the day's sign; no settlement print was found. Neutral.",
+       null
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 2718.300048828125,
+     "ret": 0.002101,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against RTY=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -10955,62 +11030,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read: structure.hourly is CHOPPY; hourly CHOPPY (lower low 26373.5 at 13:00 on 7 December, lower high 26742.5, higher high 26821.5 at 09:00, higher low 26482 at 11:00 on S). The swings do not form a consistent run; neutral (category 13 carries the same choppy read at weight 3)."
+       "The computed hourly read: structure.hourly is CHOPPY; hourly CHOPPY (lower low 26373.5 at 13:00 on 7 December, lower high 26742.5, higher high 26821.5 at 09:00, higher low 26482 at 11:00 on S). The swings do not form a consistent run; neutral (category 13 carries the same choppy read at weight 3).",
+       null
       ],
       [
        "neu",
-       "S&P 500 advancers barely outnumbered decliners, 259 to 237, and equal-weight RSP closed flat (Swingfolio). Leadership was narrow: software IGV +3.94%, cybersecurity +5.33%, Communication Services +1.69%, Technology +1.48%, Microsoft +3.99%; Materials -1.14%, Utilities -1.00%, Staples -0.51%; the SOX fell 0.65% (Swingfolio). Software and megacaps led while semiconductors lagged (AMD -2.27%, Micron -1.91%, Nvidia -0.77%); split leadership. Neutral."
+       "S&P 500 advancers barely outnumbered decliners, 259 to 237, and equal-weight RSP closed flat (Swingfolio). Leadership was narrow: software IGV +3.94%, cybersecurity +5.33%, Communication Services +1.69%, Technology +1.48%, Microsoft +3.99%; Materials -1.14%, Utilities -1.00%, Staples -0.51%; the SOX fell 0.65% (Swingfolio). Software and megacaps led while semiconductors lagged (AMD -2.27%, Micron -1.91%, Nvidia -0.77%); split leadership. Neutral.",
+       null
       ],
       [
        "neu",
-       "VXN for S was not returned (engine sigma is 7 December's 32.44); the VIX fell 6.15% to 21.83. Without a VXN print for S, neutral."
+       "VXN for S was not returned (engine sigma is 7 December's 32.44); the VIX fell 6.15% to 21.83. Without a VXN print for S, neutral.",
+       null
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.63% on 7 December, up from 3.55% on 4 December and 3.48% on 3 December (FRED BAMLH0A0HYM2, fetched this run); no print for S itself was published yet. Less direct for megacap tech. Neutral."
+       "ICE BofA US high-yield OAS was 3.63% on 7 December, up from 3.55% on 4 December and 3.48% on 3 December (FRED BAMLH0A0HYM2, fetched this run); no print for S itself was published yet. Less direct for megacap tech. Neutral.",
+       null
       ],
       [
        "neu",
-       "Treasury yields rose modestly: CNBC (updated 4:08pm ET) had the 10-year at 5.026% (+2bp), the 2-year 4.832% (+3bp), the 30-year 5.391% (+2bp); Serrari Group has the 2-year 4.821% and 10-year 5.005%, Vista the 10-year 5.00% unchanged. ZN=F -0.18% (engine fetch). NQ=F's 21-session correlation with the 10-year is +0.448 (engine). Neutral."
+       "Treasury yields rose modestly: CNBC (updated 4:08pm ET) had the 10-year at 5.026% (+2bp), the 2-year 4.832% (+3bp), the 30-year 5.391% (+2bp); Serrari Group has the 2-year 4.821% and 10-year 5.005%, Vista the 10-year 5.00% unchanged. ZN=F -0.18% (engine fetch). NQ=F's 21-session correlation with the 10-year is +0.448 (engine). Neutral.",
+       null
       ],
       [
        "neu",
-       "Futures priced about 95% on a 25bp hike to 4.00-4.25% at the FOMC decision on Wednesday 9 December, about 5% on 50bp (Kitco; Vista; CNBC citing CME FedWatch; news log 2026-12-08-2). Deutsche Bank expects the hike and a dot plot signalling more tightening, with 50bp more via January and March 2027 hikes in its baseline (CNBC). The decision and new projections fall inside the one-session cell (matures 9 December); the 25bp hike itself is priced and the direction of any dot-plot surprise is not knowable at S. Neutral."
+       "Futures priced about 95% on a 25bp hike to 4.00-4.25% at the FOMC decision on Wednesday 9 December, about 5% on 50bp (Kitco; Vista; CNBC citing CME FedWatch; news log 2026-12-08-2). Deutsche Bank expects the hike and a dot plot signalling more tightening, with 50bp more via January and March 2027 hikes in its baseline (CNBC). The decision and new projections fall inside the one-session cell (matures 9 December); the 25bp hike itself is priced and the direction of any dot-plot surprise is not knowable at S. Neutral.",
+       null
       ],
       [
        "neu",
-       "AAII's latest survey (week ended 2 December: bulls 42.7%, bears 34.7%) is not at a contrarian extreme, and CNN's Fear & Greed could not be dated to S (pages disagree, 31-45, undated). Neutral."
+       "AAII's latest survey (week ended 2 December: bulls 42.7%, bears 34.7%) is not at a contrarian extreme, and CNN's Fear & Greed could not be dated to S (pages disagree, 31-45, undated). Neutral.",
+       null
       ],
       [
        "bull",
-       "Goldman Sachs Prime Brokerage, published 8 December for the window 27 November-3 December (Tickmill 'Institutional Insights'): overall net leverage 71.4%, 8th percentile of the past year; US fundamental long/short gross leverage 203.0%, 3rd percentile; global beta-adjusted gross 3rd percentile; US TMT net buying +1.4 SD while four-week selling of US financials ranks in the 99th percentile over ten years (fastest since May 2018). TMT is the one area Goldman's book was net buying (+1.4 SD); a one-session tailwind."
+       "Goldman Sachs Prime Brokerage, published 8 December for the window 27 November-3 December (Tickmill 'Institutional Insights'): overall net leverage 71.4%, 8th percentile of the past year; US fundamental long/short gross leverage 203.0%, 3rd percentile; global beta-adjusted gross 3rd percentile; US TMT net buying +1.4 SD while four-week selling of US financials ranks in the 99th percentile over ten years (fastest since May 2018). TMT is the one area Goldman's book was net buying (+1.4 SD); a one-session tailwind.",
+       false
       ],
       [
        "neu",
-       "The DOJ unsealed a superseding indictment (SDNY) on S charging three men, including Megaspeed-linked Chinese executive Shuwei 'Sam' Shao, with diverting about $2.5bn of servers containing Nvidia technology to China; Nvidia itself is not charged (CNBC; Fortune; Washington Post). Nvidia -0.77% on S (Swingfolio) after four straight falls; its delayed 10-Q is due 9 December (news log 2026-12-08-1). After the close Synopsys rose more than 8% on record revenue and guidance well above consensus, while Lululemon fell more than 7% on an EPS guide of $3.03-3.29 against $4.05 expected (Swingfolio). During the session Toll Brothers -5.48% on its miss, AutoZone -6.74% after dropping detailed guidance. Broadcom and Adobe report after the close on 9 December. The indictment names no wrongdoing by Nvidia, but its 10-Q is due inside the cell. Neutral."
+       "The DOJ unsealed a superseding indictment (SDNY) on S charging three men, including Megaspeed-linked Chinese executive Shuwei 'Sam' Shao, with diverting about $2.5bn of servers containing Nvidia technology to China; Nvidia itself is not charged (CNBC; Fortune; Washington Post). Nvidia -0.77% on S (Swingfolio) after four straight falls; its delayed 10-Q is due 9 December (news log 2026-12-08-1). After the close Synopsys rose more than 8% on record revenue and guidance well above consensus, while Lululemon fell more than 7% on an EPS guide of $3.03-3.29 against $4.05 expected (Swingfolio). During the session Toll Brothers -5.48% on its miss, AutoZone -6.74% after dropping detailed guidance. Broadcom and Adobe report after the close on 9 December. The indictment names no wrongdoing by Nvidia, but its 10-Q is due inside the cell. Neutral.",
+       null
       ],
       [
        "neu",
-       "Data on S: NFIB small-business optimism 95.2 for November, a two-year low below the 98 long-run average (Vista Partners; not independently confirmed); Q3 nonfarm productivity +4.9% with unit labor costs -2% (Vista); October trade deficit $120.3bn from $104.5bn (Swingfolio). Ahead: November CPI on Thursday 10 December - Bank of America expects headline -0.1% m/m (3.7% y/y) and core +0.3% (2.9% y/y) (CNBC). The one-session cell matures 9 December: FOMC decision and projections at 2pm ET, Nvidia's extended 10-Q deadline. Neutral."
+       "Data on S: NFIB small-business optimism 95.2 for November, a two-year low below the 98 long-run average (Vista Partners; not independently confirmed); Q3 nonfarm productivity +4.9% with unit labor costs -2% (Vista); October trade deficit $120.3bn from $104.5bn (Swingfolio). Ahead: November CPI on Thursday 10 December - Bank of America expects headline -0.1% m/m (3.7% y/y) and core +0.3% (2.9% y/y) (CNBC). The one-session cell matures 9 December: FOMC decision and projections at 2pm ET, Nvidia's extended 10-Q deadline. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated seasonal statistic for a single early-December Wednesday. Neutral."
+       "No dated seasonal statistic for a single early-December Wednesday. Neutral.",
+       null
       ],
       [
        "neu",
-       "The SOX fell 0.65% while software (IGV +3.94%) rallied (Swingfolio); Bitcoin about $47,400-47,500, -0.4 to -0.5% (Vista; MarketAlleys/CoinGecko). Mixed. Neutral."
+       "The SOX fell 0.65% while software (IGV +3.94%) rallied (Swingfolio); Bitcoin about $47,400-47,500, -0.4 to -0.5% (Vista; MarketAlleys/CoinGecko). Mixed. Neutral.",
+       null
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 26583.75,
+     "ret": 0.000329,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against NQ=F",
+     "provisional": true
     },
     {
      "h": 5,
