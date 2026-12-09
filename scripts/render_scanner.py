@@ -927,6 +927,13 @@ __ISSUES__
     } else if (pm === 'rotation' && RT && RT.rebound && RT.rebound.active) {
       var RB = RT.rebound;
       out.push('<b>In stocks because of the rebound rule:</b> SPY is ' + pct(-RB.drop) + ' from its 3-month high (' + fmtDate(RB.high[0], { month: 'short', day: 'numeric' }) + '), gold or bonds is up ' + pct(RB.best) + ' since then, and SPY’s daily chart has made a higher low, so the plan holds the Boost list over the rules that would take it out. Drops like this, with money running to safety and the selling drying up, have rebounded hard.');
+    } else if (pm === 'rotation' && RT && RT.whip && RT.whip.on && RT.whip.half) {   // whipsaw switch holding the account (or part)
+      var WW = RT.whip, wFull = (WW.part == null ? 0.5 : WW.part) >= 1, wAsset = nm[WW.half] || esc(WW.half);
+      out.push('<b>Now: ' + (wFull ? 'the whole account is in ' + wAsset + ', not stocks' : Math.round(WW.part * 100) + '% of the account is in ' + wAsset + ', the rest in the Boost list') + ' (the whipsaw switch).</b> ' +
+        (WW.n != null ? WW.lost + ' of the last ' + WW.n + ' stock sales (6 months) lost money, ' + Math.round((WW.share || 0) * 100) + '%; ' : '') +
+        'the switch is rechecked at Friday’s close and stays on while ' + Math.round(WW.loss * 100) + '% or more lost money.');
+      if (!D.signalDay && WW.previewOn === false) out.push('<b>If Friday’s check were today: back to stocks</b> at Monday’s close (' + Math.round((WW.share || 0) * 100) + '% is under the ' + Math.round(WW.loss * 100) + '% line), into the list below. Until then, hold ' + wAsset + '.');
+      else if (!D.signalDay) out.push('If Friday’s check were today the switch would stay on, so the stock changes below are for the list it goes back to later.');
     } else if (pm === 'rotation' && RT && RT.spy) {
       var S = RT.spy, NN = RT.narrow;
       var tr = function (x) { return { up: 'uptrend', down: 'downtrend', chop: 'choppy' }[x && x[0]] || 'no clear trend'; };
@@ -949,7 +956,7 @@ __ISSUES__
       if (FZ.green) out.push('<b>Green light</b> for the next ' + FZ.greenFor + ' sessions: SPY’s weekly and daily charts both show a higher low, so empty slots fill at once (the fading filter and any buy freeze stand aside) and a narrow-market cash week is skipped.');
       else if (FZ.frozen) out.push('<b>Buy freeze</b> for the next ' + FZ.frozenFor + ' sessions: SPY is near a lower high on both its weekly and daily charts, so the plan buys no new stocks; holdings are kept' + (FZ.slot ? ' and an empty slot holds <b>' + esc(nm[FZ.slot] || FZ.slot) + '</b>' : '') + '.');
     }
-    var lead = out_ ? ' in the list it goes back to' : '';
+    var lead = out_ || (pm === 'rotation' && RT && RT.whip && RT.whip.on && RT.whip.half && (RT.whip.part == null ? 0.5 : RT.whip.part) >= 1) ? ' in the list it goes back to' : '';
     var sells = D.signalDay && L ? L.sell : D.changes.sell, buys = D.signalDay && L ? L.buy : D.changes.buy;
     var when = D.signalDay ? '' : ' if Friday’s signal were today';
     sells.forEach(function (t) {
