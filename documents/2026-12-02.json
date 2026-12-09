@@ -476,8 +476,8 @@
        null
       ]
      ],
-     "maturityClose": 7212.5,
-     "ret": -0.027277,
+     "maturityClose": 7249.75,
+     "ret": -0.022253,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -2549,8 +2549,8 @@
        null
       ]
      ],
-     "maturityClose": 106.0625,
-     "ret": 0.003845,
+     "maturityClose": 106.125,
+     "ret": 0.004437,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5100,8 +5100,8 @@
        false
       ]
      ],
-     "maturityClose": 3786.89990234375,
-     "ret": 0.029189,
+     "maturityClose": 3804.5,
+     "ret": 0.033972,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -7164,8 +7164,8 @@
        false
       ]
      ],
-     "maturityClose": 104.7509994506836,
-     "ret": -0.000849,
+     "maturityClose": 104.61299896240234,
+     "ret": -0.002165,
      "correct": true,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -9214,12 +9214,12 @@
       [
        "bear",
        "Front-end rates are this index's largest measured sensitivity (big-day 2-year correlation -0.907) and the 2-year rose to 4.86% on S with a hike due inside the window.",
-       true
+       false
       ],
       [
        "bear",
        "The FOMC decides on 9 December, this cell's maturity date: CME FedWatch put a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5% (down from about 11.4% on 1 December), Polymarket about 95%, and the CNBC-relayed Reuters survey had all 93 economists expecting +25bp, with Governor Waller having floated a half-point.",
-       true
+       false
       ],
       [
        "neu",
@@ -9239,17 +9239,17 @@
       [
        "bear",
        "Payrolls on 4 December and the FOMC on 9 December, both with hawkish skew for the most rate-sensitive index.",
-       true
+       false
       ],
       [
        "bear",
        "First-half December seasonality: the Russell 2000 has advanced only 46% of the time in the first half against 84% in the second half; this window ends 9 December.",
-       true
+       false
       ],
       [
        "bear",
        "Oil, the dominant measured driver (correlation -0.453), is still rising on Hormuz supply; and the dollar is at its 252-session closing high.",
-       true
+       false
       ],
       [
        "neu",
@@ -9257,8 +9257,8 @@
        null
       ]
      ],
-     "maturityClose": 2706.300048828125,
-     "ret": -0.028433,
+     "maturityClose": 2718.39990234375,
+     "ret": -0.024089,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11247,8 +11247,8 @@
        null
       ]
      ],
-     "maturityClose": 26390.25,
-     "ret": -0.037379,
+     "maturityClose": 26618.25,
+     "ret": -0.029063,
      "correct": false,
      "shadowCorrect": true,
      "preReversionCorrect": false,
