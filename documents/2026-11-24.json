@@ -516,62 +516,77 @@
      "votes": [
       [
        "neu",
-       "Same read as at five sessions and for the same reason: structure.weekly computes uptrend (HL 7324.00, HH 7838.50, HL 7509.25, HH 7897.50 on 5 October) while the close of 7200.00 sits below the 50-day, the 200-day and that last labeled weekly higher low of 7509.25 by 4.1%. A computed uptrend whose price has undercut its own last higher low gives no authored direction over ten sessions. Neutral."
+       "Same read as at five sessions and for the same reason: structure.weekly computes uptrend (HL 7324.00, HH 7838.50, HL 7509.25, HH 7897.50 on 5 October) while the close of 7200.00 sits below the 50-day, the 200-day and that last labeled weekly higher low of 7509.25 by 4.1%. A computed uptrend whose price has undercut its own last higher low gives no authored direction over ten sessions. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated multi-session breadth series - an advance/decline line, a percent-of-members-above-the- 200-day reading, a new-highs/new-lows series - was obtained for this window. Two sessions' splits (417/83 then 346/154) are not evidence over ten, and the 253bp gap between equal-weight RSP's +0.54% and the Nasdaq-100's -1.99% says the market is rotating within itself rather than broadening in a measurable way. Neutral, honestly, rather than extrapolated."
+       "No dated multi-session breadth series - an advance/decline line, a percent-of-members-above-the- 200-day reading, a new-highs/new-lows series - was obtained for this window. Two sessions' splits (417/83 then 346/154) are not evidence over ten, and the 253bp gap between equal-weight RSP's +0.54% and the Nasdaq-100's -1.99% says the market is rotating within itself rather than broadening in a measurable way. Neutral, honestly, rather than extrapolated.",
+       null
       ],
       [
        "neu",
-       "Nothing dated at or before 24 November describes the forward volatility path beyond Saxo's 23 November term structure, which was backwardated with the regime labelled 'HIGH VOL BEAR' on Friday's data. The VIX's own level barely moved on S, -0.98% to 26.36, after falling 25.83% the session before. A backwardated curve whose front end has already collapsed is genuinely indeterminate over ten sessions. Neutral."
+       "Nothing dated at or before 24 November describes the forward volatility path beyond Saxo's 23 November term structure, which was backwardated with the regime labelled 'HIGH VOL BEAR' on Friday's data. The VIX's own level barely moved on S, -0.98% to 26.36, after falling 25.83% the session before. A backwardated curve whose front end has already collapsed is genuinely indeterminate over ten sessions. Neutral.",
+       null
       ],
       [
        "neu",
-       "Two-sided at this horizon, which is a change from the last board. The high-yield spread's latest dated observation tightened 11bp to 356bp on 24 November with investment grade in 2bp to 94bp, which reverses the direction of the 3.47% / 3.52% / 3.76% prints through 20 November - but one session's compression does not undo a 29bp widening, and no spread print dated after S exists to say which is the trend. Neutral."
+       "Two-sided at this horizon, which is a change from the last board. The high-yield spread's latest dated observation tightened 11bp to 356bp on 24 November with investment grade in 2bp to 94bp, which reverses the direction of the 3.47% / 3.52% / 3.76% prints through 20 November - but one session's compression does not undo a 29bp widening, and no spread print dated after S exists to say which is the trend. Neutral.",
+       null
       ],
       [
        "neu",
-       "Two-sided for the same measured reason as at five sessions: corr10Y +0.394 against a big-day correlation of -0.687 (n=6), with the curve all but unchanged on S. The 10-session window now matures 9 December, the second day of the FOMC meeting, so it contains both the positioning into the decision and the decision - and no dated figure says which direction either runs. Neutral."
+       "Two-sided for the same measured reason as at five sessions: corr10Y +0.394 against a big-day correlation of -0.687 (n=6), with the curve all but unchanged on S. The 10-session window now matures 9 December, the second day of the FOMC meeting, so it contains both the positioning into the decision and the decision - and no dated figure says which direction either runs. Neutral.",
+       null
       ],
       [
        "bear",
-       "This is the first board on which the FOMC decision falls inside the 10-session window rather than one session past it: the horizon matures 9 December, the second day of the 8-9 December meeting. A 25bp hike is priced at about 94-96% across CME FedWatch, Polymarket and Kalshi, Williams on 24 November said policy 'will need to adjust' and that 'there is still work to do', and Tuesday's confidence print of 103.3 - the highest since January 2025 - removed the growth case against it. Ten sessions spent positioning into a near-certain tightening that then lands inside the window, with the terminal rate the open question, is a headwind."
+       "This is the first board on which the FOMC decision falls inside the 10-session window rather than one session past it: the horizon matures 9 December, the second day of the 8-9 December meeting. A 25bp hike is priced at about 94-96% across CME FedWatch, Polymarket and Kalshi, Williams on 24 November said policy 'will need to adjust' and that 'there is still work to do', and Tuesday's confidence print of 103.3 - the highest since January 2025 - removed the growth case against it. Ten sessions spent positioning into a near-certain tightening that then lands inside the window, with the terminal rate the open question, is a headwind.",
+       false
       ],
       [
        "bull",
-       "The contrarian reading survives the horizon, and this is the horizon these gauges are built for: CNN's Fear & Greed Index at about 17 on 24 November (Extreme Fear) after about 10 on 20 November, reported as its lowest since March, and AAII at about 33% bull / 42% bear for the week ending 18 November. Weekly-to-monthly sentiment measures at those levels are a ten-session positive."
+       "The contrarian reading survives the horizon, and this is the horizon these gauges are built for: CNN's Fear & Greed Index at about 17 on 24 November (Extreme Fear) after about 10 on 20 November, reported as its lowest since March, and AAII at about 33% bull / 42% bear for the week ending 18 November. Weekly-to-monthly sentiment measures at those levels are a ten-session positive.",
+       false
       ],
       [
        "bull",
-       "The strongest dated input at this horizon is the positioning extreme, because positioning that low mean-reverts over weeks rather than days. The 23 November Goldman prime-brokerage readings, per two independent accounts, put fundamental long/short net leverage at a 1st-to-5th percentile one-year reading, beta-adjusted net exposure at a 1st-percentile three-year reading or a five-year low, the weekly single-stock shorting flow at its largest since June 2022, and the Goldman Panic Index at 9.8 out of 10 - a gauge whose readings above 9.5 the same briefing says have historically signalled near-term relief."
+       "The strongest dated input at this horizon is the positioning extreme, because positioning that low mean-reverts over weeks rather than days. The 23 November Goldman prime-brokerage readings, per two independent accounts, put fundamental long/short net leverage at a 1st-to-5th percentile one-year reading, beta-adjusted net exposure at a 1st-percentile three-year reading or a five-year low, the weekly single-stock shorting flow at its largest since June 2022, and the Goldman Panic Index at 9.8 out of 10 - a gauge whose readings above 9.5 the same briefing says have historically signalled near-term relief.",
+       false
       ],
       [
        "neu",
-       "No earnings calendar dated at or before 24 November extends past Deere on 25 November; Thursday 26 November is a holiday, Friday 27 November a half day, and nothing is scheduled for the following week in any calendar obtained. The window runs to 9 December with its earnings content unknown as of S. Neutral rather than guessed at."
+       "No earnings calendar dated at or before 24 November extends past Deere on 25 November; Thursday 26 November is a holiday, Friday 27 November a half day, and nothing is scheduled for the following week in any calendar obtained. The window runs to 9 December with its earnings content unknown as of S. Neutral rather than guessed at.",
+       null
       ],
       [
        "neu",
-       "Beyond the 25 November block no December data calendar dated at or before 24 November was obtained, so the ten-session window's macro content past its first session is unknown as of S apart from the FOMC date itself, which is voted under Fed path. Neutral."
+       "Beyond the 25 November block no December data calendar dated at or before 24 November was obtained, so the ten-session window's macro content past its first session is unknown as of S apart from the FOMC date itself, which is voted under Fed path. Neutral.",
+       null
       ],
       [
        "bull",
-       "The 10-session window matures 9 December, which puts it inside the Thanksgiving-to-year-end stretch BofA's Suttmeier measures as the S&P 500 up about 71% of the time with an average +1.46% and a median +1.7%. The honest caveat, from the same work, is that the week immediately after Thanksgiving is up only about 53% of the time since 1928 and that week sits inside this window - so this is a mild positive carrying its own offset, not a strong one."
+       "The 10-session window matures 9 December, which puts it inside the Thanksgiving-to-year-end stretch BofA's Suttmeier measures as the S&P 500 up about 71% of the time with an average +1.46% and a median +1.7%. The honest caveat, from the same work, is that the week immediately after Thanksgiving is up only about 53% of the time since 1928 and that week sits inside this window - so this is a mild positive carrying its own offset, not a strong one.",
+       false
       ],
       [
        "neu",
-       "Two-sided over ten sessions. Oil's 2.35% rise to $82.05 is a headwind through the measured corr of -0.495, but it reverses a 3.88% fall that itself rested on Russia-Ukraine peace-deal reporting no dated figure quantifies, so the driver's direction over ten sessions is a headline question rather than a measured one. Against it, the dollar came off its 252-session closing high, -0.47% to 103.83, which eases the translation headwind for foreign earnings. Neutral."
+       "Two-sided over ten sessions. Oil's 2.35% rise to $82.05 is a headwind through the measured corr of -0.495, but it reverses a 3.88% fall that itself rested on Russia-Ukraine peace-deal reporting no dated figure quantifies, so the driver's direction over ten sessions is a headline question rather than a measured one. Against it, the dollar came off its 252-session closing high, -0.47% to 103.83, which eases the translation headwind for foreign earnings. Neutral.",
+       null
       ],
       [
        "bull",
-       "Weekly structure is uptrend - last labeled swings: HL/HH/HL/HH."
+       "Weekly structure is uptrend - last labeled swings: HL/HH/HL/HH.",
+       false
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 7212.5,
+     "ret": 0.001736,
+     "correct": false,
+     "shadowCorrect": false,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against ES=F",
+     "provisional": true
     }
    ],
    "structure": {
@@ -2622,62 +2637,77 @@
      "votes": [
       [
        "neu",
-       "Same read as at five sessions: structure.weekly computes choppy, with the last labeled weekly swings LL 103.890625 (28 September), LH 107.50 (2 November) and HL 105.078125 (9 November) - one higher low after a run of lower lows, recorded as the lastBreak - and the close 1.0% above the 50-day and 2.0% below the 200-day. No authored direction over ten sessions. Neutral."
+       "Same read as at five sessions: structure.weekly computes choppy, with the last labeled weekly swings LL 103.890625 (28 September), LH 107.50 (2 November) and HL 105.078125 (9 November) - one higher low after a run of lower lows, recorded as the lastBreak - and the close 1.0% above the 50-day and 2.0% below the 200-day. No authored direction over ten sessions. Neutral.",
+       null
       ],
       [
        "neu",
-       "Breadth has no Treasury analogue. Neutral."
+       "Breadth has no Treasury analogue. Neutral.",
+       null
       ],
       [
        "neu",
-       "No Treasury-volatility reading dated on S, and MOVE's latest print is two sessions stale at 106.31 with no percentile or extreme named. Neutral."
+       "No Treasury-volatility reading dated on S, and MOVE's latest print is two sessions stale at 106.31 with no percentile or extreme named. Neutral.",
+       null
       ],
       [
        "neu",
-       "The high-yield spread's latest dated observation tightened 11bp to 356bp on 24 November after widening 29bp across its three prior prints through 20 November, and no observation dated after S exists to say which is the trend. Genuinely indeterminate over ten sessions. Neutral."
+       "The high-yield spread's latest dated observation tightened 11bp to 356bp on 24 November after widening 29bp across its three prior prints through 20 November, and no observation dated after S exists to say which is the trend. Genuinely indeterminate over ten sessions. Neutral.",
+       null
       ],
       [
        "neu",
-       "corr10Y is -0.988, so this asset's ten-session path is the 10-year's path inverted - and the window now matures 9 December, the second day of the FOMC meeting, so it contains the decision itself. Nothing dated at or before 24 November says which way the curve moves through it; the 5-year auction's 2.37x cover against a 2.31x average and its weakest-since-March-2020 indirect take point opposite ways on the demand question. Neutral."
+       "corr10Y is -0.988, so this asset's ten-session path is the 10-year's path inverted - and the window now matures 9 December, the second day of the FOMC meeting, so it contains the decision itself. Nothing dated at or before 24 November says which way the curve moves through it; the 5-year auction's 2.37x cover against a 2.31x average and its weakest-since-March-2020 indirect take point opposite ways on the demand question. Neutral.",
+       null
       ],
       [
        "bear",
-       "For the first time in this ledger the 9 December FOMC decision falls inside the 10-session window rather than one session past it. A 25bp hike is priced at about 94-96%, Williams on 24 November said policy 'will need to adjust' and 'there is still work to do', and the data on S - confidence 103.3, the highest since January 2025, Richmond 3 from -2 - argue the Committee has room. Ten sessions that contain a near-certain hike, with the terminal rate and the statement language the open questions, is a headwind for duration."
+       "For the first time in this ledger the 9 December FOMC decision falls inside the 10-session window rather than one session past it. A 25bp hike is priced at about 94-96%, Williams on 24 November said policy 'will need to adjust' and 'there is still work to do', and the data on S - confidence 103.3, the highest since January 2025, Richmond 3 from -2 - argue the Committee has room. Ten sessions that contain a near-certain hike, with the terminal rate and the statement language the open questions, is a headwind for duration.",
+       false
       ],
       [
        "neu",
-       "No Treasury-specific sentiment survey was obtained. Neutral."
+       "No Treasury-specific sentiment survey was obtained. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated Treasury positioning figure was obtained for this window. Neutral."
+       "No dated Treasury positioning figure was obtained for this window. Neutral.",
+       null
       ],
       [
        "neu",
-       "Earnings catalysts have no Treasury analogue. Neutral."
+       "Earnings catalysts have no Treasury analogue. Neutral.",
+       null
       ],
       [
        "neu",
-       "Beyond 25 November's block, no December Treasury auction schedule and no data calendar dated at or before 24 November was obtained for this window. Its macro content past the first session is unknown as of S apart from the FOMC date, which is voted under Fed path. Neutral."
+       "Beyond 25 November's block, no December Treasury auction schedule and no data calendar dated at or before 24 November was obtained for this window. Its macro content past the first session is unknown as of S apart from the FOMC date, which is voted under Fed path. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated Treasury seasonality statistic was obtained. Neutral."
+       "No dated Treasury seasonality statistic was obtained. Neutral.",
+       null
       ],
       [
        "bear",
-       "The activity picture dated on and just before S runs against duration over this horizon: consumer confidence at 103.3, up 11.4 points and the highest since January 2025; Richmond manufacturing 3 from -2; Case-Shiller +2.1% year-on-year; S&P Global's 23 November flash PMIs still consistent with about 3% annualised Q4 growth and elevated cost pressures; and WTI back up 2.35% to $82.05. None of it is strong enough to be more than a lean given the measured oil correlation of -0.139 and the fact that yields fell anyway, but a run of upside data into a hike is a ten-session headwind."
+       "The activity picture dated on and just before S runs against duration over this horizon: consumer confidence at 103.3, up 11.4 points and the highest since January 2025; Richmond manufacturing 3 from -2; Case-Shiller +2.1% year-on-year; S&P Global's 23 November flash PMIs still consistent with about 3% annualised Q4 growth and elevated cost pressures; and WTI back up 2.35% to $82.05. None of it is strong enough to be more than a lean given the measured oil correlation of -0.139 and the fact that yields fell anyway, but a run of upside data into a hike is a ten-session headwind.",
+       false
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 106.0625,
+     "ret": -0.00644,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against ZN=F",
+     "provisional": true
     }
    ],
    "structure": {
@@ -5283,62 +5313,77 @@
      "votes": [
       [
        "bear",
-       "Same read as at five sessions: structure.weekly computes downtrend, with the last labeled weekly swings LL 3955.40 (29 June), LH 4755.00 (24 August) and LH 4157.70 (9 November), and the close of 3548.80 below both moving averages by 13.0% and 19.9% and 33.3% below the 252-session closing high of 5318.40. A computed downtrend whose price position agrees with it holds over ten sessions. Bear."
+       "Same read as at five sessions: structure.weekly computes downtrend, with the last labeled weekly swings LL 3955.40 (29 June), LH 4755.00 (24 August) and LH 4157.70 (9 November), and the close of 3548.80 below both moving averages by 13.0% and 19.9% and 33.3% below the 252-session closing high of 5318.40. A computed downtrend whose price position agrees with it holds over ten sessions. Bear.",
+       false
       ],
       [
        "neu",
-       "Breadth has no gold analogue. Neutral."
+       "Breadth has no gold analogue. Neutral.",
+       null
       ],
       [
        "neu",
-       "No gold volatility reading dated on S, and nothing dated names a percentile or multi-year extreme. Neutral."
+       "No gold volatility reading dated on S, and nothing dated names a percentile or multi-year extreme. Neutral.",
+       null
       ],
       [
        "neu",
-       "The high-yield spread's latest dated observation tightened 11bp to 356bp on 24 November after a 29bp widening across its three prior prints, and no observation dated after S exists. Indeterminate over ten sessions for a metal whose link to credit runs only through funding stress. Neutral."
+       "The high-yield spread's latest dated observation tightened 11bp to 356bp on 24 November after a 29bp widening across its three prior prints, and no observation dated after S exists. Indeterminate over ten sessions for a metal whose link to credit runs only through funding stress. Neutral.",
+       null
       ],
       [
        "neu",
-       "corr10Y +0.036 - the yield channel is not live for this asset at any horizon in this regime, and the 10-session window's rate path is in any case unknown as of S. Neutral."
+       "corr10Y +0.036 - the yield channel is not live for this asset at any horizon in this regime, and the 10-session window's rate path is in any case unknown as of S. Neutral.",
+       null
       ],
       [
        "bear",
-       "The 9 December FOMC decision falls inside this window for the first time in this ledger - the horizon matures on the second day of the meeting - with a 25bp hike priced at about 94-96% and Kitco naming hike bets as what is pressuring the metals. Williams on S said policy 'will need to adjust' and that 'there is still work to do'. Ten sessions that contain a near-certain tightening is a headwind for a non-yielding asset."
+       "The 9 December FOMC decision falls inside this window for the first time in this ledger - the horizon matures on the second day of the meeting - with a 25bp hike priced at about 94-96% and Kitco naming hike bets as what is pressuring the metals. Williams on S said policy 'will need to adjust' and that 'there is still work to do'. Ten sessions that contain a near-certain tightening is a headwind for a non-yielding asset.",
+       false
       ],
       [
        "bull",
-       "The named weekly-momentum extreme is the one dated input pointing up at this horizon: David Morrison of Trade Nation, via Kitco on 23 November, that gold's weekly MACD 'has fallen below levels seen during the depths of its 2013 bear market' and silver's is in 'exceptionally oversold territory', possibly 'a final wave of liquidation'. A weekly-oscillator comparison to a prior bear-market trough is a weeks-to-months signal, which is the horizon this vote covers, and his 'daily momentum indicators have yet to confirm' caveat does not reach it."
+       "The named weekly-momentum extreme is the one dated input pointing up at this horizon: David Morrison of Trade Nation, via Kitco on 23 November, that gold's weekly MACD 'has fallen below levels seen during the depths of its 2013 bear market' and silver's is in 'exceptionally oversold territory', possibly 'a final wave of liquidation'. A weekly-oscillator comparison to a prior bear-market trough is a weeks-to-months signal, which is the horizon this vote covers, and his 'daily momentum indicators have yet to confirm' caveat does not reach it.",
+       true
       ],
       [
        "neu",
-       "No dated gold positioning figure was obtained for this window. Neutral."
+       "No dated gold positioning figure was obtained for this window. Neutral.",
+       null
       ],
       [
        "neu",
-       "Earnings catalysts have no gold analogue. Neutral."
+       "Earnings catalysts have no gold analogue. Neutral.",
+       null
       ],
       [
        "neu",
-       "Beyond 25 November's block, no December data calendar dated at or before 24 November was obtained, so this window's macro content past its first session is unknown as of S apart from the FOMC date, which is voted under Fed path. Neutral."
+       "Beyond 25 November's block, no December data calendar dated at or before 24 November was obtained, so this window's macro content past its first session is unknown as of S apart from the FOMC date, which is voted under Fed path. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated gold seasonality statistic was obtained. Neutral."
+       "No dated gold seasonality statistic was obtained. Neutral.",
+       null
       ],
       [
        "neu",
-       "Two-sided over ten sessions. Oil's 2.35% rise is a headwind through the measured corr of -0.623, but it reverses a 3.88% fall that rested on Russia-Ukraine peace-deal reporting no dated figure quantifies, so crude's ten-session direction is a headline question rather than a measured one - the same reason this category is neutral at ten sessions for the equity assets. Against the complex-wide break in silver, copper and the miners, the dollar came off its 252-session closing high. Neutral."
+       "Two-sided over ten sessions. Oil's 2.35% rise is a headwind through the measured corr of -0.623, but it reverses a 3.88% fall that rested on Russia-Ukraine peace-deal reporting no dated figure quantifies, so crude's ten-session direction is a headline question rather than a measured one - the same reason this category is neutral at ten sessions for the equity assets. Against the complex-wide break in silver, copper and the miners, the dollar came off its 252-session closing high. Neutral.",
+       null
       ],
       [
        "bear",
-       "Weekly structure is downtrend - last labeled swings: LH/LL/LH/LH."
+       "Weekly structure is downtrend - last labeled swings: LH/LL/LH/LH.",
+       false
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 3786.89990234375,
+     "ret": 0.067093,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against GC=F",
+     "provisional": true
     }
    ],
    "structure": {
@@ -7378,62 +7423,77 @@
      "votes": [
       [
        "bull",
-       "Same read as at five sessions and it is the only asset here whose computed state and price position agree: structure.weekly computes uptrend (HL 98.56 on 17 August, HL 98.60 on 8 September, HH 102.95 on 12 October, HL 101.10 on 2 November) with the close of 103.848 above the 50-day, the 200-day and that last labeled higher low, and 0.45% below the 252-session closing high. Bull."
+       "Same read as at five sessions and it is the only asset here whose computed state and price position agree: structure.weekly computes uptrend (HL 98.56 on 17 August, HL 98.60 on 8 September, HH 102.95 on 12 October, HL 101.10 on 2 November) with the close of 103.848 above the 50-day, the 200-day and that last labeled higher low, and 0.45% below the 252-session closing high. Bull.",
+       true
       ],
       [
        "neu",
-       "No dated multi-session FX breadth measure was obtained for this window. One session's six-of-seven read is not evidence over ten sessions. Neutral."
+       "No dated multi-session FX breadth measure was obtained for this window. One session's six-of-seven read is not evidence over ten sessions. Neutral.",
+       null
       ],
       [
        "neu",
-       "One-month EUR/USD implied volatility at 6.35% on 24 November against a 5.80% one-year average: modestly above average, no percentile or extreme named, no direction over ten sessions. Neutral."
+       "One-month EUR/USD implied volatility at 6.35% on 24 November against a 5.80% one-year average: modestly above average, no percentile or extreme named, no direction over ten sessions. Neutral.",
+       null
       ],
       [
        "neu",
-       "Credit has no dollar-specific measure in this window. Neutral."
+       "Credit has no dollar-specific measure in this window. Neutral.",
+       null
       ],
       [
        "neu",
-       "The dominant driver is the 10-year at corr +0.424, and this window matures 9 December, the second day of the FOMC meeting, so the rate path through it turns on the decision itself. Nothing dated at or before 24 November says which way. Neutral."
+       "The dominant driver is the 10-year at corr +0.424, and this window matures 9 December, the second day of the FOMC meeting, so the rate path through it turns on the decision itself. Nothing dated at or before 24 November says which way. Neutral.",
+       null
       ],
       [
        "bull",
-       "For the first time in this ledger the 9 December FOMC decision falls inside the 10-session window rather than one session past it. A 25bp hike is priced at about 94-96% across CME FedWatch, Polymarket and Kalshi, Williams on 24 November said policy 'will need to adjust' and that 'there is still work to do', and Tuesday's data - confidence 103.3, the highest since January 2025, Richmond 3 from -2 - gives the Committee room. A near-certain hike landing inside the window is dollar-positive. The offset, and it is real: the 17 December ECB and 18 December Bank of Japan meetings fall past this window's maturity and no probability for either dated at or before S was obtained, so the other side of the differential is not scored here."
+       "For the first time in this ledger the 9 December FOMC decision falls inside the 10-session window rather than one session past it. A 25bp hike is priced at about 94-96% across CME FedWatch, Polymarket and Kalshi, Williams on 24 November said policy 'will need to adjust' and that 'there is still work to do', and Tuesday's data - confidence 103.3, the highest since January 2025, Richmond 3 from -2 - gives the Committee room. A near-certain hike landing inside the window is dollar-positive. The offset, and it is real: the 17 December ECB and 18 December Bank of Japan meetings fall past this window's maturity and no probability for either dated at or before S was obtained, so the other side of the differential is not scored here.",
+       true
       ],
       [
        "neu",
-       "No dated FX sentiment survey was obtained. Neutral."
+       "No dated FX sentiment survey was obtained. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated dollar or FX futures positioning figure was obtained for this window. Neutral."
+       "No dated dollar or FX futures positioning figure was obtained for this window. Neutral.",
+       null
       ],
       [
        "neu",
-       "Earnings catalysts have no dollar analogue. Neutral."
+       "Earnings catalysts have no dollar analogue. Neutral.",
+       null
       ],
       [
        "neu",
-       "Beyond 25 November's block, no December data calendar dated at or before 24 November was obtained, so this window's macro content past its first session is unknown as of S apart from the FOMC date, which is voted under Fed path. Neutral."
+       "Beyond 25 November's block, no December data calendar dated at or before 24 November was obtained, so this window's macro content past its first session is unknown as of S apart from the FOMC date, which is voted under Fed path. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated dollar seasonality statistic was obtained. Neutral."
+       "No dated dollar seasonality statistic was obtained. Neutral.",
+       null
       ],
       [
        "neu",
-       "Two-sided over ten sessions. The index is 3.8% above its 200-day and came off a 252-session closing high on a day both its measured drivers argued the other way; European activity data is beating alongside America's (Germany's flash composite PMI 55.0 on 23 November, its highest since March 2022, and a 24 November recap crediting an Ifo beat for the euro's gain); and oil's ten-session direction rests on Russia-Ukraine reporting no dated figure quantifies. Neutral."
+       "Two-sided over ten sessions. The index is 3.8% above its 200-day and came off a 252-session closing high on a day both its measured drivers argued the other way; European activity data is beating alongside America's (Germany's flash composite PMI 55.0 on 23 November, its highest since March 2022, and a 24 November recap crediting an Ifo beat for the euro's gain); and oil's ten-session direction rests on Russia-Ukraine reporting no dated figure quantifies. Neutral.",
+       null
       ],
       [
        "bull",
-       "Weekly structure is uptrend - last labeled swings: HL/HL/HH/HL."
+       "Weekly structure is uptrend - last labeled swings: HL/HL/HH/HL.",
+       true
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 104.7509994506836,
+     "ret": 0.008695,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against DX-Y.NYB",
+     "provisional": true
     }
    ],
    "structure": {
@@ -9526,62 +9586,77 @@
      "votes": [
       [
        "neu",
-       "Same read as at five sessions: structure.weekly computes choppy, with the last labeled weekly swings HL 2902.30 (27 July), HH 3079.90 (17 August) and LH 2888.70 (2 November, recorded as the lastBreak), and the close of 2684.20 below both the 50-day and the 200-day, which sit 0.7% apart. No authored direction over ten sessions. Neutral."
+       "Same read as at five sessions: structure.weekly computes choppy, with the last labeled weekly swings HL 2902.30 (27 July), HH 3079.90 (17 August) and LH 2888.70 (2 November, recorded as the lastBreak), and the close of 2684.20 below both the 50-day and the 200-day, which sit 0.7% apart. No authored direction over ten sessions. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated multi-session small-cap breadth series was obtained for this window. One session's 107bp outperformance of the S&P 500 is not evidence over ten sessions. Neutral."
+       "No dated multi-session small-cap breadth series was obtained for this window. One session's 107bp outperformance of the S&P 500 is not evidence over ten sessions. Neutral.",
+       null
       ],
       [
        "neu",
-       "No RVX value dated 23 or 24 November was obtainable and the sigma input is carried two sessions from 20 November; nothing dated names a small-cap volatility extreme. Neutral."
+       "No RVX value dated 23 or 24 November was obtainable and the sigma input is carried two sessions from 20 November; nothing dated names a small-cap volatility extreme. Neutral.",
+       null
       ],
       [
        "neu",
-       "The high-yield spread's latest dated observation tightened 11bp to 356bp on 24 November after widening 29bp across its three prior prints through 20 November, and no observation dated after S exists to say which is the trend. Over ten sessions that is genuinely indeterminate for the asset most exposed to it. Neutral."
+       "The high-yield spread's latest dated observation tightened 11bp to 356bp on 24 November after widening 29bp across its three prior prints through 20 November, and no observation dated after S exists to say which is the trend. Over ten sessions that is genuinely indeterminate for the asset most exposed to it. Neutral.",
+       null
       ],
       [
        "neu",
-       "The Russell's beta to the 2-year is -0.0977 and its big-day correlation -0.843, the strongest in this document - so the ten-session path turns almost entirely on the front end, and this window matures 9 December, the second day of the FOMC meeting. Nothing dated at or before 24 November says which way the 2-year moves through it. Neutral."
+       "The Russell's beta to the 2-year is -0.0977 and its big-day correlation -0.843, the strongest in this document - so the ten-session path turns almost entirely on the front end, and this window matures 9 December, the second day of the FOMC meeting. Nothing dated at or before 24 November says which way the 2-year moves through it. Neutral.",
+       null
       ],
       [
        "bear",
-       "The 9 December FOMC decision falls inside this window for the first time in this ledger, with a 25bp hike priced at about 94-96% and Williams on 24 November restating that policy 'will need to adjust' and that 'there is still work to do'. For the index with the most negative measured 2-year beta and the strongest big-day correlation here, ten sessions containing a near-certain hike - with the terminal rate the open question - is a headwind."
+       "The 9 December FOMC decision falls inside this window for the first time in this ledger, with a 25bp hike priced at about 94-96% and Williams on 24 November restating that policy 'will need to adjust' and that 'there is still work to do'. For the index with the most negative measured 2-year beta and the strongest big-day correlation here, ten sessions containing a near-certain hike - with the terminal rate the open question - is a headwind.",
+       false
       ],
       [
        "bull",
-       "CNN's Fear & Greed Index at about 17 on 24 November (Extreme Fear) after about 10 on 20 November, reported as its lowest since March, and AAII at about 33% bull / 42% bear for the week ending 18 November. These are weekly-to-monthly gauges, so ten sessions is the horizon they are actually built for, and this index sits 12.7% below its own 252-session closing high. A contrarian positive."
+       "CNN's Fear & Greed Index at about 17 on 24 November (Extreme Fear) after about 10 on 20 November, reported as its lowest since March, and AAII at about 33% bull / 42% bear for the week ending 18 November. These are weekly-to-monthly gauges, so ten sessions is the horizon they are actually built for, and this index sits 12.7% below its own 252-session closing high. A contrarian positive.",
+       false
       ],
       [
        "neu",
-       "No small-cap-specific position size, percentile or fund-flow figure dated at or before 24 November was obtained; the Goldman percentile readings are aggregate and the one index-specific extreme is named for the Nasdaq-100. Neutral rather than extrapolated."
+       "No small-cap-specific position size, percentile or fund-flow figure dated at or before 24 November was obtained; the Goldman percentile readings are aggregate and the one index-specific extreme is named for the Nasdaq-100. Neutral rather than extrapolated.",
+       null
       ],
       [
        "neu",
-       "No earnings calendar dated at or before 24 November extends past Deere on 25 November, and the small-cap reporting season is effectively finished. The window runs to 9 December with its earnings content unknown as of S. Neutral."
+       "No earnings calendar dated at or before 24 November extends past Deere on 25 November, and the small-cap reporting season is effectively finished. The window runs to 9 December with its earnings content unknown as of S. Neutral.",
+       null
       ],
       [
        "neu",
-       "Beyond 25 November's block, no December data calendar dated at or before 24 November was obtained, so this window's macro content past its first session is unknown as of S apart from the FOMC date, which is voted under Fed path. Neutral."
+       "Beyond 25 November's block, no December data calendar dated at or before 24 November was obtained, so this window's macro content past its first session is unknown as of S apart from the FOMC date, which is voted under Fed path. Neutral.",
+       null
       ],
       [
        "neu",
-       "The only statistic covering this window is an S&P 500 proxy - Suttmeier's Thanksgiving-to-year-end measure of the S&P 500 up about 71% of the time at an average +1.46% and a median +1.7%, with the post-Thanksgiving week up only about 53% of the time sitting inside the window. No small-cap seasonality statistic was obtained, and a large-cap proxy with its own internal offset is too thin to vote. Neutral."
+       "The only statistic covering this window is an S&P 500 proxy - Suttmeier's Thanksgiving-to-year-end measure of the S&P 500 up about 71% of the time at an average +1.46% and a median +1.7%, with the post-Thanksgiving week up only about 53% of the time sitting inside the window. No small-cap seasonality statistic was obtained, and a large-cap proxy with its own internal offset is too thin to vote. Neutral.",
+       null
       ],
       [
        "neu",
-       "Two-sided over ten sessions. Oil's 2.35% rise to $82.05 is a headwind through the measured corr of -0.524, but it reverses a 3.88% fall that rested on Russia-Ukraine reporting no dated figure quantifies, so crude's direction over this window is a headline question rather than a measured one. Copper's 2.53% decline cuts against small-cap cyclicals; the dollar coming off a 252-session closing high does not matter much for a domestic revenue base. Neutral."
+       "Two-sided over ten sessions. Oil's 2.35% rise to $82.05 is a headwind through the measured corr of -0.524, but it reverses a 3.88% fall that rested on Russia-Ukraine reporting no dated figure quantifies, so crude's direction over this window is a headline question rather than a measured one. Copper's 2.53% decline cuts against small-cap cyclicals; the dollar coming off a 252-session closing high does not matter much for a domestic revenue base. Neutral.",
+       null
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 2706.300048828125,
+     "ret": 0.008233,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against RTY=F",
+     "provisional": true
     }
    ],
    "structure": {
@@ -11548,62 +11623,77 @@
      "votes": [
       [
        "neu",
-       "Same read as at five sessions: structure.weekly computes choppy (HL 28227.75, HH 30968.00, LL 27201.50, LH 30343.00, HL 28763.75, HH 31616.50 on 5 October) with the close of 26198.5 below the 50-day, the 200-day and that last labeled weekly higher low by 8.9%. No authored direction over ten sessions. Neutral."
+       "Same read as at five sessions: structure.weekly computes choppy (HL 28227.75, HH 30968.00, LL 27201.50, LH 30343.00, HL 28763.75, HH 31616.50 on 5 October) with the close of 26198.5 below the 50-day, the 200-day and that last labeled weekly higher low by 8.9%. No authored direction over ten sessions. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated multi-session Nasdaq breadth series was obtained for this window. One session's semiconductor rout - the Philadelphia Semiconductor Index -7.88%, SOXX -8.27% - is a single observation, not a series, and the 253bp gap to equal-weight RSP is a concentration reading. Neutral rather than extrapolated."
+       "No dated multi-session Nasdaq breadth series was obtained for this window. One session's semiconductor rout - the Philadelphia Semiconductor Index -7.88%, SOXX -8.27% - is a single observation, not a series, and the 253bp gap to equal-weight RSP is a concentration reading. Neutral rather than extrapolated.",
+       null
       ],
       [
        "neu",
-       "Nothing dated at or before 24 November describes the forward volatility path beyond Saxo's 23 November term structure, which was backwardated on Friday's data with the regime labelled 'HIGH VOL BEAR', and no VXN value dated on S itself was returned by the fetch layer. Indeterminate over ten sessions. Neutral."
+       "Nothing dated at or before 24 November describes the forward volatility path beyond Saxo's 23 November term structure, which was backwardated on Friday's data with the regime labelled 'HIGH VOL BEAR', and no VXN value dated on S itself was returned by the fetch layer. Indeterminate over ten sessions. Neutral.",
+       null
       ],
       [
        "neu",
-       "The high-yield spread's latest dated observation tightened 11bp to 356bp on 24 November after widening 29bp across its three prior prints through 20 November, and no observation dated after S exists to say which is the trend. Neutral."
+       "The high-yield spread's latest dated observation tightened 11bp to 356bp on 24 November after widening 29bp across its three prior prints through 20 November, and no observation dated after S exists to say which is the trend. Neutral.",
+       null
       ],
       [
        "neu",
-       "Two-sided on the measured relationships - corr10Y +0.447 and corrOil -0.427, the only asset here with two dominant drivers - and this window matures 9 December, the second day of the FOMC meeting, so the rate leg turns on the decision itself. Nothing dated at or before 24 November says which way. Neutral."
+       "Two-sided on the measured relationships - corr10Y +0.447 and corrOil -0.427, the only asset here with two dominant drivers - and this window matures 9 December, the second day of the FOMC meeting, so the rate leg turns on the decision itself. Nothing dated at or before 24 November says which way. Neutral.",
+       null
       ],
       [
        "bear",
-       "The 9 December FOMC decision falls inside this window for the first time in this ledger, with a 25bp hike priced at about 94-96% and Williams on 24 November restating that policy 'will need to adjust' and that 'there is still work to do'. This index carries the most negative measured 2-year beta in the document at -0.1204 and the highest correlation to the 10-year at +0.447, so ten sessions containing a near-certain hike - with the terminal rate and the statement language the open questions - is a headwind for long-duration growth."
+       "The 9 December FOMC decision falls inside this window for the first time in this ledger, with a 25bp hike priced at about 94-96% and Williams on 24 November restating that policy 'will need to adjust' and that 'there is still work to do'. This index carries the most negative measured 2-year beta in the document at -0.1204 and the highest correlation to the 10-year at +0.447, so ten sessions containing a near-certain hike - with the terminal rate and the statement language the open questions - is a headwind for long-duration growth.",
+       false
       ],
       [
        "bull",
-       "CNN's Fear & Greed Index at about 17 on 24 November (Extreme Fear) after about 10 on 20 November, reported as its lowest since March, and AAII at about 33% bull / 42% bear for the week ending 18 November. These are weekly-to-monthly gauges, so ten sessions is the horizon they are built for, and this index sits 16.8% below its own 252-session closing high. A contrarian positive."
+       "CNN's Fear & Greed Index at about 17 on 24 November (Extreme Fear) after about 10 on 20 November, reported as its lowest since March, and AAII at about 33% bull / 42% bear for the week ending 18 November. These are weekly-to-monthly gauges, so ten sessions is the horizon they are built for, and this index sits 16.8% below its own 252-session closing high. A contrarian positive.",
+       false
       ],
       [
        "bull",
-       "Positioning extremes of this kind mean-revert over weeks rather than days, which makes this the horizon the input belongs at: CTA positioning in the Nasdaq-100 'near the bottom of its 10-year range' and hedge-fund beta-adjusted net exposure at a 1st-percentile three-year reading described elsewhere as a five-year low, both from the 23 November Goldman Sachs prime-brokerage briefing, with the Goldman Panic Index at 9.8 out of 10 - a gauge the same briefing says has historically signalled near-term relief above 9.5."
+       "Positioning extremes of this kind mean-revert over weeks rather than days, which makes this the horizon the input belongs at: CTA positioning in the Nasdaq-100 'near the bottom of its 10-year range' and hedge-fund beta-adjusted net exposure at a 1st-percentile three-year reading described elsewhere as a five-year low, both from the 23 November Goldman Sachs prime-brokerage briefing, with the Goldman Panic Index at 9.8 out of 10 - a gauge the same briefing says has historically signalled near-term relief above 9.5.",
+       false
       ],
       [
        "neu",
-       "No earnings calendar dated at or before 24 November extends past Deere on 25 November, which is not a Nasdaq-100 name, and nothing is scheduled for the following week in any calendar obtained. The window runs to 9 December with its earnings content unknown as of S. Neutral rather than guessed at."
+       "No earnings calendar dated at or before 24 November extends past Deere on 25 November, which is not a Nasdaq-100 name, and nothing is scheduled for the following week in any calendar obtained. The window runs to 9 December with its earnings content unknown as of S. Neutral rather than guessed at.",
+       null
       ],
       [
        "neu",
-       "Beyond 25 November's block, no December data calendar dated at or before 24 November was obtained, so this window's macro content past its first session is unknown as of S apart from the FOMC date, which is voted under Fed path. Neutral."
+       "Beyond 25 November's block, no December data calendar dated at or before 24 November was obtained, so this window's macro content past its first session is unknown as of S apart from the FOMC date, which is voted under Fed path. Neutral.",
+       null
       ],
       [
        "neu",
-       "No Nasdaq-specific seasonality statistic was obtained. The only figure covering this window is an S&P 500 proxy - Suttmeier's Thanksgiving-to-year-end measure of the S&P 500 up about 71% of the time at an average +1.46% and a median +1.7% - and it carries its own offset in the same work, the week after Thanksgiving up only about 53% of the time, which sits inside this window. Too thin to vote for this asset. Neutral."
+       "No Nasdaq-specific seasonality statistic was obtained. The only figure covering this window is an S&P 500 proxy - Suttmeier's Thanksgiving-to-year-end measure of the S&P 500 up about 71% of the time at an average +1.46% and a median +1.7% - and it carries its own offset in the same work, the week after Thanksgiving up only about 53% of the time, which sits inside this window. Too thin to vote for this asset. Neutral.",
+       null
       ],
       [
        "neu",
-       "Two-sided over ten sessions. Oil's 2.35% rise is a headwind through corr -0.427 but it reverses a 3.88% fall that rested on Russia-Ukraine reporting no dated figure quantifies, and the 10-year's direction through the FOMC is unknown as of S. The semiconductor demand question - Micron's downgrade on high-bandwidth-memory worries, SMH reported 41% below its mid-June high - is the live issue and no dated figure resolves it either way. Neutral."
+       "Two-sided over ten sessions. Oil's 2.35% rise is a headwind through corr -0.427 but it reverses a 3.88% fall that rested on Russia-Ukraine reporting no dated figure quantifies, and the 10-year's direction through the FOMC is unknown as of S. The semiconductor demand question - Micron's downgrade on high-bandwidth-memory worries, SMH reported 41% below its mid-June high - is the live issue and no dated figure resolves it either way. Neutral.",
+       null
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 26390.25,
+     "ret": 0.007319,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against NQ=F",
+     "provisional": true
     }
    ],
    "structure": {

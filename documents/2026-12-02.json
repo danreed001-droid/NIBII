@@ -412,62 +412,77 @@
      "votes": [
       [
        "neu",
-       "The computed weekly structure read (structure.weekly) is CHOPPY, last break a LL low at 6898.0 stamped 2026-11-16T00:00. With no run of higher or lower weekly swings and the last weekly break a lower low in the week of 16 November, the weekly read gives no direction over a window maturing on FOMC day. ES=F sits between a falling 50-day (7611.75) and its 200-day (7391.33). Neutral."
+       "The computed weekly structure read (structure.weekly) is CHOPPY, last break a LL low at 6898.0 stamped 2026-11-16T00:00. With no run of higher or lower weekly swings and the last weekly break a lower low in the week of 16 November, the weekly read gives no direction over a window maturing on FOMC day. ES=F sits between a falling 50-day (7611.75) and its 200-day (7391.33). Neutral.",
+       null
       ],
       [
        "neu",
-       "One strong breadth day does not yet make a trend: S's 323/176 advance/decline line and RSP +0.47% followed a near tie (254/248) on 1 December with RSP lagging by 40bp, and a 187/313 day on 30 November. Three sessions with mixed participation, and no dated percent-above-moving-average figure, leave this neutral over five sessions."
+       "One strong breadth day does not yet make a trend: S's 323/176 advance/decline line and RSP +0.47% followed a near tie (254/248) on 1 December with RSP lagging by 40bp, and a 187/313 day on 30 November. Three sessions with mixed participation, and no dated percent-above-moving-average figure, leave this neutral over five sessions.",
+       null
       ],
       [
        "bull",
-       "The volatility path is dated across three sessions and is one-directional: VIX 21.96 (30 Nov), 19.26 (1 Dec), 18.38 (S). A sub-20 VIX for two sessions running, into an event-heavy window, says the market is not paying up for protection. The risk, named: the FOMC on 9 December is the maturity date of this cell."
+       "The volatility path is dated across three sessions and is one-directional: VIX 21.96 (30 Nov), 19.26 (1 Dec), 18.38 (S). A sub-20 VIX for two sessions running, into an event-heavy window, says the market is not paying up for protection. The risk, named: the FOMC on 9 December is the maturity date of this cell.",
+       false
       ],
       [
        "bull",
-       "The spread series is the measurement: ICE BofA HY OAS 3.77% (25-26 Nov), 3.68% (27 Nov), 3.60% (30 Nov), 3.51% (1 Dec) - four consecutive tighter observations - and on S HYG +0.12%, JNK +0.09%, LQD +0.06%. Credit is leading equities rather than lagging them."
+       "The spread series is the measurement: ICE BofA HY OAS 3.77% (25-26 Nov), 3.68% (27 Nov), 3.60% (30 Nov), 3.51% (1 Dec) - four consecutive tighter observations - and on S HYG +0.12%, JNK +0.09%, LQD +0.06%. Credit is leading equities rather than lagging them.",
+       false
       ],
       [
        "bear",
-       "The rate level is the headwind across the window: the 2-year rose about 3bp to 4.86%, the 10-year about 2bp to 5.08% (investingLive had 5.068% at the European close and 5.075% at 3pm) and the 30-year about 1bp to 5.43%, 2s10s about 22bp - the 10-year's second consecutive close above 5%. Two Treasury auctions fall inside it - the 3-year on 7 December and the 10-year reopening on 8 December - with the 10-year already at levels Bloomberg described on 1 December as the highest in nearly two decades."
+       "The rate level is the headwind across the window: the 2-year rose about 3bp to 4.86%, the 10-year about 2bp to 5.08% (investingLive had 5.068% at the European close and 5.075% at 3pm) and the 30-year about 1bp to 5.43%, 2s10s about 22bp - the 10-year's second consecutive close above 5%. Two Treasury auctions fall inside it - the 3-year on 7 December and the 10-year reopening on 8 December - with the 10-year already at levels Bloomberg described on 1 December as the highest in nearly two decades.",
+       true
       ],
       [
        "bear",
-       "The 9 December FOMC is the maturity date of this cell and a hike is the base case: CME FedWatch put a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5% (down from about 11.4% on 1 December), Polymarket about 95%, and the CNBC-relayed Reuters survey had all 93 economists expecting +25bp, with Governor Waller having floated a half-point. Bloomberg reported on 1 December that swaps price at least three more quarter-point hikes through end-2027. A hiking cycle that is extending, decided on the day this horizon settles, is a negative skew for the index."
+       "The 9 December FOMC is the maturity date of this cell and a hike is the base case: CME FedWatch put a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5% (down from about 11.4% on 1 December), Polymarket about 95%, and the CNBC-relayed Reuters survey had all 93 economists expecting +25bp, with Governor Waller having floated a half-point. Bloomberg reported on 1 December that swaps price at least three more quarter-point hikes through end-2027. A hiking cycle that is extending, decided on the day this horizon settles, is a negative skew for the index.",
+       true
       ],
       [
        "bull",
-       "Over a week a persistent bear majority is the contrarian positive: AAII's survey for the week ended 25/26 November - the latest dated at or before S, since the next release is 3 December - has bears at 45.4% against bulls at 37.1%, an 8.3-point negative spread with bulls at AAII's 37.5% long-run average. The extreme sits in the bear count. Limits: one gauge, a week stale; NAAIM is subscription-only since 1 August 2026."
+       "Over a week a persistent bear majority is the contrarian positive: AAII's survey for the week ended 25/26 November - the latest dated at or before S, since the next release is 3 December - has bears at 45.4% against bulls at 37.1%, an 8.3-point negative spread with bulls at AAII's 37.5% long-run average. The extreme sits in the bear count. Limits: one gauge, a week stale; NAAIM is subscription-only since 1 August 2026.",
+       false
       ],
       [
        "bull",
-       "A Goldman Sachs positioning briefing dated 1 December puts prime-brokerage net leverage at 69.7% (2nd percentile of the past year), the long/short ratio at 1.569 (2nd percentile) and beta-adjusted fundamental L/S gross leverage at 209.3% (1st percentile), with CTAs about $14bn net short the S&P 500. Those are percentiles a source names, dated one session before S, and they describe a market that has already de-risked. The S-dated ETF flows (CappNotes' ETF flow table for S: SPY -$5.90bn (largest outflow), QQQ -$3.72bn, SGOV -$1.34bn out; VOO +$2.12bn (labelled Tuesday, per ETF Action), SPYM +$866.9mn and IVV +$809.8mn in) are mixed rather than contradicting it."
+       "A Goldman Sachs positioning briefing dated 1 December puts prime-brokerage net leverage at 69.7% (2nd percentile of the past year), the long/short ratio at 1.569 (2nd percentile) and beta-adjusted fundamental L/S gross leverage at 209.3% (1st percentile), with CTAs about $14bn net short the S&P 500. Those are percentiles a source names, dated one session before S, and they describe a market that has already de-risked. The S-dated ETF flows (CappNotes' ETF flow table for S: SPY -$5.90bn (largest outflow), QQQ -$3.72bn, SGOV -$1.34bn out; VOO +$2.12bn (labelled Tuesday, per ETF Action), SPYM +$866.9mn and IVV +$809.8mn in) are mixed rather than contradicting it.",
+       false
       ],
       [
        "neu",
-       "The reporting slate inside the window is two-sided and mostly small weights: Salesforce's ~10% after-hours drop on Q4 guidance and C3.ai's ~19% against Snowflake +10% after hours (all dated S), then Kroger, Dollar General, Veeva, Ulta, DocuSign on 3 December. No megacap report date inside the window could be established. Neutral."
+       "The reporting slate inside the window is two-sided and mostly small weights: Salesforce's ~10% after-hours drop on Q4 guidance and C3.ai's ~19% against Snowflake +10% after hours (all dated S), then Kroger, Dollar General, Veeva, Ulta, DocuSign on 3 December. No megacap report date inside the window could be established. Neutral.",
+       null
       ],
       [
        "bear",
-       "Inside the windows, all scheduled before S: 3 December jobless claims, ISM services (54.7 expected vs 54.5) and Jensen Huang's public Senate Banking testimony at 10am; 4 December November payrolls (Dow Jones consensus +86,000, unemployment 4.1%); 3-year auction 7 December, 10-year reopening 8 December, FOMC decision 9 December (the 5-session maturity date), 30-year reopening 10 December and the Russell reconstitution after the close on 11 December, inside the 10-session window that matures 16 December. The two largest items - payrolls on 4 December and the FOMC decision and projections on 9 December - both carry hawkish skew with the 10-year above 5%."
+       "Inside the windows, all scheduled before S: 3 December jobless claims, ISM services (54.7 expected vs 54.5) and Jensen Huang's public Senate Banking testimony at 10am; 4 December November payrolls (Dow Jones consensus +86,000, unemployment 4.1%); 3-year auction 7 December, 10-year reopening 8 December, FOMC decision 9 December (the 5-session maturity date), 30-year reopening 10 December and the Russell reconstitution after the close on 11 December, inside the 10-session window that matures 16 December. The two largest items - payrolls on 4 December and the FOMC decision and projections on 9 December - both carry hawkish skew with the 10-year above 5%.",
+       true
       ],
       [
        "bear",
-       "This window matures 9 December, about the seventh trading day of the month, inside the historically weak first half: StoneX's note dated 1 December puts the strongest S&P 500 futures December gains only from around the 17th trading day and Nationwide says December gains cluster after the 15th; BofA's whole-month figures (about +1.4% average since 1950, ~73% positive) describe a period mostly beyond these windows."
+       "This window matures 9 December, about the seventh trading day of the month, inside the historically weak first half: StoneX's note dated 1 December puts the strongest S&P 500 futures December gains only from around the 17th trading day and Nationwide says December gains cluster after the 15th; BofA's whole-month figures (about +1.4% average since 1950, ~73% positive) describe a period mostly beyond these windows.",
+       true
       ],
       [
        "bear",
-       "Oil is this index's dominant measured driver (21-session correlation -0.456) and the supply story is still escalating: WTI settled +0.67% at $86.99 and Brent $95.33 (+0.57%) as Iran's Revolutionary Guards said four tankers hit mines near the Strait of Hormuz in 24 hours, despite an EIA crude build of 3.3 million barrels against 363,000 expected. The dollar is at its 252-session closing high (DXY +0.12% to 104.84 (CappNotes; the engine's DX-Y.NYB close is 104.84, equal to its 252-session closing high), EUR/USD -0.16% to 1.0842, USD/JPY 160.83 after touching a four-month high of 161.47). Europe's strength on S (Stoxx 600 +1.12%) is the offset, but the two measured channels both run against the index."
+       "Oil is this index's dominant measured driver (21-session correlation -0.456) and the supply story is still escalating: WTI settled +0.67% at $86.99 and Brent $95.33 (+0.57%) as Iran's Revolutionary Guards said four tankers hit mines near the Strait of Hormuz in 24 hours, despite an EIA crude build of 3.3 million barrels against 363,000 expected. The dollar is at its 252-session closing high (DXY +0.12% to 104.84 (CappNotes; the engine's DX-Y.NYB close is 104.84, equal to its 252-session closing high), EUR/USD -0.16% to 1.0842, USD/JPY 160.83 after touching a four-month high of 161.47). Europe's strength on S (Stoxx 600 +1.12%) is the offset, but the two measured channels both run against the index.",
+       true
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 7212.5,
+     "ret": -0.027277,
+     "correct": false,
+     "shadowCorrect": false,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against ES=F",
+     "provisional": true
     },
     {
      "h": 10,
@@ -2470,62 +2485,77 @@
      "votes": [
       [
        "neu",
-       "The computed weekly structure read (structure.weekly) is CHOPPY, last break a HL low at 105.078125 stamped 2026-11-09T00:00. The weekly swing sequence is mixed - a higher low in the week of 9 November without a confirming higher high - so the weekly structure gives no direction. Neutral."
+       "The computed weekly structure read (structure.weekly) is CHOPPY, last break a HL low at 105.078125 stamped 2026-11-09T00:00. The weekly swing sequence is mixed - a higher low in the week of 9 November without a confirming higher high - so the weekly structure gives no direction. Neutral.",
+       null
       ],
       [
        "bear",
-       "Supply inside the window hits the whole curve that sold off on S: the 3-year auction on 7 December and the 10-year reopening on 8 December, after the 2-, 10- and 30-year all rose 1-3bp on S."
+       "Supply inside the window hits the whole curve that sold off on S: the 3-year auction on 7 December and the 10-year reopening on 8 December, after the 2-, 10- and 30-year all rose 1-3bp on S.",
+       false
       ],
       [
        "neu",
-       "TLT 30-day implied volatility at 11.5% (OptionCharts, 2 December close) is mid-range for its year; one reading does not extend over a window that contains payrolls and the FOMC. Neutral."
+       "TLT 30-day implied volatility at 11.5% (OptionCharts, 2 December close) is mid-range for its year; one reading does not extend over a window that contains payrolls and the FOMC. Neutral.",
+       null
       ],
       [
        "neu",
-       "Spread tightening (HY OAS 3.51% on 1 December, four consecutive tighter prints) argues against a haven bid but does not price Treasuries directly. Neutral."
+       "Spread tightening (HY OAS 3.51% on 1 December, four consecutive tighter prints) argues against a haven bid but does not price Treasuries directly. Neutral.",
+       null
       ],
       [
        "bear",
-       "The 10-year is above 5% for a second straight session (5.08% on S) with the 2-year at 4.86%, and Bloomberg reported on 1 December that the 10-year had touched its highest in nearly two decades. Momentum in yields is up into two auctions."
+       "The 10-year is above 5% for a second straight session (5.08% on S) with the 2-year at 4.86%, and Bloomberg reported on 1 December that the 10-year had touched its highest in nearly two decades. Momentum in yields is up into two auctions.",
+       false
       ],
       [
        "bear",
-       "The FOMC decision on 9 December is this cell's maturity date and a hike is the base case: CME FedWatch put a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5% (down from about 11.4% on 1 December), Polymarket about 95%, and the CNBC-relayed Reuters survey had all 93 economists expecting +25bp, with Governor Waller having floated a half-point."
+       "The FOMC decision on 9 December is this cell's maturity date and a hike is the base case: CME FedWatch put a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5% (down from about 11.4% on 1 December), Polymarket about 95%, and the CNBC-relayed Reuters survey had all 93 economists expecting +25bp, with Governor Waller having floated a half-point.",
+       false
       ],
       [
        "bull",
-       "This is the asset's one contrarian reading and it is dated: Bloomberg reported on 1 December that swaps price at least three more quarter-point hikes through end-2027 on top of a fully priced December move, and ZN=F sits only 1.39% above its 252-session closing low (104.2031) - the stretch engine's range component fires at -1. A lot of tightening is already in the price."
+       "This is the asset's one contrarian reading and it is dated: Bloomberg reported on 1 December that swaps price at least three more quarter-point hikes through end-2027 on top of a fully priced December move, and ZN=F sits only 1.39% above its 252-session closing low (104.2031) - the stretch engine's range component fires at -1. A lot of tightening is already in the price.",
+       false
       ],
       [
        "neu",
-       "No dated Treasury fund-flow or CFTC positioning figure was obtainable for this window; SGOV's -$1.34bn on S is bills, not duration. Neutral."
+       "No dated Treasury fund-flow or CFTC positioning figure was obtainable for this window; SGOV's -$1.34bn on S is bills, not duration. Neutral.",
+       null
       ],
       [
        "neu",
-       "Not applicable; no dated investment-grade issuance forecast covering this window was found at or before S."
+       "Not applicable; no dated investment-grade issuance forecast covering this window was found at or before S.",
+       null
       ],
       [
        "bear",
-       "The calendar is hawkish-skewed for the note: payrolls on 4 December (consensus +86,000, unemployment 4.1%), the 3-year and 10-year auctions on 7-8 December and the FOMC decision on 9 December."
+       "The calendar is hawkish-skewed for the note: payrolls on 4 December (consensus +86,000, unemployment 4.1%), the 3-year and 10-year auctions on 7-8 December and the FOMC decision on 9 December.",
+       false
       ],
       [
        "neu",
-       "No Treasury or rates seasonal statistic covering early December was obtainable. Neutral."
+       "No Treasury or rates seasonal statistic covering early December was obtainable. Neutral.",
+       null
       ],
       [
        "bear",
-       "Oil is still escalating on Hormuz supply (WTI settled +0.67% at $86.99 and Brent $95.33 (+0.57%) as Iran's Revolutionary Guards said four tankers hit mines near the Strait of Hormuz in 24 hours, despite an EIA crude build of 3.3 million barrels against 363,000 expected) and ECB's Lane signalled a hike at the next ECB meeting on S; both push global yields up over the window."
+       "Oil is still escalating on Hormuz supply (WTI settled +0.67% at $86.99 and Brent $95.33 (+0.57%) as Iran's Revolutionary Guards said four tankers hit mines near the Strait of Hormuz in 24 hours, despite an EIA crude build of 3.3 million barrels against 363,000 expected) and ECB's Lane signalled a hike at the next ECB meeting on S; both push global yields up over the window.",
+       false
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 106.0625,
+     "ret": 0.003845,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against ZN=F",
+     "provisional": true
     },
     {
      "h": 10,
@@ -5006,62 +5036,77 @@
      "votes": [
       [
        "bear",
-       "The computed weekly structure read (structure.weekly) is DOWNTREND, with no last break recorded. Category 13 votes that read at weight 3; this vote adds that the weekly downtrend is backed by the averages - the close is 8.13% below the 50-day (4004.95) and 16.30% below the 200-day (4396.04) - and one up session does not break a weekly sequence."
+       "The computed weekly structure read (structure.weekly) is DOWNTREND, with no last break recorded. Category 13 votes that read at weight 3; this vote adds that the weekly downtrend is backed by the averages - the close is 8.13% below the 50-day (4004.95) and 16.30% below the 200-day (4396.04) - and one up session does not break a weekly sequence.",
+       false
       ],
       [
        "neu",
-       "Silver's +3.36% on S confirmed gold's bounce, but on 1 December silver and copper outperformed a falling gold; two sessions in opposite directions do not make a multi-session metals-breadth read. Neutral."
+       "Silver's +3.36% on S confirmed gold's bounce, but on 1 December silver and copper outperformed a falling gold; two sessions in opposite directions do not make a multi-session metals-breadth read. Neutral.",
+       null
       ],
       [
        "neu",
-       "GVZ fell to 28.26 on S, but a single session's implied-volatility move does not extend over a window containing payrolls and the FOMC. Neutral."
+       "GVZ fell to 28.26 on S, but a single session's implied-volatility move does not extend over a window containing payrolls and the FOMC. Neutral.",
+       null
       ],
       [
        "neu",
-       "No credit channel to gold over five sessions; neutral."
+       "No credit channel to gold over five sessions; neutral.",
+       null
       ],
       [
        "bear",
-       "The 10-year above 5% for a second session and the 2-year at 4.86% keep real-rate pressure on a zero-yield asset across the window."
+       "The 10-year above 5% for a second session and the 2-year at 4.86% keep real-rate pressure on a zero-yield asset across the window.",
+       false
       ],
       [
        "bear",
-       "The FOMC on 9 December - this cell's maturity date - is expected to hike: CME FedWatch put a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5% (down from about 11.4% on 1 December), Polymarket about 95%, and the CNBC-relayed Reuters survey had all 93 economists expecting +25bp, with Governor Waller having floated a half-point."
+       "The FOMC on 9 December - this cell's maturity date - is expected to hike: CME FedWatch put a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5% (down from about 11.4% on 1 December), Polymarket about 95%, and the CNBC-relayed Reuters survey had all 93 economists expecting +25bp, with Governor Waller having floated a half-point.",
+       false
       ],
       [
        "neu",
-       "The contrarian case (30.82% below the 252-session closing high, 4.67% above the low) is real but is already scored by the stretch overlay at -3, extreme-down; no independent sentiment percentile was obtainable. Neutral."
+       "The contrarian case (30.82% below the 252-session closing high, 4.67% above the low) is real but is already scored by the stretch overlay at -3, extreme-down; no independent sentiment percentile was obtainable. Neutral.",
+       null
       ],
       [
        "bear",
-       "The dated flow series is one-directional: global gold ETFs lost about 20.7 tonnes in the week to 20 November (World Gold Council), the largest weekly outflow since June, led by North America. No fresher weekly figure dated at or before S was found."
+       "The dated flow series is one-directional: global gold ETFs lost about 20.7 tonnes in the week to 20 November (World Gold Council), the largest weekly outflow since June, led by North America. No fresher weekly figure dated at or before S was found.",
+       false
       ],
       [
        "neu",
-       "Not applicable to a commodity; no miner-earnings event dated inside the window."
+       "Not applicable to a commodity; no miner-earnings event dated inside the window.",
+       null
       ],
       [
        "neu",
-       "Payrolls and the FOMC are both inside the window, but whether a hike plus guidance helps or hurts gold depends on the dollar response; no measurable skew. Neutral."
+       "Payrolls and the FOMC are both inside the window, but whether a hike plus guidance helps or hurts gold depends on the dollar response; no measurable skew. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated gold seasonal statistic covering early December was obtainable. Neutral."
+       "No dated gold seasonal statistic covering early December was obtainable. Neutral.",
+       null
       ],
       [
        "bear",
-       "Dollar at its 252-session closing high and oil (gold's dominant driver, correlation -0.478) still rising on Hormuz supply: both measured channels run against gold across the window."
+       "Dollar at its 252-session closing high and oil (gold's dominant driver, correlation -0.478) still rising on Hormuz supply: both measured channels run against gold across the window.",
+       false
       ],
       [
        "bear",
-       "Weekly structure is downtrend - last labeled swings: LH/LL/LH/LH."
+       "Weekly structure is downtrend - last labeled swings: LH/LL/LH/LH.",
+       false
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 3786.89990234375,
+     "ret": 0.029189,
+     "correct": false,
+     "shadowCorrect": false,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against GC=F",
+     "provisional": true
     },
     {
      "h": 10,
@@ -7055,62 +7100,77 @@
      "votes": [
       [
        "bull",
-       "The computed weekly structure read (structure.weekly) is UPTREND, with no last break recorded. The weekly uptrend is confirmed by the averages: 2.32% above the 50-day (102.46) and 4.57% above the 200-day (100.26)."
+       "The computed weekly structure read (structure.weekly) is UPTREND, with no last break recorded. The weekly uptrend is confirmed by the averages: 2.32% above the 50-day (102.46) and 4.57% above the 200-day (100.26).",
+       false
       ],
       [
        "neu",
-       "Mixed cross-section on S (EUR and CHF weaker, CAD, AUD, NZD firmer against the dollar). No sustained breadth read over five sessions. Neutral."
+       "Mixed cross-section on S (EUR and CHF weaker, CAD, AUD, NZD firmer against the dollar). No sustained breadth read over five sessions. Neutral.",
+       null
       ],
       [
        "neu",
-       "EUR/USD one-month implied volatility 6.02% (Saxo, 30 November) is stale and only modestly above average. Neutral."
+       "EUR/USD one-month implied volatility 6.02% (Saxo, 30 November) is stale and only modestly above average. Neutral.",
+       null
       ],
       [
        "neu",
-       "No credit channel; neutral."
+       "No credit channel; neutral.",
+       null
       ],
       [
        "bull",
-       "US 2-year 4.86% and 10-year 5.08% on S and rising; the 10-year is this asset's dominant measured driver (correlation +0.439). The rate advantage persists across the window."
+       "US 2-year 4.86% and 10-year 5.08% on S and rising; the 10-year is this asset's dominant measured driver (correlation +0.439). The rate advantage persists across the window.",
+       false
       ],
       [
        "bull",
-       "The Fed decision on 9 December falls inside this window and is expected to be a hike (CME FedWatch put a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5% (down from about 11.4% on 1 December), Polymarket about 95%, and the CNBC-relayed Reuters survey had all 93 economists expecting +25bp, with Governor Waller having floated a half-point), while the ECB's next meeting falls after it. The Fed moves first."
+       "The Fed decision on 9 December falls inside this window and is expected to be a hike (CME FedWatch put a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5% (down from about 11.4% on 1 December), Polymarket about 95%, and the CNBC-relayed Reuters survey had all 93 economists expecting +25bp, with Governor Waller having floated a half-point), while the ECB's next meeting falls after it. The Fed moves first.",
+       false
       ],
       [
        "bear",
-       "The index is at its 252-session closing high with RSI 71.32. The stretch overlay already scores +5; this is the category's contrarian reading and is voted as such."
+       "The index is at its 252-session closing high with RSI 71.32. The stretch overlay already scores +5; this is the category's contrarian reading and is voted as such.",
+       false
       ],
       [
        "neu",
-       "No dated dollar positioning figure was obtainable for this window. Neutral."
+       "No dated dollar positioning figure was obtainable for this window. Neutral.",
+       null
       ],
       [
        "neu",
-       "Not applicable to a currency index."
+       "Not applicable to a currency index.",
+       null
       ],
       [
        "bear",
-       "The window holds a reported Bessent-Katayama meeting on the yen (dated to S by investingLive) with USD/JPY near 161, plus payrolls on 4 December. Intervention risk is a skewed downside for the index."
+       "The window holds a reported Bessent-Katayama meeting on the yen (dated to S by investingLive) with USD/JPY near 161, plus payrolls on 4 December. Intervention risk is a skewed downside for the index.",
+       false
       ],
       [
        "neu",
-       "No dated dollar seasonal statistic for early December. Neutral."
+       "No dated dollar seasonal statistic for early December. Neutral.",
+       null
       ],
       [
        "neu",
-       "Gold rose with the dollar on S and Europe rallied; no confirming cross-asset pattern. Neutral."
+       "Gold rose with the dollar on S and Europe rallied; no confirming cross-asset pattern. Neutral.",
+       null
       ],
       [
        "bull",
-       "Weekly structure is uptrend - last labeled swings: HL/HL/HH/HL."
+       "Weekly structure is uptrend - last labeled swings: HL/HL/HH/HL.",
+       false
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 104.7509994506836,
+     "ret": -0.000849,
+     "correct": true,
+     "shadowCorrect": false,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against DX-Y.NYB",
+     "provisional": true
     },
     {
      "h": 10,
@@ -9133,62 +9193,77 @@
      "votes": [
       [
        "neu",
-       "The computed weekly structure read (structure.weekly) is CHOPPY, with no last break recorded. No weekly direction; RTY=F at 2785.5 sits 0.19% below its 50-day and 1.40% below its 200-day, squarely mid-range. Neutral."
+       "The computed weekly structure read (structure.weekly) is CHOPPY, with no last break recorded. No weekly direction; RTY=F at 2785.5 sits 0.19% below its 50-day and 1.40% below its 200-day, squarely mid-range. Neutral.",
+       null
       ],
       [
        "neu",
-       "S's strong breadth follows weaker days on 30 November and 1 December; one session is not a multi-session breadth trend. Neutral."
+       "S's strong breadth follows weaker days on 30 November and 1 December; one session is not a multi-session breadth trend. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated RVX since 20 November. Neutral."
+       "No dated RVX since 20 November. Neutral.",
+       null
       ],
       [
        "bull",
-       "ICE BofA HY OAS tightened four observations running to 3.51% on 1 December; small caps carry the most floating-rate and high-yield-funded balance sheets, so this is the most relevant credit read in the document."
+       "ICE BofA HY OAS tightened four observations running to 3.51% on 1 December; small caps carry the most floating-rate and high-yield-funded balance sheets, so this is the most relevant credit read in the document.",
+       false
       ],
       [
        "bear",
-       "Front-end rates are this index's largest measured sensitivity (big-day 2-year correlation -0.907) and the 2-year rose to 4.86% on S with a hike due inside the window."
+       "Front-end rates are this index's largest measured sensitivity (big-day 2-year correlation -0.907) and the 2-year rose to 4.86% on S with a hike due inside the window.",
+       true
       ],
       [
        "bear",
-       "The FOMC decides on 9 December, this cell's maturity date: CME FedWatch put a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5% (down from about 11.4% on 1 December), Polymarket about 95%, and the CNBC-relayed Reuters survey had all 93 economists expecting +25bp, with Governor Waller having floated a half-point."
+       "The FOMC decides on 9 December, this cell's maturity date: CME FedWatch put a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5% (down from about 11.4% on 1 December), Polymarket about 95%, and the CNBC-relayed Reuters survey had all 93 economists expecting +25bp, with Governor Waller having floated a half-point.",
+       true
       ],
       [
        "neu",
-       "No small-cap sentiment gauge. The AAII bear majority is a broad-market reading and is voted on the S&P 500 and Nasdaq-100. Neutral."
+       "No small-cap sentiment gauge. The AAII bear majority is a broad-market reading and is voted on the S&P 500 and Nasdaq-100. Neutral.",
+       null
       ],
       [
        "neu",
-       "No small-cap fund flow figure dated at or before S. Neutral."
+       "No small-cap fund flow figure dated at or before S. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated Russell-specific earnings catalyst inside the window. Neutral."
+       "No dated Russell-specific earnings catalyst inside the window. Neutral.",
+       null
       ],
       [
        "bear",
-       "Payrolls on 4 December and the FOMC on 9 December, both with hawkish skew for the most rate-sensitive index."
+       "Payrolls on 4 December and the FOMC on 9 December, both with hawkish skew for the most rate-sensitive index.",
+       true
       ],
       [
        "bear",
-       "First-half December seasonality: the Russell 2000 has advanced only 46% of the time in the first half against 84% in the second half; this window ends 9 December."
+       "First-half December seasonality: the Russell 2000 has advanced only 46% of the time in the first half against 84% in the second half; this window ends 9 December.",
+       true
       ],
       [
        "bear",
-       "Oil, the dominant measured driver (correlation -0.453), is still rising on Hormuz supply; and the dollar is at its 252-session closing high."
+       "Oil, the dominant measured driver (correlation -0.453), is still rising on Hormuz supply; and the dollar is at its 252-session closing high.",
+       true
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 2706.300048828125,
+     "ret": -0.028433,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against RTY=F",
+     "provisional": true
     },
     {
      "h": 10,
@@ -11108,62 +11183,77 @@
      "votes": [
       [
        "neu",
-       "The computed weekly structure read (structure.weekly) is CHOPPY, with no last break recorded. No weekly direction; the index sits between a falling 50-day and its 200-day. Neutral."
+       "The computed weekly structure read (structure.weekly) is CHOPPY, with no last break recorded. No weekly direction; the index sits between a falling 50-day and its 200-day. Neutral.",
+       null
       ],
       [
        "neu",
-       "Tech lagged on S after leading on 1 December (Nasdaq-100 +1.69% then -0.57%); no sustained leadership read. Neutral."
+       "Tech lagged on S after leading on 1 December (Nasdaq-100 +1.69% then -0.57%); no sustained leadership read. Neutral.",
+       null
       ],
       [
        "neu",
-       "VXN at 26.46 is one dated session; the window contains payrolls and the FOMC. Neutral."
+       "VXN at 26.46 is one dated session; the window contains payrolls and the FOMC. Neutral.",
+       null
       ],
       [
        "bull",
-       "HY OAS tightened four observations running to 3.51% on 1 December; risk appetite in credit supports growth equities over the window."
+       "HY OAS tightened four observations running to 3.51% on 1 December; risk appetite in credit supports growth equities over the window.",
+       false
       ],
       [
        "bear",
-       "On big-move days the 2-year correlation is -0.843; the window contains two auctions and a hike, so the big-day regime is the relevant one."
+       "On big-move days the 2-year correlation is -0.843; the window contains two auctions and a hike, so the big-day regime is the relevant one.",
+       true
       ],
       [
        "bear",
-       "The FOMC decides on 9 December, this cell's maturity date, with a hike expected and swaps pricing more (CME FedWatch put a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5% (down from about 11.4% on 1 December), Polymarket about 95%, and the CNBC-relayed Reuters survey had all 93 economists expecting +25bp, with Governor Waller having floated a half-point)."
+       "The FOMC decides on 9 December, this cell's maturity date, with a hike expected and swaps pricing more (CME FedWatch put a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5% (down from about 11.4% on 1 December), Polymarket about 95%, and the CNBC-relayed Reuters survey had all 93 economists expecting +25bp, with Governor Waller having floated a half-point).",
+       true
       ],
       [
        "bull",
-       "AAII's survey for the week ended 25/26 November - the latest dated at or before S, since the next release is 3 December - has bears at 45.4% against bulls at 37.1%, an 8.3-point negative spread with bulls at AAII's 37.5% long-run average. A broad-market contrarian positive that applies to this index too."
+       "AAII's survey for the week ended 25/26 November - the latest dated at or before S, since the next release is 3 December - has bears at 45.4% against bulls at 37.1%, an 8.3-point negative spread with bulls at AAII's 37.5% long-run average. A broad-market contrarian positive that applies to this index too.",
+       false
       ],
       [
        "neu",
-       "A Goldman Sachs positioning briefing dated 1 December puts prime-brokerage net leverage at 69.7% (2nd percentile of the past year), the long/short ratio at 1.569 (2nd percentile) and beta-adjusted fundamental L/S gross leverage at 209.3% (1st percentile), with CTAs about $14bn net short the S&P 500 - supportive - but QQQ itself saw a $3.72bn outflow on S. The two dated readings conflict; neutral."
+       "A Goldman Sachs positioning briefing dated 1 December puts prime-brokerage net leverage at 69.7% (2nd percentile of the past year), the long/short ratio at 1.569 (2nd percentile) and beta-adjusted fundamental L/S gross leverage at 209.3% (1st percentile), with CTAs about $14bn net short the S&P 500 - supportive - but QQQ itself saw a $3.72bn outflow on S. The two dated readings conflict; neutral.",
+       null
       ],
       [
        "bear",
-       "Nvidia carries a live legal and political overhang inside the window: the acknowledged chip diversion (S), the public Senate hearing on 3 December and California's investigative subpoena (19 November). Salesforce's guidance cut after hours on S adds a software leg."
+       "Nvidia carries a live legal and political overhang inside the window: the acknowledged chip diversion (S), the public Senate hearing on 3 December and California's investigative subpoena (19 November). Salesforce's guidance cut after hours on S adds a software leg.",
+       true
       ],
       [
        "bear",
-       "Inside the windows, all scheduled before S: 3 December jobless claims, ISM services (54.7 expected vs 54.5) and Jensen Huang's public Senate Banking testimony at 10am; 4 December November payrolls (Dow Jones consensus +86,000, unemployment 4.1%); 3-year auction 7 December, 10-year reopening 8 December, FOMC decision 9 December (the 5-session maturity date), 30-year reopening 10 December and the Russell reconstitution after the close on 11 December, inside the 10-session window that matures 16 December. For this index, the Huang hearing and the FOMC are the two largest items, both negatively skewed."
+       "Inside the windows, all scheduled before S: 3 December jobless claims, ISM services (54.7 expected vs 54.5) and Jensen Huang's public Senate Banking testimony at 10am; 4 December November payrolls (Dow Jones consensus +86,000, unemployment 4.1%); 3-year auction 7 December, 10-year reopening 8 December, FOMC decision 9 December (the 5-session maturity date), 30-year reopening 10 December and the Russell reconstitution after the close on 11 December, inside the 10-session window that matures 16 December. For this index, the Huang hearing and the FOMC are the two largest items, both negatively skewed.",
+       true
       ],
       [
        "bear",
-       "This window matures 9 December, inside the historically weak first half of December: StoneX's note dated 1 December puts the strongest S&P 500 futures December gains only from around the 17th trading day and Nationwide says December gains cluster after the 15th; BofA's whole-month figures (about +1.4% average since 1950, ~73% positive) describe a period mostly beyond these windows."
+       "This window matures 9 December, inside the historically weak first half of December: StoneX's note dated 1 December puts the strongest S&P 500 futures December gains only from around the 17th trading day and Nationwide says December gains cluster after the 15th; BofA's whole-month figures (about +1.4% average since 1950, ~73% positive) describe a period mostly beyond these windows.",
+       true
       ],
       [
        "neu",
-       "Asian chip markets firm (Kospi +1.22%, five straight gains) against a dollar at its closing high. Neutral."
+       "Asian chip markets firm (Kospi +1.22%, five straight gains) against a dollar at its closing high. Neutral.",
+       null
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 26390.25,
+     "ret": -0.037379,
+     "correct": false,
+     "shadowCorrect": true,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against NQ=F",
+     "provisional": true
     },
     {
      "h": 10,
