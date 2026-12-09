@@ -191,6 +191,12 @@ def test_rebalance_banner_explains_the_call():
         assert s in page
 
 
+def test_banner_says_the_whipsaw_switch_holds_the_account():
+    page = render_scanner.render(SCAN)
+    assert 'the whole account is in ' in page and '(the whipsaw switch).</b> ' in page
+    assert 'If Friday’s check were today: back to stocks' in page and 'stays on while ' in page
+
+
 def test_rotation_explains_the_rebound_rule():
     page = render_scanner.render(SCAN)
     assert 'function reboundNote(RT)' in page and 'reboundNote(RT) + pricebreakNote(RT)' in page and '7. Rebound rule' in page
