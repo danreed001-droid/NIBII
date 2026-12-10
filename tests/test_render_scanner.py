@@ -193,8 +193,9 @@ def test_rebalance_banner_explains_the_call():
 
 def test_banner_says_the_whipsaw_switch_holds_the_account():
     page = render_scanner.render(SCAN)
-    assert 'the whole account is in ' in page and '(the whipsaw switch).</b> ' in page
+    assert 'the whole account is in ' in page and "(wHeld ? ' (the whipsaw switch)' : '') + '.</b> '" in page
     assert 'If Friday’s check were today: back to stocks' in page and 'stays on while ' in page
+    assert "'sell ' + wNm(wHeld) + ', buy ' + wNm(WW.half)" in page
 
 
 def test_rotation_explains_the_rebound_rule():
