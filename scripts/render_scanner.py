@@ -1435,7 +1435,11 @@ __ISSUES__
     var arw = function (l) { return l && l[0] ? (l[0] === 'up' ? 'up ▲' : l[0] === 'down' ? 'down ▼' : 'choppy') : '–'; };
     var gr = function (l) { return l && l[1] != null ? ' (gradient ' + l[1].toFixed(2) + ')' : ''; };
     var S = RT.spy, LH = S.lastHigh, why = { rotate: 'rotation', 'rotate-end': 'its uptrend broke', exit: 'downtrend exit', 'switch': 'best asset changed', above: 'SPY back above its average', steeper: 'SPY’s higher lows steeper', narrow: 'narrow-market cash week', 'narrow-end': 'cash week over', lowerhigh: 'lower-high exit', 'lowerhigh-end': 'two weeks out over', nobills: 'no T-bills: stronger of TLT / GLD, or cash', rebound: 'rebound rule: back in stocks', 'rebound-end': 'rebound rule over', reentry: 'break re-entry rule: back in stocks', 'reentry-end': 'break re-entry stay over', pricebreak: 'price-break rule: SPY broke its 100-day average', 'pricebreak-end': 'price-break stay over', stretchwarn: 'stretched-and-warned exit: dominoes down, SPY stretched', 'stretchwarn-end': 'stretched-and-warned stay over', jobwarn: 'unemployment step-aside: unemployment rising, SPY under its 150-day average', 'jobwarn-end': 'unemployment step-aside over', candle: 'candle re-entry (12–30% drop): back in stocks for two weeks', 'candle-end': 'candle re-entry stay over', resist: 'resistance-line exit: SPY closed under its falling line', 'resist-end': 'resistance-line exit over' };
-    var now = RT.mode === 'boost' ? 'in the <b>Boost 100% stock list</b>' : 'out of stocks, in <b>' + esc(RT.mode) + '</b> (' + esc(ROTN[RT.mode] || '') + ')';
+    var Wn = RT.whip, wn = RT.mode === 'boost' && Wn && Wn.on && Wn.half ? (Wn.part == null ? 0.5 : Wn.part) : 0;
+    var now = RT.mode !== 'boost' ? 'out of stocks, in <b>' + esc(RT.mode) + '</b> (' + esc(ROTN[RT.mode] || '') + ')'
+      : wn >= 1 ? 'out of stocks by the whipsaw switch, the whole account in <b>' + (ROTN[Wn.half] || esc(Wn.half)) + '</b>'
+      : wn ? Math.round(wn * 100) + '% in <b>' + esc(Wn.half) + '</b> (whipsaw switch), the rest in the <b>Boost 100% stock list</b>'
+      : 'in the <b>Boost 100% stock list</b>';
     return '<b>Boost + rotation (the default):</b> the Boost 100% stock list (with its blow-off and surge exits), moved out of stocks when the charts say so; decided at any close and traded at the next close. ' +
       '<b>1. Rotation:</b> while SPY’s daily chart makes lower highs and lower lows, if TLT or GLD makes higher highs and higher lows with a steeper gradient than SPY (the line through its last two higher lows, scaled by its volatility), switch into whichever of them is up more over the last 6 months once it has led on more than ' + RT.confirm + ' of SPY’s downtrend sessions (counted only while SPY is in its downtrend; the count starts over once SPY has been out of its downtrend for more than ' + (RT.confirmGap || 10) + ' sessions); back to stocks the day its uptrend breaks. ' +
       '<b>2. Downtrend exit:</b> out of stocks when SPY’s weekly chart is in a downtrend whose last lower high sat below the ' + RT.ma + '-day average, SPY is below the average too, and the line through its last two weekly lower lows falls slowly (a grinding bear market, not a crash); then hold whichever of TLT / GLD is in an uptrend and up more over the last 6 months (if neither, the one up more over 3 months if it is up at all, else T-bills, which rule 6 swaps for gold, bonds or DBMF). The exit ends when SPY closes above its ' + RT.ma + '-day average, or SPY’s daily higher lows are steeper than TLT’s and GLD’s; then back to what rotation holds (usually stocks). ' +
@@ -1814,7 +1818,9 @@ __ISSUES__
       if (!e) return '–';
       if (e.mode !== 'boost') return hn[e.mode] || e.mode;
       var cash = e.w && e.w.CASH ? ' + ' + Math.round(e.w.CASH * 100) + '% cash' : '';
-      return (e.half ? 'half in ' + (hn[e.half] || e.half) + ', half in ' : '') + (e.list || []).join(', ') + cash;
+      var hp = e.half ? (e.w && e.w[e.half] != null ? e.w[e.half] : 0.5) : 0;
+      if (hp >= 0.999) return 'all in ' + (hn[e.half] || e.half) + ' (whipsaw switch; the stock list on hold: ' + (e.list || []).join(', ') + ')';
+      return (hp ? Math.round(hp * 100) + '% in ' + (hn[e.half] || e.half) + ', the rest in ' : '') + (e.list || []).join(', ') + cash;
     }
     var fr = P.frozen || {}, ch = (P.rulesChanged || [])[0], up = (P.updates || [])[(P.updates || []).length - 1];
     $('pp-sub').textContent = 'Started ' + fmtDate(P.start, md) + ' · ' + P.entries + ' decision' + (P.entries === 1 ? '' : 's') + ' logged · ' +
