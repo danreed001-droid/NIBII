@@ -308,7 +308,7 @@
       [
        "bear",
        "ICE BofA US high-yield OAS was 3.63% on 7 December, up from 3.55% on 4 December and 3.48% on 3 December (FRED BAMLH0A0HYM2, fetched this run); no print for S itself was published yet. A 15bp widening over two sessions with regional banks (KRE) down a seventh straight day (Vista) is a one-session headwind.",
-       true
+       false
       ],
       [
        "neu",
@@ -356,13 +356,12 @@
        null
       ]
      ],
-     "maturityClose": 7176.5,
-     "ret": -0.008051,
+     "maturityClose": 7214.0,
+     "ret": -0.002868,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ES=F",
-     "provisional": true
+     "settlementNote": "graded against ES=F"
     },
     {
      "h": 5,
@@ -2398,13 +2397,12 @@
        true
       ]
      ],
-     "maturityClose": 106.484375,
-     "ret": 0.005311,
+     "maturityClose": 106.375,
+     "ret": 0.004278,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ZN=F",
-     "provisional": true
+     "settlementNote": "graded against ZN=F"
     },
     {
      "h": 5,
@@ -4987,13 +4985,12 @@
        null
       ]
      ],
-     "maturityClose": 3788.0,
-     "ret": 0.003603,
+     "maturityClose": 3798.5,
+     "ret": 0.006385,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against GC=F",
-     "provisional": true
+     "settlementNote": "graded against GC=F"
     },
     {
      "h": 5,
@@ -7044,13 +7041,12 @@
        false
       ]
      ],
-     "maturityClose": 104.75,
-     "ret": -2.9e-05,
+     "maturityClose": 104.65599822998047,
+     "ret": -0.000926,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against DX-Y.NYB",
-     "provisional": true
+     "settlementNote": "graded against DX-Y.NYB"
     },
     {
      "h": 5,
@@ -9121,13 +9117,12 @@
        null
       ]
      ],
-     "maturityClose": 2704.39990234375,
-     "ret": -0.003023,
+     "maturityClose": 2721.300048828125,
+     "ret": 0.003207,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against RTY=F",
-     "provisional": true
+     "settlementNote": "graded against RTY=F"
     },
     {
      "h": 5,
@@ -11094,13 +11089,12 @@
        null
       ]
      ],
-     "maturityClose": 26434.5,
-     "ret": -0.005287,
+     "maturityClose": 26586.0,
+     "ret": 0.000414,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against NQ=F",
-     "provisional": true
+     "settlementNote": "graded against NQ=F"
     },
     {
      "h": 5,

@@ -476,13 +476,12 @@
        null
       ]
      ],
-     "maturityClose": 7176.5,
-     "ret": -0.032132,
+     "maturityClose": 7214.0,
+     "ret": -0.027074,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against ES=F",
-     "provisional": true
+     "settlementNote": "graded against ES=F"
     },
     {
      "h": 10,
@@ -2549,13 +2548,12 @@
        null
       ]
      ],
-     "maturityClose": 106.484375,
-     "ret": 0.007838,
+     "maturityClose": 106.375,
+     "ret": 0.006803,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ZN=F",
-     "provisional": true
+     "settlementNote": "graded against ZN=F"
     },
     {
      "h": 10,
@@ -5100,13 +5098,12 @@
        false
       ]
      ],
-     "maturityClose": 3788.0,
-     "ret": 0.029488,
+     "maturityClose": 3798.5,
+     "ret": 0.032341,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against GC=F",
-     "provisional": true
+     "settlementNote": "graded against GC=F"
     },
     {
      "h": 10,
@@ -7164,13 +7161,12 @@
        false
       ]
      ],
-     "maturityClose": 104.75,
-     "ret": -0.000858,
+     "maturityClose": 104.65599822998047,
+     "ret": -0.001755,
      "correct": true,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against DX-Y.NYB",
-     "provisional": true
+     "settlementNote": "graded against DX-Y.NYB"
     },
     {
      "h": 10,
@@ -9214,12 +9210,12 @@
       [
        "bear",
        "Front-end rates are this index's largest measured sensitivity (big-day 2-year correlation -0.907) and the 2-year rose to 4.86% on S with a hike due inside the window.",
-       true
+       false
       ],
       [
        "bear",
        "The FOMC decides on 9 December, this cell's maturity date: CME FedWatch put a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5% (down from about 11.4% on 1 December), Polymarket about 95%, and the CNBC-relayed Reuters survey had all 93 economists expecting +25bp, with Governor Waller having floated a half-point.",
-       true
+       false
       ],
       [
        "neu",
@@ -9239,17 +9235,17 @@
       [
        "bear",
        "Payrolls on 4 December and the FOMC on 9 December, both with hawkish skew for the most rate-sensitive index.",
-       true
+       false
       ],
       [
        "bear",
        "First-half December seasonality: the Russell 2000 has advanced only 46% of the time in the first half against 84% in the second half; this window ends 9 December.",
-       true
+       false
       ],
       [
        "bear",
        "Oil, the dominant measured driver (correlation -0.453), is still rising on Hormuz supply; and the dollar is at its 252-session closing high.",
-       true
+       false
       ],
       [
        "neu",
@@ -9257,13 +9253,12 @@
        null
       ]
      ],
-     "maturityClose": 2704.39990234375,
-     "ret": -0.029115,
+     "maturityClose": 2721.300048828125,
+     "ret": -0.023048,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against RTY=F",
-     "provisional": true
+     "settlementNote": "graded against RTY=F"
     },
     {
      "h": 10,
@@ -11247,13 +11242,12 @@
        null
       ]
      ],
-     "maturityClose": 26434.5,
-     "ret": -0.035765,
+     "maturityClose": 26586.0,
+     "ret": -0.030239,
      "correct": false,
      "shadowCorrect": true,
      "preReversionCorrect": false,
-     "settlementNote": "graded against NQ=F",
-     "provisional": true
+     "settlementNote": "graded against NQ=F"
     },
     {
      "h": 10,
