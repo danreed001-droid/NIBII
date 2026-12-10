@@ -102,6 +102,11 @@ def test_plan_lines_name_the_whipsaw_switch_holding():
                         'the whipsaw switch.', 'state')
     assert '14 of the last 22' in lines[1][0] and 'back to stocks' in lines[1][0] and lines[-1] == ('Tonight: no change.', 'note')
     assert story.plan_short(sc)[0] == 'In managed futures (DBMF) with the whole account (whipsaw switch).'
+    sc['plan']['auto']['rotation']['whip'].update(half='TLT', trade='2026-12-10')
+    lines = story.plan_lines(sc)
+    assert lines[0][0].startswith('Holds managed futures (DBMF)') and lines[1] == (
+        'Trade at the Thu Dec 10 close: sell DBMF, buy TLT (the whipsaw switch’s pick changed).', 'note')
+    assert story.plan_short(sc)[1] == 'Trade at the Thu Dec 10 close: sell DBMF, buy TLT.'
 
 
 def test_plan_lines_from_the_scan():

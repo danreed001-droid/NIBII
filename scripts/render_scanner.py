@@ -927,13 +927,15 @@ __ISSUES__
     } else if (pm === 'rotation' && RT && RT.rebound && RT.rebound.active) {
       var RB = RT.rebound;
       out.push('<b>In stocks because of the rebound rule:</b> SPY is ' + pct(-RB.drop) + ' from its 3-month high (' + fmtDate(RB.high[0], { month: 'short', day: 'numeric' }) + '), gold or bonds is up ' + pct(RB.best) + ' since then, and SPY’s daily chart has made a higher low, so the plan holds the Boost list over the rules that would take it out. Drops like this, with money running to safety and the selling drying up, have rebounded hard.');
-    } else if (pm === 'rotation' && RT && RT.whip && RT.whip.on && RT.whip.half) {   // whipsaw switch holding the account (or part)
-      var WW = RT.whip, wFull = (WW.part == null ? 0.5 : WW.part) >= 1, wAsset = nm[WW.half] || esc(WW.half);
-      out.push('<b>Now: ' + (wFull ? 'the whole account is in ' + wAsset + ', not stocks' : Math.round(WW.part * 100) + '% of the account is in ' + wAsset + ', the rest in the Boost list') + ' (the whipsaw switch).</b> ' +
+    } else if (pm === 'rotation' && RT && RT.whip && ((RT.whip.on && RT.whip.half) || (RT.whip.held && RT.whip.trade))) {   // whipsaw switch holding the account (or part), or a switch trade pending
+      var WW = RT.whip, wFull = (WW.part == null ? 0.5 : WW.part) >= 1, wHeld = WW.held || (WW.trade ? null : WW.half), wNm = function (t) { return nm[t] || esc(t); };
+      out.push('<b>Now: ' + (!wHeld ? 'in the Boost list (stocks)' : wFull ? 'the whole account is in ' + wNm(wHeld) + ', not stocks' : Math.round(WW.part * 100) + '% of the account is in ' + wNm(wHeld) + ', the rest in the Boost list') + (wHeld ? ' (the whipsaw switch)' : '') + '.</b> ' +
         (WW.n != null ? WW.lost + ' of the last ' + WW.n + ' stock sales (6 months) lost money, ' + Math.round((WW.share || 0) * 100) + '%; ' : '') +
         'the switch is rechecked at Friday’s close and stays on while ' + Math.round(WW.loss * 100) + '% or more lost money.');
-      if (!D.signalDay && WW.previewOn === false) out.push('<b>If Friday’s check were today: back to stocks</b> at Monday’s close (' + Math.round((WW.share || 0) * 100) + '% is under the ' + Math.round(WW.loss * 100) + '% line), into the list below. Until then, hold ' + wAsset + '.');
-      else if (!D.signalDay) out.push('If Friday’s check were today the switch would stay on, so the stock changes below are for the list it goes back to later.');
+      if (WW.trade) out.push('<b>Trade at the ' + f(WW.trade) + ' close: ' + (!WW.half ? 'sell ' + wNm(wHeld) + ', back to the Boost list (switch off)' : !wHeld ? 'sell the Boost list, buy ' + wNm(WW.half) + (wFull ? ' with the whole account' : '') : 'sell ' + wNm(wHeld) + ', buy ' + wNm(WW.half)) + '.</b>' +
+        (WW.half && wHeld && WW.chg ? ' The switch holds whichever of ' + (WW.assets || []).join(' and ') + ' is up most over 3 months without a weekly downtrend, else DBMF: now ' + (WW.assets || []).map(function (t) { return esc(t) + ' ' + pct(WW.chg[t]) + (WW.weekly && WW.weekly[t] ? ' (weekly ' + esc(WW.weekly[t]) + ')' : ''); }).join(', ') + '.' : ''));
+      if (!D.signalDay && WW.on && WW.previewOn === false) out.push('<b>If Friday’s check were today: back to stocks</b> at Monday’s close (' + Math.round((WW.share || 0) * 100) + '% is under the ' + Math.round(WW.loss * 100) + '% line), into the list below.');
+      else if (!D.signalDay && WW.on) out.push('If Friday’s check were today the switch would stay on, so the stock changes below are for the list it goes back to later.');
     } else if (pm === 'rotation' && RT && RT.spy) {
       var S = RT.spy, NN = RT.narrow;
       var tr = function (x) { return { up: 'uptrend', down: 'downtrend', chop: 'choppy' }[x && x[0]] || 'no clear trend'; };
