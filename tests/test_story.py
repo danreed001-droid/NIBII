@@ -91,6 +91,19 @@ def _scan():
                 plan=dict(auto=dict(rotation=dict(mode='CASH', trade=None, log=[['2026-11-13', 'boost', 'CASH', 'resist']]))))
 
 
+def test_plan_lines_name_the_whipsaw_switch_holding():
+    sc = _scan()
+    sc['plan']['auto']['rotation'] = dict(mode='boost', trade=None, log=[['2026-11-27', 'CASH', 'boost', 'back']],
+                                          whip=dict(on=True, half='DBMF', held='DBMF', part=1.0, trade=None, n=22, lost=14,
+                                                    share=0.6364, loss=0.65, previewOn=False,
+                                                    log=[['2026-12-04', '2026-12-08', 'DBMF']]))
+    lines = story.plan_lines(sc)
+    assert lines[0] == ('Holds managed futures (DBMF) with the whole account since the Mon Dec 7 close (decided Fri Dec 4): '
+                        'the whipsaw switch.', 'state')
+    assert '14 of the last 22' in lines[1][0] and 'back to stocks' in lines[1][0] and lines[-1] == ('Tonight: no change.', 'note')
+    assert story.plan_short(sc)[0] == 'In managed futures (DBMF) with the whole account (whipsaw switch).'
+
+
 def test_plan_lines_from_the_scan():
     lines = story.plan_lines(_scan())
     assert lines[0] == ('Holds cash since Fri Nov 13.', 'state') and lines[-1] == ('Tonight: no change.', 'note')

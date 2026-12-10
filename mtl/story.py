@@ -97,6 +97,22 @@ def _fmt(d, year=False):
     return x.strftime('%a %b ') + str(x.day) + (x.strftime(', %Y') if year else '')
 
 
+def _whip(R):
+    """The whipsaw switch when it holds part or all of the account: (asset, share, first day of the stretch) or None."""
+    W = R.get('whip') or {}
+    if R.get('mode') != 'boost' or not W.get('on') or not W.get('half'):
+        return None
+    part = W.get('part')
+    part = 0.5 if part is None else part
+    first = next((x[0] for x in W.get('log') or [] if x and x[2] == W['half']), None)
+    return W['half'], part, first
+
+
+def _whip_words(asset, part):
+    return (holding_words(asset) + ' with the whole account' if part >= 1
+            else '%d%% %s, the rest in stocks' % (round(part * 100), holding_words(asset)))
+
+
 def plan_lines(scan):
     """Where the plan stands, from that night's data: [(text, kind)], kind in {'state', 'back', 'note'}."""
     R = (((scan or {}).get('plan') or {}).get('auto') or {}).get('rotation') or {}
@@ -105,7 +121,22 @@ def plan_lines(scan):
         return out
     log = R.get('log') or []
     since = next((x[0] for x in log if x and x[2] == mode), None) if mode != 'boost' else next((x[0] for x in log if x and x[2] == 'boost'), None)
-    out.append(('Holds ' + holding_words(mode) + (' since ' + _fmt(since) if since else '') + '.', 'state'))
+    wh = _whip(R)
+    if wh:   # the whipsaw switch moved the account (or part of it) out of the Boost list
+        asset, part, first = wh
+        W = R['whip']
+        when = ''
+        if first:
+            from mtl.calendar_nyse import next_trading_day
+            when = ' since the %s close (decided %s)' % (_fmt(next_trading_day(first).isoformat()), _fmt(first))
+        out.append(('Holds ' + _whip_words(asset, part) + when + ': the whipsaw switch.', 'state'))
+        if W.get('n') is not None and W.get('loss') is not None:
+            out.append(('%d of the last %d stock sales lost money (%d%%); it is rechecked at Friday’s close and stays on at '
+                        '%d%% or more.' % (W.get('lost', 0), W['n'], round((W.get('share') or 0) * 100), round(W['loss'] * 100))
+                        + (' If the check were tonight: back to stocks at the next Monday close.' if W.get('previewOn') is False else ''),
+                        'note'))
+    else:
+        out.append(('Holds ' + holding_words(mode) + (' since ' + _fmt(since) if since else '') + '.', 'state'))
     bi = ((scan or {}).get('story') or {}).get('backIn')
     if mode != 'boost' and bi and bi.get('next'):
         nd, lv = bi['next']
@@ -113,7 +144,7 @@ def plan_lines(scan):
                     % (f'{lv:,.2f}', _fmt(nd), bi['brk'] * 100, -bi['slope']) +
                     (', or at the latest at the %s close (decided %s).' % (_fmt(bi['lastTrade']), _fmt(bi['lastDecision']))
                      if bi.get('lastTrade') else '.'), 'back'))
-    t = R.get('trade')
+    t = R.get('trade') or (R.get('whip') or {}).get('trade')
     if t:
         out.append(('Trade at the %s close.' % _fmt(t), 'note'))
     else:
@@ -127,14 +158,16 @@ def plan_short(scan):
     mode = R.get('mode')
     if not mode:
         return []
-    out = ['In ' + ('stocks' if mode == 'boost' else holding_words(mode)) + '.']
+    wh = _whip(R)
+    out = ['In ' + (_whip_words(wh[0], wh[1]) + ' (whipsaw switch)' if wh else 'stocks' if mode == 'boost' else holding_words(mode)) + '.']
     bi = ((scan or {}).get('story') or {}).get('backIn')
     if mode != 'boost' and bi and bi.get('next'):
         nd, lv = bi['next']
         out.append('Back into stocks on a close above %s (%s)' % (f'{lv:,.1f}', _fmt(nd)) +
                    (', or at the latest at the %s close.' % _fmt(bi['lastTrade']) if bi.get('lastTrade') else '.'))
-    if R.get('trade'):
-        out.append('Trade at the %s close.' % _fmt(R['trade']))
+    t = R.get('trade') or (R.get('whip') or {}).get('trade')
+    if t:
+        out.append('Trade at the %s close.' % _fmt(t))
     return out
 
 
