@@ -206,6 +206,13 @@ def test_midweek_preview_uses_the_boost_lists_own_preview():
     assert "BXm && Array.isArray(BXm.preview) && Array.isArray(BXm.holdings)" in page
 
 
+def test_no_swaps_names_news_boost_holdings():
+    # a news-boost pick kept below the top 10 is not described as "still ranks in the top 10"
+    page = render_scanner.render(SCAN)
+    assert "stay as news-boost picks: they" in page and "a news-boost pick is kept for 4 weeks after its gap, whatever its rank" in page
+    assert "'the list keeps all five: '" in page
+
+
 def test_rotation_explains_the_rebound_rule():
     page = render_scanner.render(SCAN)
     assert 'function reboundNote(RT)' in page and 'reboundNote(RT) + pricebreakNote(RT)' in page and '7. Rebound rule' in page
