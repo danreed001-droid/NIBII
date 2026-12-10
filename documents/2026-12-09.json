@@ -311,62 +311,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LL 7212 (2026-12-09 00:00), HH 7295.25 (2026-12-09 10:00), LL 7136.5 (2026-12-09 16:00), HH 7302 (2026-12-09 18:00). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). Close 7214.25 is -4.62% vs the 50-day and -2.53% vs the 200-day; RSI 40.86."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LL 7212 (2026-12-09 00:00), HH 7295.25 (2026-12-09 10:00), LL 7136.5 (2026-12-09 16:00), HH 7302 (2026-12-09 18:00). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). Close 7214.25 is -4.62% vs the 50-day and -2.53% vs the 200-day; RSI 40.86.",
+       null
       ],
       [
        "neu",
-       "Breadth sources disagree on S: Swingfolio counts 264 S&P 500 advancers to 234 decliners with equal-weight RSP +0.22%, while The Closing Print says 242 of 503 members finished higher and 5 of 11 sector ETFs. Leadership was semiconductors (SOX +3.3%, Micron +11.1%, AMD +4.5%, Nvidia +2.3%) against software and cyber (Microsoft -4.0%, Salesforce -4.7%, CrowdStrike -4.2%, HACK -3.5%); Materials +1.27% and Industrials +1.09% led, Health Care -0.70% and Staples -0.64% lagged (Swingfolio; The Closing Print). Split leadership on a flat close; neutral."
+       "Breadth sources disagree on S: Swingfolio counts 264 S&P 500 advancers to 234 decliners with equal-weight RSP +0.22%, while The Closing Print says 242 of 503 members finished higher and 5 of 11 sector ETFs. Leadership was semiconductors (SOX +3.3%, Micron +11.1%, AMD +4.5%, Nvidia +2.3%) against software and cyber (Microsoft -4.0%, Salesforce -4.7%, CrowdStrike -4.2%, HACK -3.5%); Materials +1.27% and Industrials +1.09% led, Health Care -0.70% and Staples -0.64% lagged (Swingfolio; The Closing Print). Split leadership on a flat close; neutral.",
+       null
       ],
       [
        "bull",
-       "The VIX closed 20.73, -5.04% from 21.83 (engine ^VIX fetch; Swingfolio; Vista has 20.57). Implied volatility eased after the decision removed event risk; a one-session tailwind. Not a percentile or record, so volRegime stays 0."
+       "The VIX closed 20.73, -5.04% from 21.83 (engine ^VIX fetch; Swingfolio; Vista has 20.57). Implied volatility eased after the decision removed event risk; a one-session tailwind. Not a percentile or record, so volRegime stays 0.",
+       false
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.60% on 8 December, 3bp tighter than 3.63% on 7 December but 12bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. Regional-bank ETFs hit session lows after the decision (Vista) and Northern Trust fell 6.49% (The Closing Print). A small tightening against regional-bank weakness nets to neutral for one session."
+       "ICE BofA US high-yield OAS was 3.60% on 8 December, 3bp tighter than 3.63% on 7 December but 12bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. Regional-bank ETFs hit session lows after the decision (Vista) and Northern Trust fell 6.49% (The Closing Print). A small tightening against regional-bank weakness nets to neutral for one session.",
+       null
       ],
       [
        "neu",
-       "Treasury yields fell after the decision: The Closing Print has the 10-year 4.94% (-7bp) and the 2-year 4.78% (-5bp); Vista and Investrade have the 10-year 4.937%/4.936% (-6.7 to -7.1bp). No 30-year close dated S was found. ZN=F +0.43% (engine fetch). ES=F's 21-session correlation with the 10-year is +0.47 (engine driver regime), so falling yields have not been a tailwind in this regime. Neutral."
+       "Treasury yields fell after the decision: The Closing Print has the 10-year 4.94% (-7bp) and the 2-year 4.78% (-5bp); Vista and Investrade have the 10-year 4.937%/4.936% (-6.7 to -7.1bp). No 30-year close dated S was found. ZN=F +0.43% (engine fetch). ES=F's 21-session correlation with the 10-year is +0.47 (engine driver regime), so falling yields have not been a tailwind in this regime. Neutral.",
+       null
       ],
       [
        "neu",
-       "The FOMC raised the target range 25bp to 4.00-4.25% on S by a 12-0 vote, its second hike of 2026; the statement says activity is 'expanding at a strong pace' and 'inflation remains elevated' and carries no forward guidance (federalreserve.gov, 9 December). The projections lift the median end-2027 rate to 4.6% from 4.1% in September (two more hikes), 2028 to 4.1% and the longer-run rate to 3.4%, with 8 of 18 officials pencilling a third 2027 hike (Investrade; The Closing Print; Vista). Chair Warsh said 'I don't believe inflation has gotten worse', which stocks rallied on late in the day (Investrade). Stocks absorbed the hawkish dots and closed flat after a 1.4% intraday drop; the immediate reaction is spent. Neutral for one session."
+       "The FOMC raised the target range 25bp to 4.00-4.25% on S by a 12-0 vote, its second hike of 2026; the statement says activity is 'expanding at a strong pace' and 'inflation remains elevated' and carries no forward guidance (federalreserve.gov, 9 December). The projections lift the median end-2027 rate to 4.6% from 4.1% in September (two more hikes), 2028 to 4.1% and the longer-run rate to 3.4%, with 8 of 18 officials pencilling a third 2027 hike (Investrade; The Closing Print; Vista). Chair Warsh said 'I don't believe inflation has gotten worse', which stocks rallied on late in the day (Investrade). Stocks absorbed the hawkish dots and closed flat after a 1.4% intraday drop; the immediate reaction is spent. Neutral for one session.",
+       null
       ],
       [
        "neu",
-       "AAII's latest survey available at S (week ended 2 December: bulls 42.7%, bears 34.7%) is not at a contrarian extreme; CNN Fear & Greed could not be dated to S. Neutral."
+       "AAII's latest survey available at S (week ended 2 December: bulls 42.7%, bears 34.7%) is not at a contrarian extreme; CNN Fear & Greed could not be dated to S. Neutral.",
+       null
       ],
       [
        "bull",
-       "Goldman Sachs Prime Brokerage, published 8 December for 27 November-3 December (via Tickmill): overall net leverage 71.4%, 8th percentile of the past year; US fundamental long/short gross leverage 203.0%, 3rd percentile; US TMT net buying +1.4 SD. Light leverage leaves room for re-grossing; a mild one-session tailwind."
+       "Goldman Sachs Prime Brokerage, published 8 December for 27 November-3 December (via Tickmill): overall net leverage 71.4%, 8th percentile of the past year; US fundamental long/short gross leverage 203.0%, 3rd percentile; US TMT net buying +1.4 SD. Light leverage leaves room for re-grossing; a mild one-session tailwind.",
+       false
       ],
       [
        "neu",
-       "After the close on S: Broadcom beat (revenue $35.44bn vs $34.88bn, adjusted EPS $3.91 vs $3.81, AI chip sales +245% to $22.3bn, next-quarter guide $38.7bn vs $37.2bn, buyback up to $20bn) and traded about +1% to +1.9% after hours; Adobe beat the quarter but guided fiscal 2027 revenue to $27.9-28.1bn against roughly $29bn expected and fell 6-7% after hours (The Closing Print; Swingfolio). Nvidia filed its delayed 10-Q on S, clearing the shelf-registration deadline (news log 2026-12-09-3) but disclosing SEC, DOJ and state investigations; CEO Huang moves to a $1 salary and forfeits about $189m of unvested awards (CNBC, describing the 9 December filing). Broadcom's beat and Adobe's guide-down offset at index level; Nvidia's filing removes one deadline and adds disclosed probes. Neutral."
+       "After the close on S: Broadcom beat (revenue $35.44bn vs $34.88bn, adjusted EPS $3.91 vs $3.81, AI chip sales +245% to $22.3bn, next-quarter guide $38.7bn vs $37.2bn, buyback up to $20bn) and traded about +1% to +1.9% after hours; Adobe beat the quarter but guided fiscal 2027 revenue to $27.9-28.1bn against roughly $29bn expected and fell 6-7% after hours (The Closing Print; Swingfolio). Nvidia filed its delayed 10-Q on S, clearing the shelf-registration deadline (news log 2026-12-09-3) but disclosing SEC, DOJ and state investigations; CEO Huang moves to a $1 salary and forfeits about $189m of unvested awards (CNBC, describing the 9 December filing). Broadcom's beat and Adobe's guide-down offset at index level; Nvidia's filing removes one deadline and adds disclosed probes. Neutral.",
+       null
       ],
       [
        "neu",
-       "Ahead: November CPI on Thursday 10 December, consensus headline -0.1% m/m and 3.7% y/y, core +0.2% m/m and 2.9% y/y (Investrade) - the 1-session cells mature that day, before anything about the print can be known at S. Micron reports 17 December (Vista), inside the 10-session window only. Data on S: November existing home sales 3.49m annualized, -6.2% m/m against 3.65m expected, the lowest since 2010 (Investrade; The Closing Print); wholesale inventories +1.0% vs +0.9% expected. CPI lands on the 1-session maturity date; its direction is not knowable at S. Neutral."
+       "Ahead: November CPI on Thursday 10 December, consensus headline -0.1% m/m and 3.7% y/y, core +0.2% m/m and 2.9% y/y (Investrade) - the 1-session cells mature that day, before anything about the print can be known at S. Micron reports 17 December (Vista), inside the 10-session window only. Data on S: November existing home sales 3.49m annualized, -6.2% m/m against 3.65m expected, the lowest since 2010 (Investrade; The Closing Print); wholesale inventories +1.0% vs +0.9% expected. CPI lands on the 1-session maturity date; its direction is not knowable at S. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated single-session seasonal statistic for 10 December was obtainable. Neutral."
+       "No dated single-session seasonal statistic for 10 December was obtainable. Neutral.",
+       null
       ],
       [
        "neu",
-       "Oil was little changed: WTI about $82.0-82.35 (Investrade -0.34%, The Closing Print +0.07%, Vista -0.13%) while Brent fell 1.16% to $89.70 (Investrade). EIA showed builds across crude (+2.36m bbl vs +0.82m expected), gasoline (+4.42m) and distillates (+5.89m), and the SPR at a record-low 267.1m barrels (Investrade). Gold quotes for S disagree: Vista $3,864.90 (+1.79%), The Closing Print futures $3,859 (+1.62%), Swingfolio $3,855 (+1.53%), Investrade February futures $3,801.80 (+0.12%); GC=F closed 3798.5, +0.64% (engine fetch). Bitcoin rebounded about 6% to roughly $50,100-50,300 (Vista; The Closing Print). Crypto and gold rallied while oil was flat; no clean cross-asset signal for equities. Neutral."
+       "Oil was little changed: WTI about $82.0-82.35 (Investrade -0.34%, The Closing Print +0.07%, Vista -0.13%) while Brent fell 1.16% to $89.70 (Investrade). EIA showed builds across crude (+2.36m bbl vs +0.82m expected), gasoline (+4.42m) and distillates (+5.89m), and the SPR at a record-low 267.1m barrels (Investrade). Gold quotes for S disagree: Vista $3,864.90 (+1.79%), The Closing Print futures $3,859 (+1.62%), Swingfolio $3,855 (+1.53%), Investrade February futures $3,801.80 (+0.12%); GC=F closed 3798.5, +0.64% (engine fetch). Bitcoin rebounded about 6% to roughly $50,100-50,300 (Vista; The Closing Print). Crypto and gold rallied while oil was flat; no clean cross-asset signal for equities. Neutral.",
+       null
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 7197.75,
+     "ret": -0.002287,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against ES=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -2340,62 +2355,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HL 106.047 (2026-12-09 09:00), LL 105.938 (2026-12-09 14:00), HH 106.547 (2026-12-09 16:00), HL 106.203 (2026-12-09 19:00). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). Close 106.375 is +0.54% vs the 50-day and -2.08% vs the 200-day; RSI 53.05."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HL 106.047 (2026-12-09 09:00), LL 105.938 (2026-12-09 14:00), HH 106.547 (2026-12-09 16:00), HL 106.203 (2026-12-09 19:00). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). Close 106.375 is +0.54% vs the 50-day and -2.08% vs the 200-day; RSI 53.05.",
+       null
       ],
       [
        "neu",
-       "No breadth measure applies to a single Treasury note future. Neutral."
+       "No breadth measure applies to a single Treasury note future. Neutral.",
+       null
       ],
       [
        "neu",
-       "TLT 30-day implied volatility was 10.9% on S, down from 11.2% on 8 December and 11.9% on 10 November (OptionCharts). Calmer rate volatility, but no MOVE print or percentile; neutral."
+       "TLT 30-day implied volatility was 10.9% on S, down from 11.2% on 8 December and 11.9% on 10 November (OptionCharts). Calmer rate volatility, but no MOVE print or percentile; neutral.",
+       null
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.60% on 8 December, 3bp tighter than 3.63% on 7 December but 12bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. Regional-bank ETFs hit session lows after the decision (Vista) and Northern Trust fell 6.49% (The Closing Print). No direct read-through to Treasury prices; neutral."
+       "ICE BofA US high-yield OAS was 3.60% on 8 December, 3bp tighter than 3.63% on 7 December but 12bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. Regional-bank ETFs hit session lows after the decision (Vista) and Northern Trust fell 6.49% (The Closing Print). No direct read-through to Treasury prices; neutral.",
+       null
       ],
       [
        "bull",
-       "Treasury yields fell after the decision: The Closing Print has the 10-year 4.94% (-7bp) and the 2-year 4.78% (-5bp); Vista and Investrade have the 10-year 4.937%/4.936% (-6.7 to -7.1bp). No 30-year close dated S was found. ZN=F +0.43% (engine fetch). The note rallied through a hawkish hike - momentum into the next session. ZN=F's 21-session correlation with the 10-year yield is -0.985 (engine)."
+       "Treasury yields fell after the decision: The Closing Print has the 10-year 4.94% (-7bp) and the 2-year 4.78% (-5bp); Vista and Investrade have the 10-year 4.937%/4.936% (-6.7 to -7.1bp). No 30-year close dated S was found. ZN=F +0.43% (engine fetch). The note rallied through a hawkish hike - momentum into the next session. ZN=F's 21-session correlation with the 10-year yield is -0.985 (engine).",
+       false
       ],
       [
        "neu",
-       "The FOMC raised the target range 25bp to 4.00-4.25% on S by a 12-0 vote, its second hike of 2026; the statement says activity is 'expanding at a strong pace' and 'inflation remains elevated' and carries no forward guidance (federalreserve.gov, 9 December). The projections lift the median end-2027 rate to 4.6% from 4.1% in September (two more hikes), 2028 to 4.1% and the longer-run rate to 3.4%, with 8 of 18 officials pencilling a third 2027 hike (Investrade; The Closing Print; Vista). Chair Warsh said 'I don't believe inflation has gotten worse', which stocks rallied on late in the day (Investrade). The market bought notes on the outcome; for one session the hawkish dots are already priced. Neutral."
+       "The FOMC raised the target range 25bp to 4.00-4.25% on S by a 12-0 vote, its second hike of 2026; the statement says activity is 'expanding at a strong pace' and 'inflation remains elevated' and carries no forward guidance (federalreserve.gov, 9 December). The projections lift the median end-2027 rate to 4.6% from 4.1% in September (two more hikes), 2028 to 4.1% and the longer-run rate to 3.4%, with 8 of 18 officials pencilling a third 2027 hike (Investrade; The Closing Print; Vista). Chair Warsh said 'I don't believe inflation has gotten worse', which stocks rallied on late in the day (Investrade). The market bought notes on the outcome; for one session the hawkish dots are already priced. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated Treasury sentiment survey or percentile was obtainable. Neutral."
+       "No dated Treasury sentiment survey or percentile was obtainable. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated Treasury fund-flow or CFTC Treasury positioning figure was obtainable for S. Neutral."
+       "No dated Treasury fund-flow or CFTC Treasury positioning figure was obtainable for S. Neutral.",
+       null
       ],
       [
        "neu",
-       "No earnings catalyst bears directly on Treasuries. Neutral."
+       "No earnings catalyst bears directly on Treasuries. Neutral.",
+       null
       ],
       [
        "bull",
-       "Ahead: November CPI on Thursday 10 December, consensus headline -0.1% m/m and 3.7% y/y, core +0.2% m/m and 2.9% y/y (Investrade) - the 1-session cells mature that day, before anything about the print can be known at S. Micron reports 17 December (Vista), inside the 10-session window only. Data on S: November existing home sales 3.49m annualized, -6.2% m/m against 3.65m expected, the lowest since 2010 (Investrade; The Closing Print); wholesale inventories +1.0% vs +0.9% expected. Housing at its weakest since 2010 and a consensus for a negative headline CPI print lean toward lower yields."
+       "Ahead: November CPI on Thursday 10 December, consensus headline -0.1% m/m and 3.7% y/y, core +0.2% m/m and 2.9% y/y (Investrade) - the 1-session cells mature that day, before anything about the print can be known at S. Micron reports 17 December (Vista), inside the 10-session window only. Data on S: November existing home sales 3.49m annualized, -6.2% m/m against 3.65m expected, the lowest since 2010 (Investrade; The Closing Print); wholesale inventories +1.0% vs +0.9% expected. Housing at its weakest since 2010 and a consensus for a negative headline CPI print lean toward lower yields.",
+       false
       ],
       [
        "neu",
-       "No Treasury or rates seasonal statistic covering December was obtainable. Neutral."
+       "No Treasury or rates seasonal statistic covering December was obtainable. Neutral.",
+       null
       ],
       [
        "neu",
-       "Oil was little changed: WTI about $82.0-82.35 (Investrade -0.34%, The Closing Print +0.07%, Vista -0.13%) while Brent fell 1.16% to $89.70 (Investrade). EIA showed builds across crude (+2.36m bbl vs +0.82m expected), gasoline (+4.42m) and distillates (+5.89m), and the SPR at a record-low 267.1m barrels (Investrade). Brent's fall and large product builds lean slightly toward lower inflation, but ZN=F's oil correlation is only -0.241 (engine); neutral."
+       "Oil was little changed: WTI about $82.0-82.35 (Investrade -0.34%, The Closing Print +0.07%, Vista -0.13%) while Brent fell 1.16% to $89.70 (Investrade). EIA showed builds across crude (+2.36m bbl vs +0.82m expected), gasoline (+4.42m) and distillates (+5.89m), and the SPR at a record-low 267.1m barrels (Investrade). Brent's fall and large product builds lean slightly toward lower inflation, but ZN=F's oil correlation is only -0.241 (engine); neutral.",
+       null
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 106.21875,
+     "ret": -0.001469,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against ZN=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -4920,62 +4950,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HH 3841.7 (2026-12-09 10:00), LL 3740 (2026-12-09 14:00), HH 3881.2 (2026-12-09 16:00), HL 3776.7 (2026-12-09 20:00). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). Close 3798.5 is -4.03% vs the 50-day and -12.94% vs the 200-day; RSI 48.81."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HH 3841.7 (2026-12-09 10:00), LL 3740 (2026-12-09 14:00), HH 3881.2 (2026-12-09 16:00), HL 3776.7 (2026-12-09 20:00). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). Close 3798.5 is -4.03% vs the 50-day and -12.94% vs the 200-day; RSI 48.81.",
+       null
       ],
       [
        "neu",
-       "No breadth measure applies to gold. Neutral."
+       "No breadth measure applies to gold. Neutral.",
+       null
       ],
       [
        "neu",
-       "GVZ closed 29.93 on S (engine ^GVZ fetch), down from 30.28 on 7 December; elevated but no percentile or record. Neutral."
+       "GVZ closed 29.93 on S (engine ^GVZ fetch), down from 30.28 on 7 December; elevated but no percentile or record. Neutral.",
+       null
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.60% on 8 December, 3bp tighter than 3.63% on 7 December but 12bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. Regional-bank ETFs hit session lows after the decision (Vista) and Northern Trust fell 6.49% (The Closing Print). No clear read-through to gold. Neutral."
+       "ICE BofA US high-yield OAS was 3.60% on 8 December, 3bp tighter than 3.63% on 7 December but 12bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. Regional-bank ETFs hit session lows after the decision (Vista) and Northern Trust fell 6.49% (The Closing Print). No clear read-through to gold. Neutral.",
+       null
       ],
       [
        "neu",
-       "Treasury yields fell after the decision: The Closing Print has the 10-year 4.94% (-7bp) and the 2-year 4.78% (-5bp); Vista and Investrade have the 10-year 4.937%/4.936% (-6.7 to -7.1bp). No 30-year close dated S was found. ZN=F +0.43% (engine fetch). Gold's 21-session correlation with the 10-year is only +0.184 (engine) - not dominant. Neutral."
+       "Treasury yields fell after the decision: The Closing Print has the 10-year 4.94% (-7bp) and the 2-year 4.78% (-5bp); Vista and Investrade have the 10-year 4.937%/4.936% (-6.7 to -7.1bp). No 30-year close dated S was found. ZN=F +0.43% (engine fetch). Gold's 21-session correlation with the 10-year is only +0.184 (engine) - not dominant. Neutral.",
+       null
       ],
       [
        "neu",
-       "The FOMC raised the target range 25bp to 4.00-4.25% on S by a 12-0 vote, its second hike of 2026; the statement says activity is 'expanding at a strong pace' and 'inflation remains elevated' and carries no forward guidance (federalreserve.gov, 9 December). The projections lift the median end-2027 rate to 4.6% from 4.1% in September (two more hikes), 2028 to 4.1% and the longer-run rate to 3.4%, with 8 of 18 officials pencilling a third 2027 hike (Investrade; The Closing Print; Vista). Chair Warsh said 'I don't believe inflation has gotten worse', which stocks rallied on late in the day (Investrade). Gold rallied on the day of the hike; one session after, the outcome is priced. Neutral."
+       "The FOMC raised the target range 25bp to 4.00-4.25% on S by a 12-0 vote, its second hike of 2026; the statement says activity is 'expanding at a strong pace' and 'inflation remains elevated' and carries no forward guidance (federalreserve.gov, 9 December). The projections lift the median end-2027 rate to 4.6% from 4.1% in September (two more hikes), 2028 to 4.1% and the longer-run rate to 3.4%, with 8 of 18 officials pencilling a third 2027 hike (Investrade; The Closing Print; Vista). Chair Warsh said 'I don't believe inflation has gotten worse', which stocks rallied on late in the day (Investrade). Gold rallied on the day of the hike; one session after, the outcome is priced. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated gold sentiment survey or percentile was obtainable. Neutral."
+       "No dated gold sentiment survey or percentile was obtainable. Neutral.",
+       null
       ],
       [
        "neu",
-       "No gold-ETF flow figure fresher than the World Gold Council's week to 20 November was obtainable. Neutral."
+       "No gold-ETF flow figure fresher than the World Gold Council's week to 20 November was obtainable. Neutral.",
+       null
       ],
       [
        "neu",
-       "No earnings catalyst bears directly on gold. Neutral."
+       "No earnings catalyst bears directly on gold. Neutral.",
+       null
       ],
       [
        "neu",
-       "Ahead: November CPI on Thursday 10 December, consensus headline -0.1% m/m and 3.7% y/y, core +0.2% m/m and 2.9% y/y (Investrade) - the 1-session cells mature that day, before anything about the print can be known at S. Micron reports 17 December (Vista), inside the 10-session window only. Data on S: November existing home sales 3.49m annualized, -6.2% m/m against 3.65m expected, the lowest since 2010 (Investrade; The Closing Print); wholesale inventories +1.0% vs +0.9% expected. CPI cuts either way for gold. Neutral."
+       "Ahead: November CPI on Thursday 10 December, consensus headline -0.1% m/m and 3.7% y/y, core +0.2% m/m and 2.9% y/y (Investrade) - the 1-session cells mature that day, before anything about the print can be known at S. Micron reports 17 December (Vista), inside the 10-session window only. Data on S: November existing home sales 3.49m annualized, -6.2% m/m against 3.65m expected, the lowest since 2010 (Investrade; The Closing Print); wholesale inventories +1.0% vs +0.9% expected. CPI cuts either way for gold. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated gold seasonal statistic covering December was obtainable. Neutral."
+       "No dated gold seasonal statistic covering December was obtainable. Neutral.",
+       null
       ],
       [
        "bull",
-       "Oil was little changed: WTI about $82.0-82.35 (Investrade -0.34%, The Closing Print +0.07%, Vista -0.13%) while Brent fell 1.16% to $89.70 (Investrade). EIA showed builds across crude (+2.36m bbl vs +0.82m expected), gasoline (+4.42m) and distillates (+5.89m), and the SPR at a record-low 267.1m barrels (Investrade). Gold's dominant 21-session driver is oil, correlation -0.419 (engine); Brent -1.16% with large product builds is a one-session tailwind. The dollar index: The Closing Print and Swingfolio have DXY 104.59 (-0.15%) after a fresh 52-week high intraday; Investrade has it +0.4% at 105.15, 'highest since March 2025' - the sources disagree on the day's sign. Investrade has EUR/USD 1.0889 (+0.0022) and USD/JPY 161.02 (+0.32). DX-Y.NYB closed 104.657, -0.09% (engine fetch)."
+       "Oil was little changed: WTI about $82.0-82.35 (Investrade -0.34%, The Closing Print +0.07%, Vista -0.13%) while Brent fell 1.16% to $89.70 (Investrade). EIA showed builds across crude (+2.36m bbl vs +0.82m expected), gasoline (+4.42m) and distillates (+5.89m), and the SPR at a record-low 267.1m barrels (Investrade). Gold's dominant 21-session driver is oil, correlation -0.419 (engine); Brent -1.16% with large product builds is a one-session tailwind. The dollar index: The Closing Print and Swingfolio have DXY 104.59 (-0.15%) after a fresh 52-week high intraday; Investrade has it +0.4% at 105.15, 'highest since March 2025' - the sources disagree on the day's sign. Investrade has EUR/USD 1.0889 (+0.0022) and USD/JPY 161.02 (+0.32). DX-Y.NYB closed 104.657, -0.09% (engine fetch).",
+       false
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 3806.10009765625,
+     "ret": 0.002001,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against GC=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -6990,62 +7035,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LL 104.568 (2026-12-09 08:00), HH 105.247 (2026-12-09 14:00), LL 104.552 (2026-12-09 16:00), HL 104.563 (2026-12-09 20:00). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). Close 104.657 is +1.78% vs the 50-day and +4.20% vs the 200-day; RSI 64.58."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LL 104.568 (2026-12-09 08:00), HH 105.247 (2026-12-09 14:00), LL 104.552 (2026-12-09 16:00), HL 104.563 (2026-12-09 20:00). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). Close 104.657 is +1.78% vs the 50-day and +4.20% vs the 200-day; RSI 64.58.",
+       null
       ],
       [
        "neu",
-       "No breadth measure applies to the dollar index. Neutral."
+       "No breadth measure applies to the dollar index. Neutral.",
+       null
       ],
       [
        "neu",
-       "The only FX volatility figure is EUR/USD 1M IV 6.02% from Saxo's 30 November table (stale); no percentile. Neutral."
+       "The only FX volatility figure is EUR/USD 1M IV 6.02% from Saxo's 30 November table (stale); no percentile. Neutral.",
+       null
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.60% on 8 December, 3bp tighter than 3.63% on 7 December but 12bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. Regional-bank ETFs hit session lows after the decision (Vista) and Northern Trust fell 6.49% (The Closing Print). No clear read-through to the dollar. Neutral."
+       "ICE BofA US high-yield OAS was 3.60% on 8 December, 3bp tighter than 3.63% on 7 December but 12bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. Regional-bank ETFs hit session lows after the decision (Vista) and Northern Trust fell 6.49% (The Closing Print). No clear read-through to the dollar. Neutral.",
+       null
       ],
       [
        "bear",
-       "Treasury yields fell after the decision: The Closing Print has the 10-year 4.94% (-7bp) and the 2-year 4.78% (-5bp); Vista and Investrade have the 10-year 4.937%/4.936% (-6.7 to -7.1bp). No 30-year close dated S was found. ZN=F +0.43% (engine fetch). DX-Y.NYB's dominant 21-session driver is the 10-year, correlation +0.542 (engine); a 7bp fall is a one-session headwind."
+       "Treasury yields fell after the decision: The Closing Print has the 10-year 4.94% (-7bp) and the 2-year 4.78% (-5bp); Vista and Investrade have the 10-year 4.937%/4.936% (-6.7 to -7.1bp). No 30-year close dated S was found. ZN=F +0.43% (engine fetch). DX-Y.NYB's dominant 21-session driver is the 10-year, correlation +0.542 (engine); a 7bp fall is a one-session headwind.",
+       false
       ],
       [
        "neu",
-       "The FOMC raised the target range 25bp to 4.00-4.25% on S by a 12-0 vote, its second hike of 2026; the statement says activity is 'expanding at a strong pace' and 'inflation remains elevated' and carries no forward guidance (federalreserve.gov, 9 December). The projections lift the median end-2027 rate to 4.6% from 4.1% in September (two more hikes), 2028 to 4.1% and the longer-run rate to 3.4%, with 8 of 18 officials pencilling a third 2027 hike (Investrade; The Closing Print; Vista). Chair Warsh said 'I don't believe inflation has gotten worse', which stocks rallied on late in the day (Investrade). The dollar slipped on the day despite the dots, so the hawkish path is priced for one session. Neutral."
+       "The FOMC raised the target range 25bp to 4.00-4.25% on S by a 12-0 vote, its second hike of 2026; the statement says activity is 'expanding at a strong pace' and 'inflation remains elevated' and carries no forward guidance (federalreserve.gov, 9 December). The projections lift the median end-2027 rate to 4.6% from 4.1% in September (two more hikes), 2028 to 4.1% and the longer-run rate to 3.4%, with 8 of 18 officials pencilling a third 2027 hike (Investrade; The Closing Print; Vista). Chair Warsh said 'I don't believe inflation has gotten worse', which stocks rallied on late in the day (Investrade). The dollar slipped on the day despite the dots, so the hawkish path is priced for one session. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated dollar sentiment survey or percentile was obtainable. Neutral."
+       "No dated dollar sentiment survey or percentile was obtainable. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated dollar or FX positioning figure (CFTC or otherwise) was obtainable at or before S. Neutral."
+       "No dated dollar or FX positioning figure (CFTC or otherwise) was obtainable at or before S. Neutral.",
+       null
       ],
       [
        "neu",
-       "No earnings catalyst bears directly on the dollar. Neutral."
+       "No earnings catalyst bears directly on the dollar. Neutral.",
+       null
       ],
       [
        "neu",
-       "Ahead: November CPI on Thursday 10 December, consensus headline -0.1% m/m and 3.7% y/y, core +0.2% m/m and 2.9% y/y (Investrade) - the 1-session cells mature that day, before anything about the print can be known at S. Micron reports 17 December (Vista), inside the 10-session window only. Data on S: November existing home sales 3.49m annualized, -6.2% m/m against 3.65m expected, the lowest since 2010 (Investrade; The Closing Print); wholesale inventories +1.0% vs +0.9% expected. CPI lands on the maturity date and could cut either way. Neutral."
+       "Ahead: November CPI on Thursday 10 December, consensus headline -0.1% m/m and 3.7% y/y, core +0.2% m/m and 2.9% y/y (Investrade) - the 1-session cells mature that day, before anything about the print can be known at S. Micron reports 17 December (Vista), inside the 10-session window only. Data on S: November existing home sales 3.49m annualized, -6.2% m/m against 3.65m expected, the lowest since 2010 (Investrade; The Closing Print); wholesale inventories +1.0% vs +0.9% expected. CPI lands on the maturity date and could cut either way. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dollar seasonal statistic covering December was obtainable. Neutral."
+       "No dollar seasonal statistic covering December was obtainable. Neutral.",
+       null
       ],
       [
        "neu",
-       "The dollar index: The Closing Print and Swingfolio have DXY 104.59 (-0.15%) after a fresh 52-week high intraday; Investrade has it +0.4% at 105.15, 'highest since March 2025' - the sources disagree on the day's sign. Investrade has EUR/USD 1.0889 (+0.0022) and USD/JPY 161.02 (+0.32). DX-Y.NYB closed 104.657, -0.09% (engine fetch). USD/JPY above 161 keeps Japanese intervention risk live, but no official action or warning dated S was found. Neutral."
+       "The dollar index: The Closing Print and Swingfolio have DXY 104.59 (-0.15%) after a fresh 52-week high intraday; Investrade has it +0.4% at 105.15, 'highest since March 2025' - the sources disagree on the day's sign. Investrade has EUR/USD 1.0889 (+0.0022) and USD/JPY 161.02 (+0.32). DX-Y.NYB closed 104.657, -0.09% (engine fetch). USD/JPY above 161 keeps Japanese intervention risk live, but no official action or warning dated S was found. Neutral.",
+       null
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 105.09100341796875,
+     "ret": 0.004147,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against DX-Y.NYB",
+     "provisional": true
     },
     {
      "h": 5,
@@ -9052,62 +9112,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HL 2707.5 (2026-12-09 05:00), HH 2747.1 (2026-12-09 10:00), LL 2697.7 (2026-12-09 14:00), LH 2747 (2026-12-09 18:00). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). Close 2721.3 is -2.13% vs the 50-day and -3.75% vs the 200-day; RSI 44.97."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HL 2707.5 (2026-12-09 05:00), HH 2747.1 (2026-12-09 10:00), LL 2697.7 (2026-12-09 14:00), LH 2747 (2026-12-09 18:00). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). Close 2721.3 is -2.13% vs the 50-day and -3.75% vs the 200-day; RSI 44.97.",
+       null
       ],
       [
        "bull",
-       "Cash closes on S: S&P 500 7,258.07 (+0.01%) after a low of 7,157.31 around 3:20pm (-1.4%); Nasdaq Composite 24,063.38 (+0.16%); Dow 50,735.17 (-0.01%); Russell 2000 2,734.85 (+0.68%), the day's best benchmark (Swingfolio; The Closing Print; Vista; Investrade). Equal-weight RSP +0.22% and the Russell's +0.68% outperformance on a flat S&P show breadth rotating toward smaller names on S; a one-session tailwind."
+       "Cash closes on S: S&P 500 7,258.07 (+0.01%) after a low of 7,157.31 around 3:20pm (-1.4%); Nasdaq Composite 24,063.38 (+0.16%); Dow 50,735.17 (-0.01%); Russell 2000 2,734.85 (+0.68%), the day's best benchmark (Swingfolio; The Closing Print; Vista; Investrade). Equal-weight RSP +0.22% and the Russell's +0.68% outperformance on a flat S&P show breadth rotating toward smaller names on S; a one-session tailwind.",
+       false
       ],
       [
        "neu",
-       "RVX closed 23.57 on 8 December (FRED RVXCLS, read this run), down from 23.99; S's own print not yet published. No percentile. Neutral."
+       "RVX closed 23.57 on 8 December (FRED RVXCLS, read this run), down from 23.99; S's own print not yet published. No percentile. Neutral.",
+       null
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.60% on 8 December, 3bp tighter than 3.63% on 7 December but 12bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. Regional-bank ETFs hit session lows after the decision (Vista) and Northern Trust fell 6.49% (The Closing Print). Mixed for one session."
+       "ICE BofA US high-yield OAS was 3.60% on 8 December, 3bp tighter than 3.63% on 7 December but 12bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. Regional-bank ETFs hit session lows after the decision (Vista) and Northern Trust fell 6.49% (The Closing Print). Mixed for one session.",
+       null
       ],
       [
        "neu",
-       "Treasury yields fell after the decision: The Closing Print has the 10-year 4.94% (-7bp) and the 2-year 4.78% (-5bp); Vista and Investrade have the 10-year 4.937%/4.936% (-6.7 to -7.1bp). No 30-year close dated S was found. ZN=F +0.43% (engine fetch). RTY=F's 21-session correlation with the 10-year is +0.283 and no driver is dominant (engine). Neutral."
+       "Treasury yields fell after the decision: The Closing Print has the 10-year 4.94% (-7bp) and the 2-year 4.78% (-5bp); Vista and Investrade have the 10-year 4.937%/4.936% (-6.7 to -7.1bp). No 30-year close dated S was found. ZN=F +0.43% (engine fetch). RTY=F's 21-session correlation with the 10-year is +0.283 and no driver is dominant (engine). Neutral.",
+       null
       ],
       [
        "neu",
-       "The FOMC raised the target range 25bp to 4.00-4.25% on S by a 12-0 vote, its second hike of 2026; the statement says activity is 'expanding at a strong pace' and 'inflation remains elevated' and carries no forward guidance (federalreserve.gov, 9 December). The projections lift the median end-2027 rate to 4.6% from 4.1% in September (two more hikes), 2028 to 4.1% and the longer-run rate to 3.4%, with 8 of 18 officials pencilling a third 2027 hike (Investrade; The Closing Print; Vista). Chair Warsh said 'I don't believe inflation has gotten worse', which stocks rallied on late in the day (Investrade). Small caps led on S itself; one session after, priced. Neutral."
+       "The FOMC raised the target range 25bp to 4.00-4.25% on S by a 12-0 vote, its second hike of 2026; the statement says activity is 'expanding at a strong pace' and 'inflation remains elevated' and carries no forward guidance (federalreserve.gov, 9 December). The projections lift the median end-2027 rate to 4.6% from 4.1% in September (two more hikes), 2028 to 4.1% and the longer-run rate to 3.4%, with 8 of 18 officials pencilling a third 2027 hike (Investrade; The Closing Print; Vista). Chair Warsh said 'I don't believe inflation has gotten worse', which stocks rallied on late in the day (Investrade). Small caps led on S itself; one session after, priced. Neutral.",
+       null
       ],
       [
        "neu",
-       "AAII's latest survey available at S (week ended 2 December: bulls 42.7%, bears 34.7%) is not at a contrarian extreme; CNN Fear & Greed could not be dated to S. Neutral."
+       "AAII's latest survey available at S (week ended 2 December: bulls 42.7%, bears 34.7%) is not at a contrarian extreme; CNN Fear & Greed could not be dated to S. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated small-cap fund-flow or positioning figure was obtainable. Neutral."
+       "No dated small-cap fund-flow or positioning figure was obtainable. Neutral.",
+       null
       ],
       [
        "neu",
-       "No Russell-heavy earnings catalyst dated S beyond single names (AeroVironment +33.8%, Chewy +28.3% on S, Swingfolio). Neutral."
+       "No Russell-heavy earnings catalyst dated S beyond single names (AeroVironment +33.8%, Chewy +28.3% on S, Swingfolio). Neutral.",
+       null
       ],
       [
        "neu",
-       "Ahead: November CPI on Thursday 10 December, consensus headline -0.1% m/m and 3.7% y/y, core +0.2% m/m and 2.9% y/y (Investrade) - the 1-session cells mature that day, before anything about the print can be known at S. Micron reports 17 December (Vista), inside the 10-session window only. Data on S: November existing home sales 3.49m annualized, -6.2% m/m against 3.65m expected, the lowest since 2010 (Investrade; The Closing Print); wholesale inventories +1.0% vs +0.9% expected. The Russell reconstitution after the close on 11 December is a dated calendar fact; its direction is deliberately not voted. Neutral."
+       "Ahead: November CPI on Thursday 10 December, consensus headline -0.1% m/m and 3.7% y/y, core +0.2% m/m and 2.9% y/y (Investrade) - the 1-session cells mature that day, before anything about the print can be known at S. Micron reports 17 December (Vista), inside the 10-session window only. Data on S: November existing home sales 3.49m annualized, -6.2% m/m against 3.65m expected, the lowest since 2010 (Investrade; The Closing Print); wholesale inventories +1.0% vs +0.9% expected. The Russell reconstitution after the close on 11 December is a dated calendar fact; its direction is deliberately not voted. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated single-session seasonal statistic. Neutral."
+       "No dated single-session seasonal statistic. Neutral.",
+       null
       ],
       [
        "neu",
-       "Oil was little changed: WTI about $82.0-82.35 (Investrade -0.34%, The Closing Print +0.07%, Vista -0.13%) while Brent fell 1.16% to $89.70 (Investrade). EIA showed builds across crude (+2.36m bbl vs +0.82m expected), gasoline (+4.42m) and distillates (+5.89m), and the SPR at a record-low 267.1m barrels (Investrade). No clean cross-asset signal for small caps. Neutral."
+       "Oil was little changed: WTI about $82.0-82.35 (Investrade -0.34%, The Closing Print +0.07%, Vista -0.13%) while Brent fell 1.16% to $89.70 (Investrade). EIA showed builds across crude (+2.36m bbl vs +0.82m expected), gasoline (+4.42m) and distillates (+5.89m), and the SPR at a record-low 267.1m barrels (Investrade). No clean cross-asset signal for small caps. Neutral.",
+       null
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 2710.300048828125,
+     "ret": -0.004042,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against RTY=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -11038,62 +11113,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LH 26528 (2026-12-09 02:00), HH 26951.2 (2026-12-09 10:00), LL 26310 (2026-12-09 16:00), HH 27058 (2026-12-09 18:00). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). Close 26589.8 is -7.06% vs the 50-day and -6.09% vs the 200-day; RSI 43.06."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LH 26528 (2026-12-09 02:00), HH 26951.2 (2026-12-09 10:00), LL 26310 (2026-12-09 16:00), HH 27058 (2026-12-09 18:00). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). Close 26589.8 is -7.06% vs the 50-day and -6.09% vs the 200-day; RSI 43.06.",
+       null
       ],
       [
        "neu",
-       "Breadth sources disagree on S: Swingfolio counts 264 S&P 500 advancers to 234 decliners with equal-weight RSP +0.22%, while The Closing Print says 242 of 503 members finished higher and 5 of 11 sector ETFs. Leadership was semiconductors (SOX +3.3%, Micron +11.1%, AMD +4.5%, Nvidia +2.3%) against software and cyber (Microsoft -4.0%, Salesforce -4.7%, CrowdStrike -4.2%, HACK -3.5%); Materials +1.27% and Industrials +1.09% led, Health Care -0.70% and Staples -0.64% lagged (Swingfolio; The Closing Print). Semis up 3%+ against software down 4% is a rotation inside the index, not broad participation. Neutral."
+       "Breadth sources disagree on S: Swingfolio counts 264 S&P 500 advancers to 234 decliners with equal-weight RSP +0.22%, while The Closing Print says 242 of 503 members finished higher and 5 of 11 sector ETFs. Leadership was semiconductors (SOX +3.3%, Micron +11.1%, AMD +4.5%, Nvidia +2.3%) against software and cyber (Microsoft -4.0%, Salesforce -4.7%, CrowdStrike -4.2%, HACK -3.5%); Materials +1.27% and Industrials +1.09% led, Health Care -0.70% and Staples -0.64% lagged (Swingfolio; The Closing Print). Semis up 3%+ against software down 4% is a rotation inside the index, not broad participation. Neutral.",
+       null
       ],
       [
        "bull",
-       "VXN closed 28.87 on S (engine ^VXN fetch), down from 32.44 on 7 December; implied volatility compressing after the decision is a one-session tailwind. No percentile or record."
+       "VXN closed 28.87 on S (engine ^VXN fetch), down from 32.44 on 7 December; implied volatility compressing after the decision is a one-session tailwind. No percentile or record.",
+       false
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.60% on 8 December, 3bp tighter than 3.63% on 7 December but 12bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. Regional-bank ETFs hit session lows after the decision (Vista) and Northern Trust fell 6.49% (The Closing Print). No direct read-through to mega-cap tech. Neutral."
+       "ICE BofA US high-yield OAS was 3.60% on 8 December, 3bp tighter than 3.63% on 7 December but 12bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. Regional-bank ETFs hit session lows after the decision (Vista) and Northern Trust fell 6.49% (The Closing Print). No direct read-through to mega-cap tech. Neutral.",
+       null
       ],
       [
        "neu",
-       "Treasury yields fell after the decision: The Closing Print has the 10-year 4.94% (-7bp) and the 2-year 4.78% (-5bp); Vista and Investrade have the 10-year 4.937%/4.936% (-6.7 to -7.1bp). No 30-year close dated S was found. ZN=F +0.43% (engine fetch). NQ=F's 21-session correlation with the 10-year is +0.461 (engine), so falling yields have not been a tailwind in this regime. Neutral."
+       "Treasury yields fell after the decision: The Closing Print has the 10-year 4.94% (-7bp) and the 2-year 4.78% (-5bp); Vista and Investrade have the 10-year 4.937%/4.936% (-6.7 to -7.1bp). No 30-year close dated S was found. ZN=F +0.43% (engine fetch). NQ=F's 21-session correlation with the 10-year is +0.461 (engine), so falling yields have not been a tailwind in this regime. Neutral.",
+       null
       ],
       [
        "neu",
-       "The FOMC raised the target range 25bp to 4.00-4.25% on S by a 12-0 vote, its second hike of 2026; the statement says activity is 'expanding at a strong pace' and 'inflation remains elevated' and carries no forward guidance (federalreserve.gov, 9 December). The projections lift the median end-2027 rate to 4.6% from 4.1% in September (two more hikes), 2028 to 4.1% and the longer-run rate to 3.4%, with 8 of 18 officials pencilling a third 2027 hike (Investrade; The Closing Print; Vista). Chair Warsh said 'I don't believe inflation has gotten worse', which stocks rallied on late in the day (Investrade). Priced by the close; neutral for one session."
+       "The FOMC raised the target range 25bp to 4.00-4.25% on S by a 12-0 vote, its second hike of 2026; the statement says activity is 'expanding at a strong pace' and 'inflation remains elevated' and carries no forward guidance (federalreserve.gov, 9 December). The projections lift the median end-2027 rate to 4.6% from 4.1% in September (two more hikes), 2028 to 4.1% and the longer-run rate to 3.4%, with 8 of 18 officials pencilling a third 2027 hike (Investrade; The Closing Print; Vista). Chair Warsh said 'I don't believe inflation has gotten worse', which stocks rallied on late in the day (Investrade). Priced by the close; neutral for one session.",
+       null
       ],
       [
        "neu",
-       "AAII's latest survey available at S (week ended 2 December: bulls 42.7%, bears 34.7%) is not at a contrarian extreme; CNN Fear & Greed could not be dated to S. No Nasdaq-specific gauge. Neutral."
+       "AAII's latest survey available at S (week ended 2 December: bulls 42.7%, bears 34.7%) is not at a contrarian extreme; CNN Fear & Greed could not be dated to S. No Nasdaq-specific gauge. Neutral.",
+       null
       ],
       [
        "bull",
-       "Goldman Sachs Prime Brokerage, published 8 December for 27 November-3 December (via Tickmill): overall net leverage 71.4%, 8th percentile of the past year; US fundamental long/short gross leverage 203.0%, 3rd percentile; US TMT net buying +1.4 SD. TMT is the one area of net buying in light overall leverage; a mild one-session tailwind."
+       "Goldman Sachs Prime Brokerage, published 8 December for 27 November-3 December (via Tickmill): overall net leverage 71.4%, 8th percentile of the past year; US fundamental long/short gross leverage 203.0%, 3rd percentile; US TMT net buying +1.4 SD. TMT is the one area of net buying in light overall leverage; a mild one-session tailwind.",
+       false
       ],
       [
        "neu",
-       "After the close on S: Broadcom beat (revenue $35.44bn vs $34.88bn, adjusted EPS $3.91 vs $3.81, AI chip sales +245% to $22.3bn, next-quarter guide $38.7bn vs $37.2bn, buyback up to $20bn) and traded about +1% to +1.9% after hours; Adobe beat the quarter but guided fiscal 2027 revenue to $27.9-28.1bn against roughly $29bn expected and fell 6-7% after hours (The Closing Print; Swingfolio). Nvidia filed its delayed 10-Q on S, clearing the shelf-registration deadline (news log 2026-12-09-3) but disclosing SEC, DOJ and state investigations; CEO Huang moves to a $1 salary and forfeits about $189m of unvested awards (CNBC, describing the 9 December filing). Broadcom's beat-and-raise and Adobe's guide-down offset; Nvidia's 10-Q lifts the filing overhang but discloses regulatory probes. Neutral."
+       "After the close on S: Broadcom beat (revenue $35.44bn vs $34.88bn, adjusted EPS $3.91 vs $3.81, AI chip sales +245% to $22.3bn, next-quarter guide $38.7bn vs $37.2bn, buyback up to $20bn) and traded about +1% to +1.9% after hours; Adobe beat the quarter but guided fiscal 2027 revenue to $27.9-28.1bn against roughly $29bn expected and fell 6-7% after hours (The Closing Print; Swingfolio). Nvidia filed its delayed 10-Q on S, clearing the shelf-registration deadline (news log 2026-12-09-3) but disclosing SEC, DOJ and state investigations; CEO Huang moves to a $1 salary and forfeits about $189m of unvested awards (CNBC, describing the 9 December filing). Broadcom's beat-and-raise and Adobe's guide-down offset; Nvidia's 10-Q lifts the filing overhang but discloses regulatory probes. Neutral.",
+       null
       ],
       [
        "neu",
-       "Ahead: November CPI on Thursday 10 December, consensus headline -0.1% m/m and 3.7% y/y, core +0.2% m/m and 2.9% y/y (Investrade) - the 1-session cells mature that day, before anything about the print can be known at S. Micron reports 17 December (Vista), inside the 10-session window only. Data on S: November existing home sales 3.49m annualized, -6.2% m/m against 3.65m expected, the lowest since 2010 (Investrade; The Closing Print); wholesale inventories +1.0% vs +0.9% expected. Neutral."
+       "Ahead: November CPI on Thursday 10 December, consensus headline -0.1% m/m and 3.7% y/y, core +0.2% m/m and 2.9% y/y (Investrade) - the 1-session cells mature that day, before anything about the print can be known at S. Micron reports 17 December (Vista), inside the 10-session window only. Data on S: November existing home sales 3.49m annualized, -6.2% m/m against 3.65m expected, the lowest since 2010 (Investrade; The Closing Print); wholesale inventories +1.0% vs +0.9% expected. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated single-session seasonal statistic. Neutral."
+       "No dated single-session seasonal statistic. Neutral.",
+       null
       ],
       [
        "neu",
-       "Gold quotes for S disagree: Vista $3,864.90 (+1.79%), The Closing Print futures $3,859 (+1.62%), Swingfolio $3,855 (+1.53%), Investrade February futures $3,801.80 (+0.12%); GC=F closed 3798.5, +0.64% (engine fetch). Bitcoin rebounded about 6% to roughly $50,100-50,300 (Vista; The Closing Print). Bitcoin's rebound and the SOX rally point to risk appetite while software sold off; mixed. Neutral."
+       "Gold quotes for S disagree: Vista $3,864.90 (+1.79%), The Closing Print futures $3,859 (+1.62%), Swingfolio $3,855 (+1.53%), Investrade February futures $3,801.80 (+0.12%); GC=F closed 3798.5, +0.64% (engine fetch). Bitcoin rebounded about 6% to roughly $50,100-50,300 (Vista; The Closing Print). Bitcoin's rebound and the SOX rally point to risk appetite while software sold off; mixed. Neutral.",
+       null
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 26529.0,
+     "ret": -0.002285,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against NQ=F",
+     "provisional": true
     },
     {
      "h": 5,
