@@ -1,6 +1,6 @@
 {
  "about": "News forward test: fixed guesses about what follows each day's news, written before the next open and scored afterwards (mtl/news_forward.py). Information only.",
- "updated": "2026-12-09T00:16:24+00:00",
+ "updated": "2026-12-10T02:30:52+00:00",
  "version": 1,
  "started": "2026-10-31",
  "minN": 20,
@@ -1542,7 +1542,9 @@
    "asset": "QQQ",
    "h": 2,
    "call": -1,
-   "at": "2026-12-08T03:07:10+00:00"
+   "at": "2026-12-08T03:07:10+00:00",
+   "res": 0.01479,
+   "hit": false
   },
   {
    "d": "2026-12-07",
@@ -1578,7 +1580,49 @@
    "asset": "SPY",
    "h": 1,
    "call": -1,
-   "at": "2026-12-09T00:16:24+00:00"
+   "at": "2026-12-09T00:16:24+00:00",
+   "res": 0.00054,
+   "hit": false
+  },
+  {
+   "d": "2026-12-09",
+   "id": "tone_tlt",
+   "asset": "TLT",
+   "h": 1,
+   "call": 1,
+   "at": "2026-12-10T02:30:52+00:00"
+  },
+  {
+   "d": "2026-12-09",
+   "id": "tone_gld",
+   "asset": "GLD",
+   "h": 1,
+   "call": 1,
+   "at": "2026-12-10T02:30:52+00:00"
+  },
+  {
+   "d": "2026-12-09",
+   "id": "tone_spy",
+   "asset": "SPY",
+   "h": 1,
+   "call": -1,
+   "at": "2026-12-10T02:30:52+00:00"
+  },
+  {
+   "d": "2026-12-09",
+   "id": "tone_qqq",
+   "asset": "QQQ",
+   "h": 2,
+   "call": -1,
+   "at": "2026-12-10T02:30:52+00:00"
+  },
+  {
+   "d": "2026-12-09",
+   "id": "shrug",
+   "asset": "SPY",
+   "h": 5,
+   "call": 1,
+   "at": "2026-12-10T02:30:52+00:00"
   }
  ],
  "days": [
@@ -1824,6 +1868,15 @@
    "bearHi": 1,
    "fedBear": true,
    "calls": 1
+  },
+  {
+   "d": "2026-12-09",
+   "at": "2026-12-10T02:30:52+00:00",
+   "n": 4,
+   "tone": -3.0,
+   "bearHi": 1,
+   "fedBear": false,
+   "calls": 5
   }
  ],
  "summary": {
@@ -1834,7 +1887,7 @@
     "text": "Upbeat news day → long Treasuries lower the next day (downbeat → higher)",
     "asset": "TLT",
     "h": 1,
-    "calls": 25,
+    "calls": 26,
     "n": 25,
     "hits": 15,
     "rate": 0.6,
@@ -1847,7 +1900,7 @@
     "text": "Upbeat news day → gold lower the next day (downbeat → higher)",
     "asset": "GLD",
     "h": 1,
-    "calls": 25,
+    "calls": 26,
     "n": 25,
     "hits": 18,
     "rate": 0.72,
@@ -1860,7 +1913,7 @@
     "text": "The news tone carries into the S&P 500 the next day",
     "asset": "SPY",
     "h": 1,
-    "calls": 25,
+    "calls": 26,
     "n": 25,
     "hits": 12,
     "rate": 0.48,
@@ -1873,12 +1926,12 @@
     "text": "The news tone carries into the Nasdaq-100 over the next 2 days",
     "asset": "QQQ",
     "h": 2,
-    "calls": 25,
-    "n": 24,
+    "calls": 26,
+    "n": 25,
     "hits": 11,
-    "rate": 0.458,
-    "p": 0.8388,
-    "avg": -0.00681,
+    "rate": 0.44,
+    "p": 0.69,
+    "avg": -0.00713,
     "verdict": "no edge so far"
    },
    {
@@ -1886,7 +1939,7 @@
     "text": "Downbeat news but the S&P 500 rose anyway → S&P higher over the next week",
     "asset": "SPY",
     "h": 5,
-    "calls": 4,
+    "calls": 5,
     "n": 3,
     "hits": 1,
     "rate": 0.333,
@@ -1926,11 +1979,11 @@
     "asset": "SPY",
     "h": 1,
     "calls": 10,
-    "n": 9,
+    "n": 10,
     "hits": 6,
-    "rate": 0.667,
-    "p": 0.5078,
-    "avg": 0.00508,
+    "rate": 0.6,
+    "p": 0.7539,
+    "avg": 0.00452,
     "verdict": "too few"
    },
    {

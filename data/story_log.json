@@ -1362,6 +1362,90 @@
     "Wed Dec 9: Fed rate decision (2pm ET)"
    ],
    "by": "script"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Stocks little changed",
+   "tape": [
+    {
+     "t": "SPY",
+     "n": "S&P 500",
+     "pct": 0.0005,
+     "close": 724.75
+    },
+    {
+     "t": "QQQ",
+     "n": "Nasdaq-100",
+     "pct": 0.0061
+    },
+    {
+     "t": "RSP",
+     "n": "Equal-weight S&P",
+     "pct": 0.0022
+    }
+   ],
+   "facts": [
+    "SPY is 7.0% under its 1-year high (Tue Oct 6, 2026).",
+    "243 of 503 S&P 500 stocks rose."
+   ],
+   "up": [
+    {
+     "t": "MU",
+     "n": "Micron Technology",
+     "pct": 0.1111
+    },
+    {
+     "t": "SNPS",
+     "n": "Synopsys",
+     "pct": 0.0894
+    },
+    {
+     "t": "COIN",
+     "n": "Coinbase",
+     "pct": 0.0889
+    }
+   ],
+   "down": [
+    {
+     "t": "OKTA",
+     "n": "Okta, Inc.",
+     "pct": -0.0667
+    },
+    {
+     "t": "NTRS",
+     "n": "Northern Trust",
+     "pct": -0.0649
+    },
+    {
+     "t": "ADBE",
+     "n": "Adobe Inc.",
+     "pct": -0.056
+    }
+   ],
+   "headlines": [
+    {
+     "src": "CNBC",
+     "t": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX09WWkdhakVZYkJsdFl0b29kNEdyM0ZheGhmNVJVNkNXam80X1BoSG5YWlI2bU45RERFU2MyRzA4dmluMDFJQWg2ZEplSHVSZ1lSUF9oX1B4UlAzcjc1QWN6ZXRFb2Vxa3V1UFptS1VFVEhoSHY4OXVibDIzTkdlNmNmNkRCR2Q5NHJjaXFINnUxSW5Uc2FES2M0WklIMG4tWlpnaFVwVDFGUEx5T0HSAbMBQVVfeXFMTl9NTnhZVTY4N3ExQkhMVWxkdTk0UzFzb0lPbnRZMVprRGZkdFBNc1lRMDI3cEVqeWFLZkZRWjE2WlZkcWoweEZ1YzBmNGxDcjhSNHZYejQwd3JqRjhkTXc4dWFac3JkY3Q5ZXVKZWwyNl90MDFIVWVGeV9PNzdRa1NCM3hoeUVxcFVXZ2hmQ2tKRlFNZ0pYdGxnZUJpa203OWp2TUljZ002RndJenVSYktDcFE?oc=5"
+    },
+    {
+     "src": "Bloomberg.com",
+     "t": "Stocks Fall as Fed Hikes and Signals More to Come: Markets Wrap",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5"
+    },
+    {
+     "src": "Kiplinger",
+     "t": "Stocks Stabilize After Hawkish Fed Raises Interest Rates: Stock Market Today",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTks2TlZTUEJMNTc5cGFBWDdGTEJISnFKNTBSS3pwSjlabkgxSUYtZ1gxYjJZRUpRd0ZXNUhRazdram9tX1NxRUYtSEZ2Q05jeEhkZ3ZpTDJ3UEd0LVlNS01BWnpBLXlJbFlRQWVQUFBScjM0b1FlbXRSalQ1U0xVTHB1QjlGZnFWeDlpVjBPQ1lLdGtyeEVVOWNtZ1p5NVU1aEhuOFBvaENhaE9iTWJrTXNtdmhWTmY4WlE?oc=5"
+    },
+    {
+     "src": "Barron's",
+     "t": "This Stock Market Is a Muddle. How to Profit Anyway.",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBveThNc0NlZTdhUzN2UklIWktHVTJoLXVKMlRETjQ0d0MtUmU4aUNwSkJTQWQ4eTV2Z2VmaHdtS0NDWm0tV21rX2FvcFp2bkV3dXNQYm4tU2tISnJVcHBPZ1FZTVB6REQ0WG5qWk9GTWxxQUFBb1d1dg?oc=5"
+    }
+   ],
+   "coming": [],
+   "by": "script"
   }
  ],
  "about": "Today's story on the scanner page (docs/scanner.html), built each weekday evening by scripts/story_build.py from the scanner's prices (docs/ohlc.json), the saved news headlines (data/headlines_log.json) and the exchange and Fed calendars - no AI writing. Oldest first, the last 60 sessions. Information only: never part of the plan."
