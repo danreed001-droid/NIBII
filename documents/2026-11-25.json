@@ -523,62 +523,77 @@
      "votes": [
       [
        "neu",
-       "Same read as at five sessions and for the same reason: structure.weekly computes uptrend on labeled swings HL 7324.00 (27 July), HH 7838.50 (10 August), HL 7509.25 (14 September) and HH 7897.50 (5 October), while the close of 7237.25 sits 3.62% below that last higher low and 8.36% below the last higher high, and the moving-average read is down - 5.30% under the 50-day, 1.96% under the 200-day, RSI 40.71. A computed uptrend the price has already undercut and a moving-average read pointing the other way is a genuine conflict, not a direction, and category 13 already carries the mechanical state at weight 3. Neutral."
+       "Same read as at five sessions and for the same reason: structure.weekly computes uptrend on labeled swings HL 7324.00 (27 July), HH 7838.50 (10 August), HL 7509.25 (14 September) and HH 7897.50 (5 October), while the close of 7237.25 sits 3.62% below that last higher low and 8.36% below the last higher high, and the moving-average read is down - 5.30% under the 50-day, 1.96% under the 200-day, RSI 40.71. A computed uptrend the price has already undercut and a moving-average read pointing the other way is a genuine conflict, not a direction, and category 13 already carries the mechanical state at weight 3. Neutral.",
+       null
       ],
       [
        "neu",
-       "One or two sessions of advance/decline data does not project ten, and no dated breadth series was obtainable for this window - no NYSE new-high/new-low figure, no percentage-above-200-day reading from a reliable source. A reader comment under the 25 November CappNotes recap cites 273 of 499 S&P 500 stocks above their 200-day averages, but it is a comment rather than part of the recap and is not used (see nullInputs). The 370-to-128 reading on S and 346-to-154 on 24 November are voted at the shorter horizons, where they are evidence. Neutral rather than extrapolated."
+       "One or two sessions of advance/decline data does not project ten, and no dated breadth series was obtainable for this window - no NYSE new-high/new-low figure, no percentage-above-200-day reading from a reliable source. A reader comment under the 25 November CappNotes recap cites 273 of 499 S&P 500 stocks above their 200-day averages, but it is a comment rather than part of the recap and is not used (see nullInputs). The 370-to-128 reading on S and 346-to-154 on 24 November are voted at the shorter horizons, where they are evidence. Neutral rather than extrapolated.",
+       null
       ],
       [
        "bear",
-       "The volatility regime across this window is elevated and its level, not its last daily change, is what matters at ten sessions. The VIX closed at 28.29 on 25 November after topping 30 intraday, against 26.36 on the 24th and 35.89 on the 20th, and the index has printed intraday ranges above 3% on each of the last two sessions. A 28-handle VIX gives this asset a 10-session flat band of 1.68%, and the window contains the FOMC decision, the November employment report and November CPI, all of which argue the regime stays wide. A headwind."
+       "The volatility regime across this window is elevated and its level, not its last daily change, is what matters at ten sessions. The VIX closed at 28.29 on 25 November after topping 30 intraday, against 26.36 on the 24th and 35.89 on the 20th, and the index has printed intraday ranges above 3% on each of the last two sessions. A 28-handle VIX gives this asset a 10-session flat band of 1.68%, and the window contains the FOMC decision, the November employment report and November CPI, all of which argue the regime stays wide. A headwind.",
+       false
       ],
       [
        "bear",
-       "The only dated credit trend available runs wider. FRED's ICE BofA US High Yield option-adjusted spread went 3.47% / 3.52% / 3.76% / 3.63% / 3.72% across 18 to 24 November, a net 25bp widening with 9bp of it on the most recent print, and no observation dated 25 November or later exists. On S, S&P Global placed NVIDIA's AA rating on CreditWatch Negative - a rating action on the index's largest weight, dated on S, with no resolution date given. No investment-grade OAS was obtainable. Widening high-yield spreads into a near-certain hike is a ten-session headwind."
+       "The only dated credit trend available runs wider. FRED's ICE BofA US High Yield option-adjusted spread went 3.47% / 3.52% / 3.76% / 3.63% / 3.72% across 18 to 24 November, a net 25bp widening with 9bp of it on the most recent print, and no observation dated 25 November or later exists. On S, S&P Global placed NVIDIA's AA rating on CreditWatch Negative - a rating action on the index's largest weight, dated on S, with no resolution date given. No investment-grade OAS was obtainable. Widening high-yield spreads into a near-certain hike is a ten-session headwind.",
+       false
       ],
       [
        "neu",
-       "This window matures 10 December, which puts the FOMC decision of 9 December and November CPI on the morning of the 10th inside it. Nothing dated at or before S says which way the curve moves through those, and the measured channel is sub-dominant for this asset in any case at corr10Y +0.371 against oil's -0.455. The dated facts - a 6bp fall in the 10-year to 4.85%, a 2bp fall in the 2-year to 4.61%, 2s10s at about 24bp, and $44 billion of 7-year supply absorbed at a 1bp tail with a 2.43x cover - describe where the curve starts, not where it goes. Neutral."
+       "This window matures 10 December, which puts the FOMC decision of 9 December and November CPI on the morning of the 10th inside it. Nothing dated at or before S says which way the curve moves through those, and the measured channel is sub-dominant for this asset in any case at corr10Y +0.371 against oil's -0.455. The dated facts - a 6bp fall in the 10-year to 4.85%, a 2bp fall in the 2-year to 4.61%, 2s10s at about 24bp, and $44 billion of 7-year supply absorbed at a 1bp tail with a 2.43x cover - describe where the curve starts, not where it goes. Neutral.",
+       null
       ],
       [
        "bear",
-       "For the second board running the FOMC decision falls inside the 10-session window, and this time it is not the only first-tier policy event in it: the November employment report lands 4 December and November CPI on 10 December, the maturity morning. A 25bp hike on 9 December is priced at 97.8% on CME FedWatch, 94% on Polymarket and 93% on Kalshi, Governor Waller has said he could back 50bp, October core PCE has just printed 3.3% year-on-year - a three-year high - against a 3.2% consensus, and Q3 growth was revised up to 4.3% annualised. The decision also carries projections. Ten sessions containing a near-certain hike with the terminal rate and the dot plot the open questions is a headwind."
+       "For the second board running the FOMC decision falls inside the 10-session window, and this time it is not the only first-tier policy event in it: the November employment report lands 4 December and November CPI on 10 December, the maturity morning. A 25bp hike on 9 December is priced at 97.8% on CME FedWatch, 94% on Polymarket and 93% on Kalshi, Governor Waller has said he could back 50bp, October core PCE has just printed 3.3% year-on-year - a three-year high - against a 3.2% consensus, and Q3 growth was revised up to 4.3% annualised. The decision also carries projections. Ten sessions containing a near-certain hike with the terminal rate and the dot plot the open questions is a headwind.",
+       false
       ],
       [
        "bull",
-       "The contrarian extreme is the most durable signal in this document at this horizon. CNN's Fear and Greed index sat in 'extreme fear' on 25 November - 9 on one tracker, described as its lowest since March, 14 and 15 on two others - and AAII's bull-bear spread has been below its 6.5% historical average for 18 consecutive weeks with bears at 42.2% in the week to 19 November. Neither the overlay's oscillator nor its range component fires, so the engine is not scoring the same thing twice. Sentiment extremes of this depth are a multi-week mean-reversion input rather than a daily one. A ten-session positive."
+       "The contrarian extreme is the most durable signal in this document at this horizon. CNN's Fear and Greed index sat in 'extreme fear' on 25 November - 9 on one tracker, described as its lowest since March, 14 and 15 on two others - and AAII's bull-bear spread has been below its 6.5% historical average for 18 consecutive weeks with bears at 42.2% in the week to 19 November. Neither the overlay's oscillator nor its range component fires, so the engine is not scoring the same thing twice. Sentiment extremes of this depth are a multi-week mean-reversion input rather than a daily one. A ten-session positive.",
+       false
       ],
       [
        "neu",
-       "Over ten sessions the same positioning data cuts both ways and the opposing figure is explicit. Washed-out: Goldman's Sentiment and Positioning Indicator at the 36th percentile on 25 November, its lowest since April 2025; fundamental long/short net leverage of 42.3% at the 1st or 5th percentile of the past year; beta-adjusted net leverage of 48.2%, a five-year low; the largest weekly single-stock shorting flow since June 2022; $6.57 billion into US large-cap blend ETFs on S. Against it: the same Goldman desk estimates trend-following funds could sell up to $80.6 billion more of equities if levels break, having already sold about $57 billion in a month to sit net short roughly $19 billion. At ten sessions that is a genuine two-way flow, not a lean. Neutral."
+       "Over ten sessions the same positioning data cuts both ways and the opposing figure is explicit. Washed-out: Goldman's Sentiment and Positioning Indicator at the 36th percentile on 25 November, its lowest since April 2025; fundamental long/short net leverage of 42.3% at the 1st or 5th percentile of the past year; beta-adjusted net leverage of 48.2%, a five-year low; the largest weekly single-stock shorting flow since June 2022; $6.57 billion into US large-cap blend ETFs on S. Against it: the same Goldman desk estimates trend-following funds could sell up to $80.6 billion more of equities if levels break, having already sold about $57 billion in a month to sit net short roughly $19 billion. At ten sessions that is a genuine two-way flow, not a lean. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated earnings calendar for 27 November to 10 December was obtainable from any source dated at or before S, so there is nothing to vote. Q3 reporting is effectively complete and the session's own prints were split both ways. Neutral rather than assumed."
+       "No dated earnings calendar for 27 November to 10 December was obtainable from any source dated at or before S, so there is nothing to vote. Q3 reporting is effectively complete and the session's own prints were split both ways. Neutral rather than assumed.",
+       null
       ],
       [
        "bear",
-       "This is the heaviest macro window this ledger has yet had to call. It matures 10 December and contains three first-tier events: the November employment report on 4 December at 8:30am, the FOMC decision with projections on 9 December at 2pm, and November CPI at 8:30am on 10 December - the maturity morning itself. The data running into it is hot: October core PCE 3.3% year-on-year against 3.2% expected with headline 3.8%, Q3 GDP revised to 4.3% annualised, personal income +0.7%, and a Beige Book describing input costs outrunning output prices. With a hike about 98% priced, the asymmetry for equities runs the wrong way - an in-line set of prints changes little, an upside CPI reprices the terminal rate. A headwind."
+       "This is the heaviest macro window this ledger has yet had to call. It matures 10 December and contains three first-tier events: the November employment report on 4 December at 8:30am, the FOMC decision with projections on 9 December at 2pm, and November CPI at 8:30am on 10 December - the maturity morning itself. The data running into it is hot: October core PCE 3.3% year-on-year against 3.2% expected with headline 3.8%, Q3 GDP revised to 4.3% annualised, personal income +0.7%, and a Beige Book describing input costs outrunning output prices. With a hike about 98% priced, the asymmetry for equities runs the wrong way - an in-line set of prints changes little, an upside CPI reprices the terminal rate. A headwind.",
+       false
       ],
       [
        "bull",
-       "The window runs from the Friday after Thanksgiving to 10 December, and the dated seasonal statistics cover it: the S&P 500 has climbed 71% of the time from Thanksgiving to year-end for an average gain of 1.46%, and December has been positive 73% of the time since 1957, with the same source noting the most recent decade has been more mixed. These are general statistics pages rather than prints dated on S, and some of the underlying studies measure relative rather than raw returns, which is recorded in nullInputs. An average is not a forecast; it is the only dated seasonal fact available and it points up."
+       "The window runs from the Friday after Thanksgiving to 10 December, and the dated seasonal statistics cover it: the S&P 500 has climbed 71% of the time from Thanksgiving to year-end for an average gain of 1.46%, and December has been positive 73% of the time since 1957, with the same source noting the most recent decade has been more mixed. These are general statistics pages rather than prints dated on S, and some of the underlying studies measure relative rather than raw returns, which is recorded in nullInputs. An average is not a forecast; it is the only dated seasonal fact available and it points up.",
+       false
       ],
       [
        "bear",
-       "The dominant measured driver is a 3.5% higher Brent on a live, unresolved supply threat. The S&P 500's 21-session correlation to WTI is -0.455 and crude settled at $94.61 Brent and $83.68 WTI on an unverified Houthi claim of an attack on Ras Tanura, Saudi Arabia's largest refinery, and on Riyadh's financial district, with Iran's navy saying two tankers were set ablaze the same day and EIA crude inventories building only 1.1 million barrels against about 2.0 million expected. Nothing dated at or before S resolves that claim either way, which is exactly what makes it a ten-session risk rather than a one-day headline. Alongside it, the global equity complex led the unwind - Kospi -6.16% to its weakest since 13 January, Taiex -4.80%, Nikkei -2.78% with SoftBank -14.83% to a 52-week low, Stoxx 600 -1.06%. A headwind."
+       "The dominant measured driver is a 3.5% higher Brent on a live, unresolved supply threat. The S&P 500's 21-session correlation to WTI is -0.455 and crude settled at $94.61 Brent and $83.68 WTI on an unverified Houthi claim of an attack on Ras Tanura, Saudi Arabia's largest refinery, and on Riyadh's financial district, with Iran's navy saying two tankers were set ablaze the same day and EIA crude inventories building only 1.1 million barrels against about 2.0 million expected. Nothing dated at or before S resolves that claim either way, which is exactly what makes it a ten-session risk rather than a one-day headline. Alongside it, the global equity complex led the unwind - Kospi -6.16% to its weakest since 13 January, Taiex -4.80%, Nikkei -2.78% with SoftBank -14.83% to a 52-week low, Stoxx 600 -1.06%. A headwind.",
+       false
       ],
       [
        "bull",
-       "Weekly structure is uptrend - last labeled swings: HL/HH/HL/HH."
+       "Weekly structure is uptrend - last labeled swings: HL/HH/HL/HH.",
+       false
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 7210.0,
+     "ret": -0.003765,
+     "correct": true,
+     "shadowCorrect": true,
+     "preReversionCorrect": true,
+     "settlementNote": "graded against ES=F",
+     "provisional": true
     }
    ],
    "structure": {
@@ -2599,62 +2614,77 @@
      "votes": [
       [
        "neu",
-       "Same read as at five sessions: structure.weekly computes choppy, with the last labeled weekly swings LL 107.984375 (27 July), LH 109.109375 (10 August), LL 103.890625 (28 September), LH 107.50 (2 November) and HL 105.078125 (9 November) - one higher low after a run of lower lows, recorded as the lastBreak - and the close 1.10% above the 50-day and 1.94% below the 200-day with RSI 58.88. No authored direction over ten sessions. Neutral."
+       "Same read as at five sessions: structure.weekly computes choppy, with the last labeled weekly swings LL 107.984375 (27 July), LH 109.109375 (10 August), LL 103.890625 (28 September), LH 107.50 (2 November) and HL 105.078125 (9 November) - one higher low after a run of lower lows, recorded as the lastBreak - and the close 1.10% above the 50-day and 1.94% below the 200-day with RSI 58.88. No authored direction over ten sessions. Neutral.",
+       null
       ],
       [
        "neu",
-       "Breadth has no Treasury analogue and is neutral by construction at every horizon; the cross-market effects of the day's equity breadth are voted under Cross-asset, and the curve's own 2-year/10-year/30-year moves under Rates. Neutral."
+       "Breadth has no Treasury analogue and is neutral by construction at every horizon; the cross-market effects of the day's equity breadth are voted under Cross-asset, and the curve's own 2-year/10-year/30-year moves under Rates. Neutral.",
+       null
       ],
       [
        "neu",
-       "No Treasury-volatility reading dated on S, MOVE's latest print three sessions stale at 106.3 with a second vendor quoting 96.04 undated, and no percentile or extreme named by anyone. The sigma input is a 42-session-stale TLT carry of 15 that narrows this asset's 10-session band to 1.22%. Neutral."
+       "No Treasury-volatility reading dated on S, MOVE's latest print three sessions stale at 106.3 with a second vendor quoting 96.04 undated, and no percentile or extreme named by anyone. The sigma input is a 42-session-stale TLT carry of 15 that narrows this asset's 10-session band to 1.22%. Neutral.",
+       null
       ],
       [
        "bull",
-       "The high-yield spread's dated path across 18 to 24 November is 3.47% / 3.52% / 3.76% / 3.63% / 3.72% - a 25bp net widening - and no observation dated after S exists to say it has reversed. S&P Global placed NVIDIA's AA rating on CreditWatch Negative on S itself, a rating action on the largest weight in the US equity market with no resolution date given, and this window contains three first-tier macro events that could resolve it either way. Widening credit and a live downgrade review are a competition for risk capital that favours duration over ten sessions, with the honest offset that HYG and LQD both rose on S."
+       "The high-yield spread's dated path across 18 to 24 November is 3.47% / 3.52% / 3.76% / 3.63% / 3.72% - a 25bp net widening - and no observation dated after S exists to say it has reversed. S&P Global placed NVIDIA's AA rating on CreditWatch Negative on S itself, a rating action on the largest weight in the US equity market with no resolution date given, and this window contains three first-tier macro events that could resolve it either way. Widening credit and a live downgrade review are a competition for risk capital that favours duration over ten sessions, with the honest offset that HYG and LQD both rose on S.",
+       false
       ],
       [
        "neu",
-       "corr10Y is -0.964, so this asset's ten-session path is the 10-year's path inverted - and the window now matures 10 December, which puts the FOMC decision of 9 December and November CPI on the morning of the 10th inside it. Nothing dated at or before 25 November says which way the curve moves through those two events. The dated facts describe the starting point rather than the path: a 6bp fall to 4.85%, 2s10s at about 24bp, and a 7-year auction that tailed 1bp with a 2.43x cover against October's 2.46x but took 58.20% indirect. Neutral."
+       "corr10Y is -0.964, so this asset's ten-session path is the 10-year's path inverted - and the window now matures 10 December, which puts the FOMC decision of 9 December and November CPI on the morning of the 10th inside it. Nothing dated at or before 25 November says which way the curve moves through those two events. The dated facts describe the starting point rather than the path: a 6bp fall to 4.85%, 2s10s at about 24bp, and a 7-year auction that tailed 1bp with a 2.43x cover against October's 2.46x but took 58.20% indirect. Neutral.",
+       null
       ],
       [
        "bear",
-       "This window contains both the FOMC decision and the inflation print that follows it: a 25bp hike on 9 December with projections, priced at 97.8% on CME FedWatch, 94% on Polymarket and 93% on Kalshi, then November CPI at 8:30am on 10 December, the maturity morning. Governor Waller has said he could back 50bp. The data running in is hot - October core PCE 3.3% year-on-year, a three-year high, against a 3.2% consensus; headline 3.8%; Q3 GDP revised to 4.3% annualised; personal income +0.7%; a Beige Book with input costs outrunning output prices and wage growth picking up. Ten sessions that contain a near-certain hike, a dot plot and a CPI print, with the terminal rate the open question, is a headwind for duration."
+       "This window contains both the FOMC decision and the inflation print that follows it: a 25bp hike on 9 December with projections, priced at 97.8% on CME FedWatch, 94% on Polymarket and 93% on Kalshi, then November CPI at 8:30am on 10 December, the maturity morning. Governor Waller has said he could back 50bp. The data running in is hot - October core PCE 3.3% year-on-year, a three-year high, against a 3.2% consensus; headline 3.8%; Q3 GDP revised to 4.3% annualised; personal income +0.7%; a Beige Book with input costs outrunning output prices and wage growth picking up. Ten sessions that contain a near-certain hike, a dot plot and a CPI print, with the terminal rate the open question, is a headwind for duration.",
+       false
       ],
       [
        "neu",
-       "No Treasury-specific sentiment survey dated at or before 25 November was obtainable, so this category is neutral at every horizon rather than borrowing the equity market's Fear and Greed reading in the 'extreme fear' band or AAII's 33.3% bull / 42.2% bear split, neither of which says anything about a 10-year note. Neutral."
+       "No Treasury-specific sentiment survey dated at or before 25 November was obtainable, so this category is neutral at every horizon rather than borrowing the equity market's Fear and Greed reading in the 'extreme fear' band or AAII's 33.3% bull / 42.2% bear split, neither of which says anything about a 10-year note. Neutral.",
+       null
       ],
       [
        "neu",
-       "The $2.40 billion into long-term Treasury ETFs on 25 November is one session's flow and does not project ten, and no CFTC commitments of traders in ZN futures, primary-dealer position, bond-fund flow series or client survey dated at or before S was obtainable for this window. Neutral rather than extrapolated from a single day."
+       "The $2.40 billion into long-term Treasury ETFs on 25 November is one session's flow and does not project ten, and no CFTC commitments of traders in ZN futures, primary-dealer position, bond-fund flow series or client survey dated at or before S was obtainable for this window. Neutral rather than extrapolated from a single day.",
+       null
       ],
       [
        "neu",
-       "Earnings catalysts have no Treasury analogue and are neutral by construction at every horizon. Neutral."
+       "Earnings catalysts have no Treasury analogue and are neutral by construction at every horizon. Neutral.",
+       null
       ],
       [
        "bear",
-       "The 10-session window matures 10 December and carries three first-tier releases: the November employment report on 4 December, the FOMC decision with projections on 9 December, and November CPI at 8:30am on 10 December. No December Treasury auction schedule dated at or before S was obtainable, so the supply content is unknown and is not assumed. With a hike about 98% priced and core PCE at a three-year high, the asymmetry runs against duration: an in-line set of prints changes little, an upside CPI on the maturity morning reprices the terminal rate directly into the settlement. A headwind."
+       "The 10-session window matures 10 December and carries three first-tier releases: the November employment report on 4 December, the FOMC decision with projections on 9 December, and November CPI at 8:30am on 10 December. No December Treasury auction schedule dated at or before S was obtainable, so the supply content is unknown and is not assumed. With a hike about 98% priced and core PCE at a three-year high, the asymmetry runs against duration: an in-line set of prints changes little, an upside CPI on the maturity morning reprices the terminal rate directly into the settlement. A headwind.",
+       false
       ],
       [
        "neu",
-       "No dated Treasury seasonality statistic was obtainable for this window at any horizon, so this category is neutral rather than borrowing the equity-market Thanksgiving and year-end figures, which say nothing about the note. Neutral."
+       "No dated Treasury seasonality statistic was obtainable for this window at any horizon, so this category is neutral rather than borrowing the equity-market Thanksgiving and year-end figures, which say nothing about the note. Neutral.",
+       null
       ],
       [
        "neu",
-       "Two-sided and unresolved over ten sessions. Supporting duration: a 3.2% intraday equity drawdown on S, the Kospi at its weakest close since 13 January, the Taiex -4.80%, the Nikkei -2.78% with SoftBank at a 52-week low, NVIDIA's AA rating on CreditWatch Negative, and a Beige Book showing eight of twelve districts growing against nine in October with consumer spending roughly flat, auto sales softening and residential real estate weakening. Against it: Brent at $94.61, up 3.51% on an unverified Houthi claim of an attack on Ras Tanura with Iran's navy reporting two tankers set ablaze and nothing dated at or before S resolving it, EIA crude inventories building only 1.1 million barrels against about 2.0 million expected, and Q3 growth revised up to 4.3% annualised. Bonds' measured oil correlation of -0.134 is the weakest of the six, which blunts the energy leg without settling the question. Neutral."
+       "Two-sided and unresolved over ten sessions. Supporting duration: a 3.2% intraday equity drawdown on S, the Kospi at its weakest close since 13 January, the Taiex -4.80%, the Nikkei -2.78% with SoftBank at a 52-week low, NVIDIA's AA rating on CreditWatch Negative, and a Beige Book showing eight of twelve districts growing against nine in October with consumer spending roughly flat, auto sales softening and residential real estate weakening. Against it: Brent at $94.61, up 3.51% on an unverified Houthi claim of an attack on Ras Tanura with Iran's navy reporting two tankers set ablaze and nothing dated at or before S resolving it, EIA crude inventories building only 1.1 million barrels against about 2.0 million expected, and Q3 growth revised up to 4.3% annualised. Bonds' measured oil correlation of -0.134 is the weakest of the six, which blunts the energy leg without settling the question. Neutral.",
+       null
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 106.359375,
+     "ret": -0.004388,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against ZN=F",
+     "provisional": true
     }
    ],
    "structure": {
@@ -5248,62 +5278,77 @@
      "votes": [
       [
        "bear",
-       "Same read as at five sessions: structure.weekly computes downtrend on labeled swings LH 4917.70 (13 April), LH 4783.40 (11 May), LL 3955.40 (29 June), LH 4755.00 (24 August) and LH 4157.70 (9 November) - lower highs throughout with no higher low in the sequence. The close of 3586.20 is 11.79% under the 50-day, 18.92% under the 200-day and 32.57% under the 252-session closing high of 5318.40, with RSI at 31.93. Nothing in either the swing read or the moving-average read points up over ten sessions. Bear."
+       "Same read as at five sessions: structure.weekly computes downtrend on labeled swings LH 4917.70 (13 April), LH 4783.40 (11 May), LL 3955.40 (29 June), LH 4755.00 (24 August) and LH 4157.70 (9 November) - lower highs throughout with no higher low in the sequence. The close of 3586.20 is 11.79% under the 50-day, 18.92% under the 200-day and 32.57% under the 252-session closing high of 5318.40, with RSI at 31.93. Nothing in either the swing read or the moving-average read points up over ten sessions. Bear.",
+       false
       ],
       [
        "neu",
-       "Breadth has no gold analogue and is neutral by construction at every horizon; the complex-wide moves - silver +0.78% to about $41.120 after an intraday low of $38.090, copper -0.48% to $5.3365/lb - are voted under Cross-asset, where gold's measured driver relationships live. Neutral."
+       "Breadth has no gold analogue and is neutral by construction at every horizon; the complex-wide moves - silver +0.78% to about $41.120 after an intraday low of $38.090, copper -0.48% to $5.3365/lb - are voted under Cross-asset, where gold's measured driver relationships live. Neutral.",
+       null
       ],
       [
        "neu",
-       "No GVZ value dated 25 November was returned by the fetch layer, so the sigma input is the 33.64 close of 24 November, one session stale and up from 31.25 on the 23rd and below 34.80 on the 20th. There is no dated reading of gold's own implied volatility on S to vote, and nothing dated names a percentile or extreme for it. Neutral rather than inferred from a stale print."
+       "No GVZ value dated 25 November was returned by the fetch layer, so the sigma input is the 33.64 close of 24 November, one session stale and up from 31.25 on the 23rd and below 34.80 on the 20th. There is no dated reading of gold's own implied volatility on S to vote, and nothing dated names a percentile or extreme for it. Neutral rather than inferred from a stale print.",
+       null
       ],
       [
        "bear",
-       "The dated credit path across 18 to 24 November is 3.47% / 3.52% / 3.76% / 3.63% / 3.72% on FRED's ICE BofA US High Yield option-adjusted spread - a 25bp net widening - with no observation dated after S, and on S itself S&P Global placed NVIDIA's AA rating on CreditWatch Negative with no resolution date given. Widening spreads and a live downgrade review on the largest weight in the US equity market keep the margin-funding channel open, and that channel is what produced gold's $3,445.89 print on S. This window also contains three first-tier macro events that could widen it further. A ten-session headwind."
+       "The dated credit path across 18 to 24 November is 3.47% / 3.52% / 3.76% / 3.63% / 3.72% on FRED's ICE BofA US High Yield option-adjusted spread - a 25bp net widening - with no observation dated after S, and on S itself S&P Global placed NVIDIA's AA rating on CreditWatch Negative with no resolution date given. Widening spreads and a live downgrade review on the largest weight in the US equity market keep the margin-funding channel open, and that channel is what produced gold's $3,445.89 print on S. This window also contains three first-tier macro events that could widen it further. A ten-session headwind.",
+       false
       ],
       [
        "neu",
-       "This window matures 10 December and contains the FOMC decision of 9 December and November CPI on the morning of the 10th. Nothing dated at or before S says which way nominal or real yields move through those, and the channel is weak for this asset in any case: gold's correlation to the 10-year is +0.003 and to the 2-year -0.290, both sub-dominant against oil's -0.569. The dated facts - 10-year 4.85% after a 6bp fall, 2-year 4.61% after 2bp, 30-year 5.24% - describe the starting point, not the path. Neutral."
+       "This window matures 10 December and contains the FOMC decision of 9 December and November CPI on the morning of the 10th. Nothing dated at or before S says which way nominal or real yields move through those, and the channel is weak for this asset in any case: gold's correlation to the 10-year is +0.003 and to the 2-year -0.290, both sub-dominant against oil's -0.569. The dated facts - 10-year 4.85% after a 6bp fall, 2-year 4.61% after 2bp, 30-year 5.24% - describe the starting point, not the path. Neutral.",
+       null
       ],
       [
        "bear",
-       "The FOMC decision falls inside this window, on 9 December with projections, and a 25bp hike is priced at 97.8% on CME FedWatch, 94% on Polymarket and 93% on Kalshi, with Governor Waller having said he could back 50bp. Running into it: October core PCE at a three-year high of 3.3% year-on-year against a 3.2% consensus, headline 3.8%, Q3 growth revised to 4.3% annualised, personal income +0.7%, and a Beige Book with input costs outrunning output prices. November CPI then lands on the maturity morning itself. For a non-yielding asset, ten sessions containing a near-certain hike, a dot plot and a CPI print is a headwind, with the hawkish-repricing tail the live one."
+       "The FOMC decision falls inside this window, on 9 December with projections, and a 25bp hike is priced at 97.8% on CME FedWatch, 94% on Polymarket and 93% on Kalshi, with Governor Waller having said he could back 50bp. Running into it: October core PCE at a three-year high of 3.3% year-on-year against a 3.2% consensus, headline 3.8%, Q3 growth revised to 4.3% annualised, personal income +0.7%, and a Beige Book with input costs outrunning output prices. November CPI then lands on the maturity morning itself. For a non-yielding asset, ten sessions containing a near-certain hike, a dot plot and a CPI print is a headwind, with the hawkish-repricing tail the live one.",
+       false
       ],
       [
        "neu",
-       "Nothing dated supports a contrarian read at this horizon. Kitco's 25 November PM report names no analyst and no oversold reading, percentile or multi-year extreme - only technical levels. The one contrarian fact available is a single session's failed break below $3,500, which is voted at the 1-session horizon. The engine's own oscillator and range components, which scored exactly this kind of extreme on the previous board, have both switched off. Neutral rather than extrapolated."
+       "Nothing dated supports a contrarian read at this horizon. Kitco's 25 November PM report names no analyst and no oversold reading, percentile or multi-year extreme - only technical levels. The one contrarian fact available is a single session's failed break below $3,500, which is voted at the 1-session horizon. The engine's own oscillator and range components, which scored exactly this kind of extreme on the previous board, have both switched off. Neutral rather than extrapolated.",
+       null
       ],
       [
        "neu",
-       "Over ten sessions the dated flow evidence is genuinely two-sided. Selling: about $2.2 billion and 20.7 tonnes out of gold-backed ETFs in the week to 20 November, the heaviest weekly exit since June, with net withdrawals in three of the five weeks through 24 November for roughly 30 tonnes cumulative. Buying: central banks took 321 tonnes in July-September, the heaviest official-sector pace since late 2024, and the World Gold Council's own framing is that official-sector buying picks up when prices fall - which is what prices have done. The Council also cautions that the pattern is too erratic to guarantee a floor. One figure is weekly and current, the other quarterly and stale, and over ten sessions neither clearly dominates. Neutral."
+       "Over ten sessions the dated flow evidence is genuinely two-sided. Selling: about $2.2 billion and 20.7 tonnes out of gold-backed ETFs in the week to 20 November, the heaviest weekly exit since June, with net withdrawals in three of the five weeks through 24 November for roughly 30 tonnes cumulative. Buying: central banks took 321 tonnes in July-September, the heaviest official-sector pace since late 2024, and the World Gold Council's own framing is that official-sector buying picks up when prices fall - which is what prices have done. The Council also cautions that the pattern is too erratic to guarantee a floor. One figure is weekly and current, the other quarterly and stale, and over ten sessions neither clearly dominates. Neutral.",
+       null
       ],
       [
        "neu",
-       "Earnings catalysts have no gold analogue and are neutral by construction at every horizon. Neutral."
+       "Earnings catalysts have no gold analogue and are neutral by construction at every horizon. Neutral.",
+       null
       ],
       [
        "bear",
-       "The window matures 10 December and carries three first-tier releases: the November employment report on 4 December, the FOMC decision with projections on 9 December, and November CPI at 8:30am on 10 December - the maturity morning. In this regime an upside inflation print has been hawkish-negative for the metal rather than inflation-hedge-positive, because Fed hike pricing is what the sources name as the pressure on the complex: the news log's own account of S has gold sliding 2.35% to 3,506.70 near a 14-month low on the 8:30 core PCE release. With a hike about 98% priced, an in-line set of prints changes little while an upside CPI on the maturity morning reprices the terminal rate directly into the settlement. A headwind."
+       "The window matures 10 December and carries three first-tier releases: the November employment report on 4 December, the FOMC decision with projections on 9 December, and November CPI at 8:30am on 10 December - the maturity morning. In this regime an upside inflation print has been hawkish-negative for the metal rather than inflation-hedge-positive, because Fed hike pricing is what the sources name as the pressure on the complex: the news log's own account of S has gold sliding 2.35% to 3,506.70 near a 14-month low on the 8:30 core PCE release. With a hike about 98% priced, an in-line set of prints changes little while an upside CPI on the maturity morning reprices the terminal rate directly into the settlement. A headwind.",
+       false
       ],
       [
        "neu",
-       "No dated gold seasonality statistic was obtainable for this window at any horizon, so this category is neutral rather than borrowing the equity-market Thanksgiving and year-end figures, which have no bearing on a metal. Neutral."
+       "No dated gold seasonality statistic was obtainable for this window at any horizon, so this category is neutral rather than borrowing the equity-market Thanksgiving and year-end figures, which have no bearing on a metal. Neutral.",
+       null
       ],
       [
        "bear",
-       "The dominant measured driver is a 3.5% higher Brent on an unresolved supply threat, and at ten sessions the measured relationship is the one this ledger has documented. Gold's 21-session correlation to WTI is -0.569, the strongest it has, and crude settled at $94.61 Brent and $83.68 WTI after Yemen's Houthis claimed an attack on Ras Tanura, Saudi Arabia's largest refinery, and on Riyadh's financial district, with Iran's navy saying two tankers were set ablaze the same day - none of it verified or resolved by anything dated at or before S. EIA crude inventories built only 1.1 million barrels against about 2.0 million expected with refinery utilisation at 97.5%. The counterweight is stated honestly in the 1-session vote: a live Middle East supply event is classically a gold risk-premium tailwind, and the two readings are in conflict. The measured sign is voted here, with that conflict on the record."
+       "The dominant measured driver is a 3.5% higher Brent on an unresolved supply threat, and at ten sessions the measured relationship is the one this ledger has documented. Gold's 21-session correlation to WTI is -0.569, the strongest it has, and crude settled at $94.61 Brent and $83.68 WTI after Yemen's Houthis claimed an attack on Ras Tanura, Saudi Arabia's largest refinery, and on Riyadh's financial district, with Iran's navy saying two tankers were set ablaze the same day - none of it verified or resolved by anything dated at or before S. EIA crude inventories built only 1.1 million barrels against about 2.0 million expected with refinery utilisation at 97.5%. The counterweight is stated honestly in the 1-session vote: a live Middle East supply event is classically a gold risk-premium tailwind, and the two readings are in conflict. The measured sign is voted here, with that conflict on the record.",
+       false
       ],
       [
        "bear",
-       "Weekly structure is downtrend - last labeled swings: LH/LL/LH/LH."
+       "Weekly structure is downtrend - last labeled swings: LH/LL/LH/LH.",
+       false
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 3802.199951171875,
+     "ret": 0.060231,
+     "correct": false,
+     "shadowCorrect": false,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against GC=F",
+     "provisional": true
     }
    ],
    "structure": {
@@ -7351,62 +7396,77 @@
      "votes": [
       [
        "bull",
-       "Same read as at five sessions and it is the cleanest trend read in this document: structure.weekly computes uptrend on labeled swings LH 101.64 (27 July), HL 98.56 (17 August), HL 98.60 (8 September), HH 102.95 (12 October) and HL 101.10 (2 November) - higher lows throughout - with the close of 103.759 above every labeled swing, 1.59% above the 50-day, 3.64% above the 200-day and 0.54% below the 252-session closing high of 104.32, and RSI at 62.76. No conflict between the computed state and the price. Bull over ten sessions."
+       "Same read as at five sessions and it is the cleanest trend read in this document: structure.weekly computes uptrend on labeled swings LH 101.64 (27 July), HL 98.56 (17 August), HL 98.60 (8 September), HH 102.95 (12 October) and HL 101.10 (2 November) - higher lows throughout - with the close of 103.759 above every labeled swing, 1.59% above the 50-day, 3.64% above the 200-day and 0.54% below the 252-session closing high of 104.32, and RSI at 62.76. No conflict between the computed state and the price. Bull over ten sessions.",
+       true
       ],
       [
        "neu",
-       "No closing levels for the index's component crosses were obtainable for 25 November, so there is no breadth read to vote. Only midday quotes exist - EUR/USD 1.0950, GBP/USD 1.3077, USD/JPY 159.22, against Tuesday's roughly 1.0963-1.0969, 1.3098-1.3119 and the same 159.22 - and Yahoo's own EUR/USD row for the session shows a ten-pip high-low range that is not credible on a day with a 3.2% intraday equity drawdown in it. The two pairs CappNotes does report, USD/MXN +0.87% to 19.60 and USD/BRL -1.22% to 5.82, are not members of the index. Neutral rather than inferred from midday prints."
+       "No closing levels for the index's component crosses were obtainable for 25 November, so there is no breadth read to vote. Only midday quotes exist - EUR/USD 1.0950, GBP/USD 1.3077, USD/JPY 159.22, against Tuesday's roughly 1.0963-1.0969, 1.3098-1.3119 and the same 159.22 - and Yahoo's own EUR/USD row for the session shows a ten-pip high-low range that is not credible on a day with a 3.2% intraday equity drawdown in it. The two pairs CappNotes does report, USD/MXN +0.87% to 19.60 and USD/BRL -1.22% to 5.82, are not members of the index. Neutral rather than inferred from midday prints.",
+       null
       ],
       [
        "neu",
-       "FX volatility is modestly above average and carries no direction, and the reading is now carried rather than dated on S. EUR/USD one-month at-the-money implied volatility was 6.35% as of 24 November, with one-week 5.83%, two-week 6.06%, three-month 6.13%, one-year 6.74% and overnight 7.85% (FinanceFeeds options tables, dated 24 November); no FX implied-volatility reading dated 25 November was obtainable. Against Cross Vol Research's one-year average of 5.80% that is modestly above average, which is not a signal. Neutral."
+       "FX volatility is modestly above average and carries no direction, and the reading is now carried rather than dated on S. EUR/USD one-month at-the-money implied volatility was 6.35% as of 24 November, with one-week 5.83%, two-week 6.06%, three-month 6.13%, one-year 6.74% and overnight 7.85% (FinanceFeeds options tables, dated 24 November); no FX implied-volatility reading dated 25 November was obtainable. Against Cross Vol Research's one-year average of 5.80% that is modestly above average, which is not a signal. Neutral.",
+       null
       ],
       [
        "neu",
-       "Credit has no dollar-specific measure in this window and is neutral by construction at every horizon; the risk-appetite channel the day's spread and ETF moves run through is voted under Cross-asset. Neutral."
+       "Credit has no dollar-specific measure in this window and is neutral by construction at every horizon; the risk-appetite channel the day's spread and ETF moves run through is voted under Cross-asset. Neutral.",
+       null
       ],
       [
        "neu",
-       "This window matures 10 December and contains the FOMC decision of 9 December and November CPI on the morning of the 10th, and nothing dated at or before S says which way the curve moves through them. The channel is the dominant one for this asset at corr10Y +0.426 with the 2-year at +0.244, which is exactly why an unknown path cannot be voted as a direction: the dated facts - 10-year 4.85% after a 6bp fall, 2-year 4.61% after 2bp, 2s10s about 24bp, a 7-year auction that tailed 1bp with 58.20% indirect - describe the starting point only. Neutral."
+       "This window matures 10 December and contains the FOMC decision of 9 December and November CPI on the morning of the 10th, and nothing dated at or before S says which way the curve moves through them. The channel is the dominant one for this asset at corr10Y +0.426 with the 2-year at +0.244, which is exactly why an unknown path cannot be voted as a direction: the dated facts - 10-year 4.85% after a 6bp fall, 2-year 4.61% after 2bp, 2s10s about 24bp, a 7-year auction that tailed 1bp with 58.20% indirect - describe the starting point only. Neutral.",
+       null
       ],
       [
        "bull",
-       "The FOMC decision falls inside this window, on 9 December with projections, and the policy asymmetry it carries is dollar-positive: a 25bp hike is priced at 97.8% on CME FedWatch, 94% on Polymarket and 93% on Kalshi, Governor Waller has said he could back 50bp - so the surprise tail is a larger move rather than no move - and the data running in is hot, with October core PCE at a three-year high of 3.3% year-on-year against a 3.2% consensus, headline PCE 3.8%, Q3 growth revised to 4.3% annualised, personal income +0.7%, and a Beige Book describing input costs outrunning output prices. Vice Chair Jefferson gave no dovish signal, naming the inflation path as the key guide. A ten-session tailwind."
+       "The FOMC decision falls inside this window, on 9 December with projections, and the policy asymmetry it carries is dollar-positive: a 25bp hike is priced at 97.8% on CME FedWatch, 94% on Polymarket and 93% on Kalshi, Governor Waller has said he could back 50bp - so the surprise tail is a larger move rather than no move - and the data running in is hot, with October core PCE at a three-year high of 3.3% year-on-year against a 3.2% consensus, headline PCE 3.8%, Q3 growth revised to 4.3% annualised, personal income +0.7%, and a Beige Book describing input costs outrunning output prices. Vice Chair Jefferson gave no dovish signal, naming the inflation path as the key guide. A ten-session tailwind.",
+       true
       ],
       [
        "neu",
-       "No dated FX sentiment survey was obtainable for this window, so this category is neutral at every horizon rather than inferred from the RSI of 62.76 - which the engine scores in the oscillator component, where it does not fire - or borrowed from the equity market's Fear and Greed reading. Neutral."
+       "No dated FX sentiment survey was obtainable for this window, so this category is neutral at every horizon rather than inferred from the RSI of 62.76 - which the engine scores in the oscillator component, where it does not fire - or borrowed from the equity market's Fear and Greed reading. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated dollar or FX futures positioning figure was obtainable for this window: no CFTC commitments of traders in DX or the major crosses, no bank positioning index, no fund-flow number. FXStreet's one-month 25-delta EUR/USD risk reversal of -0.474 volatility points, showing euro puts at a premium, is dated 19 November and four sessions stale, and a skew level is not a position size. Neutral rather than inferred."
+       "No dated dollar or FX futures positioning figure was obtainable for this window: no CFTC commitments of traders in DX or the major crosses, no bank positioning index, no fund-flow number. FXStreet's one-month 25-delta EUR/USD risk reversal of -0.474 volatility points, showing euro puts at a premium, is dated 19 November and four sessions stale, and a skew level is not a position size. Neutral rather than inferred.",
+       null
       ],
       [
        "neu",
-       "Earnings catalysts have no dollar analogue and are neutral by construction at every horizon. Neutral."
+       "Earnings catalysts have no dollar analogue and are neutral by construction at every horizon. Neutral.",
+       null
       ],
       [
        "bull",
-       "This window carries the three first-tier US releases: the November employment report on 4 December, the FOMC decision with projections on 9 December, and November CPI at 8:30am on 10 December, the maturity morning. The run of dated US data going into them has been coming in hot - October core PCE 3.3% year-on-year against 3.2% expected, headline 3.8%, Q3 GDP revised to 4.3% annualised from 3.4% against a consensus near 3.5%, personal income +0.7%, durable goods +0.2% - so at this maturity the dollar-positive tail is the live one: upside prints extend the tightening path that the index trades on. A ten-session tailwind."
+       "This window carries the three first-tier US releases: the November employment report on 4 December, the FOMC decision with projections on 9 December, and November CPI at 8:30am on 10 December, the maturity morning. The run of dated US data going into them has been coming in hot - October core PCE 3.3% year-on-year against 3.2% expected, headline 3.8%, Q3 GDP revised to 4.3% annualised from 3.4% against a consensus near 3.5%, personal income +0.7%, durable goods +0.2% - so at this maturity the dollar-positive tail is the live one: upside prints extend the tightening path that the index trades on. A ten-session tailwind.",
+       true
       ],
       [
        "neu",
-       "No dated dollar or FX seasonality statistic was obtainable for this window at any horizon, so this category is neutral rather than borrowing the equity-market Thanksgiving and year-end figures. Neutral."
+       "No dated dollar or FX seasonality statistic was obtainable for this window at any horizon, so this category is neutral rather than borrowing the equity-market Thanksgiving and year-end figures. Neutral.",
+       null
       ],
       [
        "neu",
-       "Genuinely indeterminate over ten sessions. The measured legs are weak outside rates: oil at corr +0.117 with Brent 3.51% higher at $94.61 on an unverified and unresolved Houthi claim against Ras Tanura, a mild positive on the sign. The session's own risk-appetite reversal - Dow +0.33% from down more than 1,100 points, Russell 2000 +0.71%, RSP +0.83%, bitcoin +0.62%, silver +0.78% from a one-year low - is dollar-negative but is one session. The Asian and European closes were dollar-positive but printed before the US reversal. And the index's own daily direction is in vendor dispute, with CappNotes at -0.10% and Trading Economics at +0.15% for the same session (see nullInputs), so the usual check of asking which way the index actually went is unavailable. Neutral."
+       "Genuinely indeterminate over ten sessions. The measured legs are weak outside rates: oil at corr +0.117 with Brent 3.51% higher at $94.61 on an unverified and unresolved Houthi claim against Ras Tanura, a mild positive on the sign. The session's own risk-appetite reversal - Dow +0.33% from down more than 1,100 points, Russell 2000 +0.71%, RSP +0.83%, bitcoin +0.62%, silver +0.78% from a one-year low - is dollar-negative but is one session. The Asian and European closes were dollar-positive but printed before the US reversal. And the index's own daily direction is in vendor dispute, with CappNotes at -0.10% and Trading Economics at +0.15% for the same session (see nullInputs), so the usual check of asking which way the index actually went is unavailable. Neutral.",
+       null
       ],
       [
        "bull",
-       "Weekly structure is uptrend - last labeled swings: HL/HL/HH/HL."
+       "Weekly structure is uptrend - last labeled swings: HL/HL/HH/HL.",
+       true
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 104.6520004272461,
+     "ret": 0.008606,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against DX-Y.NYB",
+     "provisional": true
     }
    ],
    "structure": {
@@ -9466,62 +9526,77 @@
      "votes": [
       [
        "neu",
-       "Same read as at five sessions: structure.weekly computes choppy on labeled swings HL 2793.70 (8 June), HH 3068.40 (29 June), HL 2902.30 (27 July), HH 3079.90 (17 August) and LH 2888.70 (2 November), a run of higher lows and higher highs resolving into a lower high. The close of 2718.00 sits below every labeled swing, 2.96% under the 50-day and 3.72% under the 200-day, with RSI 45.59. A mixed computed state and a mildly negative moving-average read give no authored direction over ten sessions. Neutral."
+       "Same read as at five sessions: structure.weekly computes choppy on labeled swings HL 2793.70 (8 June), HH 3068.40 (29 June), HL 2902.30 (27 July), HH 3079.90 (17 August) and LH 2888.70 (2 November), a run of higher lows and higher highs resolving into a lower high. The close of 2718.00 sits below every labeled swing, 2.96% under the 50-day and 3.72% under the 200-day, with RSI 45.59. A mixed computed state and a mildly negative moving-average read give no authored direction over ten sessions. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated Russell 2000 breadth series - advance/decline line, percentage above the 200-day, new highs versus new lows - was obtainable for this window, and two sessions of S&P 500 advance/decline data plus two sessions of mid- and small-cap outperformance do not project ten. The figures that do exist (370 to 128 on S, 346 to 154 on 24 November, RSP ahead by 108bp and 104bp, MidCap 400 +1.23%, SmallCap 600 +0.81%) are voted at the shorter horizons where they are evidence. Neutral rather than extrapolated."
+       "No dated Russell 2000 breadth series - advance/decline line, percentage above the 200-day, new highs versus new lows - was obtainable for this window, and two sessions of S&P 500 advance/decline data plus two sessions of mid- and small-cap outperformance do not project ten. The figures that do exist (370 to 128 on S, 346 to 154 on 24 November, RSP ahead by 108bp and 104bp, MidCap 400 +1.23%, SmallCap 600 +0.81%) are voted at the shorter horizons where they are evidence. Neutral rather than extrapolated.",
+       null
       ],
       [
        "neu",
-       "This asset's own volatility gauge is unusable this session and nothing replaces it. No RVX value dated 23, 24 or 25 November was obtainable: Cboe's dashboard shows an undated last sale of 36.88, FRED's RVXCLS series is not current and its most recent 25 November row is the 2025 value of 23.36, and an Investing.com page shows about 20-21 undated and inconsistent with Cboe's (see nullInputs). The sigma input is therefore the 20 November close of 36.88 carried three sessions, against a VIX that closed at 28.29 on S - so the carry almost certainly overstates small-cap implied volatility. With no reading dated within three sessions of S and no percentile or extreme named by anyone, there is nothing here to vote. Neutral."
+       "This asset's own volatility gauge is unusable this session and nothing replaces it. No RVX value dated 23, 24 or 25 November was obtainable: Cboe's dashboard shows an undated last sale of 36.88, FRED's RVXCLS series is not current and its most recent 25 November row is the 2025 value of 23.36, and an Investing.com page shows about 20-21 undated and inconsistent with Cboe's (see nullInputs). The sigma input is therefore the 20 November close of 36.88 carried three sessions, against a VIX that closed at 28.29 on S - so the carry almost certainly overstates small-cap implied volatility. With no reading dated within three sessions of S and no percentile or extreme named by anyone, there is nothing here to vote. Neutral.",
+       null
       ],
       [
        "bear",
-       "This is the most credit-sensitive asset in the document and the only dated credit trend available runs wider. FRED's ICE BofA US High Yield option-adjusted spread went 3.47% / 3.52% / 3.76% / 3.63% / 3.72% across 18 to 24 November, a 25bp net widening, with no observation dated after S and no investment-grade OAS obtainable. S&P Global placed NVIDIA's AA rating on CreditWatch Negative on S with no resolution date given. This window contains the November employment report, the FOMC decision and November CPI, any of which can widen spreads further, and a floating-rate-heavy index pays for that directly in interest expense. A ten-session headwind."
+       "This is the most credit-sensitive asset in the document and the only dated credit trend available runs wider. FRED's ICE BofA US High Yield option-adjusted spread went 3.47% / 3.52% / 3.76% / 3.63% / 3.72% across 18 to 24 November, a 25bp net widening, with no observation dated after S and no investment-grade OAS obtainable. S&P Global placed NVIDIA's AA rating on CreditWatch Negative on S with no resolution date given. This window contains the November employment report, the FOMC decision and November CPI, any of which can widen spreads further, and a floating-rate-heavy index pays for that directly in interest expense. A ten-session headwind.",
+       false
       ],
       [
        "neu",
-       "This window matures 10 December and contains the FOMC decision of 9 December and November CPI on the morning of the 10th, so the front end - the channel this asset trades on at corr2Y -0.386, rising to -0.843 on big 2-year days - will be repriced inside it, and nothing dated at or before S says in which direction. The dated facts describe the starting point: a 2-year at 4.61% after a 2bp fall, a 10-year at 4.85% after 6bp, 2s10s about 24bp, and $44 billion of 7-year supply absorbed at a 1bp tail. The policy expectation itself is voted under Fed path. Neutral."
+       "This window matures 10 December and contains the FOMC decision of 9 December and November CPI on the morning of the 10th, so the front end - the channel this asset trades on at corr2Y -0.386, rising to -0.843 on big 2-year days - will be repriced inside it, and nothing dated at or before S says in which direction. The dated facts describe the starting point: a 2-year at 4.61% after a 2bp fall, a 10-year at 4.85% after 6bp, 2s10s about 24bp, and $44 billion of 7-year supply absorbed at a 1bp tail. The policy expectation itself is voted under Fed path. Neutral.",
+       null
       ],
       [
        "bear",
-       "The front end is what this index trades on and the policy path tightened on S. A 25bp hike on 9 December is priced at 97.8% on CME FedWatch, 94% on Polymarket and 93% on Kalshi, Governor Waller has said he could back 50bp, October core PCE accelerated to a three-year high of 3.3% year-on-year against a 3.2% consensus with headline at 3.8%, and Q3 growth was revised up to 4.3% annualised from 3.4%. This matters more here than for the large-cap indices: the Russell's measured correlation to the 2-year is -0.386, the largest rate correlation of any asset in this document, rising to -0.843 across the six sessions in the window where the 2-year moved at least 5bp. A near-certain increase in the funding rate for the most credit-sensitive and floating-rate-heavy of the six is a headwind."
+       "The front end is what this index trades on and the policy path tightened on S. A 25bp hike on 9 December is priced at 97.8% on CME FedWatch, 94% on Polymarket and 93% on Kalshi, Governor Waller has said he could back 50bp, October core PCE accelerated to a three-year high of 3.3% year-on-year against a 3.2% consensus with headline at 3.8%, and Q3 growth was revised up to 4.3% annualised from 3.4%. This matters more here than for the large-cap indices: the Russell's measured correlation to the 2-year is -0.386, the largest rate correlation of any asset in this document, rising to -0.843 across the six sessions in the window where the 2-year moved at least 5bp. A near-certain increase in the funding rate for the most credit-sensitive and floating-rate-heavy of the six is a headwind.",
+       false
       ],
       [
        "bull",
-       "The contrarian extreme is the most durable input this asset has at this horizon. CNN's Fear and Greed index sat in 'extreme fear' on 25 November - 9 on one tracker, described as its lowest since March, 14 and 15 on two others - and AAII's bull-bear spread has been below its 6.5% historical average for 18 consecutive weeks with bears at 42.2% in the week to 19 November. These are broad US equity readings rather than Russell-specific, which is stated honestly. The engine's stretch score for this asset is 0, so nothing is being scored twice. Sentiment extremes of this depth are a multi-week mean-reversion input. A ten-session positive."
+       "The contrarian extreme is the most durable input this asset has at this horizon. CNN's Fear and Greed index sat in 'extreme fear' on 25 November - 9 on one tracker, described as its lowest since March, 14 and 15 on two others - and AAII's bull-bear spread has been below its 6.5% historical average for 18 consecutive weeks with bears at 42.2% in the week to 19 November. These are broad US equity readings rather than Russell-specific, which is stated honestly. The engine's stretch score for this asset is 0, so nothing is being scored twice. Sentiment extremes of this depth are a multi-week mean-reversion input. A ten-session positive.",
+       false
       ],
       [
        "neu",
-       "One session's $887.1 million of small-cap blend ETF outflows does not project ten sessions, and no CFTC commitments of traders in RTY futures, Russell-specific fund positioning or flow series dated at or before S was obtainable for this window. Neutral rather than extrapolated from a single day's figure."
+       "One session's $887.1 million of small-cap blend ETF outflows does not project ten sessions, and no CFTC commitments of traders in RTY futures, Russell-specific fund positioning or flow series dated at or before S was obtainable for this window. Neutral rather than extrapolated from a single day's figure.",
+       null
       ],
       [
        "neu",
-       "No dated earnings calendar for 27 November to 10 December was obtainable from any source dated at or before S. Q3 reporting is effectively complete and the session's own small- and mid-cap prints were split roughly evenly. Neutral rather than assumed."
+       "No dated earnings calendar for 27 November to 10 December was obtainable from any source dated at or before S. Q3 reporting is effectively complete and the session's own small- and mid-cap prints were split roughly evenly. Neutral rather than assumed.",
+       null
       ],
       [
        "bear",
-       "The window matures 10 December and carries the three releases that reprice the front end this index is most exposed to: the November employment report on 4 December at 8:30am, the FOMC decision with projections on 9 December at 2pm, and November CPI at 8:30am on 10 December, the maturity morning itself. The data running in is hot - October core PCE 3.3% year-on-year against 3.2% expected with headline 3.8%, Q3 GDP revised to 4.3% annualised, personal income +0.7%, a Beige Book with input costs outrunning output prices - and with a hike about 98% priced the asymmetry runs against the most front-end-sensitive asset here: an in-line set of prints changes little, an upside CPI reprices the terminal rate into the settlement. A headwind."
+       "The window matures 10 December and carries the three releases that reprice the front end this index is most exposed to: the November employment report on 4 December at 8:30am, the FOMC decision with projections on 9 December at 2pm, and November CPI at 8:30am on 10 December, the maturity morning itself. The data running in is hot - October core PCE 3.3% year-on-year against 3.2% expected with headline 3.8%, Q3 GDP revised to 4.3% annualised, personal income +0.7%, a Beige Book with input costs outrunning output prices - and with a hike about 98% priced the asymmetry runs against the most front-end-sensitive asset here: an in-line set of prints changes little, an upside CPI reprices the terminal rate into the settlement. A headwind.",
+       false
       ],
       [
        "bull",
-       "The window runs from the Friday after Thanksgiving to 10 December and the dated statistics cover it: the S&P 500 has climbed 71% of the time from Thanksgiving to year-end for an average gain of 1.46%, and December has been positive 73% of the time since 1957, with the same source noting the most recent decade has been more mixed. No Russell 2000-specific seasonality series was obtainable, so these are broad US equity figures applied to a US equity index, and the source limitations are recorded in nullInputs. An average is not a forecast; it is the only dated seasonal fact available and it points up."
+       "The window runs from the Friday after Thanksgiving to 10 December and the dated statistics cover it: the S&P 500 has climbed 71% of the time from Thanksgiving to year-end for an average gain of 1.46%, and December has been positive 73% of the time since 1957, with the same source noting the most recent decade has been more mixed. No Russell 2000-specific seasonality series was obtainable, so these are broad US equity figures applied to a US equity index, and the source limitations are recorded in nullInputs. An average is not a forecast; it is the only dated seasonal fact available and it points up.",
+       false
       ],
       [
        "bear",
-       "Two cost-input headwinds, both dated on S and neither resolved by anything dated at or before it. The Russell's dominant measured driver is WTI at corr -0.457 and crude settled at $94.61 Brent and $83.68 WTI on an unverified Houthi claim of an attack on Ras Tanura, Saudi Arabia's largest refinery, and on Riyadh's financial district, with Iran's navy reporting two tankers set ablaze the same day, EIA crude inventories building only 1.1 million barrels against about 2.0 million expected and refinery utilisation at 97.5%. And the proposed Section 301 schedule covers 14 trading partners at up to 20% on China and 15% on the EU and Japan, stacking above 40% in some categories, with an earliest effective date of January 2027 and the existing US-China truce expiring 10 January - so the policy risk sits just past this window while the pricing of it sits inside it. A ten-session headwind."
+       "Two cost-input headwinds, both dated on S and neither resolved by anything dated at or before it. The Russell's dominant measured driver is WTI at corr -0.457 and crude settled at $94.61 Brent and $83.68 WTI on an unverified Houthi claim of an attack on Ras Tanura, Saudi Arabia's largest refinery, and on Riyadh's financial district, with Iran's navy reporting two tankers set ablaze the same day, EIA crude inventories building only 1.1 million barrels against about 2.0 million expected and refinery utilisation at 97.5%. And the proposed Section 301 schedule covers 14 trading partners at up to 20% on China and 15% on the EU and Japan, stacking above 40% in some categories, with an earliest effective date of January 2027 and the existing US-China truce expiring 10 January - so the policy risk sits just past this window while the pricing of it sits inside it. A ten-session headwind.",
+       false
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 2719.0,
+     "ret": 0.000368,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against RTY=F",
+     "provisional": true
     }
    ],
    "structure": {
@@ -11473,62 +11548,77 @@
      "votes": [
       [
        "bear",
-       "Same read as at five sessions: structure.weekly computes choppy on labeled swings HH 30968.00 (22 June), LL 27201.50 (27 July), LH 30343.00 (17 August), HL 28763.75 (14 September) and HH 31616.50 (5 October), while the close of 26278.25 sits below every one of them, 10.12% under the 50-day, 6.88% under the 200-day and 16.53% under the 252-session closing high of 31483.25, with RSI at 38.88. A computed state that gives no direction and a moving-average read that is the most negative of any equity asset here resolves down over ten sessions. Bear."
+       "Same read as at five sessions: structure.weekly computes choppy on labeled swings HH 30968.00 (22 June), LL 27201.50 (27 July), LH 30343.00 (17 August), HL 28763.75 (14 September) and HH 31616.50 (5 October), while the close of 26278.25 sits below every one of them, 10.12% under the 50-day, 6.88% under the 200-day and 16.53% under the 252-session closing high of 31483.25, with RSI at 38.88. A computed state that gives no direction and a moving-average read that is the most negative of any equity asset here resolves down over ten sessions. Bear.",
+       false
       ],
       [
        "neu",
-       "No Nasdaq-100 member-level advance/decline count was obtainable for 25 November or for this window (see nullInputs), and two sessions of sector and single-stock reads do not project ten. The figures that do exist - Technology the weakest S&P 500 sector at -0.83% on S and -3.26% on 24 November, the largest weights down between 1.2% and 5.7% against Meta +3.40% and Salesforce +2.0% - are voted at the shorter horizons where they are evidence. Neutral rather than extrapolated."
+       "No Nasdaq-100 member-level advance/decline count was obtainable for 25 November or for this window (see nullInputs), and two sessions of sector and single-stock reads do not project ten. The figures that do exist - Technology the weakest S&P 500 sector at -0.83% on S and -3.26% on 24 November, the largest weights down between 1.2% and 5.7% against Meta +3.40% and Salesforce +2.0% - are voted at the shorter horizons where they are evidence. Neutral rather than extrapolated.",
+       null
       ],
       [
        "bear",
-       "The volatility regime across this window is elevated and the window's own content argues it stays that way. This index's gauge last printed 36.42 at the 24 November close, one session stale, against 36.31 on the 23rd, and the market-wide VIX closed at 28.29 on S having topped 30 - a VXN of 36.42 gives this asset a 10-session flat band of 1.90%, the widest of the six alongside the Russell's. The window contains the November employment report, the FOMC decision with projections and November CPI, and the index has just closed 5.00% above its own 09:00 labelled swing low. Sustained high implied volatility is a headwind for the longest-duration equity index here."
+       "The volatility regime across this window is elevated and the window's own content argues it stays that way. This index's gauge last printed 36.42 at the 24 November close, one session stale, against 36.31 on the 23rd, and the market-wide VIX closed at 28.29 on S having topped 30 - a VXN of 36.42 gives this asset a 10-session flat band of 1.90%, the widest of the six alongside the Russell's. The window contains the November employment report, the FOMC decision with projections and November CPI, and the index has just closed 5.00% above its own 09:00 labelled swing low. Sustained high implied volatility is a headwind for the longest-duration equity index here.",
+       false
       ],
       [
        "bear",
-       "The credit picture is index-specific and it is a live review rather than a price move. S&P Global placed NVIDIA's AA rating on CreditWatch Negative on S, on the largest weight in the index, with no resolution date given and the stock down about 27% in November. The broad spread trend behind it is wider: FRED's ICE BofA US High Yield option-adjusted spread went 3.47% / 3.52% / 3.76% / 3.63% / 3.72% across 18 to 24 November, a 25bp net widening, with no observation dated after S and no investment-grade OAS obtainable. The news log names the mechanism that makes this matter for this index in particular - investors questioning the payoff on AI infrastructure spending and circular financing. A ten-session headwind."
+       "The credit picture is index-specific and it is a live review rather than a price move. S&P Global placed NVIDIA's AA rating on CreditWatch Negative on S, on the largest weight in the index, with no resolution date given and the stock down about 27% in November. The broad spread trend behind it is wider: FRED's ICE BofA US High Yield option-adjusted spread went 3.47% / 3.52% / 3.76% / 3.63% / 3.72% across 18 to 24 November, a 25bp net widening, with no observation dated after S and no investment-grade OAS obtainable. The news log names the mechanism that makes this matter for this index in particular - investors questioning the payoff on AI infrastructure spending and circular financing. A ten-session headwind.",
+       false
       ],
       [
        "neu",
-       "This window matures 10 December and contains the FOMC decision of 9 December and November CPI on the morning of the 10th, so the curve will be repriced inside it and nothing dated at or before S says in which direction. The measured channel is also internally contradictory for this asset: corr10Y is +0.429, its dominant driver, so measured, falling yields have accompanied a falling index - the opposite of the long-duration-growth mechanism - and on S the index rose 0.30% as the 10-year fell 6bp to 4.85%. An unknown path through a channel whose sign is in dispute is not a direction. Neutral."
+       "This window matures 10 December and contains the FOMC decision of 9 December and November CPI on the morning of the 10th, so the curve will be repriced inside it and nothing dated at or before S says in which direction. The measured channel is also internally contradictory for this asset: corr10Y is +0.429, its dominant driver, so measured, falling yields have accompanied a falling index - the opposite of the long-duration-growth mechanism - and on S the index rose 0.30% as the 10-year fell 6bp to 4.85%. An unknown path through a channel whose sign is in dispute is not a direction. Neutral.",
+       null
       ],
       [
        "bear",
-       "The policy path is the Nasdaq-100's single largest macro exposure by duration and it tightened on S. October core PCE accelerated to a three-year high of 3.3% year-on-year against a 3.2% consensus with headline at 3.8%, the Q3 GDP second estimate was revised up to a 4.3% annualised rate from 3.4% against a consensus near 3.5%, and the Beige Book described input costs from energy, transportation and tariffs outrunning output prices with wage growth picking up in three districts. A 25bp hike on 9 December is priced at 97.8% on CME FedWatch, 94% on Polymarket and 93% on Kalshi, Governor Waller has said he could back 50bp, and Vice Chair Jefferson named the inflation path as the key guide while declining to signal the December move - removing the dovish tail rather than adding one."
+       "The policy path is the Nasdaq-100's single largest macro exposure by duration and it tightened on S. October core PCE accelerated to a three-year high of 3.3% year-on-year against a 3.2% consensus with headline at 3.8%, the Q3 GDP second estimate was revised up to a 4.3% annualised rate from 3.4% against a consensus near 3.5%, and the Beige Book described input costs from energy, transportation and tariffs outrunning output prices with wage growth picking up in three districts. A 25bp hike on 9 December is priced at 97.8% on CME FedWatch, 94% on Polymarket and 93% on Kalshi, Governor Waller has said he could back 50bp, and Vice Chair Jefferson named the inflation path as the key guide while declining to signal the December move - removing the dovish tail rather than adding one.",
+       false
       ],
       [
        "bull",
-       "The contrarian extreme is the most durable input this index has at this horizon. At its low on S the Nasdaq-100 stood exactly 20% below its October closing peak, touching bear-market territory, and closed out of it after a 5.00% recovery in NQ=F from the 09:00 low. CNN's Fear and Greed index printed in 'extreme fear' - 9 on one tracker, described as its lowest since March, 14 and 15 on two others - and AAII's bull-bear spread has been below its 6.5% historical average for 18 consecutive weeks with bears at 42.2% in the week to 19 November. The overlay's oscillator does not fire at RSI 38.88 and its range component does not fire at 16.53% below the 252-session closing high, so nothing is double-counted. Sentiment extremes of this depth are a multi-week mean-reversion input. A ten-session positive."
+       "The contrarian extreme is the most durable input this index has at this horizon. At its low on S the Nasdaq-100 stood exactly 20% below its October closing peak, touching bear-market territory, and closed out of it after a 5.00% recovery in NQ=F from the 09:00 low. CNN's Fear and Greed index printed in 'extreme fear' - 9 on one tracker, described as its lowest since March, 14 and 15 on two others - and AAII's bull-bear spread has been below its 6.5% historical average for 18 consecutive weeks with bears at 42.2% in the week to 19 November. The overlay's oscillator does not fire at RSI 38.88 and its range component does not fire at 16.53% below the 252-session closing high, so nothing is double-counted. Sentiment extremes of this depth are a multi-week mean-reversion input. A ten-session positive.",
+       false
       ],
       [
        "neu",
-       "Over ten sessions the same positioning data cuts both ways and the opposing figure is explicit and large. Washed-out: Nasdaq-100 CTA positioning 'near the bottom of its 10-year range' on 23 November desk material, CTAs net short roughly $19 billion after selling about $57 billion in a month, Goldman's Sentiment and Positioning Indicator at the 36th percentile on 25 November and its lowest since April 2025, beta-adjusted net leverage of 48.2% a five-year low, and $2.30 billion into technology ETFs on S. Against it: the same desk estimates trend-following funds could sell up to $80.6 billion more if levels break, and on S itself disruptive-tech funds lost $1.35 billion and thematic multi-sector funds $1.54 billion. At ten sessions that is a genuine two-way flow. Neutral."
+       "Over ten sessions the same positioning data cuts both ways and the opposing figure is explicit and large. Washed-out: Nasdaq-100 CTA positioning 'near the bottom of its 10-year range' on 23 November desk material, CTAs net short roughly $19 billion after selling about $57 billion in a month, Goldman's Sentiment and Positioning Indicator at the 36th percentile on 25 November and its lowest since April 2025, beta-adjusted net leverage of 48.2% a five-year low, and $2.30 billion into technology ETFs on S. Against it: the same desk estimates trend-following funds could sell up to $80.6 billion more if levels break, and on S itself disruptive-tech funds lost $1.35 billion and thematic multi-sector funds $1.54 billion. At ten sessions that is a genuine two-way flow. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated earnings calendar for 27 November to 10 December was obtainable from any source dated at or before S. Q3 reporting is effectively complete and the session's own prints were split both ways. Neutral rather than assumed."
+       "No dated earnings calendar for 27 November to 10 December was obtainable from any source dated at or before S. Q3 reporting is effectively complete and the session's own prints were split both ways. Neutral rather than assumed.",
+       null
       ],
       [
        "bear",
-       "This window carries three first-tier events and for the longest-duration index here all three point the same way: the November employment report on 4 December, the FOMC decision with projections on 9 December, and November CPI at 8:30am on 10 December - the maturity morning itself. The data running in is hot: October core PCE 3.3% year-on-year against 3.2% expected with headline 3.8%, the highest annual reading in three years; Q3 GDP revised to 4.3% annualised from 3.4%; personal income +0.7%; a Beige Book with input costs outrunning output prices. With a 25bp hike about 98% priced and Governor Waller open to 50bp, the asymmetry runs against duration-heavy equity: an in-line set of prints changes little, an upside CPI on the maturity morning reprices the discount rate directly into the settlement. A headwind."
+       "This window carries three first-tier events and for the longest-duration index here all three point the same way: the November employment report on 4 December, the FOMC decision with projections on 9 December, and November CPI at 8:30am on 10 December - the maturity morning itself. The data running in is hot: October core PCE 3.3% year-on-year against 3.2% expected with headline 3.8%, the highest annual reading in three years; Q3 GDP revised to 4.3% annualised from 3.4%; personal income +0.7%; a Beige Book with input costs outrunning output prices. With a 25bp hike about 98% priced and Governor Waller open to 50bp, the asymmetry runs against duration-heavy equity: an in-line set of prints changes little, an upside CPI on the maturity morning reprices the discount rate directly into the settlement. A headwind.",
+       false
       ],
       [
        "bull",
-       "The window runs from the Friday after Thanksgiving to 10 December and the dated statistics cover it: the S&P 500 has climbed 71% of the time from Thanksgiving to year-end for an average gain of 1.46%, and December has been positive 73% of the time since 1957, with the same source noting the most recent decade has been more mixed. No Nasdaq-100-specific seasonality series was obtainable, so these are broad US equity figures applied to a US equity index, with source limitations recorded in nullInputs. An average is not a forecast; it is the only dated seasonal fact available and it points up."
+       "The window runs from the Friday after Thanksgiving to 10 December and the dated statistics cover it: the S&P 500 has climbed 71% of the time from Thanksgiving to year-end for an average gain of 1.46%, and December has been positive 73% of the time since 1957, with the same source noting the most recent decade has been more mixed. No Nasdaq-100-specific seasonality series was obtainable, so these are broad US equity figures applied to a US equity index, with source limitations recorded in nullInputs. An average is not a forecast; it is the only dated seasonal fact available and it points up.",
+       false
       ],
       [
        "bear",
-       "The global chip complex is where this index's risk actually sits and it led the unwind rather than following it - the news log's own reading of S, and the reason it treats Monday's melt-up as positioning rather than a trend change. On S the Kospi closed -6.16% at its weakest since 13 January with a sell-side sidecar triggered, SK Hynix -10.32%, Samsung Electronics -9.87%; the Taiex -4.80% with MediaTek about -10%; the Nikkei -2.78% with SoftBank -14.83% to a 52-week low, Kioxia -14.18%, Advantest -12.94%; the Shanghai Composite -2%; the Stoxx 600 -1.06%. Oil, this asset's second driver at corr -0.400 exactly on the dominance cut, settled 3.51% higher on Brent at $94.61 on an unverified and unresolved Houthi claim against Ras Tanura. The offsets are minor: bitcoin +0.62% to about $60,119 and a near-unchanged dollar. A ten-session headwind."
+       "The global chip complex is where this index's risk actually sits and it led the unwind rather than following it - the news log's own reading of S, and the reason it treats Monday's melt-up as positioning rather than a trend change. On S the Kospi closed -6.16% at its weakest since 13 January with a sell-side sidecar triggered, SK Hynix -10.32%, Samsung Electronics -9.87%; the Taiex -4.80% with MediaTek about -10%; the Nikkei -2.78% with SoftBank -14.83% to a 52-week low, Kioxia -14.18%, Advantest -12.94%; the Shanghai Composite -2%; the Stoxx 600 -1.06%. Oil, this asset's second driver at corr -0.400 exactly on the dominance cut, settled 3.51% higher on Brent at $94.61 on an unverified and unresolved Houthi claim against Ras Tanura. The offsets are minor: bitcoin +0.62% to about $60,119 and a near-unchanged dollar. A ten-session headwind.",
+       false
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 26575.25,
+     "ret": 0.011302,
+     "correct": true,
+     "shadowCorrect": false,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against NQ=F",
+     "provisional": true
     }
    ],
    "structure": {
