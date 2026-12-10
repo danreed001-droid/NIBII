@@ -305,3 +305,13 @@ def test_data_problems_alert_on_their_own_or_inside_a_trade_alert():
     title2, body2 = alert.build(s2, None)
     assert title2.startswith('Trade Mon Oct 5') and body2.startswith('### Data problem')
     assert alert.build(scan(signalDay=False, dataIssues=['x'])) is not None   # weekdays too
+
+
+def test_whipsaw_switch_holding_the_account_is_not_called_stocks():
+    rt = dict(mode='boost', warn='TLT', ma=150, confirm=15,
+              whip=dict(on=True, half='DBMF', part=1.0, trade=None))
+    assert alert._whip_full(rt)
+    line = alert.warn_line(rt)
+    assert 'already out of stocks (100% DBMF, whipsaw switch)' in line and 'keeps the stocks' not in line
+    rt['whip']['part'] = 0.5
+    assert not alert._whip_full(rt) and "keeps the stocks" in alert.warn_line(rt)

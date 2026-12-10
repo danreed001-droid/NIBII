@@ -94,9 +94,11 @@ def warn_line(rt):
     if not rt or not rt.get('warn'):
         return None
     return (f"**Downtrend warning (information only):** SPY's daily chart is in a downtrend and SPY is below its "
-            f"{rt.get('ma', 150)}-day average, while {rt['warn']} is rising (up most over 6 months). Boost + rotation keeps the stocks until its "
-            f"{rt.get('confirm', 15)}-session confirmation; stepping into {rt['warn']} earlier is your call (as an automatic rule it fixed "
-            f"late 2018 but cost about 2 points a year over 2000-2026). Record your out / stay call with the buttons under the warning "
+            f"{rt.get('ma', 150)}-day average, while {rt['warn']} is rising (up most over 6 months). "
+            + (f"Boost + rotation is already out of stocks (100% {rt['whip']['half']}, whipsaw switch). " if _whip_full(rt) else
+               f"Boost + rotation keeps the stocks until its {rt.get('confirm', 15)}-session confirmation; stepping into {rt['warn']} "
+               f"earlier is your call (as an automatic rule it fixed late 2018 but cost about 2 points a year over 2000-2026). ")
+            + f"Record your out / stay call with the buttons under the warning "
             f"on the dashboard; it is scored 3 months later (stay = what the plan made, out = half bonds, half gold)."
             + (f" Breadth: {(rt.get('breadth') or {}).get('down', 0) * 100:.0f}% of stocks are down 10%+ over the last month"
                f" ({'a broad selloff' if (rt.get('breadth') or {}).get('down', 0) >= 0.2 else 'a narrow one'})." if (rt.get('breadth') or {}).get('down') is not None else ''))
@@ -178,6 +180,12 @@ def whip_line(rt):
 def whip_tag(rt):
     w = (rt or {}).get('whip') or {}
     return (f"whipsaw → {w['half']}" if w.get('half') else "whipsaw off") if w.get('trade') else None
+
+
+def _whip_full(rt):
+    """True while the whipsaw switch holds the whole account (the plan would otherwise be in the Boost list)."""
+    w = (rt or {}).get('whip') or {}
+    return bool(w.get('on', True) and w.get('half') and ((w.get('part') or 0.5) >= 1))
 
 
 def rotation_now(rt):
@@ -273,6 +281,9 @@ def build_trades(scan, owner=None):
             standing.add(dl_)
     if rt.get('mode') and rt['mode'] != 'boost':
         items.append(f"Boost + rotation is out of stocks ({rt['mode']}): the stock changes below don't apply to it")
+        standing.add(items[-1])
+    elif rt.get('mode') == 'boost' and _whip_full(rt):
+        items.append(f"Boost + rotation is out of stocks (100% {rt['whip']['half']}, whipsaw switch): the stock changes below apply only when it goes back")
         standing.add(items[-1])
     wl = warn_line(rt)
     if wl and not rt.get('prevWarn'):
@@ -546,6 +557,7 @@ def midweek(scan, owner=None):
              *(['', whip_line(rt)] if whip_line(rt) else []),
              *(['', chop_line(rt)] if chop_line(rt) else []),
              '', "Auto, Boost and Steps: nothing to do." + (f" Boost + rotation is out of stocks ({rt['mode']}): nothing to do." if rt.get('mode') and rt['mode'] != 'boost'
+                                                           else f" Boost + rotation is out of stocks (100% {rt['whip']['half']}, whipsaw switch): nothing to do." if _whip_full(rt)
                                                            else " Boost + rotation (in the Boost list): make the same swap" + (f" with its half in the stocks ({rt['whip']['half']} is the other half)." if (rt.get('whip') or {}).get('half') and ((rt.get('whip') or {}).get('part') or 0.5) < 1 else ".")), '',
              f"Details: {PAGE}", '',
              (f"@{owner} " if owner else '') + "- sent automatically by the Top 5 Strongest update. Close this issue once you've traded."]

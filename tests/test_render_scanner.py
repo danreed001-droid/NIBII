@@ -451,3 +451,9 @@ def test_check_page_states_cover_the_plan_modes():
     assert {'mode CASH', 'mode TLT', 'mode DBMF', 'whipsaw switch', 'signal day', 'missing extras', 'short lists'} <= set(st)
     assert st['mode CASH']['plan']['auto']['rotation']['mode'] == 'CASH' and D['plan']['auto']['rotation']['mode'] == 'boost'
     assert 'earnsell' not in st['missing extras']['plan']['auto']['rotation'] and st['short lists']['planHoldings'] == []
+
+
+def test_paper_record_and_rotation_note_name_the_whipsaw_holding():
+    page = render_scanner.render(SCAN)
+    assert "'all in ' + (hn[e.half] || e.half) + ' (whipsaw switch; the stock list on hold: '" in page
+    assert 'out of stocks by the whipsaw switch, the whole account in <b>' in page
