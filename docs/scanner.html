@@ -3691,8 +3691,15 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
       var hs = held.slice().sort(function (a, b) { return ((row[a] || {}).rank || 999) - ((row[b] || {}).rank || 999); });
       var edge = hs[hs.length - 1], er = (row[edge] || {}).rank;
       var nxt = (D.table || []).filter(function (r) { return held.indexOf(r.t) < 0 && r.vsSpy > 0; })[0];
-      out.push('<b>No stock swaps</b>' + lead + ': all ' + held.length + ' holdings still rank in the top ' + keep + ' (' + hs.map(function (t) { return esc(t) + ' ' + rank(t); }).join(', ') +
-        '). A holding stays until it drops out of the top ' + keep + ', so small rank moves don’t cause trades.' +
+      // a news-boost pick is kept while its news gap is under 4 weeks old, whatever its rank
+      var gapOf = {}; (L && L.gaps || []).forEach(function (g) { if (g.held && !gapOf[g.t]) gapOf[g.t] = g.d; });
+      var hb = hs.filter(function (t) { return gapOf[t] && (!row[t] || row[t].rank > keep); }), hk = hs.filter(function (t) { return hb.indexOf(t) < 0; });
+      var andL = function (a) { return a.length > 1 ? a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1] : a.join(''); };
+      out.push('<b>No stock swaps</b>' + lead + ': ' + (hb.length ? (hk.length ? andL(hk.map(function (t) { return esc(t) + ' ' + rank(t); })) + ' still rank in the top ' + keep + ', and ' : '') +
+          andL(hb.map(function (t) { return esc(t) + ' (' + rank(t) + ')'; })) + (hb.length > 1 ? ' stay as news-boost picks: they' : ' stays as a news-boost pick: it') + ' gapped up ' + Math.round((A.boost ? A.boost.gap : 0.12) * 100) + '%+ on news (' +
+          andL(hb.map(function (t) { return fmtDate(gapOf[t], { month: 'short', day: 'numeric' }); }).filter(function (v, i, a) { return a.indexOf(v) === i; })) + '), and a news-boost pick is kept for 4 weeks after its gap, whatever its rank.'
+        : 'all ' + held.length + ' holdings still rank in the top ' + keep + ' (' + hs.map(function (t) { return esc(t) + ' ' + rank(t); }).join(', ') + ').') +
+        ' A holding stays until it drops out of the top ' + keep + ', so small rank moves don’t cause trades.' +
         (er && er >= keep - 1 && nxt ? ' Closest to the edge: ' + esc(edge) + ' at #' + er + '; if it is below #' + keep + ' at Friday’s close, ' + esc(nxt.t) + ' (#' + nxt.rank + ' now) takes its place.' : ''));
     }
     if (fadeWhy && !out_) out.push('<b>Cash slot (' + Math.round((FD.cash || FD.skipped.length) * 100 / 5) + '% of the stocks part)</b>: ' + fadeWhy + (FD.skipped.length === 1 ? ' is' : ' are') +
@@ -4339,8 +4346,13 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
     if ((pm2 === 'boost100' || pm2 === 'cushion' || pm2 === 'rotation') && BXm && Array.isArray(BXm.preview) && Array.isArray(BXm.holdings))
       tags = BXm.holdings.filter(function (t) { return BXm.preview.indexOf(t) < 0; }).map(function (t) { return '<span class="tag sell">sell ' + esc(t) + '</span>'; }).join('') +
         BXm.preview.filter(function (t) { return BXm.holdings.indexOf(t) < 0; }).map(function (t) { return '<span class="tag buy">buy ' + esc(t) + '</span>'; }).join('');
+    var noBoost = 'all five holdings still rank in the top ' + D.rule.keepRank;
+    if ((pm2 === 'boost100' || pm2 === 'cushion' || pm2 === 'rotation') && BXm && Array.isArray(BXm.preview)) {
+      var nbT = (BXm.gaps || []).filter(function (g) { return g.held && BXm.preview.indexOf(g.t) >= 0; }).map(function (g) { return g.t; }).filter(function (v, i, a) { return a.indexOf(v) === i; });
+      if (nbT.length) noBoost = 'the list keeps all five: ' + nbT.map(esc).join(nbT.length > 2 ? ', ' : ' and ') + (nbT.length > 1 ? ' as news-boost picks (kept 4 weeks after a news gap)' : ' as a news-boost pick (kept 4 weeks after a news gap)') + ', the rest still in the top ' + D.rule.keepRank;
+    }
     $('banner').innerHTML = (RTm && RTm.rsiWarn && RTm.rsiWarn.on ? '<span class="tag sell">RSI support-line break, SPY near or below its 150-day (info only)</span>' : '') + (RTm && RTm.trendWatch && RTm.trendWatch.on ? '<span class="tag sell">SPY closed under its rising trendline (info only)</span>' : '') + (RTm && RTm.chop && RTm.chop.on ? '<span class="tag sell">choppy-market watch ON: the plan moved ' + RTm.chop.n + ' times in ' + RTm.chop.look + ' sessions (info only)</span>' : '') + (RTm && RTm.credit && (RTm.credit.on || RTm.credit.early) ? '<span class="tag sell">credit watch ' + (RTm.credit.on ? 'ON' : 'early read ON') + ': banks ' + Math.round(-RTm.credit.banks * 100) + '% and junk bonds ' + (-RTm.credit.junk * 100).toFixed(1) + '% under their highs (info only)</span>' : '') + (RTm && RTm.warn ? '<span class="tag sell">downtrend warning: SPY below its 150-day in a daily downtrend, ' + esc(RTm.warn) + ' rising (info only)</span>' : '') + (pm2 === 'rotation' && RTm && (RTm.trade || (RTm.whip && RTm.whip.trade)) ? '<b>Boost + rotation — trade at the close ' + fmtDate(RTm.trade || RTm.whip.trade, wd) + ':</b>' + rotTag(RTm) + '<br>' : '') + (tags ? '<b>Preview — if Friday’s signal were ' + fmtDate(D.asOf, wd) + '’s close:</b>' + tags
-        : '<b>No changes so far</b><span class="muted">At ' + fmtDate(D.asOf, wd) + '’s close all five holdings still rank in the top ' + D.rule.keepRank + '.</span>') +
+        : '<b>No changes so far</b><span class="muted">At ' + fmtDate(D.asOf, wd) + '’s close ' + noBoost + '.</span>') +
       '<span class="muted">Signal Fri ' + fmtDate(D.signalDate, md) + ' → trade Mon ' + fmtDate(D.tradeDate, md) + ' before the close.</span>' + callWhy(pm2);
   }
   });
