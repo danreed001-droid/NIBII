@@ -198,6 +198,14 @@ def test_banner_says_the_whipsaw_switch_holds_the_account():
     assert "'sell ' + wNm(wHeld) + ', buy ' + wNm(WW.half)" in page
 
 
+def test_midweek_preview_uses_the_boost_lists_own_preview():
+    # midweek the boosted plans preview Friday from boostx.preview against boostx.holdings, not the base plan's D.changes
+    page = render_scanner.render(SCAN)
+    assert "var LP = L && !D.signalDay && Array.isArray(L.preview) ? L.preview : null;" in page
+    assert "LP ? L.holdings.filter(function (t) { return LP.indexOf(t) < 0; }) : D.changes.sell" in page
+    assert "BXm && Array.isArray(BXm.preview) && Array.isArray(BXm.holdings)" in page
+
+
 def test_rotation_explains_the_rebound_rule():
     page = render_scanner.render(SCAN)
     assert 'function reboundNote(RT)' in page and 'reboundNote(RT) + pricebreakNote(RT)' in page and '7. Rebound rule' in page
