@@ -7237,5 +7237,85 @@
       "time": "Pre-market",
       "vsExp": "SNPS beat; AVAV beat/raise; LULU guide cut; GME revenue miss"
     }
+  },
+  {
+    "id": "2026-12-10-1-futures-slide-nscale-halt-ai-funding-fears",
+    "data": {
+      "addedAt": "2026-12-10",
+      "category": "Market",
+      "date": "2026-12-10",
+      "day": "Thu",
+      "direction": "Bearish",
+      "event": "US stock futures turned sharply lower after Nvidia-backed Nscale halted construction of its flagship West Virginia data center, dropped a planned IPO and flagged delays securing an Nvidia financial backstop, reviving AI-funding fears. Nvidia filed its delayed quarterly report (flags possible 'material' export-law fines, cut Huang's salary to $1); Huang faces a closed-door House Intelligence hearing at 2 p.m. ET.",
+      "impact": "High",
+      "numbers": "Dow fut -601 (-1.2%), S&P fut -0.9%, Nasdaq-100 fut -1.1%, Russell fut ~-1.0%; VIX 21.7 (+4.9%); NVDA ~flat to -0.6%; Bitcoin -4.7%",
+      "order": 1,
+      "reaction": "Broad risk-off led by AI/tech; CoreWeave, Nebius lower",
+      "region": "US",
+      "source": "https://uk.investing.com/news/stock-market-news/us-stock-futures-rise-after-nvidia-files-delayed-10q-fed-hikes-rates-5028626",
+      "tickers": "SPY, S&P, QQQ, Nasdaq, IWM, Russell, NVDA, CRWV, NBIS",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-10-2-nov-cpi-minus-0-1pct-mom-3-7pct-yoy",
+    "data": {
+      "addedAt": "2026-12-10",
+      "category": "Macro",
+      "date": "2026-12-10",
+      "day": "Thu",
+      "direction": "Mixed",
+      "event": "November CPI: headline prices fell 0.1% m/m on lower oil, with the annual rate holding at 3.7%; core rose 0.2% m/m and 2.9% y/y. Inflation remains well above target a day after the Fed hike.",
+      "impact": "High",
+      "numbers": "Headline -0.1% m/m (prior +0.4%), 3.7% y/y; core +0.2% m/m (prior +0.3%), 2.9% y/y; 10Y ~4.95-4.96%, 2Y ~4.82%",
+      "order": 2,
+      "reaction": "Yields edged higher; dollar firmer; no relief for equities",
+      "region": "US",
+      "source": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html",
+      "tickers": "TLT, 10Y, yield, Treasury, DXY, USD, dollar",
+      "time": "Pre-market",
+      "vsExp": "Headline in line (-0.1% est.); core at/below est. (consensus cited 0.2-0.3%)"
+    }
+  },
+  {
+    "id": "2026-12-10-3-fed-hikes-25bp-to-4-4-25pct-dots-2027",
+    "data": {
+      "addedAt": "2026-12-10",
+      "category": "Fed",
+      "date": "2026-12-10",
+      "day": "Thu",
+      "direction": "Bearish",
+      "event": "(Wed) The Fed raised rates 25bp to 4.00-4.25% in a unanimous vote, its second hike this year; dot plot signals two more hikes in 2027 and higher inflation forecasts. Chair Warsh was hawkish but said inflation is not worsening; President Trump criticized the hike. Traders raised bets on a January hike.",
+      "impact": "High",
+      "numbers": "Fed funds 4.00-4.25% (+25bp); 2 more hikes projected in 2027; S&P/Dow flat Wed after >1% intraday drop, Nasdaq +0.16%",
+      "order": 3,
+      "reaction": "Stocks recovered to flat Wed; short-end yields up Thu",
+      "region": "US",
+      "source": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+      "tickers": "TLT, 10Y, yield, Treasury, DXY, USD, dollar, SPY, S&P",
+      "time": "Market hours",
+      "vsExp": "Hike in line (priced); dots more hawkish"
+    }
+  },
+  {
+    "id": "2026-12-10-4-premarket-movers-adbe-avgo-birk-cien",
+    "data": {
+      "addedAt": "2026-12-10",
+      "category": "Earnings",
+      "date": "2026-12-10",
+      "day": "Thu",
+      "direction": "Mixed",
+      "event": "Earnings movers: Adobe fell on disappointing fiscal-year revenue projections; Broadcom rose after fiscal Q4 results topped estimates; Birkenstock and Ciena slid after reports; Target fell on a Goldman downgrade to sell. Costco reports after the close.",
+      "impact": "Low",
+      "numbers": "ADBE -6.5%, AVGO ~+1%, BIRK -13.8%, CIEN -6.9%, TGT >-2% premarket",
+      "order": 4,
+      "reaction": "Stock-specific moves",
+      "region": "US",
+      "source": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+      "tickers": "ADBE, AVGO, BIRK, CIEN, TGT, COST",
+      "time": "Pre-market",
+      "vsExp": "ADBE guide miss; AVGO beat; others n/a"
+    }
   }
 ]
