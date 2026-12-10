@@ -956,26 +956,39 @@ def main():
     gaps = {t: news_gap_days(bs) for t, bs in bars.items() if bs}
     boost_kw = dict(look=LOOK, skip=SKIP, top_n=TOP_N, eligible=eligible, exec_next='close',
                     prefer_mode='force', prefer_rank=None, prefer_pool='all', **RK)
-    def boost_run(extra=None):
+    def boost_run(extra=None, preview=False):
         """The Boost run (and, on a Friday, its post-trade holdings from a run with one more
-        flat session appended). extra(cal) -> more run_momentum kwargs for that calendar."""
+        flat session appended). extra(cal) -> more run_momentum kwargs for that calendar.
+        preview (Monday-Thursday, since Dec 10, 2026): also what the week's decision would hold if today were the
+        week's last close: the same run with a flat session from next week appended, so today closes the week.
+        Returns (run, held, after) or, with preview, (run, held, after, preview list or None)."""
         rr = run_momentum(prices, calendar, START, prefer=booster(gaps, calendar), **boost_kw, **(extra(calendar) if extra else {}))
         held = rr['picks'][-1][1] if rr['picks'] else []
-        after = held
-        if signal_day:
-            nd = next_session(as_of)
+        after, pv = held, None
+
+        def flat_run(nd):   # the picks decided at as_of's close, as if `nd` (prices flat) came next
             added_px = [t for t in prices if prices[t].get(as_of)]
             for t in added_px:
                 prices[t][nd] = prices[t][as_of]
             cal_x = calendar + [nd]
             try:
                 rx = run_momentum(prices, cal_x, START, prefer=booster(gaps, cal_x), **boost_kw, **(extra(cal_x) if extra else {}))
-                if rx['picks'] and rx['picks'][-1][0] == nd:
-                    after = rx['picks'][-1][1]
+                return rx['picks'][-1][1] if rx['picks'] and rx['picks'][-1][0] == nd else None
             finally:
                 for t in added_px:
                     prices[t].pop(nd, None)
-        return rr, held, after
+        if signal_day:
+            x = flat_run(next_session(as_of))
+            after = x if x is not None else held
+        elif preview:
+            nd = next_session(as_of)
+            while date.fromisoformat(nd).isocalendar()[:2] == date.fromisoformat(as_of).isocalendar()[:2]:
+                nd = next_session(nd)
+            try:
+                pv = flat_run(nd)
+            except Exception as e:   # a preview only: never break the night's run
+                print(f"boost preview failed: {type(e).__name__}: {e}", file=sys.stderr)
+        return (rr, held, after, pv) if preview else (rr, held, after)
     rb, hold_b, after_b = boost_run()
     picks_b = rb['picks']
     # Boost 100% and Boost + cushion: the Boost list with the blow-off and surge exits and the fading-energy
@@ -1011,7 +1024,7 @@ def main():
     hot_in = (hotcomm.themes(), comm_px) if comm_px else None
     # ... and rules 23 and 24 (mtl/earnsell.py, mtl/fallgroup.py, since Nov 14, 2026, on probation)
     fg_in = (bars, fallgroup.load_industries(ROOT))
-    rbx, hold_bx, after_bx = boost_run(lambda cal_: dict(plan_exits(prices, volumes, cal_, rules=fz_rules, hot=hot_in, earn=ej_dates, group=fg_in), weighting=vw.fn(cal_)))
+    rbx, hold_bx, after_bx, preview_bx = boost_run(lambda cal_: dict(plan_exits(prices, volumes, cal_, rules=fz_rules, hot=hot_in, earn=ej_dates, group=fg_in), weighting=vw.fn(cal_)), preview=True)
     picks_bx = rbx['picks']
     # the whipsaw half-switch reads the same list with the fading-energy filter off (since Oct 16, 2026): a stock the filter
     # skipped counts as if it had been bought and later sold, so the filter changes which stocks are bought, never when
@@ -1296,6 +1309,7 @@ def main():
         mult=BLOWOFF, ma=BLOWOFF_MA, armed=armed_bx[K], spy=r4(spy_px[calendar[K]]), spyMa=r4(spy_ma), since=last_flip,
         armedWeeks=sum(1 for f_ in last_sessions_of_weeks(calendar) if f_ >= START and armed_bx[kidx[f_]]),
         holdings=after_bx, prev=hold_bx, sell=sold_bx, buy=[t for t in after_bx if t not in hold_bx],
+        preview=preview_bx,   # Monday-Thursday: the list if Friday's decision were at today's close (None on a Friday)
         blown=[t for t in sold_bx if blow_now(t, K)],
         surged=[t for t in sold_bx if surge_now(t, K) and not blow_now(t, K)],
         surge=dict(up=SURGE_UP, vol=SURGE_VOL, delay=SURGE_DELAY, pending=surge_pending, log=surge_log[:10]),

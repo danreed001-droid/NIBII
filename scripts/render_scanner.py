@@ -959,7 +959,10 @@ __ISSUES__
       else if (FZ.frozen) out.push('<b>Buy freeze</b> for the next ' + FZ.frozenFor + ' sessions: SPY is near a lower high on both its weekly and daily charts, so the plan buys no new stocks; holdings are kept' + (FZ.slot ? ' and an empty slot holds <b>' + esc(nm[FZ.slot] || FZ.slot) + '</b>' : '') + '.');
     }
     var lead = out_ || (pm === 'rotation' && RT && RT.whip && RT.whip.on && RT.whip.half && (RT.whip.part == null ? 0.5 : RT.whip.part) >= 1) ? ' in the list it goes back to' : '';
-    var sells = D.signalDay && L ? L.sell : D.changes.sell, buys = D.signalDay && L ? L.buy : D.changes.buy;
+    // midweek the boosted lists preview Friday from their own holdings (boostx.preview); the base plan's D.changes is a different list
+    var LP = L && !D.signalDay && Array.isArray(L.preview) ? L.preview : null;
+    var sells = D.signalDay && L ? L.sell : LP ? L.holdings.filter(function (t) { return LP.indexOf(t) < 0; }) : D.changes.sell,
+      buys = D.signalDay && L ? L.buy : LP ? LP.filter(function (t) { return L.holdings.indexOf(t) < 0; }) : D.changes.buy;
     var when = D.signalDay ? '' : ' if Friday’s signal were today';
     sells.forEach(function (t) {
       var why = L && (L.blown || []).indexOf(t) >= 0 ? 'blow-off exit: its last month’s gain is more than ' + L.mult + '× its gain over the 5 months before, and SPY is below its ' + L.ma + '-day average (blow-offs tend to fade in a weak market)'
@@ -1623,6 +1626,10 @@ __ISSUES__
   } else {
     var RTm = D.plan && D.plan.auto && D.plan.auto.rotation, pm2 = (D.plan && D.plan['default']) || 'auto';
     try { pm2 = localStorage.getItem('nibii-plan-mix5') || pm2; } catch (e) {}
+    var BXm = D.plan && D.plan.auto && D.plan.auto.boostx;   // the boosted lists preview Friday from their own holdings, not the base plan's
+    if ((pm2 === 'boost100' || pm2 === 'cushion' || pm2 === 'rotation') && BXm && Array.isArray(BXm.preview) && Array.isArray(BXm.holdings))
+      tags = BXm.holdings.filter(function (t) { return BXm.preview.indexOf(t) < 0; }).map(function (t) { return '<span class="tag sell">sell ' + esc(t) + '</span>'; }).join('') +
+        BXm.preview.filter(function (t) { return BXm.holdings.indexOf(t) < 0; }).map(function (t) { return '<span class="tag buy">buy ' + esc(t) + '</span>'; }).join('');
     $('banner').innerHTML = (RTm && RTm.rsiWarn && RTm.rsiWarn.on ? '<span class="tag sell">RSI support-line break, SPY near or below its 150-day (info only)</span>' : '') + (RTm && RTm.trendWatch && RTm.trendWatch.on ? '<span class="tag sell">SPY closed under its rising trendline (info only)</span>' : '') + (RTm && RTm.chop && RTm.chop.on ? '<span class="tag sell">choppy-market watch ON: the plan moved ' + RTm.chop.n + ' times in ' + RTm.chop.look + ' sessions (info only)</span>' : '') + (RTm && RTm.credit && (RTm.credit.on || RTm.credit.early) ? '<span class="tag sell">credit watch ' + (RTm.credit.on ? 'ON' : 'early read ON') + ': banks ' + Math.round(-RTm.credit.banks * 100) + '% and junk bonds ' + (-RTm.credit.junk * 100).toFixed(1) + '% under their highs (info only)</span>' : '') + (RTm && RTm.warn ? '<span class="tag sell">downtrend warning: SPY below its 150-day in a daily downtrend, ' + esc(RTm.warn) + ' rising (info only)</span>' : '') + (pm2 === 'rotation' && RTm && (RTm.trade || (RTm.whip && RTm.whip.trade)) ? '<b>Boost + rotation — trade at the close ' + fmtDate(RTm.trade || RTm.whip.trade, wd) + ':</b>' + rotTag(RTm) + '<br>' : '') + (tags ? '<b>Preview — if Friday’s signal were ' + fmtDate(D.asOf, wd) + '’s close:</b>' + tags
         : '<b>No changes so far</b><span class="muted">At ' + fmtDate(D.asOf, wd) + '’s close all five holdings still rank in the top ' + D.rule.keepRank + '.</span>') +
       '<span class="muted">Signal Fri ' + fmtDate(D.signalDate, md) + ' → trade Mon ' + fmtDate(D.tradeDate, md) + ' before the close.</span>' + callWhy(pm2);
