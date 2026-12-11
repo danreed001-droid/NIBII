@@ -458,62 +458,77 @@
      "votes": [
       [
        "neu",
-       "The computed weekly read: structure.weekly is CHOPPY, last break a LL low at 6898 (2026-11-16); latest swings HL low 7509.25 (2026-09-14T00:00); HH high 7897.5 (2026-10-05T00:00); LL low 6898 (2026-11-16T00:00). ES=F at 7300.25 is -1.30% versus its 200-day (7396.05) and -3.88% versus a falling 50-day (7595.27); the November low at 6898 has not been retested. Neutral."
+       "The computed weekly read: structure.weekly is CHOPPY, last break a LL low at 6898 (2026-11-16); latest swings HL low 7509.25 (2026-09-14T00:00); HH high 7897.5 (2026-10-05T00:00); LL low 6898 (2026-11-16T00:00). ES=F at 7300.25 is -1.30% versus its 200-day (7396.05) and -3.88% versus a falling 50-day (7595.27); the November low at 6898 has not been retested. Neutral.",
+       null
       ],
       [
        "neu",
-       "Five of eleven sector ETFs rose - Health Care +1.57%, Real Estate +1.07%, Staples +1.00%, Materials +0.75%, Energy +0.13% - against Technology -3.76%; Ringside reports more S&P 500 members rising than falling but gives no count. One session of defensive rotation; the percentage of members above their 50- and 200-day averages could not be dated to S. Neutral over a week."
+       "Five of eleven sector ETFs rose - Health Care +1.57%, Real Estate +1.07%, Staples +1.00%, Materials +0.75%, Energy +0.13% - against Technology -3.76%; Ringside reports more S&P 500 members rising than falling but gives no count. One session of defensive rotation; the percentage of members above their 50- and 200-day averages could not be dated to S. Neutral over a week.",
+       null
       ],
       [
        "neu",
-       "The VIX closed 21.67, +17.4% (engine ^VIX fetch; Ringside). A level near 21 is elevated but not extreme, and the window already contains a hike and CPI. Neutral."
+       "The VIX closed 21.67, +17.4% (engine ^VIX fetch; Ringside). A level near 21 is elevated but not extreme, and the window already contains a hike and CPI. Neutral.",
+       null
       ],
       [
        "bull",
-       "The ICE BofA US high-yield OAS on FRED printed 3.48% on 3 December, unchanged from 2 December after five straight tightenings (3.77% on 26 November) - 29bp of tightening in five prints with no widening yet despite the equity selloff. Credit is not confirming the equity weakness across a week."
+       "The ICE BofA US high-yield OAS on FRED printed 3.48% on 3 December, unchanged from 2 December after five straight tightenings (3.77% on 26 November) - 29bp of tightening in five prints with no widening yet despite the equity selloff. Credit is not confirming the equity weakness across a week.",
+       false
       ],
       [
        "bear",
-       "Treasury closes for S disagree in size but agree on direction: Ringside Post-Bell has the 2-year at 4.80% (from 4.86%), the 10-year 5.02% (from 5.08%) and the 30-year 5.37% (from 5.42%); Finimize has the 2-year -4.9bp to 4.813% and the 10-year -4bp to 5.036% after touching 5.0076%. ZN=F rose 0.27% (engine fetch). A front-end-led rally on the payrolls miss, but the 10-year still closed at or above 5% for a fourth straight session. A 10-year still at or above 5% for a fourth session remains a valuation headwind across a week, even after the payrolls rally."
+       "Treasury closes for S disagree in size but agree on direction: Ringside Post-Bell has the 2-year at 4.80% (from 4.86%), the 10-year 5.02% (from 5.08%) and the 30-year 5.37% (from 5.42%); Finimize has the 2-year -4.9bp to 4.813% and the 10-year -4bp to 5.036% after touching 5.0076%. ZN=F rose 0.27% (engine fetch). A front-end-led rally on the payrolls miss, but the 10-year still closed at or above 5% for a fourth straight session. A 10-year still at or above 5% for a fourth session remains a valuation headwind across a week, even after the payrolls rally.",
+       true
       ],
       [
        "bear",
-       "After the payrolls print CME FedWatch put a 25bp hike on 9 December at 96.9% and 50bp at 3.1% (InvestingCube, S); Newsquawk's settlement wrap has 25.8bp priced for December (from 26.7bp) and cumulative tightening through next September pared to about 81.5bp from about 90.5bp pre-data. The hike is inside this window; the payrolls miss pared 2027 pricing but did not touch December. A hike into a market 3.88% below its 50-day is a headwind."
+       "After the payrolls print CME FedWatch put a 25bp hike on 9 December at 96.9% and 50bp at 3.1% (InvestingCube, S); Newsquawk's settlement wrap has 25.8bp priced for December (from 26.7bp) and cumulative tightening through next September pared to about 81.5bp from about 90.5bp pre-data. The hike is inside this window; the payrolls miss pared 2027 pricing but did not touch December. A hike into a market 3.88% below its 50-day is a headwind.",
+       true
       ],
       [
        "neu",
-       "AAII's survey for the week ended 2 December (bulls 42.7%, bears 34.7%, spread +8.0, near the long-run average of about +6.5) is the latest; the next is not due until after S; University of Michigan December preliminary sentiment 55.7 against 53.1 expected (51.5 prior), one-year inflation expectations 3.5% (Ringside Post-Bell). No contrarian extreme. Neutral."
+       "AAII's survey for the week ended 2 December (bulls 42.7%, bears 34.7%, spread +8.0, near the long-run average of about +6.5) is the latest; the next is not due until after S; University of Michigan December preliminary sentiment 55.7 against 53.1 expected (51.5 prior), one-year inflation expectations 3.5% (Ringside Post-Bell). No contrarian extreme. Neutral.",
+       null
       ],
       [
        "bull",
-       "A Goldman Sachs positioning briefing dated 1 December (three sessions before S) puts prime-brokerage net leverage at the 2nd percentile of the past year and beta-adjusted fundamental long/short gross leverage at the 1st percentile, with CTAs about $14bn net short the S&P 500 - light positioning that cushions further downside; no fresher positioning percentile was found. Positioning at one-year extremes of lightness supports the index over a week."
+       "A Goldman Sachs positioning briefing dated 1 December (three sessions before S) puts prime-brokerage net leverage at the 2nd percentile of the past year and beta-adjusted fundamental long/short gross leverage at the 1st percentile, with CTAs about $14bn net short the S&P 500 - light positioning that cushions further downside; no fresher positioning percentile was found. Positioning at one-year extremes of lightness supports the index over a week.",
+       false
       ],
       [
        "bear",
-       "AI-spending fears drove the session: a WSJ report that OpenAI's annualised revenue run rate ended November near $50bn, flat over two months and about 20% below internal guidance (news log 2026-12-04-2), then Nvidia's 10-Q deadline passing amid its Huang-related investigation (news log 2026-12-04-6) - Nvidia -7.81% to $138.81, AMD -8.01%, Broadcom -7.82%, Oracle -9.44%, Microsoft -3.66% (Ringside Post-Bell); a late-filing (NT 10-Q) notice was reported filed after the close, which under Rule 12b-25 gives Nvidia until 9 December. The NT 10-Q's 9 December extension deadline falls inside the window, the same day as the FOMC."
+       "AI-spending fears drove the session: a WSJ report that OpenAI's annualised revenue run rate ended November near $50bn, flat over two months and about 20% below internal guidance (news log 2026-12-04-2), then Nvidia's 10-Q deadline passing amid its Huang-related investigation (news log 2026-12-04-6) - Nvidia -7.81% to $138.81, AMD -8.01%, Broadcom -7.82%, Oracle -9.44%, Microsoft -3.66% (Ringside Post-Bell); a late-filing (NT 10-Q) notice was reported filed after the close, which under Rule 12b-25 gives Nvidia until 9 December. The NT 10-Q's 9 December extension deadline falls inside the window, the same day as the FOMC.",
+       true
       ],
       [
        "bear",
-       "Inside the five-session window (matures 11 December), all scheduled at or before S: the 3-year auction ($58bn) 7 December, the 10-year reopening ($39bn) 8 December, the FOMC decision 9 December, November CPI and the 30-year reopening ($22bn) 10 December (Newsquawk; Ringside). A hike, CPI and three coupon auctions in five sessions after a payrolls miss is a dense event path with the risk skewed to the hawkish side."
+       "Inside the five-session window (matures 11 December), all scheduled at or before S: the 3-year auction ($58bn) 7 December, the 10-year reopening ($39bn) 8 December, the FOMC decision 9 December, November CPI and the 30-year reopening ($22bn) 10 December (Newsquawk; Ringside). A hike, CPI and three coupon auctions in five sessions after a payrolls miss is a dense event path with the risk skewed to the hawkish side.",
+       true
       ],
       [
        "bear",
-       "Both multi-session windows end before mid-December (11 December is the 9th trading day, 18 December the 14th); StoneX's note dated 1 December puts the strongest S&P futures December gains only from around the 17th trading day and Nationwide says December gains cluster after the 15th (carried, not re-verified on S). The five-session window sits in the historically weaker first half."
+       "Both multi-session windows end before mid-December (11 December is the 9th trading day, 18 December the 14th); StoneX's note dated 1 December puts the strongest S&P futures December gains only from around the 17th trading day and Nationwide says December gains cluster after the 15th (carried, not re-verified on S). The five-session window sits in the historically weaker first half.",
+       true
       ],
       [
        "neu",
-       "Bitcoin fell about 7.3% to roughly $48,700, below $50,000 for the first time in two years, Ether -5.2% (news log 2026-12-04-7; MarketAlleys); WTI January fell 1.43% to $83.15 and Brent February 1.41% to $91.63 (Ringside Post-Bell). Crypto stress versus cheaper oil - offsetting channels over a week. Neutral."
+       "Bitcoin fell about 7.3% to roughly $48,700, below $50,000 for the first time in two years, Ether -5.2% (news log 2026-12-04-7; MarketAlleys); WTI January fell 1.43% to $83.15 and Brent February 1.41% to $91.63 (Ringside Post-Bell). Crypto stress versus cheaper oil - offsetting channels over a week. Neutral.",
+       null
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 7018.0,
+     "ret": -0.038663,
+     "correct": false,
+     "shadowCorrect": true,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against ES=F",
+     "provisional": true
     },
     {
      "h": 10,
@@ -2520,62 +2535,77 @@
      "votes": [
       [
        "neu",
-       "The computed weekly read: structure.weekly is CHOPPY, last break a HL low at 105.078 (2026-11-09); latest swings LL low 103.891 (2026-09-28T00:00); LH high 107.5 (2026-11-02T00:00); HL low 105.078 (2026-11-09T00:00). ZN=F is +0.21% versus its 50-day (105.70) and -2.59% versus its 200-day (108.73). Neutral."
+       "The computed weekly read: structure.weekly is CHOPPY, last break a HL low at 105.078 (2026-11-09); latest swings LL low 103.891 (2026-09-28T00:00); LH high 107.5 (2026-11-02T00:00); HL low 105.078 (2026-11-09T00:00). ZN=F is +0.21% versus its 50-day (105.70) and -2.59% versus its 200-day (108.73). Neutral.",
+       null
       ],
       [
        "neu",
-       "No curve-breadth signal over five sessions. Neutral."
+       "No curve-breadth signal over five sessions. Neutral.",
+       null
       ],
       [
        "neu",
-       "TLT 30-day implied volatility 11.5% (OptionCharts, as of S), down from 12.0% on 3 December and about 35% of the way up its one-year range (8.6%-16.8%) by this board's arithmetic, not a vendor rank. Neutral."
+       "TLT 30-day implied volatility 11.5% (OptionCharts, as of S), down from 12.0% on 3 December and about 35% of the way up its one-year range (8.6%-16.8%) by this board's arithmetic, not a vendor rank. Neutral.",
+       null
       ],
       [
        "neu",
-       "No credit channel to the note over five sessions. Neutral."
+       "No credit channel to the note over five sessions. Neutral.",
+       null
       ],
       [
        "neu",
-       "Treasury closes for S disagree in size but agree on direction: Ringside Post-Bell has the 2-year at 4.80% (from 4.86%), the 10-year 5.02% (from 5.08%) and the 30-year 5.37% (from 5.42%); Finimize has the 2-year -4.9bp to 4.813% and the 10-year -4bp to 5.036% after touching 5.0076%. ZN=F rose 0.27% (engine fetch). A front-end-led rally on the payrolls miss, but the 10-year still closed at or above 5% for a fourth straight session. The payrolls rally argues for lower yields, but the 10-year has not closed below 5% and $119bn of 3-, 10- and 30-year coupon supply in the window ($58bn 7 Dec, $39bn 8 Dec, $22bn 10 Dec, Newsquawk); the two forces offset across a week. Neutral."
+       "Treasury closes for S disagree in size but agree on direction: Ringside Post-Bell has the 2-year at 4.80% (from 4.86%), the 10-year 5.02% (from 5.08%) and the 30-year 5.37% (from 5.42%); Finimize has the 2-year -4.9bp to 4.813% and the 10-year -4bp to 5.036% after touching 5.0076%. ZN=F rose 0.27% (engine fetch). A front-end-led rally on the payrolls miss, but the 10-year still closed at or above 5% for a fourth straight session. The payrolls rally argues for lower yields, but the 10-year has not closed below 5% and $119bn of 3-, 10- and 30-year coupon supply in the window ($58bn 7 Dec, $39bn 8 Dec, $22bn 10 Dec, Newsquawk); the two forces offset across a week. Neutral.",
+       null
       ],
       [
        "bear",
-       "After the payrolls print CME FedWatch put a 25bp hike on 9 December at 96.9% and 50bp at 3.1% (InvestingCube, S); Newsquawk's settlement wrap has 25.8bp priced for December (from 26.7bp) and cumulative tightening through next September pared to about 81.5bp from about 90.5bp pre-data. A hike inside this window still sets the front end higher, even with 2027 pricing pared."
+       "After the payrolls print CME FedWatch put a 25bp hike on 9 December at 96.9% and 50bp at 3.1% (InvestingCube, S); Newsquawk's settlement wrap has 25.8bp priced for December (from 26.7bp) and cumulative tightening through next September pared to about 81.5bp from about 90.5bp pre-data. A hike inside this window still sets the front end higher, even with 2027 pricing pared.",
+       false
       ],
       [
        "bull",
-       "ZN=F is 1.65% above its 252-session closing low (104.2031) and roughly three hikes remain priced through next September (Newsquawk): the hawkish case is heavily discounted, and S showed how quickly a data miss unwinds it."
+       "ZN=F is 1.65% above its 252-session closing low (104.2031) and roughly three hikes remain priced through next September (Newsquawk): the hawkish case is heavily discounted, and S showed how quickly a data miss unwinds it.",
+       true
       ],
       [
        "neu",
-       "No dated Treasury positioning figure for this window. Neutral."
+       "No dated Treasury positioning figure for this window. Neutral.",
+       null
       ],
       [
        "neu",
-       "Not applicable. Neutral."
+       "Not applicable. Neutral.",
+       null
       ],
       [
        "bear",
-       "Inside the five-session window (matures 11 December), all scheduled at or before S: the 3-year auction ($58bn) 7 December, the 10-year reopening ($39bn) 8 December, the FOMC decision 9 December, November CPI and the 30-year reopening ($22bn) 10 December (Newsquawk; Ringside). Three coupon auctions, a hike and CPI in five sessions concentrate supply and inflation risk."
+       "Inside the five-session window (matures 11 December), all scheduled at or before S: the 3-year auction ($58bn) 7 December, the 10-year reopening ($39bn) 8 December, the FOMC decision 9 December, November CPI and the 30-year reopening ($22bn) 10 December (Newsquawk; Ringside). Three coupon auctions, a hike and CPI in five sessions concentrate supply and inflation risk.",
+       false
       ],
       [
        "neu",
-       "No Treasury seasonal statistic covering early December was obtainable. Neutral."
+       "No Treasury seasonal statistic covering early December was obtainable. Neutral.",
+       null
       ],
       [
        "neu",
-       "WTI January fell 1.43% to $83.15 and Brent February 1.41% to $91.63 (Ringside Post-Bell); equity and crypto stress offers a haven bid, but the dollar's weekly uptrend and a 2.76% JGB 10-year (3 December, Saxo, news log 2026-12-03-4) keep global yields firm. Neutral."
+       "WTI January fell 1.43% to $83.15 and Brent February 1.41% to $91.63 (Ringside Post-Bell); equity and crypto stress offers a haven bid, but the dollar's weekly uptrend and a 2.76% JGB 10-year (3 December, Saxo, news log 2026-12-03-4) keep global yields firm. Neutral.",
+       null
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 106.828125,
+     "ret": 0.008556,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against ZN=F",
+     "provisional": true
     },
     {
      "h": 10,
@@ -5107,62 +5137,77 @@
      "votes": [
       [
        "bear",
-       "The computed weekly read: structure.weekly is DOWNTREND, no last break recorded; latest swings LL low 3955.4 (2026-06-29T00:00); LH high 4755 (2026-08-24T00:00); LH high 4157.7 (2026-11-09T00:00). Lower weekly highs at 4755.0 and 4157.7; GC=F at 3820.1 is -4.12% versus the 50-day (3984.45) and -12.86% versus the 200-day (4383.96). Two up days in three do not break the weekly sequence."
+       "The computed weekly read: structure.weekly is DOWNTREND, no last break recorded; latest swings LL low 3955.4 (2026-06-29T00:00); LH high 4755 (2026-08-24T00:00); LH high 4157.7 (2026-11-09T00:00). Lower weekly highs at 4755.0 and 4157.7; GC=F at 3820.1 is -4.12% versus the 50-day (3984.45) and -12.86% versus the 200-day (4383.96). Two up days in three do not break the weekly sequence.",
+       true
       ],
       [
        "neu",
-       "No multi-session metals breadth read. Neutral."
+       "No multi-session metals breadth read. Neutral.",
+       null
       ],
       [
        "neu",
-       "GVZ 29.18 is not tied to any source-named percentile. Neutral."
+       "GVZ 29.18 is not tied to any source-named percentile. Neutral.",
+       null
       ],
       [
        "neu",
-       "No credit channel to gold. Neutral."
+       "No credit channel to gold. Neutral.",
+       null
       ],
       [
        "neu",
-       "Treasury closes for S disagree in size but agree on direction: Ringside Post-Bell has the 2-year at 4.80% (from 4.86%), the 10-year 5.02% (from 5.08%) and the 30-year 5.37% (from 5.42%); Finimize has the 2-year -4.9bp to 4.813% and the 10-year -4bp to 5.036% after touching 5.0076%. ZN=F rose 0.27% (engine fetch). A front-end-led rally on the payrolls miss, but the 10-year still closed at or above 5% for a fourth straight session. Falling yields help gold, but a 10-year still at or above 5% keeps the carry cost high; the forces offset across a week. Neutral."
+       "Treasury closes for S disagree in size but agree on direction: Ringside Post-Bell has the 2-year at 4.80% (from 4.86%), the 10-year 5.02% (from 5.08%) and the 30-year 5.37% (from 5.42%); Finimize has the 2-year -4.9bp to 4.813% and the 10-year -4bp to 5.036% after touching 5.0076%. ZN=F rose 0.27% (engine fetch). A front-end-led rally on the payrolls miss, but the 10-year still closed at or above 5% for a fourth straight session. Falling yields help gold, but a 10-year still at or above 5% keeps the carry cost high; the forces offset across a week. Neutral.",
+       null
       ],
       [
        "bear",
-       "After the payrolls print CME FedWatch put a 25bp hike on 9 December at 96.9% and 50bp at 3.1% (InvestingCube, S); Newsquawk's settlement wrap has 25.8bp priced for December (from 26.7bp) and cumulative tightening through next September pared to about 81.5bp from about 90.5bp pre-data. A hike inside this window raises the opportunity cost of holding gold."
+       "After the payrolls print CME FedWatch put a 25bp hike on 9 December at 96.9% and 50bp at 3.1% (InvestingCube, S); Newsquawk's settlement wrap has 25.8bp priced for December (from 26.7bp) and cumulative tightening through next September pared to about 81.5bp from about 90.5bp pre-data. A hike inside this window raises the opportunity cost of holding gold.",
+       true
       ],
       [
        "neu",
-       "No independent gold sentiment gauge dated at or before S. Neutral."
+       "No independent gold sentiment gauge dated at or before S. Neutral.",
+       null
       ],
       [
        "bear",
-       "Global gold ETFs lost about 20.7 tonnes in the week to 20 November (World Gold Council), the largest weekly outflow since June; nothing fresher was obtainable at or before S. The latest dated flow series is one-directional."
+       "Global gold ETFs lost about 20.7 tonnes in the week to 20 November (World Gold Council), the largest weekly outflow since June; nothing fresher was obtainable at or before S. The latest dated flow series is one-directional.",
+       true
       ],
       [
        "neu",
-       "Not applicable. Neutral."
+       "Not applicable. Neutral.",
+       null
       ],
       [
        "neu",
-       "Inside the five-session window (matures 11 December), all scheduled at or before S: the 3-year auction ($58bn) 7 December, the 10-year reopening ($39bn) 8 December, the FOMC decision 9 December, November CPI and the 30-year reopening ($22bn) 10 December (Newsquawk; Ringside). A hike is bearish for gold but CPI and a further labour-market turn could cut either way. Neutral."
+       "Inside the five-session window (matures 11 December), all scheduled at or before S: the 3-year auction ($58bn) 7 December, the 10-year reopening ($39bn) 8 December, the FOMC decision 9 December, November CPI and the 30-year reopening ($22bn) 10 December (Newsquawk; Ringside). A hike is bearish for gold but CPI and a further labour-market turn could cut either way. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated gold seasonal statistic for early December. Neutral."
+       "No dated gold seasonal statistic for early December. Neutral.",
+       null
       ],
       [
        "neu",
-       "Risk-off and cheaper oil help gold, but the dollar index sits at 104.94, within 0.1% of its 252-session closing high with a weekly uptrend; the channels offset over a week. Neutral."
+       "Risk-off and cheaper oil help gold, but the dollar index sits at 104.94, within 0.1% of its 252-session closing high with a weekly uptrend; the channels offset over a week. Neutral.",
+       null
       ],
       [
        "bear",
-       "Weekly structure is downtrend - last labeled swings: LH/LL/LH/LH."
+       "Weekly structure is downtrend - last labeled swings: LH/LL/LH/LH.",
+       true
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 3672.0,
+     "ret": -0.038769,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against GC=F",
+     "provisional": true
     },
     {
      "h": 10,
@@ -7146,62 +7191,77 @@
      "votes": [
       [
        "bull",
-       "The computed weekly read: structure.weekly is UPTREND, no last break recorded; latest swings HL low 98.6 (2026-09-08T00:00); HH high 102.95 (2026-10-12T00:00); HL low 101.1 (2026-11-02T00:00). Higher weekly highs and lows since September; the index is +2.27% versus its 50-day (102.62)."
+       "The computed weekly read: structure.weekly is UPTREND, no last break recorded; latest swings HL low 98.6 (2026-09-08T00:00); HH high 102.95 (2026-10-12T00:00); HL low 101.1 (2026-11-02T00:00). Higher weekly highs and lows since September; the index is +2.27% versus its 50-day (102.62).",
+       true
       ],
       [
        "neu",
-       "No multi-session FX breadth measure. Neutral."
+       "No multi-session FX breadth measure. Neutral.",
+       null
       ],
       [
        "neu",
-       "No FX vol percentile dated at or before S. Neutral."
+       "No FX vol percentile dated at or before S. Neutral.",
+       null
       ],
       [
        "neu",
-       "No credit channel. Neutral."
+       "No credit channel. Neutral.",
+       null
       ],
       [
        "neu",
-       "Treasury closes for S disagree in size but agree on direction: Ringside Post-Bell has the 2-year at 4.80% (from 4.86%), the 10-year 5.02% (from 5.08%) and the 30-year 5.37% (from 5.42%); Finimize has the 2-year -4.9bp to 4.813% and the 10-year -4bp to 5.036% after touching 5.0076%. ZN=F rose 0.27% (engine fetch). A front-end-led rally on the payrolls miss, but the 10-year still closed at or above 5% for a fourth straight session. The 2-year's fall erodes front-end support, but the 10-year is still near 5% and a hike is fully priced. Neutral over a week."
+       "Treasury closes for S disagree in size but agree on direction: Ringside Post-Bell has the 2-year at 4.80% (from 4.86%), the 10-year 5.02% (from 5.08%) and the 30-year 5.37% (from 5.42%); Finimize has the 2-year -4.9bp to 4.813% and the 10-year -4bp to 5.036% after touching 5.0076%. ZN=F rose 0.27% (engine fetch). A front-end-led rally on the payrolls miss, but the 10-year still closed at or above 5% for a fourth straight session. The 2-year's fall erodes front-end support, but the 10-year is still near 5% and a hike is fully priced. Neutral over a week.",
+       null
       ],
       [
        "bull",
-       "After the payrolls print CME FedWatch put a 25bp hike on 9 December at 96.9% and 50bp at 3.1% (InvestingCube, S); Newsquawk's settlement wrap has 25.8bp priced for December (from 26.7bp) and cumulative tightening through next September pared to about 81.5bp from about 90.5bp pre-data. A hike inside the window supports the dollar."
+       "After the payrolls print CME FedWatch put a 25bp hike on 9 December at 96.9% and 50bp at 3.1% (InvestingCube, S); Newsquawk's settlement wrap has 25.8bp priced for December (from 26.7bp) and cumulative tightening through next September pared to about 81.5bp from about 90.5bp pre-data. A hike inside the window supports the dollar.",
+       true
       ],
       [
        "bear",
-       "RSI 70.93 with the close -0.09% from the 252-session closing high (105.04) and +4.60% above the 200-day: the contrarian reading points down over a week."
+       "RSI 70.93 with the close -0.09% from the 252-session closing high (105.04) and +4.60% above the 200-day: the contrarian reading points down over a week.",
+       false
       ],
       [
        "neu",
-       "No dated dollar positioning figure. Neutral."
+       "No dated dollar positioning figure. Neutral.",
+       null
       ],
       [
        "neu",
-       "Not applicable to a currency index."
+       "Not applicable to a currency index.",
+       null
       ],
       [
        "bear",
-       "USD/JPY at 161.05 on S, after Bessent and Katayama reaffirmed close currency cooperation on 3 December, keeps yen-intervention risk live across a window that also holds the FOMC and CPI (EUR/USD 1.0801 (-0.24%) and USD/JPY 161.05 (+0.44%) at the 15:00 UTC ECB fix (MarketAlleys); USD/JPY was near 161.04 overnight (news log 2026-12-04-3))."
+       "USD/JPY at 161.05 on S, after Bessent and Katayama reaffirmed close currency cooperation on 3 December, keeps yen-intervention risk live across a window that also holds the FOMC and CPI (EUR/USD 1.0801 (-0.24%) and USD/JPY 161.05 (+0.44%) at the 15:00 UTC ECB fix (MarketAlleys); USD/JPY was near 161.04 overnight (news log 2026-12-04-3)).",
+       false
       ],
       [
        "neu",
-       "No dated dollar seasonal statistic. Neutral."
+       "No dated dollar seasonal statistic. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dominant cross-asset channel. Neutral."
+       "No dominant cross-asset channel. Neutral.",
+       null
       ],
       [
        "bull",
-       "Weekly structure is uptrend - last labeled swings: HL/HL/HH/HL."
+       "Weekly structure is uptrend - last labeled swings: HL/HL/HH/HL.",
+       true
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 105.59100341796875,
+     "ret": 0.006156,
+     "correct": false,
+     "shadowCorrect": true,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against DX-Y.NYB",
+     "provisional": true
     },
     {
      "h": 10,
@@ -9232,62 +9292,77 @@
      "votes": [
       [
        "neu",
-       "The computed weekly read: structure.weekly is CHOPPY, no last break recorded; latest swings HH high 3079.9 (2026-08-17T00:00); LH high 2888.7 (2026-11-02T00:00); LL low 2578.9 (2026-11-16T00:00). RTY=F is -0.48% versus its 50-day (2787.67) and -1.84% versus its 200-day (2826.24). Neutral."
+       "The computed weekly read: structure.weekly is CHOPPY, no last break recorded; latest swings HH high 3079.9 (2026-08-17T00:00); LH high 2888.7 (2026-11-02T00:00); LL low 2578.9 (2026-11-16T00:00). RTY=F is -0.48% versus its 50-day (2787.67) and -1.84% versus its 200-day (2826.24). Neutral.",
+       null
       ],
       [
        "neu",
-       "One session of small-cap relative strength is not a multi-session breadth read. Neutral."
+       "One session of small-cap relative strength is not a multi-session breadth read. Neutral.",
+       null
       ],
       [
        "neu",
-       "RVX closed 20.87 on 3 December (FRED RVXCLS), up from 20.16; not tied to a source-named percentile. Neutral."
+       "RVX closed 20.87 on 3 December (FRED RVXCLS), up from 20.16; not tied to a source-named percentile. Neutral.",
+       null
       ],
       [
        "bull",
-       "The ICE BofA US high-yield OAS on FRED printed 3.48% on 3 December, unchanged from 2 December after five straight tightenings (3.77% on 26 November). Small caps are the most credit-sensitive index; spreads have not widened through the week's equity stress."
+       "The ICE BofA US high-yield OAS on FRED printed 3.48% on 3 December, unchanged from 2 December after five straight tightenings (3.77% on 26 November). Small caps are the most credit-sensitive index; spreads have not widened through the week's equity stress.",
+       false
       ],
       [
        "neu",
-       "Treasury closes for S disagree in size but agree on direction: Ringside Post-Bell has the 2-year at 4.80% (from 4.86%), the 10-year 5.02% (from 5.08%) and the 30-year 5.37% (from 5.42%); Finimize has the 2-year -4.9bp to 4.813% and the 10-year -4bp to 5.036% after touching 5.0076%. ZN=F rose 0.27% (engine fetch). A front-end-led rally on the payrolls miss, but the 10-year still closed at or above 5% for a fourth straight session. The front-end rally helps, but the 2-year at about 4.80% with a hike inside the window caps it. Neutral."
+       "Treasury closes for S disagree in size but agree on direction: Ringside Post-Bell has the 2-year at 4.80% (from 4.86%), the 10-year 5.02% (from 5.08%) and the 30-year 5.37% (from 5.42%); Finimize has the 2-year -4.9bp to 4.813% and the 10-year -4bp to 5.036% after touching 5.0076%. ZN=F rose 0.27% (engine fetch). A front-end-led rally on the payrolls miss, but the 10-year still closed at or above 5% for a fourth straight session. The front-end rally helps, but the 2-year at about 4.80% with a hike inside the window caps it. Neutral.",
+       null
       ],
       [
        "bear",
-       "After the payrolls print CME FedWatch put a 25bp hike on 9 December at 96.9% and 50bp at 3.1% (InvestingCube, S); Newsquawk's settlement wrap has 25.8bp priced for December (from 26.7bp) and cumulative tightening through next September pared to about 81.5bp from about 90.5bp pre-data. A hike inside the window weighs most on floating-rate-heavy small caps."
+       "After the payrolls print CME FedWatch put a 25bp hike on 9 December at 96.9% and 50bp at 3.1% (InvestingCube, S); Newsquawk's settlement wrap has 25.8bp priced for December (from 26.7bp) and cumulative tightening through next September pared to about 81.5bp from about 90.5bp pre-data. A hike inside the window weighs most on floating-rate-heavy small caps.",
+       true
       ],
       [
        "neu",
-       "No small-cap sentiment extreme dated at or before S. Neutral."
+       "No small-cap sentiment extreme dated at or before S. Neutral.",
+       null
       ],
       [
        "neu",
-       "No small-cap fund flow dated at or before S. Neutral."
+       "No small-cap fund flow dated at or before S. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated small-cap earnings cluster inside the window. Neutral."
+       "No dated small-cap earnings cluster inside the window. Neutral.",
+       null
       ],
       [
        "bear",
-       "Inside the five-session window (matures 11 December), all scheduled at or before S: the 3-year auction ($58bn) 7 December, the 10-year reopening ($39bn) 8 December, the FOMC decision 9 December, November CPI and the 30-year reopening ($22bn) 10 December (Newsquawk; Ringside). The hike and CPI land inside the window."
+       "Inside the five-session window (matures 11 December), all scheduled at or before S: the 3-year auction ($58bn) 7 December, the 10-year reopening ($39bn) 8 December, the FOMC decision 9 December, November CPI and the 30-year reopening ($22bn) 10 December (Newsquawk; Ringside). The hike and CPI land inside the window.",
+       true
       ],
       [
        "bear",
-       "Both multi-session windows end before mid-December (11 December is the 9th trading day, 18 December the 14th); StoneX's note dated 1 December puts the strongest S&P futures December gains only from around the 17th trading day and Nationwide says December gains cluster after the 15th (carried, not re-verified on S); the first-half/second-half December split for small caps (46% vs 84%) is carried from earlier boards and was not re-verified on S."
+       "Both multi-session windows end before mid-December (11 December is the 9th trading day, 18 December the 14th); StoneX's note dated 1 December puts the strongest S&P futures December gains only from around the 17th trading day and Nationwide says December gains cluster after the 15th (carried, not re-verified on S); the first-half/second-half December split for small caps (46% vs 84%) is carried from earlier boards and was not re-verified on S.",
+       true
       ],
       [
        "neu",
-       "WTI January fell 1.43% to $83.15 and Brent February 1.41% to $91.63 (Ringside Post-Bell); but crypto stress (Bitcoin fell about 7.3% to roughly $48,700, below $50,000 for the first time in two years, Ether -5.2% (news log 2026-12-04-7; MarketAlleys)) hits speculative small caps. Offsetting. Neutral."
+       "WTI January fell 1.43% to $83.15 and Brent February 1.41% to $91.63 (Ringside Post-Bell); but crypto stress (Bitcoin fell about 7.3% to roughly $48,700, below $50,000 for the first time in two years, Ether -5.2% (news log 2026-12-04-7; MarketAlleys)) hits speculative small caps. Offsetting. Neutral.",
+       null
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 2640.199951171875,
+     "ret": -0.048337,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against RTY=F",
+     "provisional": true
     },
     {
      "h": 10,
@@ -11225,62 +11300,77 @@
      "votes": [
       [
        "neu",
-       "The computed weekly read: structure.weekly is CHOPPY, no last break recorded; latest swings HL low 28763.8 (2026-09-14T00:00); HH high 31616.5 (2026-10-05T00:00); LL low 24976.5 (2026-11-16T00:00). NQ=F is -6.69% versus its 50-day (28854.61) and -4.82% versus its 200-day (28288.03). Neutral."
+       "The computed weekly read: structure.weekly is CHOPPY, no last break recorded; latest swings HL low 28763.8 (2026-09-14T00:00); HH high 31616.5 (2026-10-05T00:00); LL low 24976.5 (2026-11-16T00:00). NQ=F is -6.69% versus its 50-day (28854.61) and -4.82% versus its 200-day (28288.03). Neutral.",
+       null
       ],
       [
        "neu",
-       "One session's concentrated tech selloff is not a multi-session breadth read. Neutral."
+       "One session's concentrated tech selloff is not a multi-session breadth read. Neutral.",
+       null
       ],
       [
        "neu",
-       "VXN 26.46 (3 December) is not tied to a source-named percentile. Neutral."
+       "VXN 26.46 (3 December) is not tied to a source-named percentile. Neutral.",
+       null
       ],
       [
        "bull",
-       "The ICE BofA US high-yield OAS on FRED printed 3.48% on 3 December, unchanged from 2 December after five straight tightenings (3.77% on 26 November). Credit has not followed equities lower across the week."
+       "The ICE BofA US high-yield OAS on FRED printed 3.48% on 3 December, unchanged from 2 December after five straight tightenings (3.77% on 26 November). Credit has not followed equities lower across the week.",
+       false
       ],
       [
        "bear",
-       "Treasury closes for S disagree in size but agree on direction: Ringside Post-Bell has the 2-year at 4.80% (from 4.86%), the 10-year 5.02% (from 5.08%) and the 30-year 5.37% (from 5.42%); Finimize has the 2-year -4.9bp to 4.813% and the 10-year -4bp to 5.036% after touching 5.0076%. ZN=F rose 0.27% (engine fetch). A front-end-led rally on the payrolls miss, but the 10-year still closed at or above 5% for a fourth straight session. A 10-year at or above 5% for four sessions is a long-duration valuation headwind across a week."
+       "Treasury closes for S disagree in size but agree on direction: Ringside Post-Bell has the 2-year at 4.80% (from 4.86%), the 10-year 5.02% (from 5.08%) and the 30-year 5.37% (from 5.42%); Finimize has the 2-year -4.9bp to 4.813% and the 10-year -4bp to 5.036% after touching 5.0076%. ZN=F rose 0.27% (engine fetch). A front-end-led rally on the payrolls miss, but the 10-year still closed at or above 5% for a fourth straight session. A 10-year at or above 5% for four sessions is a long-duration valuation headwind across a week.",
+       true
       ],
       [
        "bear",
-       "After the payrolls print CME FedWatch put a 25bp hike on 9 December at 96.9% and 50bp at 3.1% (InvestingCube, S); Newsquawk's settlement wrap has 25.8bp priced for December (from 26.7bp) and cumulative tightening through next September pared to about 81.5bp from about 90.5bp pre-data. The hike is inside the window."
+       "After the payrolls print CME FedWatch put a 25bp hike on 9 December at 96.9% and 50bp at 3.1% (InvestingCube, S); Newsquawk's settlement wrap has 25.8bp priced for December (from 26.7bp) and cumulative tightening through next September pared to about 81.5bp from about 90.5bp pre-data. The hike is inside the window.",
+       true
       ],
       [
        "neu",
-       "No Nasdaq-100-specific sentiment gauge. Neutral."
+       "No Nasdaq-100-specific sentiment gauge. Neutral.",
+       null
       ],
       [
        "neu",
-       "QQQ outflows (-$3.22bn on 3 December, CappNotes) against one-year-extreme light hedge-fund leverage (Goldman, 1 December). Offsetting. Neutral."
+       "QQQ outflows (-$3.22bn on 3 December, CappNotes) against one-year-extreme light hedge-fund leverage (Goldman, 1 December). Offsetting. Neutral.",
+       null
       ],
       [
        "bear",
-       "AI-spending fears drove the session: a WSJ report that OpenAI's annualised revenue run rate ended November near $50bn, flat over two months and about 20% below internal guidance (news log 2026-12-04-2), then Nvidia's 10-Q deadline passing amid its Huang-related investigation (news log 2026-12-04-6) - Nvidia -7.81% to $138.81, AMD -8.01%, Broadcom -7.82%, Oracle -9.44%, Microsoft -3.66% (Ringside Post-Bell); a late-filing (NT 10-Q) notice was reported filed after the close, which under Rule 12b-25 gives Nvidia until 9 December. The NT 10-Q's 9 December deadline and the 17 December Lutnick subpoena keep Nvidia's disclosure overhang live inside the window."
+       "AI-spending fears drove the session: a WSJ report that OpenAI's annualised revenue run rate ended November near $50bn, flat over two months and about 20% below internal guidance (news log 2026-12-04-2), then Nvidia's 10-Q deadline passing amid its Huang-related investigation (news log 2026-12-04-6) - Nvidia -7.81% to $138.81, AMD -8.01%, Broadcom -7.82%, Oracle -9.44%, Microsoft -3.66% (Ringside Post-Bell); a late-filing (NT 10-Q) notice was reported filed after the close, which under Rule 12b-25 gives Nvidia until 9 December. The NT 10-Q's 9 December deadline and the 17 December Lutnick subpoena keep Nvidia's disclosure overhang live inside the window.",
+       true
       ],
       [
        "bear",
-       "Inside the five-session window (matures 11 December), all scheduled at or before S: the 3-year auction ($58bn) 7 December, the 10-year reopening ($39bn) 8 December, the FOMC decision 9 December, November CPI and the 30-year reopening ($22bn) 10 December (Newsquawk; Ringside)."
+       "Inside the five-session window (matures 11 December), all scheduled at or before S: the 3-year auction ($58bn) 7 December, the 10-year reopening ($39bn) 8 December, the FOMC decision 9 December, November CPI and the 30-year reopening ($22bn) 10 December (Newsquawk; Ringside).",
+       true
       ],
       [
        "bear",
-       "Both multi-session windows end before mid-December (11 December is the 9th trading day, 18 December the 14th); StoneX's note dated 1 December puts the strongest S&P futures December gains only from around the 17th trading day and Nationwide says December gains cluster after the 15th (carried, not re-verified on S)."
+       "Both multi-session windows end before mid-December (11 December is the 9th trading day, 18 December the 14th); StoneX's note dated 1 December puts the strongest S&P futures December gains only from around the 17th trading day and Nationwide says December gains cluster after the 15th (carried, not re-verified on S).",
+       true
       ],
       [
        "neu",
-       "Bitcoin fell about 7.3% to roughly $48,700, below $50,000 for the first time in two years, Ether -5.2% (news log 2026-12-04-7; MarketAlleys); WTI January fell 1.43% to $83.15 and Brent February 1.41% to $91.63 (Ringside Post-Bell). Offsetting over a week. Neutral."
+       "Bitcoin fell about 7.3% to roughly $48,700, below $50,000 for the first time in two years, Ether -5.2% (news log 2026-12-04-7; MarketAlleys); WTI January fell 1.43% to $83.15 and Brent February 1.41% to $91.63 (Ringside Post-Bell). Offsetting over a week. Neutral.",
+       null
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 25771.25,
+     "ret": -0.042851,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against NQ=F",
+     "provisional": true
     },
     {
      "h": 10,
