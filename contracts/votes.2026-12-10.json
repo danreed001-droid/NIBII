@@ -3,51 +3,51 @@
   "1": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HH 7302 (2026-12-09 18:00), LH 7234 (2026-12-10 01:00), HL 7196 (2026-12-10 03:00), HH 7273.75 (2026-12-10 09:00). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). The afternoon slide on S has not yet printed a confirmed swing, so the labeled sequence does not capture it. Close 7020 is -7.03% vs the 50-day and -5.16% vs the 200-day; RSI 33.96."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Breadth on S was a washout: 26 advancers against 474 decliners among the 500 largest US stocks (Swingfolio) and all eleven S&P 500 sectors closed down sharply (Investrade). Technology XLK -4.15% and semiconductors SMH -5.11% led the losses, with Materials XLB -3.92% and Industrials XLI -3.63%; Staples XLP -1.62% and Communications XLC -1.63% fell least (Swingfolio). Bespoke (quoted by Investrade): the S&P 500 has been below its 50-day for 28 straight sessions, the longest streak since a 47-day run ending 30 April 2025. 474 decliners is a one-day washout that can mark short-term exhaustion as easily as momentum; two-sided for one session."
+   ],
+   [
+    "bear",
+    "The VIX closed 26.23, +26.5% from 20.73 (engine ^VIX fetch; Swingfolio; Vista, which calls it 'one of its biggest one-day jumps this year'). A 26% jump into the mid-20s is a volatility expansion that tends to persist for a session; a headwind. Not a percentile or record, so volRegime stays 0."
+   ],
+   [
+    "bear",
+    "ICE BofA US high-yield OAS widened 11bp to 3.76% on S from 3.65% on 9 December, and is 28bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run). Vista reports Oracle's debt insurance now costs more than the average junk bond's spread (no figure given). Credit widened alongside equities on S; a headwind."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Treasuries: sources put the 10-year close at 4.919% (-2bp, Investrade/Hammerstone), 4.929% (-0.8bp, Vista), 4.93% after touching 4.97% intraday (Swingfolio) and 4.91% (-5bp, Rio Times). The 2-year is disputed: 4.82% (+3bp) per Tokenpost against 4.767% (-2.3bp) at 3:57pm ET per Futunn; FRED's 2-year was 4.78% on 9 December. The $22bn 30-year auction stopped at 5.300% against 5.289% when-issued (a 1.1bp tail), bid-to-cover 2.57, indirects 70.78%, dealers 8.13% (Investrade). ZN=F +0.35% (engine fetch). ES=F's 21-session correlation with the 10-year is +0.469 (engine driver regime), so a small fall in yields on a risk-off day is not a tailwind in this regime. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The Fed hiked 25bp to 4.00-4.25% on Wednesday 9 December (12-0) with a dot plot showing two more hikes in 2027 (federalreserve.gov; news log 2026-12-10-3). After November CPI on S, futures priced about an 80% chance of another hike in January (Vista); Polymarket's January-hike odds rose to 71% from 67% (Tokenpost). The repricing happened during S and is already in the close; neutral for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "AAII's latest survey found (week ended 2 December: bulls 42.7%, bears 34.7%) is not at a contrarian extreme; the 10 December release could not be located, and CNN Fear & Greed could not be dated to S. The close 0.78 points above the session low shows no intraday capitulation reversal; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Goldman Sachs Prime Brokerage, published 8 December for 27 November-3 December (via Tickmill): overall net leverage 71.4%, 8th percentile of the past year; US fundamental long/short gross leverage 203.0%, 3rd percentile; US TMT net buying +1.4 SD; hedge funds net buyers of US equities for the first time in a month while still adding ETF shorts. Light leverage limits forced selling, but systematic flows after a 26% VIX jump are unquantified (no dated CTA figure for S); neutral for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The AI-financing scare drove the session: Nvidia-backed Nscale said it is ramping down construction of its West Virginia campus while it seeks financing (expected to close in Q1 2027), scrapped its $1.65bn Anyscale deal and had not finalized an Nvidia guarantee (Political.org; news log 2026-12-10-1). Nvidia fell 5.46% to $125.57 after its delayed 10-Q flagged possible 'material' export-law penalties and SEC/DOJ probes; AMD -6.94%, Intel -7.42%, Micron -3.97%, Nebius -9.87%, CoreWeave -6.41%, Caterpillar -7.77% (Swingfolio; Investrade). Broadcom rose 1.99% after beating and lifting its FY27 AI revenue outlook by $10bn to $125bn; Adobe fell 1.96% on a weak FY27 guide (Swingfolio; Investrade). After the close on S, Costco reported fiscal Q1 EPS $5.66 including one-time tax benefits (about $4.93 expected) and net sales $74.36bn, +12.7%, comparable sales +11.0% (Swingfolio). Broadcom's raise and Costco's headline beat against Nvidia's disclosures and the neocloud financing scare; two-sided. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "November CPI on S: headline -0.1% m/m (prior +0.4%) and 3.7% y/y, core +0.2% m/m and 2.9% y/y, all in line with consensus; core y/y is up from 2.6% in September; energy -4.6% m/m, gasoline -8.6%, shelter +0.4% (Investrade; Vista; news log 2026-12-10-2). Initial jobless claims 193k vs 191k expected; continuing claims 1.661m vs 1.715m expected. The November federal deficit was $183bn and the fiscal year-to-date deficit $587bn, +28% y/y (Investrade). The in-line print is already priced in S's close; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "StoneX's note dated 1 December puts the strongest S&P futures December gains from around the 17th trading day (carried from earlier boards, not re-verified on S). S is December's 8th session; the 5-session window ends 17 December (13th) and the 10-session window ends 24 December (18th). No one-day statistic; neutral."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The dollar index rose to a 21-month high: DXY 105.5 (+0.9%, Investrade), 105.74 (+1.04%, Swingfolio), 105.70 (+1.00%, Rio Times); EUR/USD fell more than 1% to 1.0765, its lowest since April 2025, and USD/JPY was 161.67 (+0.64) (Investrade). Political.org says the yen's slide is 'raising intervention concerns in Tokyo'. DX-Y.NYB closed 105.61, +0.91%, a new 252-session closing high (engine fetch). Gold quotes for S differ by contract and source: February futures $3,745.80 (-1.47%, Investrade), $3,710.70 (-2.40%, Swingfolio), $3,713.10 (-2.33%, Vista), spot about $3,703 (-3.15%, Rio Times); GC=F closed 3670.1, -3.38% (engine fetch). Silver fell 3.4% (Investrade, March) to 8.6% (Rio Times); GLD -4.13% (Rio Times). Bitcoin fell about 5% to roughly $47,300-47,500 (Swingfolio; Vista; Investrade). Investrade says stocks, bonds, precious metals and crypto all fell - a dollar-liquidity squeeze; bearish for a session."
    ],
    [
     "neu",
@@ -57,51 +57,51 @@
   "5": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed weekly read (structure.weekly): weekly CHOPPY - last labeled swings: HH 7838.5 (2026-08-10), HL 7509.25 (2026-09-14), HH 7897.5 (2026-10-05), LL 6898 (2026-11-16). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). Close 7020 is -7.03% vs the 50-day and -5.16% vs the 200-day; RSI 33.96."
+   ],
+   [
+    "bear",
+    "Breadth on S was a washout: 26 advancers against 474 decliners among the 500 largest US stocks (Swingfolio) and all eleven S&P 500 sectors closed down sharply (Investrade). Technology XLK -4.15% and semiconductors SMH -5.11% led the losses, with Materials XLB -3.92% and Industrials XLI -3.63%; Staples XLP -1.62% and Communications XLC -1.63% fell least (Swingfolio). Bespoke (quoted by Investrade): the S&P 500 has been below its 50-day for 28 straight sessions, the longest streak since a 47-day run ending 30 April 2025. A 28-session run below the 50-day plus a 95%-decliner day is broad, persistent deterioration; bearish over the window."
+   ],
+   [
+    "bear",
+    "The VIX closed 26.23, +26.5% from 20.73 (engine ^VIX fetch; Swingfolio; Vista, which calls it 'one of its biggest one-day jumps this year'). Implied volatility reset higher with PPI and a 15 December share unlock ahead; a headwind over the window."
+   ],
+   [
+    "bear",
+    "ICE BofA US high-yield OAS widened 11bp to 3.76% on S from 3.65% on 9 December, and is 28bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run). Vista reports Oracle's debt insurance now costs more than the average junk bond's spread (no figure given). 28bp of widening in five sessions with AI-specific credit stress is a deteriorating backdrop; bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Treasuries: sources put the 10-year close at 4.919% (-2bp, Investrade/Hammerstone), 4.929% (-0.8bp, Vista), 4.93% after touching 4.97% intraday (Swingfolio) and 4.91% (-5bp, Rio Times). The 2-year is disputed: 4.82% (+3bp) per Tokenpost against 4.767% (-2.3bp) at 3:57pm ET per Futunn; FRED's 2-year was 4.78% on 9 December. The $22bn 30-year auction stopped at 5.300% against 5.289% when-issued (a 1.1bp tail), bid-to-cover 2.57, indirects 70.78%, dealers 8.13% (Investrade). ZN=F +0.35% (engine fetch). The 10-year is still in its 4.9-5.0% range; no multi-session move. Neutral."
+   ],
+   [
+    "bear",
+    "The Fed hiked 25bp to 4.00-4.25% on Wednesday 9 December (12-0) with a dot plot showing two more hikes in 2027 (federalreserve.gov; news log 2026-12-10-3). After November CPI on S, futures priced about an 80% chance of another hike in January (Vista); Polymarket's January-hike odds rose to 71% from 67% (Tokenpost). A Fed still tightening into an equity drawdown, with January now the base case, removes the policy backstop; ES=F's big-2Y-day correlation is -0.618 (engine). Bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "AAII's latest survey found (week ended 2 December: bulls 42.7%, bears 34.7%) is not at a contrarian extreme; the 10 December release could not be located, and CNN Fear & Greed could not be dated to S. Neutral."
+   ],
+   [
+    "bull",
+    "Goldman Sachs Prime Brokerage, published 8 December for 27 November-3 December (via Tickmill): overall net leverage 71.4%, 8th percentile of the past year; US fundamental long/short gross leverage 203.0%, 3rd percentile; US TMT net buying +1.4 SD; hedge funds net buyers of US equities for the first time in a month while still adding ETF shorts. Positioning already near one-year lows leaves less to liquidate; a modest support over the window."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The AI-financing scare drove the session: Nvidia-backed Nscale said it is ramping down construction of its West Virginia campus while it seeks financing (expected to close in Q1 2027), scrapped its $1.65bn Anyscale deal and had not finalized an Nvidia guarantee (Political.org; news log 2026-12-10-1). Nvidia fell 5.46% to $125.57 after its delayed 10-Q flagged possible 'material' export-law penalties and SEC/DOJ probes; AMD -6.94%, Intel -7.42%, Micron -3.97%, Nebius -9.87%, CoreWeave -6.41%, Caterpillar -7.77% (Swingfolio; Investrade). Broadcom rose 1.99% after beating and lifting its FY27 AI revenue outlook by $10bn to $125bn; Adobe fell 1.96% on a weak FY27 guide (Swingfolio; Investrade). No further megacap report inside the window; neutral."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "Vista notes about 303m Anthropic shares (~21% of float) become eligible for sale on 15 December. Ahead (Swingfolio, dated S): November PPI Tuesday 15 December 8:30am, import/export prices Thursday 17 December, monthly options expiry Friday 18 December. Micron reports 17 December (Vista, carried from the previous board, not re-verified). Horizons mature 11, 17 and 24 December. Vista names the 15 December unlock alongside the January Fed meeting as Wall Street's focus; a dated supply overhang inside the window. Mild headwind."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "StoneX's note dated 1 December puts the strongest S&P futures December gains from around the 17th trading day (carried from earlier boards, not re-verified on S). S is December's 8th session; the 5-session window ends 17 December (13th) and the 10-session window ends 24 December (18th). The window ends before the strong stretch; mid-December has not been the seasonal sweet spot. A mild headwind (carried statistic)."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The dollar index rose to a 21-month high: DXY 105.5 (+0.9%, Investrade), 105.74 (+1.04%, Swingfolio), 105.70 (+1.00%, Rio Times); EUR/USD fell more than 1% to 1.0765, its lowest since April 2025, and USD/JPY was 161.67 (+0.64) (Investrade). Political.org says the yen's slide is 'raising intervention concerns in Tokyo'. DX-Y.NYB closed 105.61, +0.91%, a new 252-session closing high (engine fetch). A dollar at a 21-month high with crypto falling tightens financial conditions; bearish over the window."
    ],
    [
     "neu",
@@ -111,51 +111,51 @@
   "10": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed weekly read (structure.weekly): weekly CHOPPY - last labeled swings: HH 7838.5 (2026-08-10), HL 7509.25 (2026-09-14), HH 7897.5 (2026-10-05), LL 6898 (2026-11-16). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). Close 7020 is -7.03% vs the 50-day and -5.16% vs the 200-day; RSI 33.96."
+   ],
+   [
+    "bear",
+    "Breadth on S was a washout: 26 advancers against 474 decliners among the 500 largest US stocks (Swingfolio) and all eleven S&P 500 sectors closed down sharply (Investrade). Technology XLK -4.15% and semiconductors SMH -5.11% led the losses, with Materials XLB -3.92% and Industrials XLI -3.63%; Staples XLP -1.62% and Communications XLC -1.63% fell least (Swingfolio). Bespoke (quoted by Investrade): the S&P 500 has been below its 50-day for 28 straight sessions, the longest streak since a 47-day run ending 30 April 2025. Participation has been deteriorating for six weeks; bearish over two weeks."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The VIX closed 26.23, +26.5% from 20.73 (engine ^VIX fetch; Swingfolio; Vista, which calls it 'one of its biggest one-day jumps this year'). Spikes into the mid-20s have mean-reverted within two weeks often enough that the 10-session sign is unclear; neutral."
+   ],
+   [
+    "bear",
+    "ICE BofA US high-yield OAS widened 11bp to 3.76% on S from 3.65% on 9 December, and is 28bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run). Vista reports Oracle's debt insurance now costs more than the average junk bond's spread (no figure given). Spread widening has been persistent since 3 December; bearish over two weeks."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Treasuries: sources put the 10-year close at 4.919% (-2bp, Investrade/Hammerstone), 4.929% (-0.8bp, Vista), 4.93% after touching 4.97% intraday (Swingfolio) and 4.91% (-5bp, Rio Times). The 2-year is disputed: 4.82% (+3bp) per Tokenpost against 4.767% (-2.3bp) at 3:57pm ET per Futunn; FRED's 2-year was 4.78% on 9 December. The $22bn 30-year auction stopped at 5.300% against 5.289% when-issued (a 1.1bp tail), bid-to-cover 2.57, indirects 70.78%, dealers 8.13% (Investrade). ZN=F +0.35% (engine fetch). No clear rate trend over two weeks; neutral."
+   ],
+   [
+    "bear",
+    "The Fed hiked 25bp to 4.00-4.25% on Wednesday 9 December (12-0) with a dot plot showing two more hikes in 2027 (federalreserve.gov; news log 2026-12-10-3). After November CPI on S, futures priced about an 80% chance of another hike in January (Vista); Polymarket's January-hike odds rose to 71% from 67% (Tokenpost). The January meeting falls outside the window, but the hike path anchors valuation pressure; bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "AAII's latest survey found (week ended 2 December: bulls 42.7%, bears 34.7%) is not at a contrarian extreme; the 10 December release could not be located, and CNN Fear & Greed could not be dated to S. Neutral."
+   ],
+   [
+    "bull",
+    "Goldman Sachs Prime Brokerage, published 8 December for 27 November-3 December (via Tickmill): overall net leverage 71.4%, 8th percentile of the past year; US fundamental long/short gross leverage 203.0%, 3rd percentile; US TMT net buying +1.4 SD; hedge funds net buyers of US equities for the first time in a month while still adding ETF shorts. Light leverage and gross at the 3rd percentile leave room to re-risk; a modest support over two weeks."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The AI-financing scare drove the session: Nvidia-backed Nscale said it is ramping down construction of its West Virginia campus while it seeks financing (expected to close in Q1 2027), scrapped its $1.65bn Anyscale deal and had not finalized an Nvidia guarantee (Political.org; news log 2026-12-10-1). Nvidia fell 5.46% to $125.57 after its delayed 10-Q flagged possible 'material' export-law penalties and SEC/DOJ probes; AMD -6.94%, Intel -7.42%, Micron -3.97%, Nebius -9.87%, CoreWeave -6.41%, Caterpillar -7.77% (Swingfolio; Investrade). Broadcom rose 1.99% after beating and lifting its FY27 AI revenue outlook by $10bn to $125bn; Adobe fell 1.96% on a weak FY27 guide (Swingfolio; Investrade). Micron (17 December, carried) is the only notable report inside the window; its direction is unknown. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Ahead (Swingfolio, dated S): November PPI Tuesday 15 December 8:30am, import/export prices Thursday 17 December, monthly options expiry Friday 18 December. Micron reports 17 December (Vista, carried from the previous board, not re-verified). Horizons mature 11, 17 and 24 December. Opex on 18 December and PPI cut either way; neutral."
+   ],
+   [
+    "bull",
+    "StoneX's note dated 1 December puts the strongest S&P futures December gains from around the 17th trading day (carried from earlier boards, not re-verified on S). S is December's 8th session; the 5-session window ends 17 December (13th) and the 10-session window ends 24 December (18th). The window runs two sessions into the strong late-December stretch the note identifies; a mild tailwind (carried, not re-verified)."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "The dollar index rose to a 21-month high: DXY 105.5 (+0.9%, Investrade), 105.74 (+1.04%, Swingfolio), 105.70 (+1.00%, Rio Times); EUR/USD fell more than 1% to 1.0765, its lowest since April 2025, and USD/JPY was 161.67 (+0.64) (Investrade). Political.org says the yen's slide is 'raising intervention concerns in Tokyo'. DX-Y.NYB closed 105.61, +0.91%, a new 252-session closing high (engine fetch). Oil was mixed on S: WTI $81.91 (-$0.10, Investrade) or $81.40 (-0.74%, Vista); Brent $90.18 (+$0.48, Investrade). Natural gas rose about 9% on colder forecasts (Investrade). Falling gasoline prices offset some of the dollar's tightening over two weeks; neutral."
    ],
    [
     "neu",
@@ -167,51 +167,51 @@
   "1": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LH 106.438 (2026-12-10 07:00), LL 105.984 (2026-12-10 09:00), HH 106.594 (2026-12-10 11:00), HL 106.375 (2026-12-10 15:00). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). The afternoon slide on S has not yet printed a confirmed swing, so the labeled sequence does not capture it. Close 106.75 is +0.85% vs the 50-day and -1.70% vs the 200-day; RSI 57.4."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No breadth measure applies to a single Treasury note future. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "TLT 30-day implied volatility was 11.21% on S (OptionCharts statistics section; its FAQ still shows 10.9%), up from 10.9% on 9 December; IV percentile 48 and IV rank 32 on the same page - mid-range, not an extreme. Neutral."
+   ],
+   [
+    "bull",
+    "ICE BofA US high-yield OAS widened 11bp to 3.76% on S from 3.65% on 9 December, and is 28bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run). Vista reports Oracle's debt insurance now costs more than the average junk bond's spread (no figure given). Credit stress on S coincided with a Treasury haven bid; supportive for a session."
+   ],
+   [
+    "bull",
+    "Treasuries: sources put the 10-year close at 4.919% (-2bp, Investrade/Hammerstone), 4.929% (-0.8bp, Vista), 4.93% after touching 4.97% intraday (Swingfolio) and 4.91% (-5bp, Rio Times). The 2-year is disputed: 4.82% (+3bp) per Tokenpost against 4.767% (-2.3bp) at 3:57pm ET per Futunn; FRED's 2-year was 4.78% on 9 December. The $22bn 30-year auction stopped at 5.300% against 5.289% when-issued (a 1.1bp tail), bid-to-cover 2.57, indirects 70.78%, dealers 8.13% (Investrade). ZN=F +0.35% (engine fetch). The 10-year closed lower on an equity rout and ZN=F rose; the haven bid can carry a session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The Fed hiked 25bp to 4.00-4.25% on Wednesday 9 December (12-0) with a dot plot showing two more hikes in 2027 (federalreserve.gov; news log 2026-12-10-3). After November CPI on S, futures priced about an 80% chance of another hike in January (Vista); Polymarket's January-hike odds rose to 71% from 67% (Tokenpost). Already priced on S; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated Treasury sentiment survey or percentile was obtainable. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated Treasury fund-flow or CFTC Treasury positioning figure was obtainable for S. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No earnings catalyst bears directly on Treasuries. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "November CPI on S: headline -0.1% m/m (prior +0.4%) and 3.7% y/y, core +0.2% m/m and 2.9% y/y, all in line with consensus; core y/y is up from 2.6% in September; energy -4.6% m/m, gasoline -8.6%, shelter +0.4% (Investrade; Vista; news log 2026-12-10-2). Initial jobless claims 193k vs 191k expected; continuing claims 1.661m vs 1.715m expected. The November federal deficit was $183bn and the fiscal year-to-date deficit $587bn, +28% y/y (Investrade). An in-line CPI and firm continuing claims give no fresh push; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No Treasury or rates seasonal statistic covering December was obtainable. Neutral."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "bull",
+    "Cash closes on S: S&P 500 7,046.57 (-2.91%, -211.50), 0.78 points above its session low of 7,045.79; Dow 49,148.59 (-3.13%, -1,586.58); Nasdaq Composite 23,334.34 (-3.03%); Russell 2000 2,653.03 (-2.99%) (Swingfolio; Vista; Investrade/Hammerstone). The VIX closed 26.23, +26.5% from 20.73 (engine ^VIX fetch; Swingfolio; Vista, which calls it 'one of its biggest one-day jumps this year'). ZN=F rose on the equity rout, though Investrade's summary says bonds also fell (conflicting with the yield and futures data); the haven bid leans supportive for a session."
    ],
    [
     "neu",
@@ -221,51 +221,51 @@
   "5": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed weekly read (structure.weekly): weekly CHOPPY - last labeled swings: LL 103.891 (2026-09-28), LH 107.5 (2026-11-02), HL 105.078 (2026-11-09), HH 107.531 (2026-11-23). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). Close 106.75 is +0.85% vs the 50-day and -1.70% vs the 200-day; RSI 57.4."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No breadth measure applies to a single Treasury note future. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "TLT 30-day implied volatility was 11.21% on S (OptionCharts statistics section; its FAQ still shows 10.9%), up from 10.9% on 9 December; IV percentile 48 and IV rank 32 on the same page - mid-range, not an extreme. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "ICE BofA US high-yield OAS widened 11bp to 3.76% on S from 3.65% on 9 December, and is 28bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run). Vista reports Oracle's debt insurance now costs more than the average junk bond's spread (no figure given). No direct read-through to note prices over the window; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Treasuries: sources put the 10-year close at 4.919% (-2bp, Investrade/Hammerstone), 4.929% (-0.8bp, Vista), 4.93% after touching 4.97% intraday (Swingfolio) and 4.91% (-5bp, Rio Times). The 2-year is disputed: 4.82% (+3bp) per Tokenpost against 4.767% (-2.3bp) at 3:57pm ET per Futunn; FRED's 2-year was 4.78% on 9 December. The $22bn 30-year auction stopped at 5.300% against 5.289% when-issued (a 1.1bp tail), bid-to-cover 2.57, indirects 70.78%, dealers 8.13% (Investrade). ZN=F +0.35% (engine fetch). The 1.1bp auction tail shows only modest long-end demand and the 10-year stays in its 4.9-5.0% range; neutral."
+   ],
+   [
+    "bear",
+    "The Fed hiked 25bp to 4.00-4.25% on Wednesday 9 December (12-0) with a dot plot showing two more hikes in 2027 (federalreserve.gov; news log 2026-12-10-3). After November CPI on S, futures priced about an 80% chance of another hike in January (Vista); Polymarket's January-hike odds rose to 71% from 67% (Tokenpost). About 80% odds of a January hike anchor the front end higher; ZN=F's big-2Y-day correlation is -0.722 (engine). A headwind over the window."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated Treasury sentiment survey or percentile was obtainable. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated Treasury fund-flow or CFTC Treasury positioning figure was obtainable for S. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No earnings catalyst bears directly on Treasuries. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Ahead (Swingfolio, dated S): November PPI Tuesday 15 December 8:30am, import/export prices Thursday 17 December, monthly options expiry Friday 18 December. Micron reports 17 December (Vista, carried from the previous board, not re-verified). Horizons mature 11, 17 and 24 December. November CPI on S: headline -0.1% m/m (prior +0.4%) and 3.7% y/y, core +0.2% m/m and 2.9% y/y, all in line with consensus; core y/y is up from 2.6% in September; energy -4.6% m/m, gasoline -8.6%, shelter +0.4% (Investrade; Vista; news log 2026-12-10-2). Initial jobless claims 193k vs 191k expected; continuing claims 1.661m vs 1.715m expected. The November federal deficit was $183bn and the fiscal year-to-date deficit $587bn, +28% y/y (Investrade). PPI cuts either way; the 28% wider deficit is a slow-moving supply factor. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No Treasury or rates seasonal statistic covering December was obtainable. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "The dollar index rose to a 21-month high: DXY 105.5 (+0.9%, Investrade), 105.74 (+1.04%, Swingfolio), 105.70 (+1.00%, Rio Times); EUR/USD fell more than 1% to 1.0765, its lowest since April 2025, and USD/JPY was 161.67 (+0.64) (Investrade). Political.org says the yen's slide is 'raising intervention concerns in Tokyo'. DX-Y.NYB closed 105.61, +0.91%, a new 252-session closing high (engine fetch). A strong dollar and risk-off cut both ways for notes; neutral."
    ],
    [
     "neu",
@@ -275,51 +275,51 @@
   "10": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed weekly read (structure.weekly): weekly CHOPPY - last labeled swings: LL 103.891 (2026-09-28), LH 107.5 (2026-11-02), HL 105.078 (2026-11-09), HH 107.531 (2026-11-23). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). Close 106.75 is +0.85% vs the 50-day and -1.70% vs the 200-day; RSI 57.4."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No breadth measure applies to a single Treasury note future. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "TLT 30-day implied volatility was 11.21% on S (OptionCharts statistics section; its FAQ still shows 10.9%), up from 10.9% on 9 December; IV percentile 48 and IV rank 32 on the same page - mid-range, not an extreme. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "ICE BofA US high-yield OAS widened 11bp to 3.76% on S from 3.65% on 9 December, and is 28bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run). Vista reports Oracle's debt insurance now costs more than the average junk bond's spread (no figure given). Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Treasuries: sources put the 10-year close at 4.919% (-2bp, Investrade/Hammerstone), 4.929% (-0.8bp, Vista), 4.93% after touching 4.97% intraday (Swingfolio) and 4.91% (-5bp, Rio Times). The 2-year is disputed: 4.82% (+3bp) per Tokenpost against 4.767% (-2.3bp) at 3:57pm ET per Futunn; FRED's 2-year was 4.78% on 9 December. The $22bn 30-year auction stopped at 5.300% against 5.289% when-issued (a 1.1bp tail), bid-to-cover 2.57, indirects 70.78%, dealers 8.13% (Investrade). ZN=F +0.35% (engine fetch). Neutral."
+   ],
+   [
+    "bear",
+    "The Fed hiked 25bp to 4.00-4.25% on Wednesday 9 December (12-0) with a dot plot showing two more hikes in 2027 (federalreserve.gov; news log 2026-12-10-3). After November CPI on S, futures priced about an 80% chance of another hike in January (Vista); Polymarket's January-hike odds rose to 71% from 67% (Tokenpost). A headwind over two weeks."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated Treasury sentiment survey or percentile was obtainable. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated Treasury fund-flow or CFTC Treasury positioning figure was obtainable for S. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No earnings catalyst bears directly on Treasuries. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Ahead (Swingfolio, dated S): November PPI Tuesday 15 December 8:30am, import/export prices Thursday 17 December, monthly options expiry Friday 18 December. Micron reports 17 December (Vista, carried from the previous board, not re-verified). Horizons mature 11, 17 and 24 December. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No Treasury or rates seasonal statistic covering December was obtainable. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "Oil was mixed on S: WTI $81.91 (-$0.10, Investrade) or $81.40 (-0.74%, Vista); Brent $90.18 (+$0.48, Investrade). Natural gas rose about 9% on colder forecasts (Investrade). ZN=F's oil correlation is -0.308 (engine), not dominant; neutral."
    ],
    [
     "neu",
@@ -331,51 +331,51 @@
   "1": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HL 3776.7 (2026-12-09 20:00), LH 3826 (2026-12-10 00:00), HL 3778.1 (2026-12-10 03:00), HH 3858 (2026-12-10 08:00). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). The afternoon slide on S has not yet printed a confirmed swing, so the labeled sequence does not capture it. Close 3670.1 is -7.03% vs the 50-day and -15.74% vs the 200-day; RSI 40.7."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No breadth measure applies to gold. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "GVZ closed 30.90 on S, up from 29.93 on 9 December (engine ^GVZ fetch); elevated but no percentile or record. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "ICE BofA US high-yield OAS widened 11bp to 3.76% on S from 3.65% on 9 December, and is 28bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run). Vista reports Oracle's debt insurance now costs more than the average junk bond's spread (no figure given). Gold sold off alongside credit on S rather than acting as a haven; no clear read-through. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Treasuries: sources put the 10-year close at 4.919% (-2bp, Investrade/Hammerstone), 4.929% (-0.8bp, Vista), 4.93% after touching 4.97% intraday (Swingfolio) and 4.91% (-5bp, Rio Times). The 2-year is disputed: 4.82% (+3bp) per Tokenpost against 4.767% (-2.3bp) at 3:57pm ET per Futunn; FRED's 2-year was 4.78% on 9 December. The $22bn 30-year auction stopped at 5.300% against 5.289% when-issued (a 1.1bp tail), bid-to-cover 2.57, indirects 70.78%, dealers 8.13% (Investrade). ZN=F +0.35% (engine fetch). Gold's 21-session correlation with the 10-year is +0.277 (engine) - not dominant. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The Fed hiked 25bp to 4.00-4.25% on Wednesday 9 December (12-0) with a dot plot showing two more hikes in 2027 (federalreserve.gov; news log 2026-12-10-3). After November CPI on S, futures priced about an 80% chance of another hike in January (Vista); Polymarket's January-hike odds rose to 71% from 67% (Tokenpost). Already in S's close; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Polymarket on S (Rio Times, 7:40pm ET): 79% that gold touches $3,600 in December and 56% that it reaches $3,800 - a market forecast, not a contrarian sentiment extreme. No dated gold sentiment survey or percentile. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "GLD fell 4.13% on S (Rio Times), but no tonnage or flow figure, and no gold-ETF flow figure fresher than the World Gold Council's week to 20 November, was obtainable. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No earnings catalyst bears directly on gold. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "November CPI on S: headline -0.1% m/m (prior +0.4%) and 3.7% y/y, core +0.2% m/m and 2.9% y/y, all in line with consensus; core y/y is up from 2.6% in September; energy -4.6% m/m, gasoline -8.6%, shelter +0.4% (Investrade; Vista; news log 2026-12-10-2). Initial jobless claims 193k vs 191k expected; continuing claims 1.661m vs 1.715m expected. The November federal deficit was $183bn and the fiscal year-to-date deficit $587bn, +28% y/y (Investrade). An in-line CPI cuts either way for gold; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated gold seasonal statistic covering December was obtainable. Neutral."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The dollar index rose to a 21-month high: DXY 105.5 (+0.9%, Investrade), 105.74 (+1.04%, Swingfolio), 105.70 (+1.00%, Rio Times); EUR/USD fell more than 1% to 1.0765, its lowest since April 2025, and USD/JPY was 161.67 (+0.64) (Investrade). Political.org says the yen's slide is 'raising intervention concerns in Tokyo'. DX-Y.NYB closed 105.61, +0.91%, a new 252-session closing high (engine fetch). Gold quotes for S differ by contract and source: February futures $3,745.80 (-1.47%, Investrade), $3,710.70 (-2.40%, Swingfolio), $3,713.10 (-2.33%, Vista), spot about $3,703 (-3.15%, Rio Times); GC=F closed 3670.1, -3.38% (engine fetch). Silver fell 3.4% (Investrade, March) to 8.6% (Rio Times); GLD -4.13% (Rio Times). Bitcoin fell about 5% to roughly $47,300-47,500 (Swingfolio; Vista; Investrade). The dollar's surge and a broad precious-metals and crypto liquidation weigh on gold for a session."
    ],
    [
     "neu",
@@ -384,52 +384,52 @@
   ],
   "5": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The computed weekly read (structure.weekly): weekly DOWNTREND - last labeled swings: LL 3955.4 (2026-06-29), LH 4755 (2026-08-24), LH 4157.7 (2026-11-09), LL 3425.2 (2026-11-23). The sequence points down over this horizon. Close 3670.1 is -7.03% vs the 50-day and -15.74% vs the 200-day; RSI 40.7."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No breadth measure applies to gold. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "GVZ closed 30.90 on S, up from 29.93 on 9 December (engine ^GVZ fetch); elevated but no percentile or record. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "ICE BofA US high-yield OAS widened 11bp to 3.76% on S from 3.65% on 9 December, and is 28bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run). Vista reports Oracle's debt insurance now costs more than the average junk bond's spread (no figure given). Gold sold off alongside credit on S rather than acting as a haven; no clear read-through. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Treasuries: sources put the 10-year close at 4.919% (-2bp, Investrade/Hammerstone), 4.929% (-0.8bp, Vista), 4.93% after touching 4.97% intraday (Swingfolio) and 4.91% (-5bp, Rio Times). The 2-year is disputed: 4.82% (+3bp) per Tokenpost against 4.767% (-2.3bp) at 3:57pm ET per Futunn; FRED's 2-year was 4.78% on 9 December. The $22bn 30-year auction stopped at 5.300% against 5.289% when-issued (a 1.1bp tail), bid-to-cover 2.57, indirects 70.78%, dealers 8.13% (Investrade). ZN=F +0.35% (engine fetch). Neutral."
+   ],
+   [
+    "bear",
+    "The Fed hiked 25bp to 4.00-4.25% on Wednesday 9 December (12-0) with a dot plot showing two more hikes in 2027 (federalreserve.gov; news log 2026-12-10-3). After November CPI on S, futures priced about an 80% chance of another hike in January (Vista); Polymarket's January-hike odds rose to 71% from 67% (Tokenpost). A January hike near fully priced raises the opportunity cost of non-yielding gold; gold's big-2Y-day correlation is -0.72 (engine). A headwind."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated gold sentiment percentile; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "GLD fell 4.13% on S (Rio Times), but no tonnage or flow figure, and no gold-ETF flow figure fresher than the World Gold Council's week to 20 November, was obtainable. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No earnings catalyst bears directly on gold. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Ahead (Swingfolio, dated S): November PPI Tuesday 15 December 8:30am, import/export prices Thursday 17 December, monthly options expiry Friday 18 December. Micron reports 17 December (Vista, carried from the previous board, not re-verified). Horizons mature 11, 17 and 24 December. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated gold seasonal statistic covering December was obtainable. Neutral."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The dollar index rose to a 21-month high: DXY 105.5 (+0.9%, Investrade), 105.74 (+1.04%, Swingfolio), 105.70 (+1.00%, Rio Times); EUR/USD fell more than 1% to 1.0765, its lowest since April 2025, and USD/JPY was 161.67 (+0.64) (Investrade). Political.org says the yen's slide is 'raising intervention concerns in Tokyo'. DX-Y.NYB closed 105.61, +0.91%, a new 252-session closing high (engine fetch). The dollar's weekly uptrend is intact at a 21-month high; a headwind over the window."
    ],
    [
     "bear",
@@ -438,52 +438,52 @@
   ],
   "10": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The computed weekly read (structure.weekly): weekly DOWNTREND - last labeled swings: LL 3955.4 (2026-06-29), LH 4755 (2026-08-24), LH 4157.7 (2026-11-09), LL 3425.2 (2026-11-23). The sequence points down over this horizon. Close 3670.1 is -7.03% vs the 50-day and -15.74% vs the 200-day; RSI 40.7."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No breadth measure applies to gold. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "GVZ closed 30.90 on S, up from 29.93 on 9 December (engine ^GVZ fetch); elevated but no percentile or record. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "ICE BofA US high-yield OAS widened 11bp to 3.76% on S from 3.65% on 9 December, and is 28bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run). Vista reports Oracle's debt insurance now costs more than the average junk bond's spread (no figure given). Gold sold off alongside credit on S rather than acting as a haven; no clear read-through. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Treasuries: sources put the 10-year close at 4.919% (-2bp, Investrade/Hammerstone), 4.929% (-0.8bp, Vista), 4.93% after touching 4.97% intraday (Swingfolio) and 4.91% (-5bp, Rio Times). The 2-year is disputed: 4.82% (+3bp) per Tokenpost against 4.767% (-2.3bp) at 3:57pm ET per Futunn; FRED's 2-year was 4.78% on 9 December. The $22bn 30-year auction stopped at 5.300% against 5.289% when-issued (a 1.1bp tail), bid-to-cover 2.57, indirects 70.78%, dealers 8.13% (Investrade). ZN=F +0.35% (engine fetch). Neutral."
+   ],
+   [
+    "bear",
+    "The Fed hiked 25bp to 4.00-4.25% on Wednesday 9 December (12-0) with a dot plot showing two more hikes in 2027 (federalreserve.gov; news log 2026-12-10-3). After November CPI on S, futures priced about an 80% chance of another hike in January (Vista); Polymarket's January-hike odds rose to 71% from 67% (Tokenpost). A headwind over two weeks."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Rio Times' historical sample (67 cases since 2007 of a 20-session fall of 4.6% or more: gold higher 20 sessions later 58% of the time, median +1.2%) is a 20-session statistic, beyond this horizon and barely better than a coin flip; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "GLD fell 4.13% on S (Rio Times), but no tonnage or flow figure, and no gold-ETF flow figure fresher than the World Gold Council's week to 20 November, was obtainable. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No earnings catalyst bears directly on gold. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Ahead (Swingfolio, dated S): November PPI Tuesday 15 December 8:30am, import/export prices Thursday 17 December, monthly options expiry Friday 18 December. Micron reports 17 December (Vista, carried from the previous board, not re-verified). Horizons mature 11, 17 and 24 December. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated gold seasonal statistic covering December was obtainable. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "Oil was mixed on S: WTI $81.91 (-$0.10, Investrade) or $81.40 (-0.74%, Vista); Brent $90.18 (+$0.48, Investrade). Natural gas rose about 9% on colder forecasts (Investrade). Neutral over two weeks."
    ],
    [
     "bear",
@@ -495,51 +495,51 @@
   "1": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HL 104.599 (2026-12-10 01:00), HH 104.958 (2026-12-10 03:00), LL 104.444 (2026-12-10 08:00), HH 105.762 (2026-12-10 16:00). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). The afternoon slide on S has not yet printed a confirmed swing, so the labeled sequence does not capture it. Close 105.61 is +2.63% vs the 50-day and +5.11% vs the 200-day; RSI 72.71."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No breadth measure applies to the dollar index. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The only FX volatility figure is EUR/USD 1M IV 6.02% from Saxo's 30 November table (stale); no percentile. Neutral."
+   ],
+   [
+    "bull",
+    "ICE BofA US high-yield OAS widened 11bp to 3.76% on S from 3.65% on 9 December, and is 28bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run). Vista reports Oracle's debt insurance now costs more than the average junk bond's spread (no figure given). Widening credit spreads on S coincided with a haven bid into the dollar; supportive for a session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Treasuries: sources put the 10-year close at 4.919% (-2bp, Investrade/Hammerstone), 4.929% (-0.8bp, Vista), 4.93% after touching 4.97% intraday (Swingfolio) and 4.91% (-5bp, Rio Times). The 2-year is disputed: 4.82% (+3bp) per Tokenpost against 4.767% (-2.3bp) at 3:57pm ET per Futunn; FRED's 2-year was 4.78% on 9 December. The $22bn 30-year auction stopped at 5.300% against 5.289% when-issued (a 1.1bp tail), bid-to-cover 2.57, indirects 70.78%, dealers 8.13% (Investrade). ZN=F +0.35% (engine fetch). The dollar has no dominant rate driver in the 21-session regime (engine); the disputed 2-year gives no clean signal. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The Fed hiked 25bp to 4.00-4.25% on Wednesday 9 December (12-0) with a dot plot showing two more hikes in 2027 (federalreserve.gov; news log 2026-12-10-3). After November CPI on S, futures priced about an 80% chance of another hike in January (Vista); Polymarket's January-hike odds rose to 71% from 67% (Tokenpost). Already priced on S; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated dollar sentiment survey or percentile was obtainable. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated dollar or FX positioning figure (CFTC or otherwise) was obtainable at or before S. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No earnings catalyst bears directly on the dollar. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "November CPI on S: headline -0.1% m/m (prior +0.4%) and 3.7% y/y, core +0.2% m/m and 2.9% y/y, all in line with consensus; core y/y is up from 2.6% in September; energy -4.6% m/m, gasoline -8.6%, shelter +0.4% (Investrade; Vista; news log 2026-12-10-2). Initial jobless claims 193k vs 191k expected; continuing claims 1.661m vs 1.715m expected. The November federal deficit was $183bn and the fiscal year-to-date deficit $587bn, +28% y/y (Investrade). In-line inflation and mixed claims; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dollar seasonal statistic covering December was obtainable. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "The dollar index rose to a 21-month high: DXY 105.5 (+0.9%, Investrade), 105.74 (+1.04%, Swingfolio), 105.70 (+1.00%, Rio Times); EUR/USD fell more than 1% to 1.0765, its lowest since April 2025, and USD/JPY was 161.67 (+0.64) (Investrade). Political.org says the yen's slide is 'raising intervention concerns in Tokyo'. DX-Y.NYB closed 105.61, +0.91%, a new 252-session closing high (engine fetch). The equity rout's haven bid against Tokyo intervention risk at USD/JPY 161.67; two-sided. Neutral."
    ],
    [
     "neu",
@@ -548,52 +548,52 @@
   ],
   "5": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bull",
+    "The computed weekly read (structure.weekly): weekly UPTREND - last labeled swings: HL 98.56 (2026-08-17), HL 98.6 (2026-09-08), HH 102.95 (2026-10-12), HL 101.1 (2026-11-02). The sequence points up over this horizon. Close 105.61 is +2.63% vs the 50-day and +5.11% vs the 200-day; RSI 72.71."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No breadth measure applies to the dollar index. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The only FX volatility figure is EUR/USD 1M IV 6.02% from Saxo's 30 November table (stale); no percentile. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "ICE BofA US high-yield OAS widened 11bp to 3.76% on S from 3.65% on 9 December, and is 28bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run). Vista reports Oracle's debt insurance now costs more than the average junk bond's spread (no figure given). Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Treasuries: sources put the 10-year close at 4.919% (-2bp, Investrade/Hammerstone), 4.929% (-0.8bp, Vista), 4.93% after touching 4.97% intraday (Swingfolio) and 4.91% (-5bp, Rio Times). The 2-year is disputed: 4.82% (+3bp) per Tokenpost against 4.767% (-2.3bp) at 3:57pm ET per Futunn; FRED's 2-year was 4.78% on 9 December. The $22bn 30-year auction stopped at 5.300% against 5.289% when-issued (a 1.1bp tail), bid-to-cover 2.57, indirects 70.78%, dealers 8.13% (Investrade). ZN=F +0.35% (engine fetch). Neutral."
+   ],
+   [
+    "bull",
+    "The Fed hiked 25bp to 4.00-4.25% on Wednesday 9 December (12-0) with a dot plot showing two more hikes in 2027 (federalreserve.gov; news log 2026-12-10-3). After November CPI on S, futures priced about an 80% chance of another hike in January (Vista); Polymarket's January-hike odds rose to 71% from 67% (Tokenpost). A Fed still hiking into 2027 while Japanese yields fall (Political.org: JGB yields at a near-six-month low) widens the rate advantage; supportive."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated dollar sentiment survey or percentile was obtainable. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated dollar or FX positioning figure (CFTC or otherwise) was obtainable at or before S. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No earnings catalyst bears directly on the dollar. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Ahead (Swingfolio, dated S): November PPI Tuesday 15 December 8:30am, import/export prices Thursday 17 December, monthly options expiry Friday 18 December. Micron reports 17 December (Vista, carried from the previous board, not re-verified). Horizons mature 11, 17 and 24 December. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dollar seasonal statistic covering December was obtainable. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "The dollar index rose to a 21-month high: DXY 105.5 (+0.9%, Investrade), 105.74 (+1.04%, Swingfolio), 105.70 (+1.00%, Rio Times); EUR/USD fell more than 1% to 1.0765, its lowest since April 2025, and USD/JPY was 161.67 (+0.64) (Investrade). Political.org says the yen's slide is 'raising intervention concerns in Tokyo'. DX-Y.NYB closed 105.61, +0.91%, a new 252-session closing high (engine fetch). Intervention risk caps the yen leg; neutral."
    ],
    [
     "bull",
@@ -602,52 +602,52 @@
   ],
   "10": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bull",
+    "The computed weekly read (structure.weekly): weekly UPTREND - last labeled swings: HL 98.56 (2026-08-17), HL 98.6 (2026-09-08), HH 102.95 (2026-10-12), HL 101.1 (2026-11-02). The sequence points up over this horizon. Close 105.61 is +2.63% vs the 50-day and +5.11% vs the 200-day; RSI 72.71."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No breadth measure applies to the dollar index. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The only FX volatility figure is EUR/USD 1M IV 6.02% from Saxo's 30 November table (stale); no percentile. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "ICE BofA US high-yield OAS widened 11bp to 3.76% on S from 3.65% on 9 December, and is 28bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run). Vista reports Oracle's debt insurance now costs more than the average junk bond's spread (no figure given). Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Treasuries: sources put the 10-year close at 4.919% (-2bp, Investrade/Hammerstone), 4.929% (-0.8bp, Vista), 4.93% after touching 4.97% intraday (Swingfolio) and 4.91% (-5bp, Rio Times). The 2-year is disputed: 4.82% (+3bp) per Tokenpost against 4.767% (-2.3bp) at 3:57pm ET per Futunn; FRED's 2-year was 4.78% on 9 December. The $22bn 30-year auction stopped at 5.300% against 5.289% when-issued (a 1.1bp tail), bid-to-cover 2.57, indirects 70.78%, dealers 8.13% (Investrade). ZN=F +0.35% (engine fetch). Neutral."
+   ],
+   [
+    "bull",
+    "The Fed hiked 25bp to 4.00-4.25% on Wednesday 9 December (12-0) with a dot plot showing two more hikes in 2027 (federalreserve.gov; news log 2026-12-10-3). After November CPI on S, futures priced about an 80% chance of another hike in January (Vista); Polymarket's January-hike odds rose to 71% from 67% (Tokenpost). Supportive over two weeks."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated dollar sentiment survey or percentile was obtainable. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated dollar or FX positioning figure (CFTC or otherwise) was obtainable at or before S. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No earnings catalyst bears directly on the dollar. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Ahead (Swingfolio, dated S): November PPI Tuesday 15 December 8:30am, import/export prices Thursday 17 December, monthly options expiry Friday 18 December. Micron reports 17 December (Vista, carried from the previous board, not re-verified). Horizons mature 11, 17 and 24 December. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dollar seasonal statistic covering December was obtainable. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "The dollar index rose to a 21-month high: DXY 105.5 (+0.9%, Investrade), 105.74 (+1.04%, Swingfolio), 105.70 (+1.00%, Rio Times); EUR/USD fell more than 1% to 1.0765, its lowest since April 2025, and USD/JPY was 161.67 (+0.64) (Investrade). Political.org says the yen's slide is 'raising intervention concerns in Tokyo'. DX-Y.NYB closed 105.61, +0.91%, a new 252-session closing high (engine fetch). Neutral."
    ],
    [
     "bull",
@@ -659,51 +659,51 @@
   "1": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LH 2747 (2026-12-09 18:00), LH 2726 (2026-12-10 01:00), HL 2710 (2026-12-10 03:00), HH 2745 (2026-12-10 08:00). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). The afternoon slide on S has not yet printed a confirmed swing, so the labeled sequence does not capture it. Close 2643.9 is -4.80% vs the 50-day and -6.49% vs the 200-day; RSI 37.54."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Breadth on S was a washout: 26 advancers against 474 decliners among the 500 largest US stocks (Swingfolio) and all eleven S&P 500 sectors closed down sharply (Investrade). Technology XLK -4.15% and semiconductors SMH -5.11% led the losses, with Materials XLB -3.92% and Industrials XLI -3.63%; Staples XLP -1.62% and Communications XLC -1.63% fell least (Swingfolio). Bespoke (quoted by Investrade): the S&P 500 has been below its 50-day for 28 straight sessions, the longest streak since a 47-day run ending 30 April 2025. One-session washout; neutral."
+   ],
+   [
+    "bear",
+    "The VIX closed 26.23, +26.5% from 20.73 (engine ^VIX fetch; Swingfolio; Vista, which calls it 'one of its biggest one-day jumps this year'). RVX for S was not yet published (22.24 on 9 December). A volatility expansion is a headwind for a session."
+   ],
+   [
+    "bear",
+    "ICE BofA US high-yield OAS widened 11bp to 3.76% on S from 3.65% on 9 December, and is 28bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run). Vista reports Oracle's debt insurance now costs more than the average junk bond's spread (no figure given). Small caps carry the most floating-rate and high-yield debt; widening spreads are a direct headwind."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Treasuries: sources put the 10-year close at 4.919% (-2bp, Investrade/Hammerstone), 4.929% (-0.8bp, Vista), 4.93% after touching 4.97% intraday (Swingfolio) and 4.91% (-5bp, Rio Times). The 2-year is disputed: 4.82% (+3bp) per Tokenpost against 4.767% (-2.3bp) at 3:57pm ET per Futunn; FRED's 2-year was 4.78% on 9 December. The $22bn 30-year auction stopped at 5.300% against 5.289% when-issued (a 1.1bp tail), bid-to-cover 2.57, indirects 70.78%, dealers 8.13% (Investrade). ZN=F +0.35% (engine fetch). RTY=F has no dominant rate driver in the 21-session regime (corr2Y -0.059, corr10Y +0.292, engine); the disputed 2-year leaves no clear signal. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The Fed hiked 25bp to 4.00-4.25% on Wednesday 9 December (12-0) with a dot plot showing two more hikes in 2027 (federalreserve.gov; news log 2026-12-10-3). After November CPI on S, futures priced about an 80% chance of another hike in January (Vista); Polymarket's January-hike odds rose to 71% from 67% (Tokenpost). Already in S's close; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "AAII's latest survey found (week ended 2 December: bulls 42.7%, bears 34.7%) is not at a contrarian extreme; the 10 December release could not be located, and CNN Fear & Greed could not be dated to S. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No small-cap-specific positioning or fund-flow figure dated at or before S was obtainable; Goldman's prime-brokerage percentiles are market-wide. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No earnings catalyst specific to the Russell 2000 was identified for S; Costco and Broadcom are large caps. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "November CPI on S: headline -0.1% m/m (prior +0.4%) and 3.7% y/y, core +0.2% m/m and 2.9% y/y, all in line with consensus; core y/y is up from 2.6% in September; energy -4.6% m/m, gasoline -8.6%, shelter +0.4% (Investrade; Vista; news log 2026-12-10-2). Initial jobless claims 193k vs 191k expected; continuing claims 1.661m vs 1.715m expected. The November federal deficit was $183bn and the fiscal year-to-date deficit $587bn, +28% y/y (Investrade). Claims slightly above consensus but continuing claims lower; mixed. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "StoneX's note dated 1 December puts the strongest S&P futures December gains from around the 17th trading day (carried from earlier boards, not re-verified on S). S is December's 8th session; the 5-session window ends 17 December (13th) and the 10-session window ends 24 December (18th). Neutral."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The dollar index rose to a 21-month high: DXY 105.5 (+0.9%, Investrade), 105.74 (+1.04%, Swingfolio), 105.70 (+1.00%, Rio Times); EUR/USD fell more than 1% to 1.0765, its lowest since April 2025, and USD/JPY was 161.67 (+0.64) (Investrade). Political.org says the yen's slide is 'raising intervention concerns in Tokyo'. DX-Y.NYB closed 105.61, +0.91%, a new 252-session closing high (engine fetch). Bearish for a session in a liquidity squeeze."
    ],
    [
     "neu",
@@ -713,51 +713,51 @@
   "5": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed weekly read (structure.weekly): weekly CHOPPY - last labeled swings: HL 2902.3 (2026-07-27), HH 3079.9 (2026-08-17), LH 2888.7 (2026-11-02), LL 2578.9 (2026-11-16). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). Close 2643.9 is -4.80% vs the 50-day and -6.49% vs the 200-day; RSI 37.54."
+   ],
+   [
+    "bear",
+    "Breadth on S was a washout: 26 advancers against 474 decliners among the 500 largest US stocks (Swingfolio) and all eleven S&P 500 sectors closed down sharply (Investrade). Technology XLK -4.15% and semiconductors SMH -5.11% led the losses, with Materials XLB -3.92% and Industrials XLI -3.63%; Staples XLP -1.62% and Communications XLC -1.63% fell least (Swingfolio). Bespoke (quoted by Investrade): the S&P 500 has been below its 50-day for 28 straight sessions, the longest streak since a 47-day run ending 30 April 2025. Broad deterioration; bearish over the window."
+   ],
+   [
+    "bear",
+    "The VIX closed 26.23, +26.5% from 20.73 (engine ^VIX fetch; Swingfolio; Vista, which calls it 'one of its biggest one-day jumps this year'). Bearish over the window."
+   ],
+   [
+    "bear",
+    "ICE BofA US high-yield OAS widened 11bp to 3.76% on S from 3.65% on 9 December, and is 28bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run). Vista reports Oracle's debt insurance now costs more than the average junk bond's spread (no figure given). Bearish over the window."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Treasuries: sources put the 10-year close at 4.919% (-2bp, Investrade/Hammerstone), 4.929% (-0.8bp, Vista), 4.93% after touching 4.97% intraday (Swingfolio) and 4.91% (-5bp, Rio Times). The 2-year is disputed: 4.82% (+3bp) per Tokenpost against 4.767% (-2.3bp) at 3:57pm ET per Futunn; FRED's 2-year was 4.78% on 9 December. The $22bn 30-year auction stopped at 5.300% against 5.289% when-issued (a 1.1bp tail), bid-to-cover 2.57, indirects 70.78%, dealers 8.13% (Investrade). ZN=F +0.35% (engine fetch). Neutral."
+   ],
+   [
+    "bear",
+    "The Fed hiked 25bp to 4.00-4.25% on Wednesday 9 December (12-0) with a dot plot showing two more hikes in 2027 (federalreserve.gov; news log 2026-12-10-3). After November CPI on S, futures priced about an 80% chance of another hike in January (Vista); Polymarket's January-hike odds rose to 71% from 67% (Tokenpost). A January hike near fully priced raises small caps' borrowing costs; RTY=F's big-2Y-day correlation is -0.557 (engine). Bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "AAII's latest survey found (week ended 2 December: bulls 42.7%, bears 34.7%) is not at a contrarian extreme; the 10 December release could not be located, and CNN Fear & Greed could not be dated to S. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No small-cap positioning figure; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No small-cap earnings catalyst inside the window; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Ahead (Swingfolio, dated S): November PPI Tuesday 15 December 8:30am, import/export prices Thursday 17 December, monthly options expiry Friday 18 December. Micron reports 17 December (Vista, carried from the previous board, not re-verified). Horizons mature 11, 17 and 24 December. The Russell reconstitution after the close on 11 December (carried from earlier boards) is a dated flow event whose direction is not voted. Neutral."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "StoneX's note dated 1 December puts the strongest S&P futures December gains from around the 17th trading day (carried from earlier boards, not re-verified on S). S is December's 8th session; the 5-session window ends 17 December (13th) and the 10-session window ends 24 December (18th). Earlier boards' first-half/second-half December statistic for small caps (46% vs 84% positive, carried, not re-verified) points to a weaker first half; the window ends on the 13th session. Mild headwind."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The dollar index rose to a 21-month high: DXY 105.5 (+0.9%, Investrade), 105.74 (+1.04%, Swingfolio), 105.70 (+1.00%, Rio Times); EUR/USD fell more than 1% to 1.0765, its lowest since April 2025, and USD/JPY was 161.67 (+0.64) (Investrade). Political.org says the yen's slide is 'raising intervention concerns in Tokyo'. DX-Y.NYB closed 105.61, +0.91%, a new 252-session closing high (engine fetch). Dollar strength tightens conditions; bearish."
    ],
    [
     "neu",
@@ -767,51 +767,51 @@
   "10": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed weekly read (structure.weekly): weekly CHOPPY - last labeled swings: HL 2902.3 (2026-07-27), HH 3079.9 (2026-08-17), LH 2888.7 (2026-11-02), LL 2578.9 (2026-11-16). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). Close 2643.9 is -4.80% vs the 50-day and -6.49% vs the 200-day; RSI 37.54."
+   ],
+   [
+    "bear",
+    "Breadth on S was a washout: 26 advancers against 474 decliners among the 500 largest US stocks (Swingfolio) and all eleven S&P 500 sectors closed down sharply (Investrade). Technology XLK -4.15% and semiconductors SMH -5.11% led the losses, with Materials XLB -3.92% and Industrials XLI -3.63%; Staples XLP -1.62% and Communications XLC -1.63% fell least (Swingfolio). Bespoke (quoted by Investrade): the S&P 500 has been below its 50-day for 28 straight sessions, the longest streak since a 47-day run ending 30 April 2025. Bearish over two weeks."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The VIX closed 26.23, +26.5% from 20.73 (engine ^VIX fetch; Swingfolio; Vista, which calls it 'one of its biggest one-day jumps this year'). Neutral over two weeks."
+   ],
+   [
+    "bear",
+    "ICE BofA US high-yield OAS widened 11bp to 3.76% on S from 3.65% on 9 December, and is 28bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run). Vista reports Oracle's debt insurance now costs more than the average junk bond's spread (no figure given). Bearish over two weeks."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Treasuries: sources put the 10-year close at 4.919% (-2bp, Investrade/Hammerstone), 4.929% (-0.8bp, Vista), 4.93% after touching 4.97% intraday (Swingfolio) and 4.91% (-5bp, Rio Times). The 2-year is disputed: 4.82% (+3bp) per Tokenpost against 4.767% (-2.3bp) at 3:57pm ET per Futunn; FRED's 2-year was 4.78% on 9 December. The $22bn 30-year auction stopped at 5.300% against 5.289% when-issued (a 1.1bp tail), bid-to-cover 2.57, indirects 70.78%, dealers 8.13% (Investrade). ZN=F +0.35% (engine fetch). Neutral."
+   ],
+   [
+    "bear",
+    "The Fed hiked 25bp to 4.00-4.25% on Wednesday 9 December (12-0) with a dot plot showing two more hikes in 2027 (federalreserve.gov; news log 2026-12-10-3). After November CPI on S, futures priced about an 80% chance of another hike in January (Vista); Polymarket's January-hike odds rose to 71% from 67% (Tokenpost). Bearish over two weeks."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "AAII's latest survey found (week ended 2 December: bulls 42.7%, bears 34.7%) is not at a contrarian extreme; the 10 December release could not be located, and CNN Fear & Greed could not be dated to S. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No small-cap positioning figure; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No small-cap earnings catalyst inside the window; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Ahead (Swingfolio, dated S): November PPI Tuesday 15 December 8:30am, import/export prices Thursday 17 December, monthly options expiry Friday 18 December. Micron reports 17 December (Vista, carried from the previous board, not re-verified). Horizons mature 11, 17 and 24 December. Neutral."
+   ],
+   [
+    "bull",
+    "StoneX's note dated 1 December puts the strongest S&P futures December gains from around the 17th trading day (carried from earlier boards, not re-verified on S). S is December's 8th session; the 5-session window ends 17 December (13th) and the 10-session window ends 24 December (18th). The window reaches into the second half of December that the carried statistic favors; mild tailwind."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "The dollar index rose to a 21-month high: DXY 105.5 (+0.9%, Investrade), 105.74 (+1.04%, Swingfolio), 105.70 (+1.00%, Rio Times); EUR/USD fell more than 1% to 1.0765, its lowest since April 2025, and USD/JPY was 161.67 (+0.64) (Investrade). Political.org says the yen's slide is 'raising intervention concerns in Tokyo'. DX-Y.NYB closed 105.61, +0.91%, a new 252-session closing high (engine fetch). Small caps are domestically focused, limiting the translation drag; neutral over two weeks."
    ],
    [
     "neu",
@@ -823,51 +823,51 @@
   "1": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LL 26310 (2026-12-09 16:00), HH 27058 (2026-12-09 18:00), HL 26486.75 (2026-12-10 03:00), LH 27030.75 (2026-12-10 09:00). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). The afternoon slide on S has not yet printed a confirmed swing, so the labeled sequence does not capture it. Close 25788 is -9.57% vs the 50-day and -8.93% vs the 200-day; RSI 38.36."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Breadth on S was a washout: 26 advancers against 474 decliners among the 500 largest US stocks (Swingfolio) and all eleven S&P 500 sectors closed down sharply (Investrade). Technology XLK -4.15% and semiconductors SMH -5.11% led the losses, with Materials XLB -3.92% and Industrials XLI -3.63%; Staples XLP -1.62% and Communications XLC -1.63% fell least (Swingfolio). Bespoke (quoted by Investrade): the S&P 500 has been below its 50-day for 28 straight sessions, the longest streak since a 47-day run ending 30 April 2025. Tech led the decline; a washout day can exhaust as easily as extend for one session. Neutral."
+   ],
+   [
+    "bear",
+    "The VXN closed 34.14 on S, up from 28.87 on 9 December (engine ^VXN fetch). The VIX closed 26.23, +26.5% from 20.73 (engine ^VIX fetch; Swingfolio; Vista, which calls it 'one of its biggest one-day jumps this year'). Nasdaq implied volatility above 34 is an expansion that tends to persist; a headwind. No percentile, so volRegime stays 0."
+   ],
+   [
+    "bear",
+    "ICE BofA US high-yield OAS widened 11bp to 3.76% on S from 3.65% on 9 December, and is 28bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run). Vista reports Oracle's debt insurance now costs more than the average junk bond's spread (no figure given). AI-linked credit (Oracle's CDS, Nscale's stalled financing) is the transmission channel for this selloff; bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Treasuries: sources put the 10-year close at 4.919% (-2bp, Investrade/Hammerstone), 4.929% (-0.8bp, Vista), 4.93% after touching 4.97% intraday (Swingfolio) and 4.91% (-5bp, Rio Times). The 2-year is disputed: 4.82% (+3bp) per Tokenpost against 4.767% (-2.3bp) at 3:57pm ET per Futunn; FRED's 2-year was 4.78% on 9 December. The $22bn 30-year auction stopped at 5.300% against 5.289% when-issued (a 1.1bp tail), bid-to-cover 2.57, indirects 70.78%, dealers 8.13% (Investrade). ZN=F +0.35% (engine fetch). NQ=F's 21-session correlation with the 10-year is +0.475 (engine), so lower yields on a risk-off day are not a tailwind; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The Fed hiked 25bp to 4.00-4.25% on Wednesday 9 December (12-0) with a dot plot showing two more hikes in 2027 (federalreserve.gov; news log 2026-12-10-3). After November CPI on S, futures priced about an 80% chance of another hike in January (Vista); Polymarket's January-hike odds rose to 71% from 67% (Tokenpost). Already in S's close; neutral for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "AAII's latest survey found (week ended 2 December: bulls 42.7%, bears 34.7%) is not at a contrarian extreme; the 10 December release could not be located, and CNN Fear & Greed could not be dated to S. No Nasdaq-specific sentiment gauge dated S; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Goldman Sachs Prime Brokerage, published 8 December for 27 November-3 December (via Tickmill): overall net leverage 71.4%, 8th percentile of the past year; US fundamental long/short gross leverage 203.0%, 3rd percentile; US TMT net buying +1.4 SD; hedge funds net buyers of US equities for the first time in a month while still adding ETF shorts. TMT was the one area of net buying, so tech holds the freshest longs to shake out, against light overall leverage; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The AI-financing scare drove the session: Nvidia-backed Nscale said it is ramping down construction of its West Virginia campus while it seeks financing (expected to close in Q1 2027), scrapped its $1.65bn Anyscale deal and had not finalized an Nvidia guarantee (Political.org; news log 2026-12-10-1). Nvidia fell 5.46% to $125.57 after its delayed 10-Q flagged possible 'material' export-law penalties and SEC/DOJ probes; AMD -6.94%, Intel -7.42%, Micron -3.97%, Nebius -9.87%, CoreWeave -6.41%, Caterpillar -7.77% (Swingfolio; Investrade). Broadcom rose 1.99% after beating and lifting its FY27 AI revenue outlook by $10bn to $125bn; Adobe fell 1.96% on a weak FY27 guide (Swingfolio; Investrade). Nvidia's disclosures and the neocloud scare against Broadcom's AI raise; two-sided for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "November CPI on S: headline -0.1% m/m (prior +0.4%) and 3.7% y/y, core +0.2% m/m and 2.9% y/y, all in line with consensus; core y/y is up from 2.6% in September; energy -4.6% m/m, gasoline -8.6%, shelter +0.4% (Investrade; Vista; news log 2026-12-10-2). Initial jobless claims 193k vs 191k expected; continuing claims 1.661m vs 1.715m expected. The November federal deficit was $183bn and the fiscal year-to-date deficit $587bn, +28% y/y (Investrade). Already priced; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "StoneX's note dated 1 December puts the strongest S&P futures December gains from around the 17th trading day (carried from earlier boards, not re-verified on S). S is December's 8th session; the 5-session window ends 17 December (13th) and the 10-session window ends 24 December (18th). Neutral."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The dollar index rose to a 21-month high: DXY 105.5 (+0.9%, Investrade), 105.74 (+1.04%, Swingfolio), 105.70 (+1.00%, Rio Times); EUR/USD fell more than 1% to 1.0765, its lowest since April 2025, and USD/JPY was 161.67 (+0.64) (Investrade). Political.org says the yen's slide is 'raising intervention concerns in Tokyo'. DX-Y.NYB closed 105.61, +0.91%, a new 252-session closing high (engine fetch). Gold quotes for S differ by contract and source: February futures $3,745.80 (-1.47%, Investrade), $3,710.70 (-2.40%, Swingfolio), $3,713.10 (-2.33%, Vista), spot about $3,703 (-3.15%, Rio Times); GC=F closed 3670.1, -3.38% (engine fetch). Silver fell 3.4% (Investrade, March) to 8.6% (Rio Times); GLD -4.13% (Rio Times). Bitcoin fell about 5% to roughly $47,300-47,500 (Swingfolio; Vista; Investrade). Crypto and precious metals fell with tech - a liquidity squeeze; bearish for a session."
    ],
    [
     "neu",
@@ -877,51 +877,51 @@
   "5": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed weekly read (structure.weekly): weekly CHOPPY - last labeled swings: LH 30343 (2026-08-17), HL 28763.75 (2026-09-14), HH 31616.5 (2026-10-05), LL 24976.5 (2026-11-16). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). Close 25788 is -9.57% vs the 50-day and -8.93% vs the 200-day; RSI 38.36."
+   ],
+   [
+    "bear",
+    "Breadth on S was a washout: 26 advancers against 474 decliners among the 500 largest US stocks (Swingfolio) and all eleven S&P 500 sectors closed down sharply (Investrade). Technology XLK -4.15% and semiconductors SMH -5.11% led the losses, with Materials XLB -3.92% and Industrials XLI -3.63%; Staples XLP -1.62% and Communications XLC -1.63% fell least (Swingfolio). Bespoke (quoted by Investrade): the S&P 500 has been below its 50-day for 28 straight sessions, the longest streak since a 47-day run ending 30 April 2025. Tech and semis were the weakest groups in a 95%-decliner tape; bearish over the window."
+   ],
+   [
+    "bear",
+    "The VXN closed 34.14 on S, up from 28.87 on 9 December (engine ^VXN fetch). A higher volatility regime with a share unlock and PPI ahead; bearish."
+   ],
+   [
+    "bear",
+    "ICE BofA US high-yield OAS widened 11bp to 3.76% on S from 3.65% on 9 December, and is 28bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run). Vista reports Oracle's debt insurance now costs more than the average junk bond's spread (no figure given). AI-capex financing stress sits directly on the index's largest constituents; bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Treasuries: sources put the 10-year close at 4.919% (-2bp, Investrade/Hammerstone), 4.929% (-0.8bp, Vista), 4.93% after touching 4.97% intraday (Swingfolio) and 4.91% (-5bp, Rio Times). The 2-year is disputed: 4.82% (+3bp) per Tokenpost against 4.767% (-2.3bp) at 3:57pm ET per Futunn; FRED's 2-year was 4.78% on 9 December. The $22bn 30-year auction stopped at 5.300% against 5.289% when-issued (a 1.1bp tail), bid-to-cover 2.57, indirects 70.78%, dealers 8.13% (Investrade). ZN=F +0.35% (engine fetch). Neutral."
+   ],
+   [
+    "bear",
+    "The Fed hiked 25bp to 4.00-4.25% on Wednesday 9 December (12-0) with a dot plot showing two more hikes in 2027 (federalreserve.gov; news log 2026-12-10-3). After November CPI on S, futures priced about an 80% chance of another hike in January (Vista); Polymarket's January-hike odds rose to 71% from 67% (Tokenpost). Long-duration growth stocks are most exposed to a Fed still hiking; NQ=F's big-2Y-day correlation is -0.605 (engine). Bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "AAII's latest survey found (week ended 2 December: bulls 42.7%, bears 34.7%) is not at a contrarian extreme; the 10 December release could not be located, and CNN Fear & Greed could not be dated to S. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Goldman Sachs Prime Brokerage, published 8 December for 27 November-3 December (via Tickmill): overall net leverage 71.4%, 8th percentile of the past year; US fundamental long/short gross leverage 203.0%, 3rd percentile; US TMT net buying +1.4 SD; hedge funds net buyers of US equities for the first time in a month while still adding ETF shorts. Fresh TMT buying (+1.4 SD) cuts against the light overall leverage; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The AI-financing scare drove the session: Nvidia-backed Nscale said it is ramping down construction of its West Virginia campus while it seeks financing (expected to close in Q1 2027), scrapped its $1.65bn Anyscale deal and had not finalized an Nvidia guarantee (Political.org; news log 2026-12-10-1). Nvidia fell 5.46% to $125.57 after its delayed 10-Q flagged possible 'material' export-law penalties and SEC/DOJ probes; AMD -6.94%, Intel -7.42%, Micron -3.97%, Nebius -9.87%, CoreWeave -6.41%, Caterpillar -7.77% (Swingfolio; Investrade). Broadcom rose 1.99% after beating and lifting its FY27 AI revenue outlook by $10bn to $125bn; Adobe fell 1.96% on a weak FY27 guide (Swingfolio; Investrade). Micron reports 17 December (carried), likely after the 5-session cells settle; neutral."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "Vista notes about 303m Anthropic shares (~21% of float) become eligible for sale on 15 December. Ahead (Swingfolio, dated S): November PPI Tuesday 15 December 8:30am, import/export prices Thursday 17 December, monthly options expiry Friday 18 December. Micron reports 17 December (Vista, carried from the previous board, not re-verified). Horizons mature 11, 17 and 24 December. The unlock is a dated supply event in an AI name directly tied to the Nscale story; a headwind over the window."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "StoneX's note dated 1 December puts the strongest S&P futures December gains from around the 17th trading day (carried from earlier boards, not re-verified on S). S is December's 8th session; the 5-session window ends 17 December (13th) and the 10-session window ends 24 December (18th). Window ends before the seasonal strong stretch; mild headwind (carried statistic)."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The dollar index rose to a 21-month high: DXY 105.5 (+0.9%, Investrade), 105.74 (+1.04%, Swingfolio), 105.70 (+1.00%, Rio Times); EUR/USD fell more than 1% to 1.0765, its lowest since April 2025, and USD/JPY was 161.67 (+0.64) (Investrade). Political.org says the yen's slide is 'raising intervention concerns in Tokyo'. DX-Y.NYB closed 105.61, +0.91%, a new 252-session closing high (engine fetch). A 21-month dollar high weighs on multinational tech earnings translation and tightens conditions; bearish."
    ],
    [
     "neu",
@@ -931,51 +931,51 @@
   "10": [
    [
     "neu",
-    "TODO: fill in before publish"
+    "The computed weekly read (structure.weekly): weekly CHOPPY - last labeled swings: LH 30343 (2026-08-17), HL 28763.75 (2026-09-14), HH 31616.5 (2026-10-05), LL 24976.5 (2026-11-16). No consistent run of higher or lower swings, so neutral (category 13 carries the same choppy read at weight 3). Close 25788 is -9.57% vs the 50-day and -8.93% vs the 200-day; RSI 38.36."
+   ],
+   [
+    "bear",
+    "Breadth on S was a washout: 26 advancers against 474 decliners among the 500 largest US stocks (Swingfolio) and all eleven S&P 500 sectors closed down sharply (Investrade). Technology XLK -4.15% and semiconductors SMH -5.11% led the losses, with Materials XLB -3.92% and Industrials XLI -3.63%; Staples XLP -1.62% and Communications XLC -1.63% fell least (Swingfolio). Bespoke (quoted by Investrade): the S&P 500 has been below its 50-day for 28 straight sessions, the longest streak since a 47-day run ending 30 April 2025. Leadership is broken in the index's own heavyweights; bearish over two weeks."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The VXN closed 34.14 on S, up from 28.87 on 9 December (engine ^VXN fetch). Mean reversion within two weeks is plausible; neutral."
+   ],
+   [
+    "bear",
+    "ICE BofA US high-yield OAS widened 11bp to 3.76% on S from 3.65% on 9 December, and is 28bp wider than 3.48% on 3 December (FRED BAMLH0A0HYM2, read this run). Vista reports Oracle's debt insurance now costs more than the average junk bond's spread (no figure given). Persistent widening since 3 December; bearish over two weeks."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Treasuries: sources put the 10-year close at 4.919% (-2bp, Investrade/Hammerstone), 4.929% (-0.8bp, Vista), 4.93% after touching 4.97% intraday (Swingfolio) and 4.91% (-5bp, Rio Times). The 2-year is disputed: 4.82% (+3bp) per Tokenpost against 4.767% (-2.3bp) at 3:57pm ET per Futunn; FRED's 2-year was 4.78% on 9 December. The $22bn 30-year auction stopped at 5.300% against 5.289% when-issued (a 1.1bp tail), bid-to-cover 2.57, indirects 70.78%, dealers 8.13% (Investrade). ZN=F +0.35% (engine fetch). Neutral."
+   ],
+   [
+    "bear",
+    "The Fed hiked 25bp to 4.00-4.25% on Wednesday 9 December (12-0) with a dot plot showing two more hikes in 2027 (federalreserve.gov; news log 2026-12-10-3). After November CPI on S, futures priced about an 80% chance of another hike in January (Vista); Polymarket's January-hike odds rose to 71% from 67% (Tokenpost). Bearish over two weeks."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "AAII's latest survey found (week ended 2 December: bulls 42.7%, bears 34.7%) is not at a contrarian extreme; the 10 December release could not be located, and CNN Fear & Greed could not be dated to S. Neutral."
+   ],
+   [
+    "bull",
+    "Goldman Sachs Prime Brokerage, published 8 December for 27 November-3 December (via Tickmill): overall net leverage 71.4%, 8th percentile of the past year; US fundamental long/short gross leverage 203.0%, 3rd percentile; US TMT net buying +1.4 SD; hedge funds net buyers of US equities for the first time in a month while still adding ETF shorts. Gross leverage at the 3rd percentile limits forced deleveraging over two weeks; a modest support."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The AI-financing scare drove the session: Nvidia-backed Nscale said it is ramping down construction of its West Virginia campus while it seeks financing (expected to close in Q1 2027), scrapped its $1.65bn Anyscale deal and had not finalized an Nvidia guarantee (Political.org; news log 2026-12-10-1). Nvidia fell 5.46% to $125.57 after its delayed 10-Q flagged possible 'material' export-law penalties and SEC/DOJ probes; AMD -6.94%, Intel -7.42%, Micron -3.97%, Nebius -9.87%, CoreWeave -6.41%, Caterpillar -7.77% (Swingfolio; Investrade). Broadcom rose 1.99% after beating and lifting its FY27 AI revenue outlook by $10bn to $125bn; Adobe fell 1.96% on a weak FY27 guide (Swingfolio; Investrade). Micron (17 December, carried) lands inside the window with unknown direction; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Ahead (Swingfolio, dated S): November PPI Tuesday 15 December 8:30am, import/export prices Thursday 17 December, monthly options expiry Friday 18 December. Micron reports 17 December (Vista, carried from the previous board, not re-verified). Horizons mature 11, 17 and 24 December. Neutral over two weeks."
+   ],
+   [
+    "bull",
+    "StoneX's note dated 1 December puts the strongest S&P futures December gains from around the 17th trading day (carried from earlier boards, not re-verified on S). S is December's 8th session; the 5-session window ends 17 December (13th) and the 10-session window ends 24 December (18th). Window reaches two sessions into the strong stretch; mild tailwind (carried)."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "The dollar index rose to a 21-month high: DXY 105.5 (+0.9%, Investrade), 105.74 (+1.04%, Swingfolio), 105.70 (+1.00%, Rio Times); EUR/USD fell more than 1% to 1.0765, its lowest since April 2025, and USD/JPY was 161.67 (+0.64) (Investrade). Political.org says the yen's slide is 'raising intervention concerns in Tokyo'. DX-Y.NYB closed 105.61, +0.91%, a new 252-session closing high (engine fetch). Neutral over two weeks."
    ],
    [
     "neu",
