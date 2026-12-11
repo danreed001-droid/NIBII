@@ -1446,6 +1446,90 @@
    ],
    "coming": [],
    "by": "script"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Stocks sink 2.9%",
+   "tape": [
+    {
+     "t": "SPY",
+     "n": "S&P 500",
+     "pct": -0.0293,
+     "close": 703.5
+    },
+    {
+     "t": "QQQ",
+     "n": "Nasdaq-100",
+     "pct": -0.0323
+    },
+    {
+     "t": "RSP",
+     "n": "Equal-weight S&P",
+     "pct": -0.0275
+    }
+   ],
+   "facts": [
+    "SPY is 9.7% under its 1-year high (Tue Oct 6, 2026).",
+    "29 of 503 S&P 500 stocks rose."
+   ],
+   "up": [
+    {
+     "t": "SKYD",
+     "n": "Skydance",
+     "pct": 0.0744
+    },
+    {
+     "t": "CPRT",
+     "n": "Copart",
+     "pct": 0.0448
+    },
+    {
+     "t": "AZO",
+     "n": "AutoZone",
+     "pct": 0.0265
+    }
+   ],
+   "down": [
+    {
+     "t": "CIEN",
+     "n": "Ciena",
+     "pct": -0.1161
+    },
+    {
+     "t": "URI",
+     "n": "United Rentals",
+     "pct": -0.1024
+    },
+    {
+     "t": "AMAT",
+     "n": "Applied Materials",
+     "pct": -0.0892
+    }
+   ],
+   "headlines": [
+    {
+     "src": "AP News",
+     "t": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYktIUm56NkhtckVsbk5fRUZqSHo1d1dXMjZ0dUxSdDMzNkJZNGdqU2xYRjV0dlRWMW5OVS1CcjVwT2E1Z0hyWkdyOHRTNVJQWUJkdGw4WTI5ZFhZbzQ1dDVqU19lazgwSjl6VmljbEFrN0tJUW0zeUtKdDB6aG5lelFoSFNvb0tZWUtQS2szOHZYZw?oc=5"
+    },
+    {
+     "src": "Kiplinger",
+     "t": "Dow Drops 1,586 Points as Rate Hike, AI Questions Abound: Stock Market Today",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFFLMFdzUzhtTnVxckhPTko5NU4yOU1rTVFlUFdoWUJqLVplLXdrdG9rY0FudzRXN3JobDM0WlJfQWdQbEY4SG1IcHZyNHQ0LWhHT1lndzFRTTAwbFFUcks5SGYtVUVOVEZTVnR3aF84NUM0VEJoZUs5aEtQZGota014V3ZST2JFRkx3dXd1N2xfTmRCMnNrWHF2R0pHOXFQRnlVdjVqcHY2eEpJWU5DOTB0ODA4U2ww?oc=5"
+    },
+    {
+     "src": "Bloomberg.com",
+     "t": "Here’s What Wall Street Is Saying About the Stock Selloff",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN2FoSm9hc1R3Wl9malpOcDhJdmFVbnhpd0MzWExaa0tCME1NeVVLd3hoSHlHenVyLXpERUlKZlFyQng1UWpkY2cwejBDeDRIdGd1eXBxeU1DZHlwcTc1YVNpc083aXZRS3JsbE5NMkFweUZsSFhlRU5xRk05bFI2Q2JkcHIzOTFsSGFad0lEeWZmd2V1eTFhM2RUbDBTUUhxUGJHbFJXd1BxOGF4MWtHZw?oc=5"
+    },
+    {
+     "src": "Yahoo Finance",
+     "t": "Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS0dyVGJVVEdHdENCQ002S1ZWMGN4M2ZVXy1JWDZpRDkwSDJhbDJ4bGZ6Z09JSjBlTE9fODJHTzhXNVRHMG5tM3pxU013RVlJeG1HYmM4RDBxWnBxeERpN1F5b29WWjJveEZFS0thVDk0SHc5aHRnNEJJczNWMHlqSEg3dTNLLTU5RnFYSFBYcVVwMWc?oc=5"
+    }
+   ],
+   "coming": [],
+   "by": "script"
   }
  ],
  "about": "Today's story on the scanner page (docs/scanner.html), built each weekday evening by scripts/story_build.py from the scanner's prices (docs/ohlc.json), the saved news headlines (data/headlines_log.json) and the exchange and Fed calendars - no AI writing. Oldest first, the last 60 sessions. Information only: never part of the plan."

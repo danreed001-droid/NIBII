@@ -1,6 +1,6 @@
 {
  "about": "Major market events since 2000 and SPY's move that day and over the next 21 sessions (mtl/events.py). Curated through Oct 2026; new ones are added nightly by scripts/major_events.py. Information only.",
- "updated": "2026-12-10T02:59:39+00:00",
+ "updated": "2026-12-11T03:28:08+00:00",
  "events": [
   {
    "d": "2000-03-10",
@@ -708,7 +708,7 @@
    },
    "bonds": {
     "day": 0.0294,
-    "month": 0.2014
+    "month": 0.2013
    },
    "plan": {
     "day": 0.0294,
@@ -1170,7 +1170,7 @@
    },
    "bonds": {
     "day": -0.0167,
-    "month": -0.042
+    "month": -0.0419
    },
    "plan": {
     "day": 0.0258,
@@ -1694,7 +1694,7 @@
     "month": -0.0053
    },
    "bonds": {
-    "day": 0.0095,
+    "day": 0.0094,
     "month": -0.0111
    },
    "plan": {
@@ -3442,6 +3442,27 @@
    },
    "plan": {
     "day": -0.0079,
+    "month": null
+   }
+  },
+  {
+   "d": "2026-12-10",
+   "what": "S&P 500 −2.9% in a day: US stock futures turned sharply lower after Nvidia-backed Nscale halted construction of its flagship West Virginia data center, dropped a planned IPO and flagged delays securing an Nvidia financial backstop, reviving AI-funding fears. Nvidia filed its delayed quarterly report (flags possible 'material' export-law fines, cut Huang's salary to $1) (news log)",
+   "src": "auto: big move",
+   "day": -0.0293,
+   "month": null,
+   "type": "Big down day",
+   "trend": "below",
+   "gold": {
+    "day": -0.0413,
+    "month": null
+   },
+   "bonds": {
+    "day": 0.0059,
+    "month": null
+   },
+   "plan": {
+    "day": 0.0033,
     "month": null
    }
   }
