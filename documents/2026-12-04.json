@@ -522,8 +522,8 @@
        null
       ]
      ],
-     "maturityClose": 7021.75,
-     "ret": -0.038149,
+     "maturityClose": 7016.5,
+     "ret": -0.038869,
      "correct": false,
      "shadowCorrect": true,
      "preReversionCorrect": false,
@@ -2599,8 +2599,8 @@
        null
       ]
      ],
-     "maturityClose": 106.765625,
-     "ret": 0.007966,
+     "maturityClose": 106.734375,
+     "ret": 0.007671,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5201,8 +5201,8 @@
        true
       ]
      ],
-     "maturityClose": 3683.39990234375,
-     "ret": -0.035784,
+     "maturityClose": 3701.89990234375,
+     "ret": -0.030942,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7192,7 +7192,7 @@
       [
        "bull",
        "The computed weekly read: structure.weekly is UPTREND, no last break recorded; latest swings HL low 98.6 (2026-09-08T00:00); HH high 102.95 (2026-10-12T00:00); HL low 101.1 (2026-11-02T00:00). Higher weekly highs and lows since September; the index is +2.27% versus its 50-day (102.62).",
-       true
+       false
       ],
       [
        "neu",
@@ -7217,7 +7217,7 @@
       [
        "bull",
        "After the payrolls print CME FedWatch put a 25bp hike on 9 December at 96.9% and 50bp at 3.1% (InvestingCube, S); Newsquawk's settlement wrap has 25.8bp priced for December (from 26.7bp) and cumulative tightening through next September pared to about 81.5bp from about 90.5bp pre-data. A hike inside the window supports the dollar.",
-       true
+       false
       ],
       [
        "bear",
@@ -7252,14 +7252,14 @@
       [
        "bull",
        "Weekly structure is uptrend - last labeled swings: HL/HL/HH/HL.",
-       true
+       false
       ]
      ],
-     "maturityClose": 105.5790023803711,
-     "ret": 0.006041,
-     "correct": false,
-     "shadowCorrect": true,
-     "preReversionCorrect": false,
+     "maturityClose": 105.38500213623047,
+     "ret": 0.004193,
+     "correct": true,
+     "shadowCorrect": false,
+     "preReversionCorrect": true,
      "settlementNote": "graded against DX-Y.NYB",
      "provisional": true
     },
@@ -9356,8 +9356,8 @@
        null
       ]
      ],
-     "maturityClose": 2643.39990234375,
-     "ret": -0.047183,
+     "maturityClose": 2641.699951171875,
+     "ret": -0.047796,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11364,8 +11364,8 @@
        null
       ]
      ],
-     "maturityClose": 25815.5,
-     "ret": -0.041207,
+     "maturityClose": 25789.0,
+     "ret": -0.042191,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
