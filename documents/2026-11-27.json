@@ -587,8 +587,8 @@
        false
       ]
      ],
-     "maturityClose": 7002.25,
-     "ret": -0.04187,
+     "maturityClose": 7011.25,
+     "ret": -0.040639,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -2651,8 +2651,8 @@
        null
       ]
      ],
-     "maturityClose": 106.75,
-     "ret": 0.002053,
+     "maturityClose": 106.78125,
+     "ret": 0.002347,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5256,8 +5256,8 @@
        false
       ]
      ],
-     "maturityClose": 3734.60009765625,
-     "ret": 0.018018,
+     "maturityClose": 3744.300048828125,
+     "ret": 0.020662,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -7357,8 +7357,8 @@
        true
       ]
      ],
-     "maturityClose": 105.08699798583984,
-     "ret": 0.010316,
+     "maturityClose": 105.1510009765625,
+     "ret": 0.010931,
      "correct": true,
      "shadowCorrect": true,
      "preReversionCorrect": true,
@@ -9458,8 +9458,8 @@
        null
       ]
      ],
-     "maturityClose": 2636.199951171875,
-     "ret": -0.042913,
+     "maturityClose": 2638.10009765625,
+     "ret": -0.042223,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11403,22 +11403,22 @@
       [
        "bear",
        "Same reading as at five sessions and it carries further. structure.weekly is choppy, the most recent labelled weekly swing is a higher high at 31616.50 dated 5 October - nearly eight weeks before S - and the close at 26765.00 is 15.35% below it and below the July lower low at 27201.50, so price has traded through the structure the label describes. The close is 8.28% below a falling 50-day, 5.17% below the 200-day and 14.99% below the 252-session closing high of 31483.25, the deepest discount to both long averages of any asset here; the SOX remains 37.2% below its 22 June record close. Over ten sessions the moving-average read matters more than the unregistered hourly break that turned the 1-session vote neutral. Category 13 is neutral at weight 3 on the choppy computed state, so this judgment read is the only trend input in the cell. Bear.",
-       true
+       false
       ],
       [
        "bear",
        "Over ten sessions the medium-term breadth damage is the more informative reading and it is specific to this index. The Nasdaq has logged 64 consecutive sessions of net new 52-week lows, described as the longest such streak since 2022 - a single-source claim from a Sunday recap describing S and flagged in nullInputs, used because it is dated and specific. The SOX is 37.2% below its 22 June record close despite a 9.3% week. Nvidia, the largest weight, added 0.80% on a 2.61% index session and is roughly 30% to 37% below its October record. Across the broad market roughly 42% of members are above their 50-day and about 41% above their 200-day. The contrarian reading of a washout is voted in category 7; this category reports the structure, and the structure is a 64-session run of new lows with the index's largest constituent still a third off its high. A 10-day negative. Bear.",
-       true
+       false
       ],
       [
        "bear",
        "The window contains exactly the events the week's volatility compression was priced without, and this index's own gauge never fully joined the compression. Inside the 10-session window: the FOMC decision at 2:00pm on 9 December with new economic projections and a press conference, November CPI at 8:30am on 10 December, and Broadcom and Adobe after the close on the 9th - an AI-capex print landing about two hours after the Fed. Against that, the VIX at 23.81 is down 33.7% on the week and VVIX has fallen to 107.8 from 138.0, while theweekendspread's intraday read had the VXN-VIX spread near 10.2 - which it describes as the widest of the last 60 days, with Nasdaq protection priced roughly 40% above broad protection (single-source and not treated as a documented extreme, which is why volRegime stays 0). Broad volatility at a one-month low going into a Fed decision, a CPI print and the quarter's biggest semiconductor report, while Nasdaq-specific protection stays expensive, is a 10-day negative. Bear.",
-       true
+       false
       ],
       [
        "bear",
        "Credit is a clear ten-session negative here. The most recent dated high-yield spread is 3.72% on 24 November against 3.20% on 12 November - 52 basis points of widening in two weeks - with no observation taken after the week's 6.68% Composite rally, so the series has not had the chance to confirm it. On the session high yield moved 0.12% to 0.16% against a 2.61% index gain. And the one dated issuer-level credit fact in this window is a negative on the index's largest weight that remains unresolved as of S: S&P Global placed NVIDIA's AA rating on CreditWatch Negative on 25 November. The window also contains three coupon auctions and a CPI print, all of which price the curve this index's valuation discounts against. Bear.",
-       true
+       false
       ],
       [
        "neu",
@@ -11428,7 +11428,7 @@
       [
        "bear",
        "The decision falls inside this window and this index carries it most directly. The FOMC meets 8-9 December with the statement at 2:00pm on the 9th, new economic projections and a press conference; a 25bp hike from the 3.75%-4.00% range is priced at 97.4% on CME FedWatch; November CPI lands at 8:30am on 10 December. The hike is in the price - the projection set and the press conference are not, and the backdrop is October core PCE at 3.3% year-on-year, headline at 3.8%, Q3 GDP at 4.3% annualised, a governor open to 50bp and a further increase reported as expected in January. This is the longest-duration index on the board at a 2-year beta of -0.1347, trading 14.99% below its 252-session closing high. A 10-day negative. Bear.",
-       true
+       false
       ],
       [
        "neu",
@@ -11448,7 +11448,7 @@
       [
        "bear",
        "The window is the densest event block of the quarter and it lands on the index with the most to lose from each element. Inside it: ISM Manufacturing and JOLTS (1 December), the November employment report (4 December), a 3-year note auction (7 December), a 10-year reopening (8 December), the FOMC decision with new projections (9 December), November CPI (10 December), a 30-year reopening (10 December), and Broadcom and Adobe after the close on the 9th. Four first-tier macro events, three coupon auctions and the quarter's biggest semiconductor report in ten sessions, for an index 14.99% below its 252-session closing high with a 2-year beta of -0.1347 and a hike 97.4% priced. This is voted as a negative rather than neutral because none of those events can ease the policy path and each is a potential repricing. Bear.",
-       true
+       false
       ],
       [
        "bull",
@@ -11466,11 +11466,11 @@
        null
       ]
      ],
-     "maturityClose": 25718.75,
-     "ret": -0.03909,
-     "correct": true,
-     "shadowCorrect": true,
-     "preReversionCorrect": true,
+     "maturityClose": 25798.75,
+     "ret": -0.036101,
+     "correct": false,
+     "shadowCorrect": false,
+     "preReversionCorrect": false,
      "settlementNote": "graded against NQ=F",
      "provisional": true
     }

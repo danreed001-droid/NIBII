@@ -522,8 +522,8 @@
        null
       ]
      ],
-     "maturityClose": 7002.25,
-     "ret": -0.040821,
+     "maturityClose": 7011.25,
+     "ret": -0.039588,
      "correct": false,
      "shadowCorrect": true,
      "preReversionCorrect": false,
@@ -2566,7 +2566,7 @@
       [
        "bull",
        "ZN=F is 1.65% above its 252-session closing low (104.2031) and roughly three hikes remain priced through next September (Newsquawk): the hawkish case is heavily discounted, and S showed how quickly a data miss unwinds it.",
-       false
+       true
       ],
       [
        "neu",
@@ -2599,8 +2599,8 @@
        null
       ]
      ],
-     "maturityClose": 106.75,
-     "ret": 0.007818,
+     "maturityClose": 106.78125,
+     "ret": 0.008113,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5138,7 +5138,7 @@
       [
        "bear",
        "The computed weekly read: structure.weekly is DOWNTREND, no last break recorded; latest swings LL low 3955.4 (2026-06-29T00:00); LH high 4755 (2026-08-24T00:00); LH high 4157.7 (2026-11-09T00:00). Lower weekly highs at 4755.0 and 4157.7; GC=F at 3820.1 is -4.12% versus the 50-day (3984.45) and -12.86% versus the 200-day (4383.96). Two up days in three do not break the weekly sequence.",
-       true
+       false
       ],
       [
        "neu",
@@ -5163,7 +5163,7 @@
       [
        "bear",
        "After the payrolls print CME FedWatch put a 25bp hike on 9 December at 96.9% and 50bp at 3.1% (InvestingCube, S); Newsquawk's settlement wrap has 25.8bp priced for December (from 26.7bp) and cumulative tightening through next September pared to about 81.5bp from about 90.5bp pre-data. A hike inside this window raises the opportunity cost of holding gold.",
-       true
+       false
       ],
       [
        "neu",
@@ -5173,7 +5173,7 @@
       [
        "bear",
        "Global gold ETFs lost about 20.7 tonnes in the week to 20 November (World Gold Council), the largest weekly outflow since June; nothing fresher was obtainable at or before S. The latest dated flow series is one-directional.",
-       true
+       false
       ],
       [
        "neu",
@@ -5198,11 +5198,11 @@
       [
        "bear",
        "Weekly structure is downtrend - last labeled swings: LH/LL/LH/LH.",
-       true
+       false
       ]
      ],
-     "maturityClose": 3734.60009765625,
-     "ret": -0.022382,
+     "maturityClose": 3744.300048828125,
+     "ret": -0.019842,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7255,8 +7255,8 @@
        false
       ]
      ],
-     "maturityClose": 105.08699798583984,
-     "ret": 0.001353,
+     "maturityClose": 105.1510009765625,
+     "ret": 0.001963,
      "correct": true,
      "shadowCorrect": false,
      "preReversionCorrect": true,
@@ -9356,8 +9356,8 @@
        null
       ]
      ],
-     "maturityClose": 2636.199951171875,
-     "ret": -0.049778,
+     "maturityClose": 2638.10009765625,
+     "ret": -0.049093,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11364,8 +11364,8 @@
        null
       ]
      ],
-     "maturityClose": 25718.75,
-     "ret": -0.0448,
+     "maturityClose": 25798.75,
+     "ret": -0.041829,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
