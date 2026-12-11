@@ -522,8 +522,8 @@
        null
       ]
      ],
-     "maturityClose": 7018.0,
-     "ret": -0.038663,
+     "maturityClose": 7021.75,
+     "ret": -0.038149,
      "correct": false,
      "shadowCorrect": true,
      "preReversionCorrect": false,
@@ -2566,7 +2566,7 @@
       [
        "bull",
        "ZN=F is 1.65% above its 252-session closing low (104.2031) and roughly three hikes remain priced through next September (Newsquawk): the hawkish case is heavily discounted, and S showed how quickly a data miss unwinds it.",
-       true
+       false
       ],
       [
        "neu",
@@ -2599,8 +2599,8 @@
        null
       ]
      ],
-     "maturityClose": 106.828125,
-     "ret": 0.008556,
+     "maturityClose": 106.765625,
+     "ret": 0.007966,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5201,8 +5201,8 @@
        true
       ]
      ],
-     "maturityClose": 3672.0,
-     "ret": -0.038769,
+     "maturityClose": 3683.39990234375,
+     "ret": -0.035784,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7255,8 +7255,8 @@
        true
       ]
      ],
-     "maturityClose": 105.59100341796875,
-     "ret": 0.006156,
+     "maturityClose": 105.5790023803711,
+     "ret": 0.006041,
      "correct": false,
      "shadowCorrect": true,
      "preReversionCorrect": false,
@@ -9356,8 +9356,8 @@
        null
       ]
      ],
-     "maturityClose": 2640.199951171875,
-     "ret": -0.048337,
+     "maturityClose": 2643.39990234375,
+     "ret": -0.047183,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11364,8 +11364,8 @@
        null
       ]
      ],
-     "maturityClose": 25771.25,
-     "ret": -0.042851,
+     "maturityClose": 25815.5,
+     "ret": -0.041207,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
