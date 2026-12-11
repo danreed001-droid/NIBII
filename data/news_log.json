@@ -7317,5 +7317,85 @@
       "time": "Pre-market",
       "vsExp": "ADBE guide miss; AVGO beat; others n/a"
     }
+  },
+  {
+    "id": "2026-12-11-1-asia-europe-slide-after-us-rout-futures-flat",
+    "data": {
+      "addedAt": "2026-12-11",
+      "category": "Market",
+      "date": "2026-12-11",
+      "day": "Fri",
+      "direction": "Mixed",
+      "event": "Global selloff extends after Thursday's US rout (Dow -1,587 pts/-3.1%, S&P 500 -2.9%, Nasdaq -3.0% on hawkish Fed hike, firm CPI and AI-funding fears): Asian tech led losses and Europe opened lower, while US index futures steadied slightly higher.",
+      "impact": "High",
+      "numbers": "Nikkei -3.76% to 57,564.61; Topix -2.96%; ASX 200 -2.44%; Hang Seng -0.88%; Shanghai -0.65%; DAX -1.45%; CAC -1.01%; FTSE -0.96%; Euro Stoxx 50 -1.30%. 7:30 AM ET: Dow fut +29, S&P fut +8.25, Nasdaq-100 fut +72.75",
+      "order": 1,
+      "reaction": "Asia/Europe down 1-4%; US futures flat to slightly higher after Thursday's ~3% drop",
+      "region": "Global",
+      "source": "https://www.rttnews.com/3722667/wall-street-targets-to-open-moderately-up.aspx",
+      "tickers": "SPY, S&P, QQQ, Nasdaq, Dow, Nikkei, DAX",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-11-2-oil-slumps-5pct-iran-deescalation-hopes",
+    "data": {
+      "addedAt": "2026-12-11",
+      "category": "Energy",
+      "date": "2026-12-11",
+      "day": "Fri",
+      "direction": "Bullish",
+      "event": "Oil slumps on hopes of Iran-conflict de-escalation after Israel's parliament approved a minority government led by Gadi Eisenkot (ending Netanyahu's tenure) and the US House narrowly passed a non-binding resolution to halt military action against Iran without congressional approval. Brent at lowest since August; gold firmer.",
+      "impact": "High",
+      "numbers": "8:55 AM ET: Brent -5.4% to $85.29; WTI -5.3% to $77.58; spot gold +1.2% to $3,728/oz",
+      "order": 2,
+      "reaction": "Crude down ~5%, on pace for 5th losing week in 6; energy stocks pressured; lower oil eases inflation worries",
+      "region": "Global",
+      "source": "https://cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+      "tickers": "CL, Brent, XLE, GLD, gold",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-11-3-premarket-movers-cost-gme-rh-abnb",
+    "data": {
+      "addedAt": "2026-12-11",
+      "category": "Earnings",
+      "date": "2026-12-11",
+      "day": "Fri",
+      "direction": "Mixed",
+      "event": "Pre-market movers: Costco edged up after fiscal Q1 beat (EPS helped by one-time tax benefit and tariff refund; ~$4.93 ex-items in line); GameStop sank after filing to sell up to 600M shares via ATM offering; RH fell after cutting Q4 outlook; Airbnb rose on JPMorgan upgrade to overweight; Micron, Meta, AMD bounced.",
+      "impact": "Low",
+      "numbers": "COST EPS $5.66 vs ~$4.93 est, rev $75.77B vs ~$75B, comps +11%, shares +0.3% premarket; GME ~-13%; RH ~-10%; ABNB ~+2%; MU ~+3%; META ~+2%; AMD >+1%",
+      "order": 3,
+      "reaction": "Stock-specific moves; COST muted vs ~±2.3% implied move",
+      "region": "US",
+      "source": "https://www.benzinga.com/markets/earnings/26/12/64062205/costco-posts-q1-double-beat-as-comparable-sales-jump-11",
+      "tickers": "COST, GME, RH, ABNB, MU, META, AMD",
+      "time": "Pre-market",
+      "vsExp": "COST beat (headline); others n/a"
+    }
+  },
+  {
+    "id": "2026-12-11-4-fed-speakers-goolsbee-barkin-waller-cook",
+    "data": {
+      "addedAt": "2026-12-11",
+      "category": "Fed",
+      "date": "2026-12-11",
+      "day": "Fri",
+      "direction": "Neutral",
+      "event": "Fed speakers after Wednesday's unanimous 25bp hike: Goolsbee Q&A and Barkin fireside chat at 9:40 AM ET, Waller (payments) at 2:00 PM, Cook at 2:25 PM. No major US economic data scheduled today.",
+      "impact": "Low",
+      "numbers": "n/a",
+      "order": 4,
+      "reaction": "Markets watch for guidance on further hikes",
+      "region": "US",
+      "source": "https://www.rttnews.com/3722667/wall-street-targets-to-open-moderately-up.aspx",
+      "tickers": "TLT, 10Y, yield, Treasury, DXY, USD",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
   }
 ]
