@@ -1,7 +1,7 @@
 {
  "date": "2026-11-25",
  "basisDate": "2026-11-25",
- "scored": false,
+ "scored": true,
  "generatedAt": "2026-11-26T14:52:22Z",
  "generationLag": null,
  "schema": "multi-asset-v4",
@@ -534,12 +534,12 @@
       [
        "bear",
        "The volatility regime across this window is elevated and its level, not its last daily change, is what matters at ten sessions. The VIX closed at 28.29 on 25 November after topping 30 intraday, against 26.36 on the 24th and 35.89 on the 20th, and the index has printed intraday ranges above 3% on each of the last two sessions. A 28-handle VIX gives this asset a 10-session flat band of 1.68%, and the window contains the FOMC decision, the November employment report and November CPI, all of which argue the regime stays wide. A headwind.",
-       false
+       true
       ],
       [
        "bear",
        "The only dated credit trend available runs wider. FRED's ICE BofA US High Yield option-adjusted spread went 3.47% / 3.52% / 3.76% / 3.63% / 3.72% across 18 to 24 November, a net 25bp widening with 9bp of it on the most recent print, and no observation dated 25 November or later exists. On S, S&P Global placed NVIDIA's AA rating on CreditWatch Negative - a rating action on the index's largest weight, dated on S, with no resolution date given. No investment-grade OAS was obtainable. Widening high-yield spreads into a near-certain hike is a ten-session headwind.",
-       false
+       true
       ],
       [
        "neu",
@@ -549,7 +549,7 @@
       [
        "bear",
        "For the second board running the FOMC decision falls inside the 10-session window, and this time it is not the only first-tier policy event in it: the November employment report lands 4 December and November CPI on 10 December, the maturity morning. A 25bp hike on 9 December is priced at 97.8% on CME FedWatch, 94% on Polymarket and 93% on Kalshi, Governor Waller has said he could back 50bp, October core PCE has just printed 3.3% year-on-year - a three-year high - against a 3.2% consensus, and Q3 growth was revised up to 4.3% annualised. The decision also carries projections. Ten sessions containing a near-certain hike with the terminal rate and the dot plot the open questions is a headwind.",
-       false
+       true
       ],
       [
        "bull",
@@ -569,7 +569,7 @@
       [
        "bear",
        "This is the heaviest macro window this ledger has yet had to call. It matures 10 December and contains three first-tier events: the November employment report on 4 December at 8:30am, the FOMC decision with projections on 9 December at 2pm, and November CPI at 8:30am on 10 December - the maturity morning itself. The data running into it is hot: October core PCE 3.3% year-on-year against 3.2% expected with headline 3.8%, Q3 GDP revised to 4.3% annualised, personal income +0.7%, and a Beige Book describing input costs outrunning output prices. With a hike about 98% priced, the asymmetry for equities runs the wrong way - an in-line set of prints changes little, an upside CPI reprices the terminal rate. A headwind.",
-       false
+       true
       ],
       [
        "bull",
@@ -579,7 +579,7 @@
       [
        "bear",
        "The dominant measured driver is a 3.5% higher Brent on a live, unresolved supply threat. The S&P 500's 21-session correlation to WTI is -0.455 and crude settled at $94.61 Brent and $83.68 WTI on an unverified Houthi claim of an attack on Ras Tanura, Saudi Arabia's largest refinery, and on Riyadh's financial district, with Iran's navy saying two tankers were set ablaze the same day and EIA crude inventories building only 1.1 million barrels against about 2.0 million expected. Nothing dated at or before S resolves that claim either way, which is exactly what makes it a ten-session risk rather than a one-day headline. Alongside it, the global equity complex led the unwind - Kospi -6.16% to its weakest since 13 January, Taiex -4.80%, Nikkei -2.78% with SoftBank -14.83% to a 52-week low, Stoxx 600 -1.06%. A headwind.",
-       false
+       true
       ],
       [
        "bull",
@@ -587,13 +587,12 @@
        false
       ]
      ],
-     "maturityClose": 7197.75,
-     "ret": -0.005458,
-     "correct": true,
-     "shadowCorrect": true,
-     "preReversionCorrect": true,
-     "settlementNote": "graded against ES=F",
-     "provisional": true
+     "maturityClose": 7020.0,
+     "ret": -0.030018,
+     "correct": false,
+     "shadowCorrect": false,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against ES=F"
     }
    ],
    "structure": {
@@ -2678,13 +2677,12 @@
        null
       ]
      ],
-     "maturityClose": 106.21875,
-     "ret": -0.005704,
+     "maturityClose": 106.75,
+     "ret": -0.000731,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ZN=F",
-     "provisional": true
+     "settlementNote": "graded against ZN=F"
     }
    ],
    "structure": {
@@ -5342,13 +5340,12 @@
        false
       ]
      ],
-     "maturityClose": 3806.10009765625,
-     "ret": 0.061318,
+     "maturityClose": 3669.300048828125,
+     "ret": 0.023172,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against GC=F",
-     "provisional": true
+     "settlementNote": "graded against GC=F"
     }
    ],
    "structure": {
@@ -7460,13 +7457,12 @@
        true
       ]
      ],
-     "maturityClose": 105.09100341796875,
-     "ret": 0.012837,
+     "maturityClose": 105.61000061035156,
+     "ret": 0.017839,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against DX-Y.NYB",
-     "provisional": true
+     "settlementNote": "graded against DX-Y.NYB"
     }
    ],
    "structure": {
@@ -9590,13 +9586,12 @@
        null
       ]
      ],
-     "maturityClose": 2710.300048828125,
-     "ret": -0.002833,
+     "maturityClose": 2644.0,
+     "ret": -0.027226,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against RTY=F",
-     "provisional": true
+     "settlementNote": "graded against RTY=F"
     }
    ],
    "structure": {
@@ -11612,13 +11607,12 @@
        null
       ]
      ],
-     "maturityClose": 26529.0,
-     "ret": 0.009542,
+     "maturityClose": 25785.0,
+     "ret": -0.01877,
      "correct": true,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against NQ=F",
-     "provisional": true
+     "settlementNote": "graded against NQ=F"
     }
    ],
    "structure": {

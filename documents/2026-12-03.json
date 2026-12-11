@@ -471,13 +471,12 @@
        null
       ]
      ],
-     "maturityClose": 7197.75,
-     "ret": -0.029364,
+     "maturityClose": 7020.0,
+     "ret": -0.053334,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ES=F",
-     "provisional": true
+     "settlementNote": "graded against ES=F"
     },
     {
      "h": 10,
@@ -2501,7 +2500,7 @@
       [
        "bull",
        "The contrarian case is dated and holds over a week: ZN=F is 1.38% above its 252-session closing low, and Bloomberg reported on 1 December that swaps price at least three more quarter-point hikes through end-2027 on top of a fully priced December move (carried from the previous board). A lot of hawkishness is priced.",
-       false
+       true
       ],
       [
        "neu",
@@ -2534,13 +2533,12 @@
        null
       ]
      ],
-     "maturityClose": 106.21875,
-     "ret": 0.005473,
+     "maturityClose": 106.75,
+     "ret": 0.010501,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ZN=F",
-     "provisional": true
+     "settlementNote": "graded against ZN=F"
     },
     {
      "h": 10,
@@ -5028,7 +5026,7 @@
       [
        "bear",
        "The computed weekly read: structure.weekly is DOWNTREND, no last break recorded; latest swings LL low 3955.4 (2026-06-29T00:00); LH high 4755 (2026-08-24T00:00); LH high 4157.7 (2026-11-09T00:00). Lower weekly highs at 4755.0 and 4157.7; the close is 5.59% under the 50-day (3994.00) and 14.10% under the 200-day (4389.85). One haven day does not break a weekly sequence.",
-       false
+       true
       ],
       [
        "neu",
@@ -5048,12 +5046,12 @@
       [
        "bear",
        "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. A 5% 10-year keeps the opportunity cost of a zero-yield asset high across the window.",
-       false
+       true
       ],
       [
        "bear",
        "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board; the hike is inside this window.",
-       false
+       true
       ],
       [
        "neu",
@@ -5063,7 +5061,7 @@
       [
        "bear",
        "The latest dated flow series is one-directional: global gold ETFs lost about 20.7 tonnes in the week to 20 November (World Gold Council), the largest weekly outflow since June. Nothing fresher was obtainable at or before S.",
-       false
+       true
       ],
       [
        "neu",
@@ -5088,16 +5086,15 @@
       [
        "bear",
        "Weekly structure is downtrend - last labeled swings: LH/LL/LH/LH.",
-       false
+       true
       ]
      ],
-     "maturityClose": 3806.10009765625,
-     "ret": 0.009335,
-     "correct": false,
-     "shadowCorrect": false,
-     "preReversionCorrect": false,
-     "settlementNote": "graded against GC=F",
-     "provisional": true
+     "maturityClose": 3669.300048828125,
+     "ret": -0.026943,
+     "correct": true,
+     "shadowCorrect": true,
+     "preReversionCorrect": true,
+     "settlementNote": "graded against GC=F"
     },
     {
      "h": 10,
@@ -7069,7 +7066,7 @@
       [
        "bull",
        "The computed weekly read: structure.weekly is UPTREND, no last break recorded; latest swings HL low 98.6 (2026-09-08T00:00); HH high 102.95 (2026-10-12T00:00); HL low 101.1 (2026-11-02T00:00). Higher weekly highs and lows since September.",
-       false
+       true
       ],
       [
        "neu",
@@ -7089,12 +7086,12 @@
       [
        "bull",
        "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held. The US rate advantage persists across the window.",
-       false
+       true
       ],
       [
        "bull",
        "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board; a hike inside the window supports the dollar.",
-       false
+       true
       ],
       [
        "bear",
@@ -7129,16 +7126,15 @@
       [
        "bull",
        "Weekly structure is uptrend - last labeled swings: HL/HL/HH/HL.",
-       false
+       true
       ]
      ],
-     "maturityClose": 105.09100341796875,
-     "ret": 0.000486,
-     "correct": true,
-     "shadowCorrect": false,
-     "preReversionCorrect": false,
-     "settlementNote": "graded against DX-Y.NYB",
-     "provisional": true
+     "maturityClose": 105.61000061035156,
+     "ret": 0.005427,
+     "correct": false,
+     "shadowCorrect": true,
+     "preReversionCorrect": true,
+     "settlementNote": "graded against DX-Y.NYB"
     },
     {
      "h": 10,
@@ -9200,13 +9196,12 @@
        null
       ]
      ],
-     "maturityClose": 2710.300048828125,
-     "ret": -0.025983,
+     "maturityClose": 2644.0,
+     "ret": -0.04981,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against RTY=F",
-     "provisional": true
+     "settlementNote": "graded against RTY=F"
     },
     {
      "h": 10,
@@ -11194,13 +11189,12 @@
        null
       ]
      ],
-     "maturityClose": 26529.0,
-     "ret": -0.040768,
+     "maturityClose": 25785.0,
+     "ret": -0.067669,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against NQ=F",
-     "provisional": true
+     "settlementNote": "graded against NQ=F"
     },
     {
      "h": 10,

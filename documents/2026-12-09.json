@@ -375,13 +375,12 @@
        null
       ]
      ],
-     "maturityClose": 7197.75,
-     "ret": -0.002287,
+     "maturityClose": 7020.0,
+     "ret": -0.026926,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ES=F",
-     "provisional": true
+     "settlementNote": "graded against ES=F"
     },
     {
      "h": 5,
@@ -2376,7 +2375,7 @@
       [
        "bull",
        "Treasury yields fell after the decision: The Closing Print has the 10-year 4.94% (-7bp) and the 2-year 4.78% (-5bp); Vista and Investrade have the 10-year 4.937%/4.936% (-6.7 to -7.1bp). No 30-year close dated S was found. ZN=F +0.43% (engine fetch). The note rallied through a hawkish hike - momentum into the next session. ZN=F's 21-session correlation with the 10-year yield is -0.985 (engine).",
-       false
+       true
       ],
       [
        "neu",
@@ -2401,7 +2400,7 @@
       [
        "bull",
        "Ahead: November CPI on Thursday 10 December, consensus headline -0.1% m/m and 3.7% y/y, core +0.2% m/m and 2.9% y/y (Investrade) - the 1-session cells mature that day, before anything about the print can be known at S. Micron reports 17 December (Vista), inside the 10-session window only. Data on S: November existing home sales 3.49m annualized, -6.2% m/m against 3.65m expected, the lowest since 2010 (Investrade; The Closing Print); wholesale inventories +1.0% vs +0.9% expected. Housing at its weakest since 2010 and a consensus for a negative headline CPI print lean toward lower yields.",
-       false
+       true
       ],
       [
        "neu",
@@ -2419,13 +2418,12 @@
        null
       ]
      ],
-     "maturityClose": 106.21875,
-     "ret": -0.001469,
+     "maturityClose": 106.75,
+     "ret": 0.003525,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ZN=F",
-     "provisional": true
+     "settlementNote": "graded against ZN=F"
     },
     {
      "h": 5,
@@ -5014,13 +5012,12 @@
        null
       ]
      ],
-     "maturityClose": 3806.10009765625,
-     "ret": 0.002001,
+     "maturityClose": 3669.300048828125,
+     "ret": -0.034013,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against GC=F",
-     "provisional": true
+     "settlementNote": "graded against GC=F"
     },
     {
      "h": 5,
@@ -7099,13 +7096,12 @@
        null
       ]
      ],
-     "maturityClose": 105.09100341796875,
-     "ret": 0.004147,
+     "maturityClose": 105.61000061035156,
+     "ret": 0.009106,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against DX-Y.NYB",
-     "provisional": true
+     "settlementNote": "graded against DX-Y.NYB"
     },
     {
      "h": 5,
@@ -9176,13 +9172,12 @@
        null
       ]
      ],
-     "maturityClose": 2710.300048828125,
-     "ret": -0.004042,
+     "maturityClose": 2644.0,
+     "ret": -0.028406,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against RTY=F",
-     "provisional": true
+     "settlementNote": "graded against RTY=F"
     },
     {
      "h": 5,
@@ -11177,13 +11172,12 @@
        null
       ]
      ],
-     "maturityClose": 26529.0,
-     "ret": -0.002285,
+     "maturityClose": 25785.0,
+     "ret": -0.030265,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against NQ=F",
-     "provisional": true
+     "settlementNote": "graded against NQ=F"
     },
     {
      "h": 5,
