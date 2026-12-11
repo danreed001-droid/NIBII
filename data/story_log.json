@@ -1530,6 +1530,90 @@
    ],
    "coming": [],
    "by": "script"
+  },
+  {
+   "date": "2026-12-11",
+   "headline": "Stocks little changed",
+   "tape": [
+    {
+     "t": "SPY",
+     "n": "S&P 500",
+     "pct": 0.0025,
+     "close": 705.29
+    },
+    {
+     "t": "QQQ",
+     "n": "Nasdaq-100",
+     "pct": 0.0126
+    },
+    {
+     "t": "RSP",
+     "n": "Equal-weight S&P",
+     "pct": -0.0016
+    }
+   ],
+   "facts": [
+    "SPY is 9.5% under its 1-year high (Tue Oct 6, 2026).",
+    "242 of 503 S&P 500 stocks rose."
+   ],
+   "up": [
+    {
+     "t": "UAL",
+     "n": "United Airlines Holdings",
+     "pct": 0.1081
+    },
+    {
+     "t": "AVGO",
+     "n": "Broadcom",
+     "pct": 0.0872
+    },
+    {
+     "t": "COHR",
+     "n": "Coherent Corp.",
+     "pct": 0.0696
+    }
+   ],
+   "down": [
+    {
+     "t": "DELL",
+     "n": "Dell Technologies",
+     "pct": -0.0885
+    },
+    {
+     "t": "PFG",
+     "n": "Principal Financial Group",
+     "pct": -0.0863
+    },
+    {
+     "t": "APA",
+     "n": "APA Corporation",
+     "pct": -0.0826
+    }
+   ],
+   "headlines": [
+    {
+     "src": "Reuters",
+     "t": "US stocks bounce back as oil prices tumble",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5"
+    },
+    {
+     "src": "AP News",
+     "t": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0?oc=5"
+    },
+    {
+     "src": "WSJ",
+     "t": "What Washington Can (And Can’t) Do About a Tumbling Stock Market",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaVVGd2QyLXR1bTJOUEgxdVZfc09YdzJpMktyLWxYUHlDS2o4Nk9XYXNaWWdFNkVOOVYxXzhBTkhMV0RLWFV3TzJjOTdyUjg4VDJwZDZwazhycXF5R3FyNGdWQnluMDNMT09FYjh3Z1UxOUlPS2NLa0s2SjAyb2piSnBkb0dEazdSdUJLNVBiYzNGeU1KUTJTNXZzVDBZT0Rl?oc=5"
+    },
+    {
+     "src": "Bloomberg",
+     "t": "BlackRock Sees ‘Buyers’ Strike’ Not Panic Behind Stock Selloff",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTjlrSklQVmFhNldDUmtTTjVGQnBnZnZyckRYcjRyQzJGeFc2QkV2MDVySnBCVTdBbkc2RFNYN3d5VkFZOGhQS2hJX05xeDlmbTZwX2dQRFhEUEl5QldfdmZTcjc5Q1RiSE82OU5QUGhaUFA1MFphc2U5OEFxY3k3NXlUM1lHdU5uNVpxakNXd0Z1SjZqU0xiWjlzdENPWjFmdkFrclFKb0RIZC1WR1lv?oc=5"
+    }
+   ],
+   "coming": [],
+   "by": "script"
   }
  ],
  "about": "Today's story on the scanner page (docs/scanner.html), built each weekday evening by scripts/story_build.py from the scanner's prices (docs/ohlc.json), the saved news headlines (data/headlines_log.json) and the exchange and Fed calendars - no AI writing. Oldest first, the last 60 sessions. Information only: never part of the plan."

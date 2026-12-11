@@ -1,6 +1,6 @@
 {
  "about": "News forward test: fixed guesses about what follows each day's news, written before the next open and scored afterwards (mtl/news_forward.py). Information only.",
- "updated": "2026-12-11T03:29:02+00:00",
+ "updated": "2026-12-11T21:41:11+00:00",
  "version": 1,
  "started": "2026-10-31",
  "minN": 20,
@@ -1622,7 +1622,9 @@
    "asset": "QQQ",
    "h": 2,
    "call": -1,
-   "at": "2026-12-10T02:30:52+00:00"
+   "at": "2026-12-10T02:30:52+00:00",
+   "res": -0.02007,
+   "hit": true
   },
   {
    "d": "2026-12-09",
@@ -1638,7 +1640,9 @@
    "asset": "TLT",
    "h": 1,
    "call": 1,
-   "at": "2026-12-11T03:29:02+00:00"
+   "at": "2026-12-11T03:29:02+00:00",
+   "res": 0.00282,
+   "hit": true
   },
   {
    "d": "2026-12-10",
@@ -1646,7 +1650,9 @@
    "asset": "GLD",
    "h": 1,
    "call": 1,
-   "at": "2026-12-11T03:29:02+00:00"
+   "at": "2026-12-11T03:29:02+00:00",
+   "res": 0.00784,
+   "hit": true
   },
   {
    "d": "2026-12-10",
@@ -1654,7 +1660,9 @@
    "asset": "SPY",
    "h": 1,
    "call": -1,
-   "at": "2026-12-11T03:29:02+00:00"
+   "at": "2026-12-11T03:29:02+00:00",
+   "res": 0.00254,
+   "hit": false
   },
   {
    "d": "2026-12-10",
@@ -1678,7 +1686,9 @@
    "asset": "QQQ",
    "h": 1,
    "call": -1,
-   "at": "2026-12-11T03:29:02+00:00"
+   "at": "2026-12-11T03:29:02+00:00",
+   "res": 0.0126,
+   "hit": false
   },
   {
    "d": "2026-12-10",
@@ -1686,7 +1696,9 @@
    "asset": "SPY",
    "h": 1,
    "call": -1,
-   "at": "2026-12-11T03:29:02+00:00"
+   "at": "2026-12-11T03:29:02+00:00",
+   "res": 0.00254,
+   "hit": false
   },
   {
    "d": "2026-12-10",
@@ -1694,7 +1706,41 @@
    "asset": "SPY",
    "h": 1,
    "call": 1,
-   "at": "2026-12-11T03:29:02+00:00"
+   "at": "2026-12-11T03:29:02+00:00",
+   "res": 0.00254,
+   "hit": true
+  },
+  {
+   "d": "2026-12-11",
+   "id": "tone_tlt",
+   "asset": "TLT",
+   "h": 1,
+   "call": -1,
+   "at": "2026-12-11T21:41:11+00:00"
+  },
+  {
+   "d": "2026-12-11",
+   "id": "tone_gld",
+   "asset": "GLD",
+   "h": 1,
+   "call": -1,
+   "at": "2026-12-11T21:41:11+00:00"
+  },
+  {
+   "d": "2026-12-11",
+   "id": "tone_spy",
+   "asset": "SPY",
+   "h": 1,
+   "call": 1,
+   "at": "2026-12-11T21:41:11+00:00"
+  },
+  {
+   "d": "2026-12-11",
+   "id": "tone_qqq",
+   "asset": "QQQ",
+   "h": 2,
+   "call": 1,
+   "at": "2026-12-11T21:41:11+00:00"
   }
  ],
  "days": [
@@ -1958,6 +2004,15 @@
    "bearHi": 2,
    "fedBear": true,
    "calls": 8
+  },
+  {
+   "d": "2026-12-11",
+   "at": "2026-12-11T21:41:11+00:00",
+   "n": 4,
+   "tone": 2.0,
+   "bearHi": 0,
+   "fedBear": false,
+   "calls": 4
   }
  ],
  "summary": {
@@ -1968,12 +2023,12 @@
     "text": "Upbeat news day → long Treasuries lower the next day (downbeat → higher)",
     "asset": "TLT",
     "h": 1,
-    "calls": 27,
-    "n": 26,
-    "hits": 16,
-    "rate": 0.615,
-    "p": 0.3269,
-    "avg": 0.00273,
+    "calls": 28,
+    "n": 27,
+    "hits": 17,
+    "rate": 0.63,
+    "p": 0.2478,
+    "avg": 0.00274,
     "verdict": "no edge so far"
    },
    {
@@ -1981,12 +2036,12 @@
     "text": "Upbeat news day → gold lower the next day (downbeat → higher)",
     "asset": "GLD",
     "h": 1,
-    "calls": 27,
-    "n": 26,
-    "hits": 18,
-    "rate": 0.692,
-    "p": 0.0755,
-    "avg": 0.00498,
+    "calls": 28,
+    "n": 27,
+    "hits": 19,
+    "rate": 0.704,
+    "p": 0.0522,
+    "avg": 0.00508,
     "verdict": "no edge so far"
    },
    {
@@ -1994,12 +2049,12 @@
     "text": "The news tone carries into the S&P 500 the next day",
     "asset": "SPY",
     "h": 1,
-    "calls": 27,
-    "n": 26,
+    "calls": 28,
+    "n": 27,
     "hits": 13,
-    "rate": 0.5,
+    "rate": 0.481,
     "p": 1.0,
-    "avg": -0.00328,
+    "avg": -0.00325,
     "verdict": "no edge so far"
    },
    {
@@ -2007,12 +2062,12 @@
     "text": "The news tone carries into the Nasdaq-100 over the next 2 days",
     "asset": "QQQ",
     "h": 2,
-    "calls": 27,
-    "n": 25,
-    "hits": 11,
-    "rate": 0.44,
-    "p": 0.69,
-    "avg": -0.00713,
+    "calls": 28,
+    "n": 26,
+    "hits": 12,
+    "rate": 0.462,
+    "p": 0.845,
+    "avg": -0.00609,
     "verdict": "no edge so far"
    },
    {
@@ -2047,11 +2102,11 @@
     "asset": "QQQ",
     "h": 1,
     "calls": 11,
-    "n": 10,
+    "n": 11,
     "hits": 4,
-    "rate": 0.4,
-    "p": 0.7539,
-    "avg": -0.01164,
+    "rate": 0.364,
+    "p": 0.5488,
+    "avg": -0.01172,
     "verdict": "too few"
    },
    {
@@ -2060,11 +2115,11 @@
     "asset": "SPY",
     "h": 1,
     "calls": 11,
-    "n": 10,
+    "n": 11,
     "hits": 6,
-    "rate": 0.6,
-    "p": 0.7539,
-    "avg": 0.00452,
+    "rate": 0.545,
+    "p": 1.0,
+    "avg": 0.00388,
     "verdict": "too few"
    },
    {
@@ -2073,11 +2128,11 @@
     "asset": "SPY",
     "h": 1,
     "calls": 7,
-    "n": 6,
-    "hits": 2,
-    "rate": 0.333,
-    "p": 0.6875,
-    "avg": 0.00013,
+    "n": 7,
+    "hits": 3,
+    "rate": 0.429,
+    "p": 1.0,
+    "avg": 0.00048,
     "verdict": "too few"
    },
    {
