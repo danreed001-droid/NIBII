@@ -7397,5 +7397,45 @@
       "time": "Pre-market",
       "vsExp": "n/a"
     }
+  },
+  {
+    "id": "2026-12-12-1-friday-close-chips-rebound-dow-lags",
+    "data": {
+      "addedAt": "2026-12-12",
+      "category": "Market",
+      "date": "2026-12-12",
+      "day": "Sat",
+      "direction": "Mixed",
+      "event": "Recap: Wall Street steadied Friday after Thursday's hawkish-Fed/inflation-driven rout. Chipmakers and airlines rebounded as oil prices sank, lifting the S&P 500 and Nasdaq, while the Dow lagged as energy shares fell. Fed officials pushed back on hopes for relief and signaled more rate hikes ahead, capping the bounce. All three major indexes still posted sharp losses for the week.",
+      "impact": "High",
+      "numbers": "S&P 500 7,066.17 (+19.60, +0.28%); Dow 48,993.88 (-154.71, -0.31%); Nasdaq Composite 23,587.96 (+253.62, +1.09%); Russell 2000 2,646 (-0.26%); 10-yr Treasury yield 4.883% (-0.046 pts); VIX 23.25 (-2.98). Week: S&P -3.16%, Dow -3.48%, Nasdaq -2.48%, Russell 2000 -4.6%. AVGO +8.72% led S&P gainers as chips rebounded.",
+      "order": 1,
+      "reaction": "Chips/airlines bounced on the oil drop; Dow lagged on weak energy names; gains capped by Fed officials signaling more hikes ahead",
+      "region": "US",
+      "source": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026",
+      "tickers": "SPY, DIA, QQQ, IWM, AVGO, 10Y, VIX",
+      "time": "Weekend",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-12-2-week-ahead-dec-15-19-calendar",
+    "data": {
+      "addedAt": "2026-12-12",
+      "category": "Macro",
+      "date": "2026-12-12",
+      "day": "Sat",
+      "direction": "Neutral",
+      "event": "Week ahead (Dec 14-18, 2026): Mon brings a White House committee-of-inquiry meeting on Fed Governor Lisa Cook, keeping Fed-independence concerns in focus. Tue: Empire State mfg survey, PPI/core PPI. Wed: retail sales, industrial production, flash PMIs, NAHB housing index. Thu: housing starts, Philly Fed survey, jobless claims, import prices. Fri: leading economic indicators, final UMich consumer sentiment, and 2026's final triple-witching options expiration. Earnings include Micron, Nike, Lennar, CarMax, General Mills, Darden Restaurants and Jabil.",
+      "impact": "Medium",
+      "numbers": "n/a",
+      "order": 2,
+      "reaction": "n/a (preview of upcoming catalysts)",
+      "region": "US",
+      "source": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026",
+      "tickers": "MU, NKE, LEN, KMX, GIS, DRI, JBL",
+      "time": "Weekend",
+      "vsExp": "n/a"
+    }
   }
 ]
