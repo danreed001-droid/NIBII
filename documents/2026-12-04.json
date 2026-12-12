@@ -522,13 +522,12 @@
        null
       ]
      ],
-     "maturityClose": 7082.25,
-     "ret": -0.029862,
+     "maturityClose": 7068.75,
+     "ret": -0.031711,
      "correct": false,
      "shadowCorrect": true,
      "preReversionCorrect": false,
-     "settlementNote": "graded against ES=F",
-     "provisional": true
+     "settlementNote": "graded against ES=F"
     },
     {
      "h": 10,
@@ -2566,7 +2565,7 @@
       [
        "bull",
        "ZN=F is 1.65% above its 252-session closing low (104.2031) and roughly three hikes remain priced through next September (Newsquawk): the hawkish case is heavily discounted, and S showed how quickly a data miss unwinds it.",
-       false
+       true
       ],
       [
        "neu",
@@ -2599,13 +2598,12 @@
        null
       ]
      ],
-     "maturityClose": 106.703125,
-     "ret": 0.007376,
+     "maturityClose": 106.84375,
+     "ret": 0.008703,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ZN=F",
-     "provisional": true
+     "settlementNote": "graded against ZN=F"
     },
     {
      "h": 10,
@@ -5201,13 +5199,12 @@
        false
       ]
      ],
-     "maturityClose": 3745.199951171875,
-     "ret": -0.019607,
+     "maturityClose": 3743.699951171875,
+     "ret": -0.02,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against GC=F",
-     "provisional": true
+     "settlementNote": "graded against GC=F"
     },
     {
      "h": 10,
@@ -7255,13 +7252,12 @@
        true
       ]
      ],
-     "maturityClose": 105.48200225830078,
-     "ret": 0.005117,
+     "maturityClose": 105.51000213623047,
+     "ret": 0.005384,
      "correct": false,
      "shadowCorrect": true,
      "preReversionCorrect": false,
-     "settlementNote": "graded against DX-Y.NYB",
-     "provisional": true
+     "settlementNote": "graded against DX-Y.NYB"
     },
     {
      "h": 10,
@@ -9356,13 +9352,12 @@
        null
       ]
      ],
-     "maturityClose": 2648.39990234375,
-     "ret": -0.045381,
+     "maturityClose": 2646.39990234375,
+     "ret": -0.046102,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against RTY=F",
-     "provisional": true
+     "settlementNote": "graded against RTY=F"
     },
     {
      "h": 10,
@@ -11364,13 +11359,12 @@
        null
       ]
      ],
-     "maturityClose": 26331.25,
-     "ret": -0.022052,
+     "maturityClose": 26322.5,
+     "ret": -0.022377,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against NQ=F",
-     "provisional": true
+     "settlementNote": "graded against NQ=F"
     },
     {
      "h": 10,
