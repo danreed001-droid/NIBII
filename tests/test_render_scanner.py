@@ -213,6 +213,21 @@ def test_no_swaps_names_news_boost_holdings():
     assert "'the list keeps all five: '" in page
 
 
+def test_your_holdings_card_sits_on_top_with_live_and_prior_day():
+    page = render_scanner.render(SCAN)
+    assert page.index('<div class="mine" id="mine" hidden></div>') < page.index('<div class="banner" id="banner"></div>')
+    assert "fetch('my_calls.json?t=' + Date.now()" in page and 'https://finnhub.io/api/v1/quote?symbol=' in page
+    assert "KEY = 'nibii-fh-key'" in page   # the live-price key stays in the viewer's browser, never in the page
+
+
+def test_last3_closes_reads_the_last_three_sessions(tmp_path):
+    p = tmp_path / 'ohlc.json'
+    p.write_text('{"dates":["2026-12-09","2026-12-10","2026-12-11"],"t":{"TLT":[[1,1,1,80.0,1],[1,1,1,81.0,1],[1,1,1,82.0,1]],"X":[[1,1,1,null,1],[1,1,1,2,1],[1,1,1,3,1]]}}')
+    got = render_scanner.last3_closes(str(p))
+    assert got == {'d': ['2026-12-09', '2026-12-10', '2026-12-11'], 'c': {'TLT': [80.0, 81.0, 82.0]}}
+    assert render_scanner.last3_closes(str(tmp_path / 'missing.json')) is None
+
+
 def test_rotation_explains_the_rebound_rule():
     page = render_scanner.render(SCAN)
     assert 'function reboundNote(RT)' in page and 'reboundNote(RT) + pricebreakNote(RT)' in page and '7. Rebound rule' in page
