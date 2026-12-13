@@ -147,6 +147,28 @@ __DOMCSS__
 .section-label .hint { text-transform: none; letter-spacing: 0; font-weight: 500; font-size: 0.8rem; }
 .section-label .hint a { color: var(--accent); text-decoration: none; }
 
+/* your holdings now: live change today and the session before (from docs/my_calls.json "moves") */
+.mine { margin-top: 18px; background: var(--surface); border: 1px solid var(--hairline); border-left: 4px solid var(--accent);
+  border-radius: 12px; padding: 12px 16px; font-size: 0.88rem; }
+.mine-h { display: flex; justify-content: space-between; align-items: baseline; gap: 8px 14px; flex-wrap: wrap; }
+.mine-h b { font-weight: 600; }
+.mine-st { font-size: 0.76rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.mine-st .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--pos); margin-right: 5px; vertical-align: 1px; }
+.mine-tot { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0 8px; }
+.mine-tot div { border: 1px solid var(--hairline); border-radius: 10px; padding: 8px 10px; }
+.mine-tot > div > span { display: block; font-size: 0.72rem; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase; }
+.mine-tot b { font-size: 1.35rem; font-variant-numeric: tabular-nums; }
+.mine table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.mine th { font-size: 0.7rem; color: var(--muted); font-weight: 600; text-align: right; padding: 4px 0 4px 8px; }
+.mine th:first-child, .mine td:first-child { text-align: left; padding-left: 0; }
+.mine td { text-align: right; padding: 5px 0 5px 8px; border-top: 1px solid var(--hairline); }
+.mine td small { color: var(--muted); }
+.mine .up { color: var(--pos); } .mine .dn { color: var(--neg); }
+.mine-key { margin-top: 8px; font-size: 0.78rem; color: var(--ink-2); }
+.mine-key input { width: 13em; max-width: 100%; font: inherit; padding: 3px 6px; border: 1px solid var(--hairline); border-radius: 6px; background: transparent; color: inherit; }
+.mine-key button { font: inherit; padding: 3px 10px; border: 1px solid var(--hairline); border-radius: 6px; background: transparent; color: inherit; cursor: pointer; }
+.mine-key a { color: var(--accent); }
+
 /* rebalance banner */
 .banner { margin-top: 18px; display: flex; gap: 10px 16px; align-items: center; flex-wrap: wrap; background: var(--surface);
   border: 1px solid var(--hairline); border-left: 4px solid var(--gold); border-radius: 12px; padding: 12px 16px; font-size: 0.88rem; }
@@ -518,6 +540,7 @@ footer li { margin-bottom: 6px; }
 </div></div>
 
 <div class="wrap">
+  <div class="mine" id="mine" hidden></div>
   <div class="banner" id="banner"></div>
 __STORY__
 __DROPODDS__
@@ -1591,6 +1614,96 @@ __ISSUES__
   });
 
   // rebalance banner
+  __g("Lmine your holdings now (live)", function () { (function () {   // owner's ask, Dec 13, 2026: how what you actually hold did today (live) and the session before
+    var box = $('mine');
+    if (!box || !window.fetch) return;
+    var L3 = D.last3, KEY = 'nibii-fh-key', key = '', Q = {}, qErr = 0, qAt = 0, hold = null, label = '', timer = null;
+    try { key = localStorage.getItem(KEY) || ''; } catch (e) {}
+    var A = D.plan && D.plan.auto, RT = A && A.rotation, BX = A && A.boostx;
+    var NM = { TLT: 'Treasuries', GLD: 'gold', DBMF: 'managed futures', SPY: 'S&P 500' };
+    var wd = { weekday: 'short', month: 'short', day: 'numeric' };
+    function planHold() {   // what the default plan holds now
+      var W = RT && RT.whip;
+      if (W && W.held) return [[W.held, 1]];
+      if (RT && RT.mode && RT.mode !== 'boost' && /^[A-Z]{2,5}$/.test(String(RT.held || ''))) return [[RT.held, 1]];
+      var st = BX && BX.vw && BX.vw.stocks;
+      if (st && st.length) return st.map(function (x) { return [x.t, +x.w || 0]; });
+      var h = (BX && BX.holdings) || [];
+      return h.map(function (t) { return [t, 1 / h.length]; });
+    }
+    function nyDate(ms) { return new Date(ms).toLocaleDateString('en-CA', { timeZone: 'America/New_York' }); }
+    function nyNow() {   // [YYYY-MM-DD, minutes after midnight, weekday 0-6] in New York
+      var n = Date.now(), p = new Date(n).toLocaleTimeString('en-GB', { timeZone: 'America/New_York', hour12: false }).split(':');
+      return [nyDate(n), +p[0] * 60 + +p[1], new Date(nyDate(n) + 'T12:00:00Z').getUTCDay()];
+    }
+    function open_() { var t = nyNow(); return t[2] > 0 && t[2] < 6 && t[1] >= 570 && t[1] < 960; }
+    function pc(x) { return x == null || !isFinite(x) ? '<small>–</small>' : '<span class="' + (x > 0.00005 ? 'up' : x < -0.00005 ? 'dn' : '') + '">' + (x > 0 ? '+' : x < 0 ? '−' : '') + Math.abs(x * 100).toFixed(2) + '%</span>'; }
+    function draw() {
+      if (!hold) return;
+      var ds = L3 && L3.d, last = ds ? ds[2] : null, live = null;
+      Object.keys(Q).forEach(function (t) { var d = nyDate(Q[t].t * 1000); if (!last || d > last) live = live && live > d ? live : d; });
+      var cur = live || last, prevD = live ? last : ds && ds[1];
+      function row(t) {
+        var c = L3 && L3.c[t], q = Q[t], today = null, prior = null, px = null;
+        if (live) { if (q && nyDate(q.t * 1000) === live) { today = q.c / q.pc - 1; px = q.c; } if (c) prior = c[2] / c[1] - 1; }
+        else { if (c) { today = c[2] / c[1] - 1; prior = c[1] / c[0] - 1; px = c[2]; } else if (q) { today = q.c / q.pc - 1; px = q.c; } }
+        return { t: t, today: today, prior: prior, px: px };
+      }
+      var rows = hold.map(function (h) { var r = row(h[0]); r.w = h[1]; return r; });
+      var tw = 0; rows.forEach(function (r) { tw += r.w; });
+      function tot(k) { var s = 0, w = 0; rows.forEach(function (r) { if (r[k] != null) { s += r.w * r[k]; w += r.w; } }); return w > 0 && w >= tw * 0.999 ? s / w : w > 0 ? s / w : null; }
+      var part = rows.some(function (r) { return r.today == null; });
+      var now = nyNow(), curL = !cur ? 'Today' : cur === now[0] ? (open_() ? 'Today · live' : 'Today') : fmtDate(cur, wd) + ' (last close)';
+      var prevL = prevD ? fmtDate(prevD, wd) : 'Day before', spy = row('SPY');
+      var st = live && qAt ? '<span class="dot"></span>' + (open_() ? 'Live' : 'Latest') + ' · ' + new Date(qAt).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })
+        : last ? 'Closing prices through ' + fmtDate(last, wd) : '';
+      var h = '<div class="mine-h"><b>Your holdings now: ' + esc(label) + '</b><span class="mine-st">' + st + '</span></div>';
+      if (!rows.length) h += '<p class="mine-key">In cash: nothing moves with the market.</p>';
+      else {
+        h += '<div class="mine-tot"><div><span>' + esc(curL) + '</span><b>' + pc(tot('today')) + '</b></div><div><span>' + esc(prevL) + '</span><b>' + pc(tot('prior')) + '</b></div></div>' +
+          '<table><thead><tr><th>Holding</th><th>Share</th><th>Price</th><th>' + esc(cur ? (cur === now[0] ? 'Today' : fmtDate(cur, { month: 'short', day: 'numeric' })) : 'Today') + '</th><th>' + esc(prevD ? fmtDate(prevD, { month: 'short', day: 'numeric' }) : 'Before') + '</th></tr></thead><tbody>' +
+          rows.map(function (r) { return '<tr><td><b>' + esc(r.t) + '</b>' + (NM[r.t] ? ' <small>' + NM[r.t] + '</small>' : '') + '</td><td>' + Math.round(r.w / (tw || 1) * 100) + '%</td><td>' + (r.px ? r.px.toFixed(2) : '–') + '</td><td>' + pc(r.today) + '</td><td>' + pc(r.prior) + '</td></tr>'; }).join('') +
+          (hold.length === 1 && hold[0][0] === 'SPY' ? '' : '<tr><td><small>SPY, for comparison</small></td><td></td><td><small>' + (spy.px ? spy.px.toFixed(2) : '–') + '</small></td><td>' + pc(spy.today) + '</td><td>' + pc(spy.prior) + '</td></tr>') +
+          '</tbody></table>' + (live && part ? '<p class="mine-key">A live price is missing for one or more holdings; the total uses the rest.</p>' : '');
+      }
+      if (!key || qErr) h += '<div class="mine-key">' + (qErr ? 'The live-price key was refused. ' : 'For live prices during the day, add a free key from <a href="https://finnhub.io/register" target="_blank" rel="noopener">finnhub.io</a> (free plan). It stays in this browser only. ') +
+        '<input id="mine-k" type="password" autocomplete="off" placeholder="Finnhub API key" aria-label="Finnhub API key"> <button type="button" id="mine-ks">Save</button></div>';
+      else h += '<div class="mine-key"><a href="#" id="mine-kx">Remove the live-price key from this browser</a></div>';
+      box.innerHTML = h; box.hidden = false;
+      var ks = $('mine-ks'), kx = $('mine-kx');
+      if (ks) ks.onclick = function () { var v = ($('mine-k').value || '').trim(); if (!v) return; key = v; qErr = 0; try { localStorage.setItem(KEY, v); } catch (e) {} refresh(); };
+      if (kx) kx.onclick = function (e) { e.preventDefault(); key = ''; Q = {}; qAt = 0; try { localStorage.removeItem(KEY); } catch (x) {} draw(); };
+    }
+    function refresh() {
+      if (!key || !hold) return draw();
+      var ts = hold.map(function (h) { return h[0]; }).concat(['SPY']).filter(function (v, i, a) { return a.indexOf(v) === i; }), n = ts.length, bad = 0;
+      ts.forEach(function (t) {
+        fetch('https://finnhub.io/api/v1/quote?symbol=' + encodeURIComponent(t) + '&token=' + encodeURIComponent(key), { cache: 'no-store' })
+          .then(function (r) { if (r.status === 401 || r.status === 403) bad = 1; return r.ok ? r.json() : null; })
+          .then(function (j) { if (j && j.c > 0 && j.pc > 0 && j.t > 0) Q[t] = { c: j.c, pc: j.pc, t: j.t }; })
+          .catch(function () {})
+          .then(function () { if (--n === 0) { qErr = bad; if (!bad) qAt = Date.now(); draw(); } });
+      });
+    }
+    fetch('my_calls.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      var mv = (j && j.moves) || {}, ks = Object.keys(mv).filter(function (k) { return mv[k] && mv[k].m !== 'del' && mv[k].to; }).sort(), m = ks.length ? mv[ks[ks.length - 1]] : null;
+      if (!m) return;
+      var since = ' (since ' + fmtDate(ks[ks.length - 1], { month: 'short', day: 'numeric' }) + ')';
+      if (m.to === 'mix' && m.mix) { hold = Object.keys(m.mix).map(function (t) { return [String(t).toUpperCase(), +m.mix[t] || 0]; }); label = 'your mix' + since; }
+      else if (m.to === 'cash') { hold = []; label = 'cash' + since; }
+      else if (m.to === 'plan' || m.to === 'stocks') {
+        hold = planHold();
+        if (m.to === 'stocks') {   // your own stock list (the latest "calls" entry with stocks), else the plan's
+          var cl = (j && j.calls) || {}, ck = Object.keys(cl).filter(function (k) { return cl[k] && cl[k].stocks && cl[k].stocks.length; }).sort();
+          if (ck.length) { var sl = cl[ck[ck.length - 1]].stocks; hold = sl.map(function (t) { return [t, 1 / sl.length]; }); }
+        }
+        label = (m.to === 'plan' ? 'what the plan holds' : 'your stocks') + since;
+      } else { hold = [[String(m.to).toUpperCase(), 1]]; label = '100% ' + m.to + (NM[m.to] ? ' (' + NM[m.to] + ')' : '') + since; }
+      refresh();
+      timer = setInterval(function () { if (document.visibilityState === 'visible' && open_()) refresh(); }, 60000);
+      document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && open_() && Date.now() - qAt > 30000) refresh(); });
+    }).catch(function () {});
+  })(); });
   var ch; __g("L697 var ch = D.changes;", function () { ch = D.changes; });
   var SLb, md, wd; __g("L698 var SLb = D.sleeve, md = { month: short, day: numeric },", function () { SLb = D.sleeve; md = { month: 'short', day: 'numeric' }; wd = { weekday: 'short', month: 'short', day: 'numeric' }; });
   var tags; __g("L699 var tags = ch.sell.map(function (t) { return <span class=\"t", function () { tags = ch.sell.map(function (t) { return '<span class="tag sell">sell ' + esc(t) + '</span>'; }).join('') +
@@ -5902,8 +6015,28 @@ FLOWBOX_JS = r"""(function () {
 })();"""
 
 
+def last3_closes(path=None):
+    """{'d': the last 3 session dates, 'c': {ticker: [close, close, close]}} from docs/ohlc.json (written by the scan
+    just before the render), for the "Your holdings now" card's last-close and day-before changes; None if missing."""
+    path = path or os.path.join(ROOT, 'docs', 'ohlc.json')
+    try:
+        with open(path) as f:
+            j = json.load(f)
+        ds = j['dates'][-3:]
+        out = {}
+        for t, bars in j['t'].items():
+            cs = [(b[3] if isinstance(b, list) and len(b) > 3 else None) for b in bars[-3:]]
+            if len(cs) == 3 and all(isinstance(c, (int, float)) and c > 0 for c in cs):
+                out[t] = cs
+        return {'d': ds, 'c': out} if len(ds) == 3 and out else None
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+
+
 def render(scan, growth=None):
     scan = with_track_record(scan)
+    if 'last3' not in scan:
+        scan = dict(scan, last3=last3_closes())
     # Escape "</" so a company name can never close the <script> block early.
     page = PAGE.replace('__GROWTH__', growth_html() if growth is None else growth).replace('__OVLIB__', overlay_lib(), 1)
     page = page.replace('__PLANCHART__', plan_chart_html(scan), 1)
