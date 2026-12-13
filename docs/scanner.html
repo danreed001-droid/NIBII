@@ -268,17 +268,20 @@ details.cw-more { margin-top: 10px; } details.cw-more summary { cursor: pointer;
 .mine-st { font-size: 0.76rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 .mine-st .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--pos); margin-right: 5px; vertical-align: 1px; }
 .mine-tot { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0 8px; }
+.mine-tot.three { grid-template-columns: 1fr 1fr 1fr; } .mine-tot.three b { font-size: 1.15rem; }
 .mine-tot div { border: 1px solid var(--hairline); border-radius: 10px; padding: 8px 10px; }
 .mine-tot > div > span { display: block; font-size: 0.72rem; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase; }
 .mine-tot b { font-size: 1.35rem; font-variant-numeric: tabular-nums; }
-.mine table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.mine-tw { overflow-x: auto; }
+.mine table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: 0.84rem; }
+@media (max-width: 520px) { .mine .nm, .mine .px { display: none; } .mine th, .mine td { padding-left: 6px; } .mine th { font-size: 0.64rem; } }
 .mine th { font-size: 0.7rem; color: var(--muted); font-weight: 600; text-align: right; padding: 4px 0 4px 8px; }
 .mine th:first-child, .mine td:first-child { text-align: left; padding-left: 0; }
 .mine td { text-align: right; padding: 5px 0 5px 8px; border-top: 1px solid var(--hairline); }
 .mine td small { color: var(--muted); }
 .mine .up { color: var(--pos); } .mine .dn { color: var(--neg); }
 .mine-key { margin-top: 8px; font-size: 0.78rem; color: var(--ink-2); }
-.mine-key input { width: 13em; max-width: 100%; font: inherit; padding: 3px 6px; border: 1px solid var(--hairline); border-radius: 6px; background: transparent; color: inherit; }
+.mine-key input { width: 11em; margin-top: 4px; max-width: 100%; font: inherit; padding: 3px 6px; border: 1px solid var(--hairline); border-radius: 6px; background: transparent; color: inherit; }
 .mine-key button { font: inherit; padding: 3px 10px; border: 1px solid var(--hairline); border-radius: 6px; background: transparent; color: inherit; cursor: pointer; }
 .mine-key a { color: var(--accent); }
 
@@ -4324,14 +4327,17 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
   });
 
   // rebalance banner
-  __g("Lmine your holdings now (live)", function () { (function () {   // owner's ask, Dec 13, 2026: how what you actually hold did today (live) and the session before
+  __g("Lmine your holdings now (live)", function () { (function () {   // owner's ask, Dec 13, 2026: how what you actually hold did today (live), the session before, and pre-market / after hours
     var box = $('mine');
     if (!box || !window.fetch) return;
-    var L3 = D.last3, KEY = 'nibii-fh-key', key = '', Q = {}, qErr = 0, qAt = 0, hold = null, label = '', timer = null;
-    try { key = localStorage.getItem(KEY) || ''; } catch (e) {}
+    // live prices: Alpaca's market data (free with a paper-trading account; the keys stay in this browser). Real time from the
+    // IEX exchange in market hours; pre-market and after hours from all exchanges, 15 minutes delayed (Alpaca's free plan)
+    var L3 = D.last3, KID = 'nibii-apca-id', KSEC = 'nibii-apca-secret', kid = '', ksec = '', P = {}, X = {}, qErr = 0, qAt = 0, hold = null, label = '', closeAsked = {};
+    try { kid = localStorage.getItem(KID) || ''; ksec = localStorage.getItem(KSEC) || ''; } catch (e) {}
+    var API = 'https://data.alpaca.markets/v2/stocks/';
     var A = D.plan && D.plan.auto, RT = A && A.rotation, BX = A && A.boostx;
     var NM = { TLT: 'Treasuries', GLD: 'gold', DBMF: 'managed futures', SPY: 'S&P 500' };
-    var wd = { weekday: 'short', month: 'short', day: 'numeric' };
+    var wd = { weekday: 'short', month: 'short', day: 'numeric' }, md = { month: 'short', day: 'numeric' };
     function planHold() {   // what the default plan holds now
       var W = RT && RT.whip;
       if (W && W.held) return [[W.held, 1]];
@@ -4342,63 +4348,114 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
       return h.map(function (t) { return [t, 1 / h.length]; });
     }
     function nyDate(ms) { return new Date(ms).toLocaleDateString('en-CA', { timeZone: 'America/New_York' }); }
-    function nyNow() {   // [YYYY-MM-DD, minutes after midnight, weekday 0-6] in New York
-      var n = Date.now(), p = new Date(n).toLocaleTimeString('en-GB', { timeZone: 'America/New_York', hour12: false }).split(':');
-      return [nyDate(n), +p[0] * 60 + +p[1], new Date(nyDate(n) + 'T12:00:00Z').getUTCDay()];
+    function nyMin(ms) { var p = new Date(ms).toLocaleTimeString('en-GB', { timeZone: 'America/New_York', hour12: false }).split(':'); return (+p[0] % 24) * 60 + +p[1]; }
+    function etMs(d, mins) {   // the instant of New York clock time `mins` after midnight on date d
+      var g = Date.parse(d + 'T00:00:00Z') + (mins + 300) * 60000;
+      return g - (nyMin(g) - mins) * 60000;
     }
-    function open_() { var t = nyNow(); return t[2] > 0 && t[2] < 6 && t[1] >= 570 && t[1] < 960; }
+    function phase() {   // 'pre' 4:00-9:30, 'reg' 9:30-16:00, 'post' 16:00-20:00 New York time on a weekday, else 'off'
+      var n = Date.now(), m = nyMin(n), w = new Date(nyDate(n) + 'T12:00:00Z').getUTCDay();
+      if (w === 0 || w === 6) return 'off';
+      return m >= 240 && m < 570 ? 'pre' : m >= 570 && m < 960 ? 'reg' : m >= 960 && m < 1200 ? 'post' : 'off';
+    }
+    function closes(t) {   // {date: regular close} from the nightly data, plus today's (live price or close) from Alpaca
+      var o = {}, c = L3 && L3.c[t];
+      if (c) L3.d.forEach(function (d, i) { o[d] = { p: c[i] }; });
+      if (P[t]) Object.keys(P[t]).forEach(function (d) { if (!o[d] || P[t][d].live === false) o[d] = P[t][d]; });
+      return o;
+    }
     function pc(x) { return x == null || !isFinite(x) ? '<small>–</small>' : '<span class="' + (x > 0.00005 ? 'up' : x < -0.00005 ? 'dn' : '') + '">' + (x > 0 ? '+' : x < 0 ? '−' : '') + Math.abs(x * 100).toFixed(2) + '%</span>'; }
     function draw() {
       if (!hold) return;
-      var ds = L3 && L3.d, last = ds ? ds[2] : null, live = null;
-      Object.keys(Q).forEach(function (t) { var d = nyDate(Q[t].t * 1000); if (!last || d > last) live = live && live > d ? live : d; });
-      var cur = live || last, prevD = live ? last : ds && ds[1];
+      var ts = hold.map(function (h) { return h[0]; }).concat(['SPY']), cur = null, prev = null, xk = null;
+      ts.forEach(function (t) { Object.keys(closes(t)).forEach(function (d) { if (!cur || d > cur) cur = d; }); });
+      ts.forEach(function (t) { Object.keys(closes(t)).forEach(function (d) { if (d < cur && (!prev || d > prev)) prev = d; }); });
+      var xo = function (x) { return x.d + (x.k === 'post' ? '2' : '1'); };
+      ts.forEach(function (t) { var x = X[t]; if (x && (!xk || xo(x) > xo(xk))) xk = x; });
+      if (xk && !((xk.k === 'post' && xk.d === cur) || (xk.k === 'pre' && xk.d > cur))) xk = null;   // only the latest session's
       function row(t) {
-        var c = L3 && L3.c[t], q = Q[t], today = null, prior = null, px = null;
-        if (live) { if (q && nyDate(q.t * 1000) === live) { today = q.c / q.pc - 1; px = q.c; } if (c) prior = c[2] / c[1] - 1; }
-        else { if (c) { today = c[2] / c[1] - 1; prior = c[1] / c[0] - 1; px = c[2]; } else if (q) { today = q.c / q.pc - 1; px = q.c; } }
-        return { t: t, today: today, prior: prior, px: px };
+        var o = closes(t), a = o[cur], b = o[prev], x = X[t], r = { t: t, px: a ? a.p : null, today: a && b ? a.p / b.p - 1 : null, prior: null, ext: null };
+        var ds = Object.keys(o).sort(), i = ds.indexOf(prev);
+        if (i > 0) r.prior = o[prev].p / o[ds[i - 1]].p - 1;
+        if (xk && x && x.k === xk.k && x.d === xk.d) {
+          var ref = xk.k === 'post' ? a : o[ds[ds.length - 1]];   // after hours: against that day's close; pre-market: against the last close
+          if (ref) { r.ext = x.p / ref.p - 1; r.xpx = x.p; }
+        }
+        return r;
       }
-      var rows = hold.map(function (h) { var r = row(h[0]); r.w = h[1]; return r; });
+      var rows = hold.map(function (h) { var r = row(h[0]); r.w = h[1]; return r; }), spy = row('SPY');
       var tw = 0; rows.forEach(function (r) { tw += r.w; });
-      function tot(k) { var s = 0, w = 0; rows.forEach(function (r) { if (r[k] != null) { s += r.w * r[k]; w += r.w; } }); return w > 0 && w >= tw * 0.999 ? s / w : w > 0 ? s / w : null; }
-      var part = rows.some(function (r) { return r.today == null; });
-      var now = nyNow(), curL = !cur ? 'Today' : cur === now[0] ? (open_() ? 'Today · live' : 'Today') : fmtDate(cur, wd) + ' (last close)';
-      var prevL = prevD ? fmtDate(prevD, wd) : 'Day before', spy = row('SPY');
-      var st = live && qAt ? '<span class="dot"></span>' + (open_() ? 'Live' : 'Latest') + ' · ' + new Date(qAt).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })
-        : last ? 'Closing prices through ' + fmtDate(last, wd) : '';
+      function tot(k) { var s = 0, w = 0; rows.forEach(function (r) { if (r[k] != null) { s += r.w * r[k]; w += r.w; } }); return w > 0 ? s / w : null; }
+      var today = nyDate(Date.now()), ph = phase(), liveNow = cur === today && ph === 'reg' && rows.some(function (r) { var o = closes(r.t)[cur]; return o && o.live; });
+      var curL = !cur ? 'Latest close' : cur === today ? (liveNow ? 'Today · live' : 'Today') : fmtDate(cur, wd) + (ph === 'pre' ? ' close' : ' (last close)');
+      var xL = xk ? (xk.k === 'pre' ? 'Pre-market' : 'After hours') + (xk.d === today ? '' : ' ' + fmtDate(xk.d, { weekday: 'short' })) : '';
+      var st = qAt ? '<span class="dot"></span>' + (liveNow ? 'Live' : 'Updated') + ' · ' + new Date(qAt).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) + (xk ? ' · pre-market and after hours 15 min delayed' : '')
+        : cur ? 'Closing prices through ' + fmtDate(cur, wd) : '';
       var h = '<div class="mine-h"><b>Your holdings now: ' + esc(label) + '</b><span class="mine-st">' + st + '</span></div>';
       if (!rows.length) h += '<p class="mine-key">In cash: nothing moves with the market.</p>';
       else {
-        h += '<div class="mine-tot"><div><span>' + esc(curL) + '</span><b>' + pc(tot('today')) + '</b></div><div><span>' + esc(prevL) + '</span><b>' + pc(tot('prior')) + '</b></div></div>' +
-          '<table><thead><tr><th>Holding</th><th>Share</th><th>Price</th><th>' + esc(cur ? (cur === now[0] ? 'Today' : fmtDate(cur, { month: 'short', day: 'numeric' })) : 'Today') + '</th><th>' + esc(prevD ? fmtDate(prevD, { month: 'short', day: 'numeric' }) : 'Before') + '</th></tr></thead><tbody>' +
-          rows.map(function (r) { return '<tr><td><b>' + esc(r.t) + '</b>' + (NM[r.t] ? ' <small>' + NM[r.t] + '</small>' : '') + '</td><td>' + Math.round(r.w / (tw || 1) * 100) + '%</td><td>' + (r.px ? r.px.toFixed(2) : '–') + '</td><td>' + pc(r.today) + '</td><td>' + pc(r.prior) + '</td></tr>'; }).join('') +
-          (hold.length === 1 && hold[0][0] === 'SPY' ? '' : '<tr><td><small>SPY, for comparison</small></td><td></td><td><small>' + (spy.px ? spy.px.toFixed(2) : '–') + '</small></td><td>' + pc(spy.today) + '</td><td>' + pc(spy.prior) + '</td></tr>') +
-          '</tbody></table>' + (live && part ? '<p class="mine-key">A live price is missing for one or more holdings; the total uses the rest.</p>' : '');
+        var boxes = [[curL, tot('today')], [prev ? fmtDate(prev, wd) : 'Day before', tot('prior')]];
+        if (xk) boxes.splice(xk.k === 'pre' ? 0 : 1, 0, [xL, tot('ext')]);
+        h += '<div class="mine-tot' + (xk ? ' three' : '') + '">' + boxes.map(function (b) { return '<div><span>' + esc(b[0]) + '</span><b>' + pc(b[1]) + '</b></div>'; }).join('') + '</div>';
+        var cols = [['today', cur ? (cur === today ? 'Today' : fmtDate(cur, md)) : 'Today'], ['prior', prev ? fmtDate(prev, md) : 'Before']];
+        if (xk) cols.splice(xk.k === 'pre' ? 0 : 1, 0, ['ext', xk.k === 'pre' ? 'Pre' : 'After']);
+        h += '<div class="mine-tw"><table><thead><tr><th>Holding</th><th>Share</th><th class="px">Price</th>' + cols.map(function (c) { return '<th>' + esc(c[1]) + '</th>'; }).join('') + '</tr></thead><tbody>' +
+          rows.map(function (r) { return '<tr><td><b>' + esc(r.t) + '</b>' + (NM[r.t] ? ' <small class="nm">' + NM[r.t] + '</small>' : '') + '</td><td>' + Math.round(r.w / (tw || 1) * 100) + '%</td><td class="px">' + ((r.xpx || r.px) ? (r.xpx || r.px).toFixed(2) : '–') + '</td>' + cols.map(function (c) { return '<td>' + pc(r[c[0]]) + '</td>'; }).join('') + '</tr>'; }).join('') +
+          (hold.length === 1 && hold[0][0] === 'SPY' ? '' : '<tr><td><small>SPY <span class="nm">(compare)</span></small></td><td></td><td class="px"><small>' + ((spy.xpx || spy.px) ? (spy.xpx || spy.px).toFixed(2) : '–') + '</small></td>' + cols.map(function (c) { return '<td>' + pc(spy[c[0]]) + '</td>'; }).join('') + '</tr>') +
+          '</tbody></table></div>';
       }
-      if (!key || qErr) h += '<div class="mine-key">' + (qErr ? 'The live-price key was refused. ' : 'For live prices during the day, add a free key from <a href="https://finnhub.io/register" target="_blank" rel="noopener">finnhub.io</a> (free plan). It stays in this browser only. ') +
-        '<input id="mine-k" type="password" autocomplete="off" placeholder="Finnhub API key" aria-label="Finnhub API key"> <button type="button" id="mine-ks">Save</button></div>';
-      else h += '<div class="mine-key"><a href="#" id="mine-kx">Remove the live-price key from this browser</a></div>';
+      if (!kid || !ksec || qErr) h += '<div class="mine-key">' + (qErr ? 'The live-price keys were refused. ' : 'For live prices, pre-market and after hours, add the free API keys of an <a href="https://app.alpaca.markets/signup" target="_blank" rel="noopener">Alpaca</a> <b>paper-trading</b> account (no money needed; paper keys can’t touch real money). They stay in this browser only. ') +
+        '<br><input id="mine-ki" autocomplete="off" placeholder="API Key ID" aria-label="Alpaca API key ID"> <input id="mine-ks" type="password" autocomplete="off" placeholder="Secret Key" aria-label="Alpaca secret key"> <button type="button" id="mine-kb">Save</button></div>';
+      else h += '<div class="mine-key"><a href="#" id="mine-kx">Remove the live-price keys from this browser</a></div>';
       box.innerHTML = h; box.hidden = false;
-      var ks = $('mine-ks'), kx = $('mine-kx');
-      if (ks) ks.onclick = function () { var v = ($('mine-k').value || '').trim(); if (!v) return; key = v; qErr = 0; try { localStorage.setItem(KEY, v); } catch (e) {} refresh(); };
-      if (kx) kx.onclick = function (e) { e.preventDefault(); key = ''; Q = {}; qAt = 0; try { localStorage.removeItem(KEY); } catch (x) {} draw(); };
+      var kb = $('mine-kb'), kx = $('mine-kx');
+      if (kb) kb.onclick = function () {
+        var a = ($('mine-ki').value || '').trim(), b = ($('mine-ks').value || '').trim();
+        if (!a || !b) return;
+        kid = a; ksec = b; qErr = 0; try { localStorage.setItem(KID, a); localStorage.setItem(KSEC, b); } catch (e) {} refresh();
+      };
+      if (kx) kx.onclick = function (e) { e.preventDefault(); kid = ksec = ''; P = {}; X = {}; qAt = 0; try { localStorage.removeItem(KID); localStorage.removeItem(KSEC); } catch (x) {} draw(); };
+    }
+    function get(path) {
+      return fetch(API + path, { cache: 'no-store', headers: { 'APCA-API-KEY-ID': kid, 'APCA-API-SECRET-KEY': ksec } }).then(function (r) {
+        if (r.status === 401 || r.status === 403) { qErr = 1; return null; }
+        return r.ok ? r.json() : null;
+      });
     }
     function refresh() {
-      if (!key || !hold) return draw();
-      var ts = hold.map(function (h) { return h[0]; }).concat(['SPY']).filter(function (v, i, a) { return a.indexOf(v) === i; }), n = ts.length, bad = 0;
-      ts.forEach(function (t) {
-        fetch('https://finnhub.io/api/v1/quote?symbol=' + encodeURIComponent(t) + '&token=' + encodeURIComponent(key), { cache: 'no-store' })
-          .then(function (r) { if (r.status === 401 || r.status === 403) bad = 1; return r.ok ? r.json() : null; })
-          .then(function (j) { if (j && j.c > 0 && j.pc > 0 && j.t > 0) Q[t] = { c: j.c, pc: j.pc, t: j.t }; })
-          .catch(function () {})
-          .then(function () { if (--n === 0) { qErr = bad; if (!bad) qAt = Date.now(); draw(); } });
-      });
+      if (!kid || !ksec || !hold) return draw();
+      var ts = hold.map(function (h) { return h[0]; }).concat(['SPY']).filter(function (v, i, a) { return a.indexOf(v) === i; });
+      var sym = encodeURIComponent(ts.join(',')), today = nyDate(Date.now()), ph = phase(), jobs = [];
+      qErr = 0;
+      // 1) market hours: the latest IEX trade is today's live price
+      if (ph === 'reg') jobs.push(get('snapshots?feed=iex&symbols=' + sym).then(function (j) {
+        ts.forEach(function (t) { var s = j && j[t], lt = s && s.latestTrade; if (lt && lt.p > 0 && nyDate(Date.parse(lt.t)) === today) { P[t] = P[t] || {}; P[t][today] = { p: lt.p, live: true }; } });
+      }));
+      // 2) the latest trade on all exchanges, 15 minutes delayed: a pre-market or after-hours trade sets the extended-hours price
+      jobs.push(get('snapshots?feed=delayed_sip&symbols=' + sym).then(function (j) {
+        ts.forEach(function (t) {
+          var s = j && j[t], lt = s && s.latestTrade, ms = lt && Date.parse(lt.t);
+          if (!lt || !(lt.p > 0) || !ms) return;
+          var m = nyMin(ms), d = nyDate(ms);
+          if (m < 570) X[t] = { k: 'pre', d: d, p: lt.p }; else if (m >= 960) X[t] = { k: 'post', d: d, p: lt.p }; else delete X[t];
+        });
+      }));
+      Promise.all(jobs).then(function () {
+        // 3) after hours, before the nightly data has today's close: the last regular-session minute's close
+        var need = [];
+        ts.forEach(function (t) { var x = X[t]; if (x && x.k === 'post' && !(L3 && L3.d.indexOf(x.d) >= 0) && !(P[t] && P[t][x.d] && P[t][x.d].live === false) && !closeAsked[t + x.d]) need.push([t, x.d]); });
+        if (!need.length) return null;
+        var d = need[0][1], s = new Date(etMs(d, 959)).toISOString(), e = new Date(etMs(d, 960) - 1000).toISOString(), old = Date.now() - etMs(d, 960) > 16 * 60000;
+        need.forEach(function (n) { closeAsked[n[0] + n[1]] = 1; });
+        return get('bars?timeframe=1Min&feed=' + (old ? 'sip' : 'iex') + '&start=' + encodeURIComponent(s) + '&end=' + encodeURIComponent(e) + '&symbols=' + encodeURIComponent(need.map(function (n) { return n[0]; }).join(','))).then(function (j) {
+          need.forEach(function (n) { var b = j && j.bars && j.bars[n[0]]; b = b && b[b.length - 1]; if (b && b.c > 0) { P[n[0]] = P[n[0]] || {}; P[n[0]][n[1]] = { p: b.c, live: false }; } else delete closeAsked[n[0] + n[1]]; });
+        });
+      }).catch(function () {}).then(function () { if (!qErr) qAt = Date.now(); draw(); });
     }
     fetch('my_calls.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
       var mv = (j && j.moves) || {}, ks = Object.keys(mv).filter(function (k) { return mv[k] && mv[k].m !== 'del' && mv[k].to; }).sort(), m = ks.length ? mv[ks[ks.length - 1]] : null;
       if (!m) return;
-      var since = ' (since ' + fmtDate(ks[ks.length - 1], { month: 'short', day: 'numeric' }) + ')';
+      var since = ' (since ' + fmtDate(ks[ks.length - 1], md) + ')';
       if (m.to === 'mix' && m.mix) { hold = Object.keys(m.mix).map(function (t) { return [String(t).toUpperCase(), +m.mix[t] || 0]; }); label = 'your mix' + since; }
       else if (m.to === 'cash') { hold = []; label = 'cash' + since; }
       else if (m.to === 'plan' || m.to === 'stocks') {
@@ -4410,8 +4467,8 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
         label = (m.to === 'plan' ? 'what the plan holds' : 'your stocks') + since;
       } else { hold = [[String(m.to).toUpperCase(), 1]]; label = '100% ' + m.to + (NM[m.to] ? ' (' + NM[m.to] + ')' : '') + since; }
       refresh();
-      timer = setInterval(function () { if (document.visibilityState === 'visible' && open_()) refresh(); }, 60000);
-      document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && open_() && Date.now() - qAt > 30000) refresh(); });
+      setInterval(function () { if (document.visibilityState === 'visible' && phase() !== 'off') refresh(); }, 60000);
+      document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && Date.now() - qAt > 30000) refresh(); });
     }).catch(function () {});
   })(); });
   var ch; __g("L697 var ch = D.changes;", function () { ch = D.changes; });
