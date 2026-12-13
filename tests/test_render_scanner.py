@@ -216,8 +216,9 @@ def test_no_swaps_names_news_boost_holdings():
 def test_your_holdings_card_sits_on_top_with_live_and_prior_day():
     page = render_scanner.render(SCAN)
     assert page.index('<div class="mine" id="mine" hidden></div>') < page.index('<div class="banner" id="banner"></div>')
-    assert "fetch('my_calls.json?t=' + Date.now()" in page and 'https://finnhub.io/api/v1/quote?symbol=' in page
-    assert "KEY = 'nibii-fh-key'" in page   # the live-price key stays in the viewer's browser, never in the page
+    assert "fetch('my_calls.json?t=' + Date.now()" in page and "API = 'https://data.alpaca.markets/v2/stocks/'" in page
+    assert "KID = 'nibii-apca-id', KSEC = 'nibii-apca-secret'" in page   # the keys stay in the viewer's browser, never in the page
+    assert "snapshots?feed=delayed_sip&symbols=" in page and "'Pre-market' : 'After hours'" in page
 
 
 def test_last3_closes_reads_the_last_three_sessions(tmp_path):
