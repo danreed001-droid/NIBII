@@ -403,62 +403,77 @@
      "votes": [
       [
        "neu",
-       "The computed weekly read: structure.weekly is CHOPPY, last break a LL low at 6898 (2026-11-16); latest swings HL low 7509.25 (2026-09-14T00:00); HH high 7897.5 (2026-10-05T00:00); LL low 6898 (2026-11-16T00:00). ES=F at 7240 is -4.54% versus a falling 50-day (7584.09) and -2.13% versus the 200-day (7397.66); the November weekly low at 6898 has not been retested. Neutral."
+       "The computed weekly read: structure.weekly is CHOPPY, last break a LL low at 6898 (2026-11-16); latest swings HL low 7509.25 (2026-09-14T00:00); HH high 7897.5 (2026-10-05T00:00); LL low 6898 (2026-11-16T00:00). ES=F at 7240 is -4.54% versus a falling 50-day (7584.09) and -2.13% versus the 200-day (7397.66); the November weekly low at 6898 has not been retested. Neutral.",
+       null
       ],
       [
        "neu",
-       "One broad down day (364 decliners to 133 advancers, CappNotes) is not a multi-session breadth read; no percentage-above-moving-average figure for S was obtainable. Neutral."
+       "One broad down day (364 decliners to 133 advancers, CappNotes) is not a multi-session breadth read; no percentage-above-moving-average figure for S was obtainable. Neutral.",
+       null
       ],
       [
        "neu",
-       "The VIX closed 23.26, +7.3% (+1.59) on top of Friday's +17.4% (engine ^VIX fetch; CappNotes; StockMarketWatch); no source-named percentile. Neutral over a week that holds the FOMC."
+       "The VIX closed 23.26, +7.3% (+1.59) on top of Friday's +17.4% (engine ^VIX fetch; CappNotes; StockMarketWatch); no source-named percentile. Neutral over a week that holds the FOMC.",
+       null
       ],
       [
        "neu",
-       "The latest ICE BofA US high-yield OAS obtainable is 3.48% on 3 December (FRED, via the previous board); FRED's page refused this run and no print for 4 or 7 December was obtained. HYG and JNK each -0.25% on S (CappNotes). The tightening run stalled on the last print and nothing fresher is in hand. Neutral."
+       "The latest ICE BofA US high-yield OAS obtainable is 3.48% on 3 December (FRED, via the previous board); FRED's page refused this run and no print for 4 or 7 December was obtained. HYG and JNK each -0.25% on S (CappNotes). The tightening run stalled on the last print and nothing fresher is in hand. Neutral.",
+       null
       ],
       [
        "bear",
-       "Treasuries edged firmer: the 10-year about 5.00% (-2bp; Weekend Spread has 5.003%, -1.8bp), the 2-year about 4.79-4.80% (-1bp), the 30-year about 5.37% (-1bp) (CappNotes; Weekend Spread); Investrade has the 10-year 5.02% unchanged. ZN=F +0.18% (engine fetch). The 10-year has now closed at or about 5% for a fifth straight session, and the window holds $61bn of 10- and 30-year supply. Elevated long yields remain a valuation headwind over a week."
+       "Treasuries edged firmer: the 10-year about 5.00% (-2bp; Weekend Spread has 5.003%, -1.8bp), the 2-year about 4.79-4.80% (-1bp), the 30-year about 5.37% (-1bp) (CappNotes; Weekend Spread); Investrade has the 10-year 5.02% unchanged. ZN=F +0.18% (engine fetch). The 10-year has now closed at or about 5% for a fifth straight session, and the window holds $61bn of 10- and 30-year supply. Elevated long yields remain a valuation headwind over a week.",
+       true
       ],
       [
        "bear",
-       "CME FedWatch had >94% on a 25bp hike to 4.00-4.25% on Wednesday 9 December and >5% on 50bp (CappNotes); President Trump posted Sunday calling for a 'giant' cut instead (news log 2026-12-07-2). A hike on 9 December, inside the window, with new projections; the market has not been offered a pause."
+       "CME FedWatch had >94% on a 25bp hike to 4.00-4.25% on Wednesday 9 December and >5% on 50bp (CappNotes); President Trump posted Sunday calling for a 'giant' cut instead (news log 2026-12-07-2). A hike on 9 December, inside the window, with new projections; the market has not been offered a pause.",
+       true
       ],
       [
        "neu",
-       "No dated sentiment reading at a documented extreme (CNN Fear & Greed undatable this run; AAII 2 December near average). Neutral."
+       "No dated sentiment reading at a documented extreme (CNN Fear & Greed undatable this run; AAII 2 December near average). Neutral.",
+       null
       ],
       [
        "bull",
-       "A Goldman Sachs positioning briefing dated 1 December (four sessions before S) put prime-brokerage net leverage at the 2nd percentile of the past year and beta-adjusted fundamental long/short gross leverage at the 1st percentile, with CTAs about $14bn net short the S&P 500; no fresher positioning percentile was found. ETF flows for the week to 4 December: SPY +$2.1bn, RSP +$1.3bn, IVV -$8.4bn (the week's largest outflow), QQQ -$3.9bn, IWM -$1.8bn (CappNotes). One-year-extreme light hedge-fund leverage and short CTAs cushion a week that already starts 8% below the 252-session closing high."
+       "A Goldman Sachs positioning briefing dated 1 December (four sessions before S) put prime-brokerage net leverage at the 2nd percentile of the past year and beta-adjusted fundamental long/short gross leverage at the 1st percentile, with CTAs about $14bn net short the S&P 500; no fresher positioning percentile was found. ETF flows for the week to 4 December: SPY +$2.1bn, RSP +$1.3bn, IVV -$8.4bn (the week's largest outflow), QQQ -$3.9bn, IWM -$1.8bn (CappNotes). One-year-extreme light hedge-fund leverage and short CTAs cushion a week that already starts 8% below the 252-session closing high.",
+       false
       ],
       [
        "bear",
-       "Nvidia fell 5.72% to $130.87, a fourth straight decline (CappNotes; Swingfolio): its late-filing notice of 4 December said it found material weaknesses in internal control tied to the board's investigation of Jensen Huang's relationship with a former Megaspeed executive, withdrew reliance on prior control assessments, and plans to file the 10-Q within the extension, by 9 December (The Next Web; StockAnalysis; Finimize); a CBS report of a DOJ probe tied to the former Megaspeed executive hit it pre-market (news log 2026-12-07-1). The extended 10-Q deadline (9 December) and Huang's classified House hearing (10 December) both fall inside the window, with material weaknesses already disclosed."
+       "Nvidia fell 5.72% to $130.87, a fourth straight decline (CappNotes; Swingfolio): its late-filing notice of 4 December said it found material weaknesses in internal control tied to the board's investigation of Jensen Huang's relationship with a former Megaspeed executive, withdrew reliance on prior control assessments, and plans to file the 10-Q within the extension, by 9 December (The Next Web; StockAnalysis; Finimize); a CBS report of a DOJ probe tied to the former Megaspeed executive hit it pre-market (news log 2026-12-07-1). The extended 10-Q deadline (9 December) and Huang's classified House hearing (10 December) both fall inside the window, with material weaknesses already disclosed.",
+       true
       ],
       [
        "neu",
-       "Inside the five-session window (matures 14 December), all scheduled at or before S: the $39bn 10-year reopening 8 December, the FOMC decision and Nvidia's extended 10-Q deadline 9 December, November CPI (StockMarketWatch's digest lists a -0.1% m/m headline forecast) and Huang's classified House Intelligence hearing 10 December, the $22bn 30-year reopening and the Russell reconstitution after the close 11 December. With the hike priced at >94% and a soft headline CPI forecast, the calendar's direction is not determinable. Neutral."
+       "Inside the five-session window (matures 14 December), all scheduled at or before S: the $39bn 10-year reopening 8 December, the FOMC decision and Nvidia's extended 10-Q deadline 9 December, November CPI (StockMarketWatch's digest lists a -0.1% m/m headline forecast) and Huang's classified House Intelligence hearing 10 December, the $22bn 30-year reopening and the Russell reconstitution after the close 11 December. With the hike priced at >94% and a soft headline CPI forecast, the calendar's direction is not determinable. Neutral.",
+       null
       ],
       [
        "bear",
-       "Both multi-session windows end before late December (14 December is the 10th trading day, 21 December the 15th); StoneX's note dated 1 December puts the strongest S&P futures December gains only from around the 17th trading day - carried from earlier boards, not re-verified on S."
+       "Both multi-session windows end before late December (14 December is the 10th trading day, 21 December the 15th); StoneX's note dated 1 December puts the strongest S&P futures December gains only from around the 17th trading day - carried from earlier boards, not re-verified on S.",
+       true
       ],
       [
        "neu",
-       "WTI settled -1.88% at $81.59 and Brent -1.90% at $89.89 (CappNotes; Investrade), reversing an overnight bid on the U.S. disabling a tanker in the Gulf of Oman (news log 2026-12-07-3); In Asia on S, Taiwan's Taiex fell 5.07% with TSMC -5.31% (CappNotes). Cheaper oil and a battered Asian tech complex offset over a week. Neutral."
+       "WTI settled -1.88% at $81.59 and Brent -1.90% at $89.89 (CappNotes; Investrade), reversing an overnight bid on the U.S. disabling a tanker in the Gulf of Oman (news log 2026-12-07-3); In Asia on S, Taiwan's Taiex fell 5.07% with TSMC -5.31% (CappNotes). Cheaper oil and a battered Asian tech complex offset over a week. Neutral.",
+       null
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 7112.25,
+     "ret": -0.017645,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against ES=F",
+     "provisional": true
     },
     {
      "h": 10,
@@ -2465,62 +2480,77 @@
      "votes": [
       [
        "neu",
-       "The computed weekly read: structure.weekly is CHOPPY, no last break recorded; latest swings LH high 107.5 (2026-11-02T00:00); HL low 105.078 (2026-11-09T00:00); HH high 107.531 (2026-11-23T00:00). ZN=F at 106.109375 is +0.36% versus its 50-day (105.73), -2.38% versus the 200-day (108.70) and 1.83% above its 252-session closing low (104.2031). Neutral."
+       "The computed weekly read: structure.weekly is CHOPPY, no last break recorded; latest swings LH high 107.5 (2026-11-02T00:00); HL low 105.078 (2026-11-09T00:00); HH high 107.531 (2026-11-23T00:00). ZN=F at 106.109375 is +0.36% versus its 50-day (105.73), -2.38% versus the 200-day (108.70) and 1.83% above its 252-session closing low (104.2031). Neutral.",
+       null
       ],
       [
        "neu",
-       "No curve-breadth signal over five sessions. Neutral."
+       "No curve-breadth signal over five sessions. Neutral.",
+       null
       ],
       [
        "neu",
-       "TLT 30-day implied volatility 11.5% (OptionCharts, as of 4 December, carried one session); The MOVE index rose 3.94 to 94.37 (Weekend Spread). Neutral."
+       "TLT 30-day implied volatility 11.5% (OptionCharts, as of 4 December, carried one session); The MOVE index rose 3.94 to 94.37 (Weekend Spread). Neutral.",
+       null
       ],
       [
        "neu",
-       "No credit channel to the note over five sessions. Neutral."
+       "No credit channel to the note over five sessions. Neutral.",
+       null
       ],
       [
        "neu",
-       "Treasuries edged firmer: the 10-year about 5.00% (-2bp; Weekend Spread has 5.003%, -1.8bp), the 2-year about 4.79-4.80% (-1bp), the 30-year about 5.37% (-1bp) (CappNotes; Weekend Spread); Investrade has the 10-year 5.02% unchanged. ZN=F +0.18% (engine fetch). The $58bn 3-year auction stopped at 4.819% (4.627% in November) with a 2.74x bid-to-cover (2.53x prior) and indirect bidders taking 70.2% (55.5% prior) (Investrade). Strong demand against a 10-year still at about 5%: offsetting. Neutral."
+       "Treasuries edged firmer: the 10-year about 5.00% (-2bp; Weekend Spread has 5.003%, -1.8bp), the 2-year about 4.79-4.80% (-1bp), the 30-year about 5.37% (-1bp) (CappNotes; Weekend Spread); Investrade has the 10-year 5.02% unchanged. ZN=F +0.18% (engine fetch). The $58bn 3-year auction stopped at 4.819% (4.627% in November) with a 2.74x bid-to-cover (2.53x prior) and indirect bidders taking 70.2% (55.5% prior) (Investrade). Strong demand against a 10-year still at about 5%: offsetting. Neutral.",
+       null
       ],
       [
        "bear",
-       "CME FedWatch had >94% on a 25bp hike to 4.00-4.25% on Wednesday 9 December and >5% on 50bp (CappNotes); President Trump posted Sunday calling for a 'giant' cut instead (news log 2026-12-07-2). A hike and new projections inside the window are a front-end headwind that bleeds into the 10-year."
+       "CME FedWatch had >94% on a 25bp hike to 4.00-4.25% on Wednesday 9 December and >5% on 50bp (CappNotes); President Trump posted Sunday calling for a 'giant' cut instead (news log 2026-12-07-2). A hike and new projections inside the window are a front-end headwind that bleeds into the 10-year.",
+       false
       ],
       [
        "bull",
-       "ZN=F is 1.83% above its 252-session closing low (104.2031) with a hike fully priced: the hawkish case is heavily discounted."
+       "ZN=F is 1.83% above its 252-session closing low (104.2031) with a hike fully priced: the hawkish case is heavily discounted.",
+       false
       ],
       [
        "neu",
-       "No dated Treasury positioning figure for this window. Neutral."
+       "No dated Treasury positioning figure for this window. Neutral.",
+       null
       ],
       [
        "neu",
-       "Not applicable. Neutral."
+       "Not applicable. Neutral.",
+       null
       ],
       [
        "neu",
-       "Inside the five-session window (matures 14 December), all scheduled at or before S: the $39bn 10-year reopening 8 December, the FOMC decision and Nvidia's extended 10-Q deadline 9 December, November CPI (StockMarketWatch's digest lists a -0.1% m/m headline forecast) and Huang's classified House Intelligence hearing 10 December, the $22bn 30-year reopening and the Russell reconstitution after the close 11 December. $61bn of 10- and 30-year supply against a strong 3-year auction and a soft headline CPI forecast: offsetting. Neutral."
+       "Inside the five-session window (matures 14 December), all scheduled at or before S: the $39bn 10-year reopening 8 December, the FOMC decision and Nvidia's extended 10-Q deadline 9 December, November CPI (StockMarketWatch's digest lists a -0.1% m/m headline forecast) and Huang's classified House Intelligence hearing 10 December, the $22bn 30-year reopening and the Russell reconstitution after the close 11 December. $61bn of 10- and 30-year supply against a strong 3-year auction and a soft headline CPI forecast: offsetting. Neutral.",
+       null
       ],
       [
        "neu",
-       "No Treasury seasonal statistic covering December was obtainable. Neutral."
+       "No Treasury seasonal statistic covering December was obtainable. Neutral.",
+       null
       ],
       [
        "neu",
-       "WTI settled -1.88% at $81.59 and Brent -1.90% at $89.89 (CappNotes; Investrade), reversing an overnight bid on the U.S. disabling a tanker in the Gulf of Oman (news log 2026-12-07-3); The dollar index closed about 104.66-104.68 (-0.2%), EUR/USD 1.0869-1.0877 (+0.4%), USD/JPY 160.31-160.35 (-0.2%) (CappNotes; Weekend Spread; Swingfolio). Equity stress offers a haven bid but no dominant cross-asset channel is measured beyond the 10-year itself. Neutral."
+       "WTI settled -1.88% at $81.59 and Brent -1.90% at $89.89 (CappNotes; Investrade), reversing an overnight bid on the U.S. disabling a tanker in the Gulf of Oman (news log 2026-12-07-3); The dollar index closed about 104.66-104.68 (-0.2%), EUR/USD 1.0869-1.0877 (+0.4%), USD/JPY 160.31-160.35 (-0.2%) (CappNotes; Weekend Spread; Swingfolio). Equity stress offers a haven bid but no dominant cross-asset channel is measured beyond the 10-year itself. Neutral.",
+       null
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 106.5625,
+     "ret": 0.00427,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against ZN=F",
+     "provisional": true
     },
     {
      "h": 10,
@@ -5080,62 +5110,77 @@
      "votes": [
       [
        "bear",
-       "The computed weekly read: structure.weekly is DOWNTREND, no last break recorded; latest swings LH high 4755 (2026-08-24T00:00); LH high 4157.7 (2026-11-09T00:00); LL low 3425.2 (2026-11-23T00:00). Lower weekly highs at 4755.0 and 4157.7 and a lower low at 3425.2 define the downtrend; GC=F at 3800 is -4.36% versus its 50-day (3973.29), -13.19% versus the 200-day (4377.37), 28.55% below the 252-session closing high and 8.10% above the low."
+       "The computed weekly read: structure.weekly is DOWNTREND, no last break recorded; latest swings LH high 4755 (2026-08-24T00:00); LH high 4157.7 (2026-11-09T00:00); LL low 3425.2 (2026-11-23T00:00). Lower weekly highs at 4755.0 and 4157.7 and a lower low at 3425.2 define the downtrend; GC=F at 3800 is -4.36% versus its 50-day (3973.29), -13.19% versus the 200-day (4377.37), 28.55% below the 252-session closing high and 8.10% above the low.",
+       true
       ],
       [
        "neu",
-       "No multi-session metals breadth read. Neutral."
+       "No multi-session metals breadth read. Neutral.",
+       null
       ],
       [
        "neu",
-       "GVZ 30.28 is not tied to any source-named percentile. Neutral."
+       "GVZ 30.28 is not tied to any source-named percentile. Neutral.",
+       null
       ],
       [
        "neu",
-       "No credit channel to gold. Neutral."
+       "No credit channel to gold. Neutral.",
+       null
       ],
       [
        "neu",
-       "Treasuries edged firmer: the 10-year about 5.00% (-2bp; Weekend Spread has 5.003%, -1.8bp), the 2-year about 4.79-4.80% (-1bp), the 30-year about 5.37% (-1bp) (CappNotes; Weekend Spread); Investrade has the 10-year 5.02% unchanged. ZN=F +0.18% (engine fetch). Neutral."
+       "Treasuries edged firmer: the 10-year about 5.00% (-2bp; Weekend Spread has 5.003%, -1.8bp), the 2-year about 4.79-4.80% (-1bp), the 30-year about 5.37% (-1bp) (CappNotes; Weekend Spread); Investrade has the 10-year 5.02% unchanged. ZN=F +0.18% (engine fetch). Neutral.",
+       null
       ],
       [
        "bear",
-       "CME FedWatch had >94% on a 25bp hike to 4.00-4.25% on Wednesday 9 December and >5% on 50bp (CappNotes); President Trump posted Sunday calling for a 'giant' cut instead (news log 2026-12-07-2). A hike inside the window raises the carry cost of a non-yielding asset."
+       "CME FedWatch had >94% on a 25bp hike to 4.00-4.25% on Wednesday 9 December and >5% on 50bp (CappNotes); President Trump posted Sunday calling for a 'giant' cut instead (news log 2026-12-07-2). A hike inside the window raises the carry cost of a non-yielding asset.",
+       true
       ],
       [
        "neu",
-       "No independent gold sentiment gauge dated at or before S. Neutral."
+       "No independent gold sentiment gauge dated at or before S. Neutral.",
+       null
       ],
       [
        "bear",
-       "Global gold ETFs lost about 20.7 tonnes in the week to 20 November (World Gold Council), the largest weekly outflow since June; nothing fresher was obtainable at or before S. The latest dated flow series is one-directional."
+       "Global gold ETFs lost about 20.7 tonnes in the week to 20 November (World Gold Council), the largest weekly outflow since June; nothing fresher was obtainable at or before S. The latest dated flow series is one-directional.",
+       true
       ],
       [
        "neu",
-       "Not applicable. Neutral."
+       "Not applicable. Neutral.",
+       null
       ],
       [
        "neu",
-       "Inside the five-session window (matures 14 December), all scheduled at or before S: the $39bn 10-year reopening 8 December, the FOMC decision and Nvidia's extended 10-Q deadline 9 December, November CPI (StockMarketWatch's digest lists a -0.1% m/m headline forecast) and Huang's classified House Intelligence hearing 10 December, the $22bn 30-year reopening and the Russell reconstitution after the close 11 December. Neutral."
+       "Inside the five-session window (matures 14 December), all scheduled at or before S: the $39bn 10-year reopening 8 December, the FOMC decision and Nvidia's extended 10-Q deadline 9 December, November CPI (StockMarketWatch's digest lists a -0.1% m/m headline forecast) and Huang's classified House Intelligence hearing 10 December, the $22bn 30-year reopening and the Russell reconstitution after the close 11 December. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated gold seasonal statistic. Neutral."
+       "No dated gold seasonal statistic. Neutral.",
+       null
       ],
       [
        "neu",
-       "Cheaper oil and equity stress help gold, but the dollar index sits 0.31% under its 252-session closing high in a weekly uptrend; the channels offset over a week. Neutral."
+       "Cheaper oil and equity stress help gold, but the dollar index sits 0.31% under its 252-session closing high in a weekly uptrend; the channels offset over a week. Neutral.",
+       null
       ],
       [
        "bear",
-       "Weekly structure is downtrend - last labeled swings: LL/LH/LH/LL."
+       "Weekly structure is downtrend - last labeled swings: LL/LH/LH/LL.",
+       true
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 3715.39990234375,
+     "ret": -0.022263,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against GC=F",
+     "provisional": true
     },
     {
      "h": 10,
@@ -7160,62 +7205,77 @@
      "votes": [
       [
        "bull",
-       "The computed weekly read: structure.weekly is UPTREND, no last break recorded; latest swings HL low 98.6 (2026-09-08T00:00); HH high 102.95 (2026-10-12T00:00); HL low 101.1 (2026-11-02T00:00). Higher weekly highs and lows since September; DX-Y.NYB at 104.713 is +1.97% versus its 50-day (102.69), +4.33% versus the 200-day (100.37) and 0.31% under the 252-session closing high (105.04); RSI 66.52."
+       "The computed weekly read: structure.weekly is UPTREND, no last break recorded; latest swings HL low 98.6 (2026-09-08T00:00); HH high 102.95 (2026-10-12T00:00); HL low 101.1 (2026-11-02T00:00). Higher weekly highs and lows since September; DX-Y.NYB at 104.713 is +1.97% versus its 50-day (102.69), +4.33% versus the 200-day (100.37) and 0.31% under the 252-session closing high (105.04); RSI 66.52.",
+       true
       ],
       [
        "neu",
-       "No multi-session FX breadth measure. Neutral."
+       "No multi-session FX breadth measure. Neutral.",
+       null
       ],
       [
        "neu",
-       "No FX vol percentile dated at or before S. Neutral."
+       "No FX vol percentile dated at or before S. Neutral.",
+       null
       ],
       [
        "neu",
-       "No credit channel. Neutral."
+       "No credit channel. Neutral.",
+       null
       ],
       [
        "neu",
-       "Treasuries edged firmer: the 10-year about 5.00% (-2bp; Weekend Spread has 5.003%, -1.8bp), the 2-year about 4.79-4.80% (-1bp), the 30-year about 5.37% (-1bp) (CappNotes; Weekend Spread); Investrade has the 10-year 5.02% unchanged. ZN=F +0.18% (engine fetch). Neutral."
+       "Treasuries edged firmer: the 10-year about 5.00% (-2bp; Weekend Spread has 5.003%, -1.8bp), the 2-year about 4.79-4.80% (-1bp), the 30-year about 5.37% (-1bp) (CappNotes; Weekend Spread); Investrade has the 10-year 5.02% unchanged. ZN=F +0.18% (engine fetch). Neutral.",
+       null
       ],
       [
        "bull",
-       "CME FedWatch had >94% on a 25bp hike to 4.00-4.25% on Wednesday 9 December and >5% on 50bp (CappNotes); President Trump posted Sunday calling for a 'giant' cut instead (news log 2026-12-07-2). A Fed hike inside the window; the Bank of Canada is also expected to hike 9 December (Investrade), but no ECB or BoJ move is scheduled in the window by the sources read."
+       "CME FedWatch had >94% on a 25bp hike to 4.00-4.25% on Wednesday 9 December and >5% on 50bp (CappNotes); President Trump posted Sunday calling for a 'giant' cut instead (news log 2026-12-07-2). A Fed hike inside the window; the Bank of Canada is also expected to hike 9 December (Investrade), but no ECB or BoJ move is scheduled in the window by the sources read.",
+       true
       ],
       [
        "bear",
-       "DX-Y.NYB at 104.713 is +1.97% versus its 50-day (102.69), +4.33% versus the 200-day (100.37) and 0.31% under the 252-session closing high (105.04); RSI 66.52: the contrarian reading points down over a week."
+       "DX-Y.NYB at 104.713 is +1.97% versus its 50-day (102.69), +4.33% versus the 200-day (100.37) and 0.31% under the 252-session closing high (105.04); RSI 66.52: the contrarian reading points down over a week.",
+       false
       ],
       [
        "neu",
-       "No dated dollar positioning figure. Neutral."
+       "No dated dollar positioning figure. Neutral.",
+       null
       ],
       [
        "neu",
-       "Not applicable to a currency index."
+       "Not applicable to a currency index.",
+       null
       ],
       [
        "bear",
-       "USD/JPY at 160.3 on S, after Bessent and Katayama reaffirmed currency cooperation on 3 December, keeps yen-intervention risk live across a window that also holds the FOMC and CPI."
+       "USD/JPY at 160.3 on S, after Bessent and Katayama reaffirmed currency cooperation on 3 December, keeps yen-intervention risk live across a window that also holds the FOMC and CPI.",
+       false
       ],
       [
        "neu",
-       "No dated dollar seasonal statistic. Neutral."
+       "No dated dollar seasonal statistic. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dominant cross-asset channel. Neutral."
+       "No dominant cross-asset channel. Neutral.",
+       null
       ],
       [
        "bull",
-       "Weekly structure is uptrend - last labeled swings: HL/HL/HH/HL."
+       "Weekly structure is uptrend - last labeled swings: HL/HL/HH/HL.",
+       true
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 105.71499633789062,
+     "ret": 0.009569,
+     "correct": false,
+     "shadowCorrect": true,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against DX-Y.NYB",
+     "provisional": true
     },
     {
      "h": 10,
@@ -9268,62 +9328,77 @@
      "votes": [
       [
        "neu",
-       "The computed weekly read: structure.weekly is CHOPPY, no last break recorded; latest swings HH high 3079.9 (2026-08-17T00:00); LH high 2888.7 (2026-11-02T00:00); LL low 2578.9 (2026-11-16T00:00). RTY=F at 2728.5 is -2.03% versus its 50-day (2785.03) and -3.47% versus the 200-day (2826.54). Neutral."
+       "The computed weekly read: structure.weekly is CHOPPY, no last break recorded; latest swings HH high 3079.9 (2026-08-17T00:00); LH high 2888.7 (2026-11-02T00:00); LL low 2578.9 (2026-11-16T00:00). RTY=F at 2728.5 is -2.03% versus its 50-day (2785.03) and -3.47% versus the 200-day (2826.54). Neutral.",
+       null
       ],
       [
        "neu",
-       "One session of small-cap underperformance is not a multi-session breadth read. Neutral."
+       "One session of small-cap underperformance is not a multi-session breadth read. Neutral.",
+       null
       ],
       [
        "neu",
-       "RVX closed 22.51 on 4 December (FRED RVXCLS, updated 7 December 08:38 CST), up from 20.87 on 3 December; S's own print was not yet published; not tied to a source-named percentile. Neutral."
+       "RVX closed 22.51 on 4 December (FRED RVXCLS, updated 7 December 08:38 CST), up from 20.87 on 3 December; S's own print was not yet published; not tied to a source-named percentile. Neutral.",
+       null
       ],
       [
        "neu",
-       "The latest ICE BofA US high-yield OAS obtainable is 3.48% on 3 December (FRED, via the previous board); FRED's page refused this run and no print for 4 or 7 December was obtained. HYG and JNK each -0.25% on S (CappNotes). Small caps are the most credit-sensitive index, but no fresher spread is in hand. Neutral."
+       "The latest ICE BofA US high-yield OAS obtainable is 3.48% on 3 December (FRED, via the previous board); FRED's page refused this run and no print for 4 or 7 December was obtained. HYG and JNK each -0.25% on S (CappNotes). Small caps are the most credit-sensitive index, but no fresher spread is in hand. Neutral.",
+       null
       ],
       [
        "neu",
-       "Treasuries edged firmer: the 10-year about 5.00% (-2bp; Weekend Spread has 5.003%, -1.8bp), the 2-year about 4.79-4.80% (-1bp), the 30-year about 5.37% (-1bp) (CappNotes; Weekend Spread); Investrade has the 10-year 5.02% unchanged. ZN=F +0.18% (engine fetch). Over the seven 'big 2-year days' in the window RTY=F's correlation with the 2-year change is -0.681 (engine), but the 2-year barely moved on S. Neutral."
+       "Treasuries edged firmer: the 10-year about 5.00% (-2bp; Weekend Spread has 5.003%, -1.8bp), the 2-year about 4.79-4.80% (-1bp), the 30-year about 5.37% (-1bp) (CappNotes; Weekend Spread); Investrade has the 10-year 5.02% unchanged. ZN=F +0.18% (engine fetch). Over the seven 'big 2-year days' in the window RTY=F's correlation with the 2-year change is -0.681 (engine), but the 2-year barely moved on S. Neutral.",
+       null
       ],
       [
        "bear",
-       "CME FedWatch had >94% on a 25bp hike to 4.00-4.25% on Wednesday 9 December and >5% on 50bp (CappNotes); President Trump posted Sunday calling for a 'giant' cut instead (news log 2026-12-07-2). A hike inside the window bears hardest on floating-rate small-cap borrowers."
+       "CME FedWatch had >94% on a 25bp hike to 4.00-4.25% on Wednesday 9 December and >5% on 50bp (CappNotes); President Trump posted Sunday calling for a 'giant' cut instead (news log 2026-12-07-2). A hike inside the window bears hardest on floating-rate small-cap borrowers.",
+       true
       ],
       [
        "neu",
-       "No small-cap sentiment extreme dated at or before S. Neutral."
+       "No small-cap sentiment extreme dated at or before S. Neutral.",
+       null
       ],
       [
        "bear",
-       "IWM lost $1.8bn in the week to 4 December (CappNotes) while SPY gained $2.1bn: money has been leaving small caps into the hiking week."
+       "IWM lost $1.8bn in the week to 4 December (CappNotes) while SPY gained $2.1bn: money has been leaving small caps into the hiking week.",
+       true
       ],
       [
        "neu",
-       "No dated small-cap earnings cluster inside the window. Neutral."
+       "No dated small-cap earnings cluster inside the window. Neutral.",
+       null
       ],
       [
        "neu",
-       "Inside the five-session window (matures 14 December), all scheduled at or before S: the $39bn 10-year reopening 8 December, the FOMC decision and Nvidia's extended 10-Q deadline 9 December, November CPI (StockMarketWatch's digest lists a -0.1% m/m headline forecast) and Huang's classified House Intelligence hearing 10 December, the $22bn 30-year reopening and the Russell reconstitution after the close 11 December. The Russell reconstitution is named as a dated fact; its direction is deliberately not voted. Neutral."
+       "Inside the five-session window (matures 14 December), all scheduled at or before S: the $39bn 10-year reopening 8 December, the FOMC decision and Nvidia's extended 10-Q deadline 9 December, November CPI (StockMarketWatch's digest lists a -0.1% m/m headline forecast) and Huang's classified House Intelligence hearing 10 December, the $22bn 30-year reopening and the Russell reconstitution after the close 11 December. The Russell reconstitution is named as a dated fact; its direction is deliberately not voted. Neutral.",
+       null
       ],
       [
        "bear",
-       "The first-half/second-half December statistic (46% vs 84%) is carried from earlier boards and was not re-verified on S; Both multi-session windows end before late December (14 December is the 10th trading day, 21 December the 15th); StoneX's note dated 1 December puts the strongest S&P futures December gains only from around the 17th trading day - carried from earlier boards, not re-verified on S."
+       "The first-half/second-half December statistic (46% vs 84%) is carried from earlier boards and was not re-verified on S; Both multi-session windows end before late December (14 December is the 10th trading day, 21 December the 15th); StoneX's note dated 1 December puts the strongest S&P futures December gains only from around the 17th trading day - carried from earlier boards, not re-verified on S.",
+       true
       ],
       [
        "neu",
-       "WTI settled -1.88% at $81.59 and Brent -1.90% at $89.89 (CappNotes; Investrade), reversing an overnight bid on the U.S. disabling a tanker in the Gulf of Oman (news log 2026-12-07-3); no dominant measured driver. Neutral."
+       "WTI settled -1.88% at $81.59 and Brent -1.90% at $89.89 (CappNotes; Investrade), reversing an overnight bid on the U.S. disabling a tanker in the Gulf of Oman (news log 2026-12-07-3); no dominant measured driver. Neutral.",
+       null
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 2683.39990234375,
+     "ret": -0.016529,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against RTY=F",
+     "provisional": true
     },
     {
      "h": 10,
@@ -11247,62 +11322,77 @@
      "votes": [
       [
        "neu",
-       "The computed weekly read: structure.weekly is CHOPPY, no last break recorded; latest swings HL low 28763.8 (2026-09-14T00:00); HH high 31616.5 (2026-10-05T00:00); LL low 24976.5 (2026-11-16T00:00). NQ=F at 26636.75 is -7.41% versus its 50-day (28769.81) and -5.86% versus the 200-day (28295.94). Neutral."
+       "The computed weekly read: structure.weekly is CHOPPY, no last break recorded; latest swings HL low 28763.8 (2026-09-14T00:00); HH high 31616.5 (2026-10-05T00:00); LL low 24976.5 (2026-11-16T00:00). NQ=F at 26636.75 is -7.41% versus its 50-day (28769.81) and -5.86% versus the 200-day (28295.94). Neutral.",
+       null
       ],
       [
        "neu",
-       "Megacaps outside semis rose on S (Meta, Microsoft, Apple, Alphabet) while semis fell; one session is not a multi-session breadth read. Neutral."
+       "Megacaps outside semis rose on S (Meta, Microsoft, Apple, Alphabet) while semis fell; one session is not a multi-session breadth read. Neutral.",
+       null
       ],
       [
        "neu",
-       "VXN closed 32.44 on S (engine ^VXN fetch), up from 26.46 on 3 December; not tied to a source-named percentile. Neutral."
+       "VXN closed 32.44 on S (engine ^VXN fetch), up from 26.46 on 3 December; not tied to a source-named percentile. Neutral.",
+       null
       ],
       [
        "neu",
-       "The latest ICE BofA US high-yield OAS obtainable is 3.48% on 3 December (FRED, via the previous board); FRED's page refused this run and no print for 4 or 7 December was obtained. HYG and JNK each -0.25% on S (CappNotes). Neutral."
+       "The latest ICE BofA US high-yield OAS obtainable is 3.48% on 3 December (FRED, via the previous board); FRED's page refused this run and no print for 4 or 7 December was obtained. HYG and JNK each -0.25% on S (CappNotes). Neutral.",
+       null
       ],
       [
        "bear",
-       "Treasuries edged firmer: the 10-year about 5.00% (-2bp; Weekend Spread has 5.003%, -1.8bp), the 2-year about 4.79-4.80% (-1bp), the 30-year about 5.37% (-1bp) (CappNotes; Weekend Spread); Investrade has the 10-year 5.02% unchanged. ZN=F +0.18% (engine fetch). Long yields pinned at about 5% through a supply week weigh on long-duration growth equities."
+       "Treasuries edged firmer: the 10-year about 5.00% (-2bp; Weekend Spread has 5.003%, -1.8bp), the 2-year about 4.79-4.80% (-1bp), the 30-year about 5.37% (-1bp) (CappNotes; Weekend Spread); Investrade has the 10-year 5.02% unchanged. ZN=F +0.18% (engine fetch). Long yields pinned at about 5% through a supply week weigh on long-duration growth equities.",
+       false
       ],
       [
        "bear",
-       "CME FedWatch had >94% on a 25bp hike to 4.00-4.25% on Wednesday 9 December and >5% on 50bp (CappNotes); President Trump posted Sunday calling for a 'giant' cut instead (news log 2026-12-07-2). The hike lands inside the window."
+       "CME FedWatch had >94% on a 25bp hike to 4.00-4.25% on Wednesday 9 December and >5% on 50bp (CappNotes); President Trump posted Sunday calling for a 'giant' cut instead (news log 2026-12-07-2). The hike lands inside the window.",
+       false
       ],
       [
        "neu",
-       "No Nasdaq-100-specific sentiment gauge. Neutral."
+       "No Nasdaq-100-specific sentiment gauge. Neutral.",
+       null
       ],
       [
        "neu",
-       "QQQ outflow of $3.9bn in the week to 4 December (CappNotes) against one-year-extreme light hedge-fund leverage (Goldman, 1 December). Offsetting. Neutral."
+       "QQQ outflow of $3.9bn in the week to 4 December (CappNotes) against one-year-extreme light hedge-fund leverage (Goldman, 1 December). Offsetting. Neutral.",
+       null
       ],
       [
        "bear",
-       "Nvidia fell 5.72% to $130.87, a fourth straight decline (CappNotes; Swingfolio): its late-filing notice of 4 December said it found material weaknesses in internal control tied to the board's investigation of Jensen Huang's relationship with a former Megaspeed executive, withdrew reliance on prior control assessments, and plans to file the 10-Q within the extension, by 9 December (The Next Web; StockAnalysis; Finimize); a CBS report of a DOJ probe tied to the former Megaspeed executive hit it pre-market (news log 2026-12-07-1). The 9 December filing deadline and Huang's 10 December classified hearing both fall inside the window."
+       "Nvidia fell 5.72% to $130.87, a fourth straight decline (CappNotes; Swingfolio): its late-filing notice of 4 December said it found material weaknesses in internal control tied to the board's investigation of Jensen Huang's relationship with a former Megaspeed executive, withdrew reliance on prior control assessments, and plans to file the 10-Q within the extension, by 9 December (The Next Web; StockAnalysis; Finimize); a CBS report of a DOJ probe tied to the former Megaspeed executive hit it pre-market (news log 2026-12-07-1). The 9 December filing deadline and Huang's 10 December classified hearing both fall inside the window.",
+       false
       ],
       [
        "neu",
-       "Inside the five-session window (matures 14 December), all scheduled at or before S: the $39bn 10-year reopening 8 December, the FOMC decision and Nvidia's extended 10-Q deadline 9 December, November CPI (StockMarketWatch's digest lists a -0.1% m/m headline forecast) and Huang's classified House Intelligence hearing 10 December, the $22bn 30-year reopening and the Russell reconstitution after the close 11 December. Not directionally determinable. Neutral."
+       "Inside the five-session window (matures 14 December), all scheduled at or before S: the $39bn 10-year reopening 8 December, the FOMC decision and Nvidia's extended 10-Q deadline 9 December, November CPI (StockMarketWatch's digest lists a -0.1% m/m headline forecast) and Huang's classified House Intelligence hearing 10 December, the $22bn 30-year reopening and the Russell reconstitution after the close 11 December. Not directionally determinable. Neutral.",
+       null
       ],
       [
        "bear",
-       "Both multi-session windows end before late December (14 December is the 10th trading day, 21 December the 15th); StoneX's note dated 1 December puts the strongest S&P futures December gains only from around the 17th trading day - carried from earlier boards, not re-verified on S."
+       "Both multi-session windows end before late December (14 December is the 10th trading day, 21 December the 15th); StoneX's note dated 1 December puts the strongest S&P futures December gains only from around the 17th trading day - carried from earlier boards, not re-verified on S.",
+       false
       ],
       [
        "neu",
-       "In Asia on S, Taiwan's Taiex fell 5.07% with TSMC -5.31% (CappNotes); WTI settled -1.88% at $81.59 and Brent -1.90% at $89.89 (CappNotes; Investrade), reversing an overnight bid on the U.S. disabling a tanker in the Gulf of Oman (news log 2026-12-07-3). Offsetting over a week. Neutral."
+       "In Asia on S, Taiwan's Taiex fell 5.07% with TSMC -5.31% (CappNotes); WTI settled -1.88% at $81.59 and Brent -1.90% at $89.89 (CappNotes; Investrade), reversing an overnight bid on the U.S. disabling a tanker in the Gulf of Oman (news log 2026-12-07-3). Offsetting over a week. Neutral.",
+       null
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 26443.0,
+     "ret": -0.007274,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against NQ=F",
+     "provisional": true
     },
     {
      "h": 10,
