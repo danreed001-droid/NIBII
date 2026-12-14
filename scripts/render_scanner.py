@@ -64,6 +64,16 @@ PAGE = r'''<!doctype html>
 [hidden] { display: none !important; }
 body { background: var(--bg); color: var(--ink); margin: 0; font: 15px/1.55 "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif; }
 .wrap { max-width: 1120px; margin-inline: auto; padding: 0 16px 64px; }
+/* tabs (owner's ask, Dec 13, 2026): Today / Plan / Market / Research / Mine. A section in another tab is folded to zero
+   height but keeps its full width, so charts drawn while it is out of sight still come out the right size. */
+.tabmark { display: none; }
+.wrap > * { scroll-margin-top: calc(66px + env(safe-area-inset-top, 0px)); }   /* clear of the sticky tab bar */
+.tabbar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 50; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; max-width: 620px;
+  padding: 10px 0; margin: 0 0 6px; background: var(--bg); border-bottom: 1px solid var(--hairline); }
+.tabbar button { font: inherit; font-size: .84rem; padding: 8px 2px; border: 1px solid var(--hairline); border-radius: 10px; background: var(--surface); color: var(--ink-2); cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tabbar button.on { background: var(--accent); border-color: transparent; color: var(--bg); font-weight: 600; }
+.wrap > .tab-off { height: 0 !important; min-height: 0 !important; margin-top: 0 !important; margin-bottom: 0 !important; padding-top: 0 !important; padding-bottom: 0 !important;
+  border-top-width: 0 !important; border-bottom-width: 0 !important; overflow: hidden !important; visibility: hidden !important; pointer-events: none; }
 h1, h2 { font-family: "Fraunces", Georgia, serif; margin: 0; text-wrap: balance; }
 .mono, td.num, .num { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
 a { color: var(--accent); }
@@ -544,20 +554,27 @@ footer li { margin-bottom: 6px; }
 </div></div>
 
 <div class="wrap">
+  <nav class="tabbar" id="tabbar" aria-label="Page tabs" hidden><button type="button" data-tab="today">Today</button><button type="button" data-tab="plan">Plan</button><button type="button" data-tab="market">Market</button><button type="button" data-tab="research">Research</button><button type="button" data-tab="mine">Mine</button></nav>
+  <i class="tabmark" data-tab="today"></i>
   <div class="mine" id="mine" hidden></div>
   <div class="banner" id="banner"></div>
 __STORY__
+  <i class="tabmark" data-tab="market"></i>
 __DROPODDS__
 
+  <i class="tabmark" data-tab="today"></i>
   <p class="section-label" id="plan-hold-label">Holdings: the default plan <span class="hint" id="plan-hold-hint"></span></p>
   <div class="holdings" id="plan-holdings"></div>
+  <i class="tabmark" data-tab="plan"></i>
   <p class="section-label">Reference list: plain top 5 <span class="hint" id="hold-hint"></span></p>
   <div class="holdings" id="holdings"></div>
   <div class="card optcheck" id="optcheck" hidden></div>
   <div class="card swpanel" id="swpanel" hidden></div>
+  <i class="tabmark" data-tab="research"></i>
 __WATCHRULE__
 
 __SECRSI__
+  <i class="tabmark" data-tab="market"></i>
 __RECENT__
 __NEWSFWD__
 __DOMINOES__
@@ -565,6 +582,7 @@ __CROWDING__
 __FLOWBOX__
 __CLOCK__
 __EVENTS__
+  <i class="tabmark" data-tab="plan"></i>
   <p class="section-label">Your plan <span class="hint" id="plan-hint"></span></p>
   <div class="plan">
     <div class="card">
@@ -589,6 +607,7 @@ __EVENTS__
   <div class="plan" id="monthly"></div>
   </div>
 
+  <i class="tabmark" data-tab="mine"></i>
   <p class="section-label">Your calls <span class="hint">the human model · you decide each week · saved in this browser</span></p>
   <div class="plan">
     <div class="card">
@@ -682,6 +701,7 @@ __EVENTS__
   <p class="section-label">Your plans and why <span class="hint">every call and list you’ve made, with your reason and how it went</span></p>
   <div class="card" id="mylog"><div class="tbl-wrap"><table class="mylog"><thead><tr><th>Date</th><th>Plan</th><th>What</th><th>Why</th><th>Since then</th></tr></thead><tbody id="mylog-body"></tbody></table></div><p class="note" id="mylog-note"></p></div>
 
+  <i class="tabmark" data-tab="plan"></i>
   <p class="section-label">Paper record <span class="hint">the default plan, frozen and logged every evening · since Oct 14, 2026</span></p>
   <div class="plan">
     <div class="card" id="paper">
@@ -721,9 +741,11 @@ __EVENTS__
   </div>
 
 __PLANCHART__
+  <i class="tabmark" data-tab="market"></i>
 __WALLST__
 __FITNESS__
 __WORLD__
+  <i class="tabmark" data-tab="plan"></i>
   <div class="two" style="margin-top:0">
     <div>
       <p class="section-label">On deck <span class="hint">ranks 6–20 · climbing ▲ / slipping ▼ vs last week · tap one to open its swing chart below it</span></p>
@@ -736,6 +758,7 @@ __WORLD__
     </div>
   </div>
 
+  <i class="tabmark" data-tab="market"></i>
 __OVLIB__
   <p class="section-label"><span id="heat-title">Top 15</span>, week by week <span class="hint" id="heat-hint"></span></p>
   <div class="heatbar" id="heat-bar">
@@ -774,6 +797,7 @@ __OVLIB__
   <div class="udtrend" id="dheat-trend" aria-label="Share of stocks up over time"></div>
   <p class="heatnote" id="dheat-note">Hover or tap a cell for details. On a phone, swipe the table sideways.</p>
 
+  <i class="tabmark" data-tab="research"></i>
   <p class="section-label">Price, volume and time in 3D <span class="hint" id="pv-hint">last 6 months, daily · drag to rotate</span></p>
   <div class="pv" id="pv">
     <div class="pv-bar">
@@ -802,6 +826,7 @@ __OVLIB__
       <b>From above</b> = a price chart, <b>Front</b> = volume over time, <b>Side</b> = volume by price level. Gold-edged = held now; the small number is the current rank.</p>
   </div>
 
+  <i class="tabmark" data-tab="market"></i>
 __GROWTH__
   <p class="section-label">Top 100 ranking <span class="hint">trend = weekly / daily swing structure</span></p>
   <div class="filters">
@@ -828,7 +853,9 @@ __GROWTH__
   </table></div>
   <button type="button" class="more" id="more" hidden>Show all 100</button>
 
+  <i class="tabmark" data-tab="research"></i>
 __RESEARCH__
+  <i class="tabmark" data-tab="plan"></i>
   <div class="card" id="trk-card">
     <p class="chart-title">Refresh the track record</p>
     <p class="note">The growth chart and year table come from the point-in-time backtest, run through <b id="trk-end">its last refresh</b>; after that each line carries on with the daily scan.
@@ -838,6 +865,7 @@ __RESEARCH__
       If the default plan’s return a year moves more than 3 points, or its worst drop more than 5, it stops without publishing. To publish anyway, run it again with <b>Publish even if the numbers moved a lot</b> ticked.</p>
   </div>
 
+  <i class="tabmark" data-tab="research"></i>
   <div class="card" id="pick-card">
     <p class="chart-title">Any stock: daily candles with weekly candles and volume</p>
     <div class="pkbar"><input id="pk-in" list="pk-list" placeholder="Type a ticker, e.g. NVDA" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Ticker"><datalist id="pk-list"></datalist><button type="button" class="btn" id="pk-go">Show</button>
@@ -846,7 +874,9 @@ __RESEARCH__
     <div class="swchart" id="pk-chart"></div>
   </div>
 
+  <i class="tabmark" data-tab="today"></i>
 __ISSUES__
+  <i class="tabmark" data-tab="all"></i>
   <footer><ul>
     <li><b>The rule.</b> Score = return from 6 months ago to 1 month ago. Each Friday close: a stock must beat SPY's score to qualify; buy the top 5 in equal weight; a holding stays while it ranks in the top 10, otherwise it is replaced by the best-ranked stock not held. Trades are placed the following Monday in the last 30 minutes before the close (the track record uses Monday's closing prices; trading at Monday's open did about 3% a year worse in testing). Mon–Thu the banner previews what Friday's signal would be if it were today.</li>
     <li><b>Fair test.</b> Picks come from S&amp;P 500 members only, each counted only while it was in the index (the real daily member lists, 1996 on). Former members are priced where data exists, from Tiingo when Yahoo no longer carries them: 56% of members in 2000, 82% in 2010 and 97% since 2020. Most of the rest went bankrupt or were bought out before 2010, so the early years are still somewhat flattered; results from 2010 on rest on nearly complete data. Small caps are deliberately excluded: adding the Russell 2000 cut the result to about +509% with a −73% drawdown.</li>
@@ -858,6 +888,48 @@ __ISSUES__
   <p class="note refresh-help"><b>Update the report now</b> opens GitHub: tap <b>Run workflow</b>, then the green <b>Run workflow</b> button. The run takes about 10 minutes; then tap <b>Refresh page</b> here to see it.
     It rebuilds everything on this page from the latest closes. Before the day’s close it uses the previous close, and the day’s decision is only logged after the close, so running it during the day changes nothing in the plan.</p>
 </div>
+<script>
+(function () {   // the page's tabs: each section belongs to the tab of the marker (<i class="tabmark">) before it
+  var wrap = document.querySelector('.wrap'), bar = document.getElementById('tabbar');
+  if (!wrap || !bar) return;
+  var TABS = ['today', 'plan', 'market', 'research', 'mine'], KEY = 'nibii-tab', cur = null;
+  function assign() { var t = 'all'; [].forEach.call(wrap.children, function (e) { if (e.classList.contains('tabmark')) t = e.getAttribute('data-tab'); else e.setAttribute('data-tab-in', t); }); }
+  function apply() {
+    assign();
+    [].forEach.call(wrap.children, function (e) { var k = e.getAttribute('data-tab-in'); if (!k || e === bar) return; var off = k !== 'all' && k !== cur; if (e.classList.contains('tab-off') !== off) e.classList.toggle('tab-off', off); });
+    [].forEach.call(bar.querySelectorAll('button'), function (b) { var on = b.getAttribute('data-tab') === cur; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+  }
+  function show(t) {
+    if (TABS.indexOf(t) < 0) t = 'today';
+    var changed = cur !== t; cur = t; apply();
+    try { localStorage.setItem(KEY, t); } catch (e) {}
+    if (changed) setTimeout(function () { try { window.dispatchEvent(new Event('resize')); } catch (e) {} }, 0);   // charts that size themselves on resize
+  }
+  function tabOf(el) { while (el && el.parentNode !== wrap) el = el.parentNode; if (!el) return null; assign(); return el.getAttribute('data-tab-in'); }
+  function goTo(id) {   // an old link to a section (#watch, #issues...): open its tab, then scroll to it
+    var el = id && document.getElementById(id);
+    if (!el || !wrap.contains(el) || el === bar) return false;
+    var t = tabOf(el); if (t && t !== 'all') show(t);
+    setTimeout(function () { el.scrollIntoView(); }, 30);
+    return true;
+  }
+  window.mtlTabs = { show: show, of: tabOf, cur: function () { return cur; }, order: TABS };
+  bar.addEventListener('click', function (ev) {
+    var b = ev.target.closest ? ev.target.closest('button[data-tab]') : null; if (!b) return;
+    show(b.getAttribute('data-tab'));
+    try { history.replaceState(null, '', '#' + cur); } catch (e) {}
+    var top = wrap.getBoundingClientRect().top + window.pageYOffset;
+    if (window.pageYOffset > top) window.scrollTo(0, top);   // back to the top of the tab
+  });
+  window.addEventListener('hashchange', function () { var h = decodeURIComponent(location.hash.slice(1)); if (TABS.indexOf(h) >= 0) show(h); else goTo(h); });
+  try { new MutationObserver(function () { if (cur) apply(); }).observe(wrap, { childList: true }); } catch (e) {}
+  bar.hidden = false;
+  var h = decodeURIComponent(location.hash.slice(1)), saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  if (TABS.indexOf(h) >= 0) show(h);
+  else if (!goTo(h)) show(saved || 'today');
+})();
+</script>
 
 <script type="application/json" id="scan-data">__DATA__</script>
 <script>
@@ -3703,6 +3775,7 @@ __ISSUES__
 .jump-panel a:hover, .jump-panel a:focus-visible { background: var(--surface-2); outline: none; }
 .jump-panel a.on { color: var(--accent); font-weight: 600; }
 .jump-panel .jtop { color: var(--muted); font-size: .8rem; }
+.jump-panel .jgrp { padding: 10px 10px 2px; color: var(--muted); font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; }
 </style>
 <script>
 (function () {   // the "Sections" menu: jump to any part of the page (owner's ask, Nov 21, 2026)
@@ -3718,7 +3791,7 @@ __ISSUES__
   function build() {
     items = [];
     [].forEach.call(wrap.children, function (e) {
-      if (e.offsetParent === null || e.offsetHeight < 60) return;
+      if (e.offsetParent === null || (e.classList.contains('tab-off') ? e.scrollHeight : e.offsetHeight) < 60) return;
       var label = (e.id && NAMES[e.id]) || null;
       if (!label) {
         if (e.classList.contains('mclock')) label = 'Market chronograph';
@@ -3729,21 +3802,28 @@ __ISSUES__
       if (!label) return;
       if (label.length > 48) label = label.slice(0, 46) + '…';
       if (items.length && items[items.length - 1].label === label) return;
-      items.push({ el: e, label: label });
+      items.push({ el: e, label: label, tab: window.mtlTabs ? window.mtlTabs.of(e) : null });
     });
-    panel.innerHTML = '<a href="#" class="jtop" data-i="-1">↑ Top of the page</a>' + items.map(function (it, i) { return '<a href="#" data-i="' + i + '">' + it.label.replace(/[&<>]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]; }) + '</a>'; }).join('');
+    var TO = window.mtlTabs ? window.mtlTabs.order : [], TN = { today: 'Today', plan: 'Plan', market: 'Market', research: 'Research', mine: 'Mine' };
+    var rank = function (it) { var r = TO.indexOf(it.tab); return r < 0 ? (it.tab === 'all' ? 99 : 98) : r; };
+    items = items.map(function (it, i) { it.n = i; return it; }).sort(function (a, b) { return rank(a) - rank(b) || a.n - b.n; });
+    panel.innerHTML = '<a href="#" class="jtop" data-i="-1">↑ Top of the page</a>' + items.map(function (it, i) { var g = TN[it.tab] && (i === 0 || items[i - 1].tab !== it.tab) ? '<div class="jgrp">' + TN[it.tab] + '</div>' : ''; return g + '<a href="#" data-i="' + i + '">' + it.label.replace(/[&<>]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]; }) + '</a>'; }).join('');
     [].forEach.call(panel.querySelectorAll('a'), function (a) {
       a.onclick = function (ev) {
         ev.preventDefault(); close();
         var i = +a.dataset.i;
         if (i < 0) window.scrollTo({ top: 0, behavior: 'smooth' });
-        else { var y = items[i].el.getBoundingClientRect().top + window.pageYOffset - 10; window.scrollTo({ top: y, behavior: 'smooth' }); }
+        else {
+          var it = items[i];
+          if (window.mtlTabs && it.tab && it.tab !== 'all' && it.tab !== window.mtlTabs.cur()) window.mtlTabs.show(it.tab);   // open its tab first
+          setTimeout(function () { var y = it.el.getBoundingClientRect().top + window.pageYOffset - 70; window.scrollTo({ top: y, behavior: 'smooth' }); }, 30);
+        }
       };
     });
   }
   function current() {
     var on = -1;
-    items.forEach(function (it, i) { if (it.el.getBoundingClientRect().top < window.innerHeight * 0.35) on = i; });
+    items.forEach(function (it, i) { if (!it.el.classList.contains('tab-off') && it.el.getBoundingClientRect().top < window.innerHeight * 0.35) on = i; });
     [].forEach.call(panel.querySelectorAll('a[data-i]'), function (a) { a.classList.toggle('on', +a.dataset.i === on); });
   }
   function close() { panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); }
