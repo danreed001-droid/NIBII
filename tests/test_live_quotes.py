@@ -109,3 +109,28 @@ def test_watchdog_calls_live_prices_late_only_in_trading_hours():
     assert not lq.late({'at': 0}, datetime(2026, 12, 13, 12, 0, tzinfo=lq.NY))   # Sunday
     assert not lq.late({'at': 0}, datetime(2026, 12, 14, 6, 0, tzinfo=lq.NY))    # before 7 am
     assert lq.late(None, mon_10am)
+
+
+def test_nasdaq_overnight_trade_leads_into_the_next_session():
+    from datetime import datetime
+    info = {'data': {'marketStatus': 'Global Trading Session', 'primaryData': {'lastSalePrice': '$237.53', 'lastTradeTimestamp': 'Dec 13, 2026 9:59 PM ET',
+                                                                               'bidPrice': '$237.30', 'askPrice': '$237.90'}}}
+    sun_10pm = datetime(2026, 12, 13, 22, 0, tzinfo=lq.NY).timestamp()
+    x = lq.nasdaq_night(info, sun_10pm)
+    assert x == {'k': 'night', 'd': '2026-12-14', 'p': 237.53, 't': int(datetime(2026, 12, 13, 21, 59, tzinfo=lq.NY).timestamp())}
+    early = {'data': {'primaryData': {'lastSalePrice': '$1,001.00', 'lastTradeTimestamp': 'Dec 15, 2026 3:10 AM ET', 'bidPrice': '$1,000.00', 'askPrice': '$1,000.50'}}}
+    x2 = lq.nasdaq_night(early, datetime(2026, 12, 15, 3, 20, tzinfo=lq.NY).timestamp())
+    assert x2['d'] == '2026-12-15' and x2['p'] == 1000.25   # a trade outside the quotes: the midpoint
+    thin = {'data': {'primaryData': {'lastSalePrice': '$32.38', 'lastTradeTimestamp': 'Dec 13, 2026 9:23 PM ET', 'bidPrice': 'N/A', 'askPrice': 'N/A'}}}
+    assert lq.nasdaq_night(thin, sun_10pm) is None   # no quotes on both sides: not trusted
+    day = {'data': {'primaryData': {'lastSalePrice': '$10', 'lastTradeTimestamp': 'Dec 11, 2026 4:00 PM ET'}}}
+    assert lq.nasdaq_night(day, sun_10pm) is None   # a day-session price is not an overnight one
+    assert lq.nasdaq_night({'data': None}) is None
+
+
+def test_overnight_wins_only_when_it_is_the_latest_trade():
+    ya = {'day': '2026-12-11', 'reg': 81.78, 't': 1, 'closed': True, 'ext': {'k': 'post', 'd': '2026-12-11', 'p': 81.84, 't': 100}}
+    night = {'k': 'night', 'd': '2026-12-14', 'p': 81.71, 't': 200}
+    assert lq.merge(None, ya, night)['ext'] == night
+    assert lq.merge(None, ya, dict(night, t=50))['ext']['k'] == 'post'
+    assert lq.merge(None, ya)['ext']['k'] == 'post'
