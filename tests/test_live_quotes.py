@@ -68,12 +68,12 @@ def test_merge_takes_tiingos_day_price_and_yahoos_extended_hours():
     assert lq.merge(None, ya)['reg'] == 82.19 and lq.merge(ti, None)['ext']['p'] == 82.25 and lq.merge(None, None) is None
 
 
-def test_hourly_run_is_5am_to_11pm_on_trading_days():
+def test_scheduled_runs_hourly_in_the_day_and_every_4_hours_overnight():
     ny = lq.NY
-    assert lq.in_hours(datetime(2026, 12, 14, 5, 7, tzinfo=ny)) and lq.in_hours(datetime(2026, 12, 14, 23, 7, tzinfo=ny))
-    assert not lq.in_hours(datetime(2026, 12, 14, 4, 7, tzinfo=ny)) and not lq.in_hours(datetime(2026, 12, 14, 23, 30, tzinfo=ny))
-    assert not lq.in_hours(datetime(2026, 12, 13, 12, 7, tzinfo=ny))   # Sunday
-    assert not lq.in_hours(datetime(2026, 12, 25, 12, 7, tzinfo=ny))   # Christmas
+    at = lambda d, h, mi=7: datetime(2026, 12, d, h, mi, tzinfo=ny)
+    assert all(lq.in_hours(t) for t in (at(14, 5), at(14, 12), at(14, 20), at(13, 21, 37), at(14, 1, 37), at(14, 21, 37), at(18, 1, 37)))
+    assert not any(lq.in_hours(t) for t in (at(14, 4), at(14, 20, 37), at(14, 21, 7), at(14, 1, 7), at(14, 23), at(15, 3), at(13, 20, 37), at(13, 12),
+                                            at(18, 21, 37), at(24, 21, 37), at(25, 12)))   # Fri 9:37 pm, Christmas Eve night, Christmas
 
 
 def test_no_fresh_price_keeps_the_old_time(monkeypatch):
