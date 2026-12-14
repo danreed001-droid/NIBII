@@ -1620,11 +1620,10 @@ __ISSUES__
   __g("Lmine your holdings now (live)", function () { (function () {   // owner's ask, Dec 13, 2026: how what you actually hold did today (live), the session before, and pre-market / after hours
     var box = $('mine');
     if (!box || !window.fetch) return;
-    // live prices: Alpaca's market data (free with a paper-trading account; the keys stay in this browser). Real time from the
-    // IEX exchange in market hours; pre-market and after hours from all exchanges, 15 minutes delayed (Alpaca's free plan)
-    var L3 = D.last3, KID = 'nibii-apca-id', KSEC = 'nibii-apca-secret', kid = '', ksec = '', P = {}, X = {}, qErr = 0, qAt = 0, hold = null, label = '', closeAsked = {};
-    try { kid = localStorage.getItem(KID) || ''; ksec = localStorage.getItem(KSEC) || ''; } catch (e) {}
-    var API = 'https://data.alpaca.markets/v2/stocks/';
+    // live prices: live.json on the `live` branch, written about every 5 minutes on weekdays from 4 am to 8 pm New York time
+    // by .github/workflows/live-quotes.yml from Yahoo's 1-minute chart (regular session, pre-market and after hours); no key
+    var L3 = D.last3, P = {}, X = {}, qAt = 0, hold = null, label = '';
+    var LIVE = 'https://raw.githubusercontent.com/danreed001-droid/NIBII/live/live.json';
     var A = D.plan && D.plan.auto, RT = A && A.rotation, BX = A && A.boostx;
     var NM = { TLT: 'Treasuries', GLD: 'gold', DBMF: 'managed futures', SPY: 'S&P 500' };
     var wd = { weekday: 'short', month: 'short', day: 'numeric' }, md = { month: 'short', day: 'numeric' };
@@ -1648,7 +1647,7 @@ __ISSUES__
       if (w === 0 || w === 6) return 'off';
       return m >= 240 && m < 570 ? 'pre' : m >= 570 && m < 960 ? 'reg' : m >= 960 && m < 1200 ? 'post' : 'off';
     }
-    function closes(t) {   // {date: regular close} from the nightly data, plus today's (live price or close) from Alpaca
+    function closes(t) {   // {date: regular close} from the nightly data, plus today's (live price or close) from live.json
       var o = {}, c = L3 && L3.c[t];
       if (c) L3.d.forEach(function (d, i) { o[d] = { p: c[i] }; });
       if (P[t]) Object.keys(P[t]).forEach(function (d) { if (!o[d] || P[t][d].live === false) o[d] = P[t][d]; });
@@ -1679,7 +1678,7 @@ __ISSUES__
       var today = nyDate(Date.now()), ph = phase(), liveNow = cur === today && ph === 'reg' && rows.some(function (r) { var o = closes(r.t)[cur]; return o && o.live; });
       var curL = !cur ? 'Latest close' : cur === today ? (liveNow ? 'Today · live' : 'Today') : fmtDate(cur, wd) + (ph === 'pre' ? ' close' : ' (last close)');
       var xL = xk ? (xk.k === 'pre' ? 'Pre-market' : 'After hours') + (xk.d === today ? '' : ' ' + fmtDate(xk.d, { weekday: 'short' })) : '';
-      var st = qAt ? '<span class="dot"></span>' + (liveNow ? 'Live' : 'Updated') + ' · ' + new Date(qAt).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) + (xk ? ' · pre-market and after hours 15 min delayed' : '')
+      var st = qAt ? '<span class="dot"></span>' + (liveNow ? 'Live' : 'Prices') + ' as of ' + fmtDate(nyDate(qAt * 1000), { weekday: 'short' }) + ' ' + new Date(qAt * 1000).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })
         : cur ? 'Closing prices through ' + fmtDate(cur, wd) : '';
       var h = '<div class="mine-h"><b>Your holdings now: ' + esc(label) + '</b><span class="mine-st">' + st + '</span></div>';
       if (!rows.length) h += '<p class="mine-key">In cash: nothing moves with the market.</p>';
@@ -1694,53 +1693,26 @@ __ISSUES__
           (hold.length === 1 && hold[0][0] === 'SPY' ? '' : '<tr><td><small>SPY <span class="nm">(compare)</span></small></td><td></td><td class="px"><small>' + ((spy.xpx || spy.px) ? (spy.xpx || spy.px).toFixed(2) : '–') + '</small></td>' + cols.map(function (c) { return '<td>' + pc(spy[c[0]]) + '</td>'; }).join('') + '</tr>') +
           '</tbody></table></div>';
       }
-      if (!kid || !ksec || qErr) h += '<div class="mine-key">' + (qErr ? 'The live-price keys were refused. ' : 'For live prices, pre-market and after hours, add the free API keys of an <a href="https://app.alpaca.markets/signup" target="_blank" rel="noopener">Alpaca</a> <b>paper-trading</b> account (no money needed; paper keys can’t touch real money). They stay in this browser only. ') +
-        '<br><input id="mine-ki" autocomplete="off" placeholder="API Key ID" aria-label="Alpaca API key ID"> <input id="mine-ks" type="password" autocomplete="off" placeholder="Secret Key" aria-label="Alpaca secret key"> <button type="button" id="mine-kb">Save</button></div>';
-      else h += '<div class="mine-key"><a href="#" id="mine-kx">Remove the live-price keys from this browser</a></div>';
+      var age = qAt ? Math.round((Date.now() / 1000 - qAt) / 60) : 0;
+      if (rows.length && qAt && ph !== 'off' && age > 20) h += '<div class="mine-key"><b>These prices are ' + (age < 90 ? age + ' minutes' : Math.round(age / 60) + ' hours') + ' old:</b> GitHub started the price job late or skipped it. The next run catches up.</div>';
+      if (rows.length) h += '<div class="mine-key">Prices refresh every 5 minutes in market hours and every 15 minutes in the pre-market (from 4 am) and after hours (to 8 pm), New York time, on weekdays.</div>';
       box.innerHTML = h; box.hidden = false;
-      var kb = $('mine-kb'), kx = $('mine-kx');
-      if (kb) kb.onclick = function () {
-        var a = ($('mine-ki').value || '').trim(), b = ($('mine-ks').value || '').trim();
-        if (!a || !b) return;
-        kid = a; ksec = b; qErr = 0; try { localStorage.setItem(KID, a); localStorage.setItem(KSEC, b); } catch (e) {} refresh();
-      };
-      if (kx) kx.onclick = function (e) { e.preventDefault(); kid = ksec = ''; P = {}; X = {}; qAt = 0; try { localStorage.removeItem(KID); localStorage.removeItem(KSEC); } catch (x) {} draw(); };
-    }
-    function get(path) {
-      return fetch(API + path, { cache: 'no-store', headers: { 'APCA-API-KEY-ID': kid, 'APCA-API-SECRET-KEY': ksec } }).then(function (r) {
-        if (r.status === 401 || r.status === 403) { qErr = 1; return null; }
-        return r.ok ? r.json() : null;
-      });
     }
     function refresh() {
-      if (!kid || !ksec || !hold) return draw();
-      var ts = hold.map(function (h) { return h[0]; }).concat(['SPY']).filter(function (v, i, a) { return a.indexOf(v) === i; });
-      var sym = encodeURIComponent(ts.join(',')), today = nyDate(Date.now()), ph = phase(), jobs = [];
-      qErr = 0;
-      // 1) market hours: the latest IEX trade is today's live price
-      if (ph === 'reg') jobs.push(get('snapshots?feed=iex&symbols=' + sym).then(function (j) {
-        ts.forEach(function (t) { var s = j && j[t], lt = s && s.latestTrade; if (lt && lt.p > 0 && nyDate(Date.parse(lt.t)) === today) { P[t] = P[t] || {}; P[t][today] = { p: lt.p, live: true }; } });
-      }));
-      // 2) the latest trade on all exchanges, 15 minutes delayed: a pre-market or after-hours trade sets the extended-hours price
-      jobs.push(get('snapshots?feed=delayed_sip&symbols=' + sym).then(function (j) {
-        ts.forEach(function (t) {
-          var s = j && j[t], lt = s && s.latestTrade, ms = lt && Date.parse(lt.t);
-          if (!lt || !(lt.p > 0) || !ms) return;
-          var m = nyMin(ms), d = nyDate(ms);
-          if (m < 570) X[t] = { k: 'pre', d: d, p: lt.p }; else if (m >= 960) X[t] = { k: 'post', d: d, p: lt.p }; else delete X[t];
+      if (!hold) return;
+      fetch(LIVE + '?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+        if (!j || !j.q) return;
+        var at = +j.at || 0;
+        if (Date.now() / 1000 - at > 4 * 86400) return;   // an old file (the job stopped): closing prices only
+        P = {}; X = {};
+        Object.keys(j.q).forEach(function (t) {
+          var e = j.q[t];
+          if (!e || !(e.reg > 0) || !e.day) return;
+          P[t] = {}; P[t][e.day] = { p: e.reg, live: !e.closed };
+          if (e.ext && e.ext.p > 0) X[t] = { k: e.ext.k, d: e.ext.d, p: e.ext.p };
         });
-      }));
-      Promise.all(jobs).then(function () {
-        // 3) after hours, before the nightly data has today's close: the last regular-session minute's close
-        var need = [];
-        ts.forEach(function (t) { var x = X[t]; if (x && x.k === 'post' && !(L3 && L3.d.indexOf(x.d) >= 0) && !(P[t] && P[t][x.d] && P[t][x.d].live === false) && !closeAsked[t + x.d]) need.push([t, x.d]); });
-        if (!need.length) return null;
-        var d = need[0][1], s = new Date(etMs(d, 959)).toISOString(), e = new Date(etMs(d, 960) - 1000).toISOString(), old = Date.now() - etMs(d, 960) > 16 * 60000;
-        need.forEach(function (n) { closeAsked[n[0] + n[1]] = 1; });
-        return get('bars?timeframe=1Min&feed=' + (old ? 'sip' : 'iex') + '&start=' + encodeURIComponent(s) + '&end=' + encodeURIComponent(e) + '&symbols=' + encodeURIComponent(need.map(function (n) { return n[0]; }).join(','))).then(function (j) {
-          need.forEach(function (n) { var b = j && j.bars && j.bars[n[0]]; b = b && b[b.length - 1]; if (b && b.c > 0) { P[n[0]] = P[n[0]] || {}; P[n[0]][n[1]] = { p: b.c, live: false }; } else delete closeAsked[n[0] + n[1]]; });
-        });
-      }).catch(function () {}).then(function () { if (!qErr) qAt = Date.now(); draw(); });
+        qAt = at;
+      }).catch(function () {}).then(draw);
     }
     fetch('my_calls.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
       var mv = (j && j.moves) || {}, ks = Object.keys(mv).filter(function (k) { return mv[k] && mv[k].m !== 'del' && mv[k].to; }).sort(), m = ks.length ? mv[ks[ks.length - 1]] : null;
@@ -1757,8 +1729,9 @@ __ISSUES__
         label = (m.to === 'plan' ? 'what the plan holds' : 'your stocks') + since;
       } else { hold = [[String(m.to).toUpperCase(), 1]]; label = '100% ' + m.to + (NM[m.to] ? ' (' + NM[m.to] + ')' : '') + since; }
       refresh();
-      setInterval(function () { if (document.visibilityState === 'visible' && phase() !== 'off') refresh(); }, 60000);
-      document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && Date.now() - qAt > 30000) refresh(); });
+      draw();
+      setInterval(function () { if (document.visibilityState === 'visible' && phase() !== 'off') refresh(); }, 120000);
+      document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && Date.now() / 1000 - qAt > 240) refresh(); });
     }).catch(function () {});
   })(); });
   var ch; __g("L697 var ch = D.changes;", function () { ch = D.changes; });

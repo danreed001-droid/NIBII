@@ -1,0 +1,45 @@
+name: Live prices for the holdings card
+
+# Since Dec 14, 2026 (owner's ask): the dashboard's "Your holdings now" card shows today's move, the pre-market and the
+# after-hours move of what you hold, with no price-service key in the browser. Each run reads Tiingo's quotes (the
+# TIINGO_KEY secret) and Yahoo's 1-minute chart (pre-market and after hours) for what you hold (docs/my_calls.json),
+# what the plan holds, SPY and the havens, and force-pushes live.json as the only commit on the `live` branch
+# (scripts/live_quotes.py): every 5 minutes around market hours, every 15 minutes in the pre-market and after hours,
+# about 140 short runs a weekday (free on a public repository; Tiingo's free plan allows 50 requests an hour). It does
+# nothing outside 4:00 am - 8:05 pm New York time on trading days. GitHub may start scheduled runs late; the card
+# shows the prices' time.
+# Display only: nothing in the plan reads it.
+
+on:
+  schedule:
+    - cron: '*/5 13-20 * * 1-5'          # 13:00-20:55 UTC: market hours (9:30-4:00 pm ET, winter and summer time)
+    - cron: '*/15 8-12,21-23 * * 1-5'    # pre-market from 4 am EDT / 3 am EST, after hours
+    - cron: '*/15 0-1 * * 2-6'           # after hours to 8:05 pm EST
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-quotes
+  cancel-in-progress: true
+
+jobs:
+  quotes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Price what you hold and push live.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python scripts/live_quotes.py --push
+        env:
+          TIINGO_KEY: ${{ secrets.TIINGO_KEY }}
