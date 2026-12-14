@@ -1,0 +1,76 @@
+import os
+import sys
+from datetime import datetime
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'scripts'))
+import live_quotes as lq  # noqa: E402
+
+# Fri Dec 11, 2026 (EST): regular 14:30-21:00 UTC, after hours to 01:00 UTC
+RS, RE = 1796999400, 1797022800
+
+
+def chart(price, rtime, bars):
+    return {'chart': {'result': [{'meta': {'regularMarketPrice': price, 'regularMarketTime': rtime,
+                                           'currentTradingPeriod': {'regular': {'start': RS, 'end': RE}}},
+                                  'timestamp': [t for t, _ in bars], 'indicators': {'quote': [{'close': [c for _, c in bars]}]}}]}}
+
+
+def test_after_hours_trade_is_measured_after_the_close():
+    e = lq.entry(chart(81.78, RE, [(RE - 60, 81.77), (RE + 3600, 81.9), (RE + 3660, None)]), now=RE + 4000)
+    assert e == {'day': '2026-12-11', 'reg': 81.78, 't': RE, 'closed': True,
+                 'ext': {'k': 'post', 'd': '2026-12-11', 'p': 81.9, 't': RE + 3600}}
+
+
+def test_market_hours_price_is_live_and_has_no_extended_move():
+    e = lq.entry(chart(82.1, RS + 3600, [(RS - 600, 81.6), (RS + 3600, 82.1)]), now=RS + 3650)
+    assert e['closed'] is False and 'ext' not in e
+
+
+def test_pre_market_trade():
+    e = lq.entry(chart(81.78, RE - 86400, [(RS - 3600, 81.6)]), now=RS - 3000)
+    assert e['day'] == '2026-12-10' and e['closed'] is True and e['ext']['k'] == 'pre' and e['ext']['d'] == '2026-12-11'
+
+
+def test_bad_chart_is_skipped():
+    assert lq.entry({'chart': {'result': None}}) is None
+
+
+def test_tickers_are_your_holdings_the_plans_and_the_havens():
+    calls = {'moves': {'2026-12-07': {'to': 'DBMF'}, '2026-12-14': {'to': 'mix', 'mix': {'MRNA': 0.5, 'brk.b': 0.5}},
+                       '2026-12-15': {'m': 'del'}}}
+    scan = {'plan': {'auto': {'boostx': {'holdings': ['MU', 'MRNA']}, 'rotation': {'whip': {'held': 'TLT', 'half': None}}}}}
+    assert lq.held_tickers(calls, scan) == ['SPY', 'TLT', 'GLD', 'DBMF', 'MRNA', 'BRK.B', 'MU']
+
+
+def test_tiingo_quote_in_market_hours_and_after_the_close():
+    q = [{'ticker': 'tlt', 'tngoLast': 82.1, 'timestamp': '2026-12-14T11:04:00-05:00', 'prevClose': 81.78,
+          'last': 82.1, 'lastSaleTimestamp': '2026-12-14T11:03:58-05:00'},
+         {'ticker': 'MU', 'tngoLast': 770.0, 'timestamp': '2026-12-14T16:30:00-05:00', 'prevClose': 756.75,
+          'last': 771.5, 'lastSaleTimestamp': '2026-12-14T16:29:00-05:00'}]
+    now = datetime(2026, 12, 14, 16, 31, tzinfo=lq.NY).timestamp()
+    got = lq.tiingo_entries(q, now=now)
+    assert got['TLT']['day'] == '2026-12-14' and got['TLT']['reg'] == 82.1 and 'ext' not in got['TLT']
+    assert got['TLT']['closed'] is True   # read after 4 pm: that price is no longer moving
+    assert got['MU']['closed'] is True and got['MU']['ext'] == {'k': 'post', 'd': '2026-12-14', 'p': 771.5, 't': got['MU']['ext']['t']}
+
+
+def test_tiingo_quote_before_the_open_is_the_previous_close():
+    q = [{'ticker': 'TLT', 'tngoLast': 81.6, 'timestamp': '2026-12-14T08:15:00-05:00', 'prevClose': 81.78,
+          'last': 81.6, 'lastSaleTimestamp': '2026-12-14T08:14:00-05:00'}]
+    e = lq.tiingo_entries(q, now=datetime(2026, 12, 14, 8, 16, tzinfo=lq.NY).timestamp())['TLT']
+    assert e['day'] == '2026-12-11' and e['reg'] == 81.78 and e['closed'] is True and e['ext']['k'] == 'pre'
+
+
+def test_merge_takes_tiingos_day_price_and_yahoos_extended_hours():
+    ti = {'day': '2026-12-14', 'reg': 82.2, 't': 1, 'closed': True, 'src': 'tiingo', 'ext': {'k': 'post', 'd': '2026-12-14', 'p': 82.25, 't': 1}}
+    ya = {'day': '2026-12-14', 'reg': 82.19, 't': 1, 'closed': True, 'ext': {'k': 'post', 'd': '2026-12-14', 'p': 82.3, 't': 2}}
+    assert lq.merge(ti, ya)['reg'] == 82.2 and lq.merge(ti, ya)['ext']['p'] == 82.3
+    assert lq.merge(None, ya)['reg'] == 82.19 and lq.merge(ti, None)['ext']['p'] == 82.25 and lq.merge(None, None) is None
+
+
+def test_hourly_run_is_5am_to_11pm_on_trading_days():
+    ny = lq.NY
+    assert lq.in_hours(datetime(2026, 12, 14, 5, 7, tzinfo=ny)) and lq.in_hours(datetime(2026, 12, 14, 23, 7, tzinfo=ny))
+    assert not lq.in_hours(datetime(2026, 12, 14, 4, 7, tzinfo=ny)) and not lq.in_hours(datetime(2026, 12, 14, 23, 30, tzinfo=ny))
+    assert not lq.in_hours(datetime(2026, 12, 13, 12, 7, tzinfo=ny))   # Sunday
+    assert not lq.in_hours(datetime(2026, 12, 25, 12, 7, tzinfo=ny))   # Christmas

@@ -1,0 +1,42 @@
+name: Live prices for the holdings card
+
+# Since Dec 14, 2026 (owner's ask): the dashboard's "Your holdings now" card shows today's move, the pre-market and the
+# after-hours move of what you hold. A web page can't read price services itself, so this job does: it reads Tiingo's
+# quotes (the TIINGO_KEY secret) and Yahoo's 1-minute chart (pre-market and after hours) for what you hold
+# (docs/my_calls.json), what the plan holds, SPY and the havens, and force-pushes live.json as the only commit on the
+# `live` branch (scripts/live_quotes.py). It runs when the dashboard asks (on opening, and every 5 minutes while it
+# stays open, if the prices are stale; with the GitHub token saved in that browser), and hourly from 5 am to 11 pm New
+# York time on trading days (the script skips the scheduled runs outside those hours: the UTC hours below cover both
+# winter and summer time). GitHub may start scheduled runs late; the card shows the prices' time.
+# Display only: nothing in the plan reads it.
+
+on:
+  schedule:
+    - cron: '7 9-23 * * 1-5'   # 9:07-23:07 UTC Mon-Fri
+    - cron: '7 0-4 * * 2-6'    # 0:07-4:07 UTC Tue-Sat (the evening before in New York)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-quotes
+  cancel-in-progress: false
+
+jobs:
+  quotes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Price what you hold and push live.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 scripts/live_quotes.py --push
+        env:
+          TIINGO_KEY: ${{ secrets.TIINGO_KEY }}
+          EVENT: ${{ github.event_name }}

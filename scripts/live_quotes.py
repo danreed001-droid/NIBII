@@ -1,0 +1,233 @@
+#!/usr/bin/env python3
+"""Live prices for the dashboard's "Your holdings now" card, with no key in the browser.
+
+Owner's ask, Dec 13, 2026: show how what you actually hold is doing today (live), the session before, and the
+pre-market and after-hours moves, without anyone having to sign up for a price service. A web page can't read
+Yahoo Finance itself (Yahoo, Nasdaq and Tiingo refuse requests from other sites), so this runs on GitHub's
+machines, when the dashboard asks (on opening, and every 5 minutes while it stays open, if the prices are stale) and
+hourly from 5 am to 11 pm New York time on trading days (.github/workflows/live-quotes.yml), it reads the prices of what
+you hold (the latest move in docs/my_calls.json),
+what the default plan holds, SPY and the three havens, and force-pushes one file, live.json, as the only commit
+on the `live` branch (no history piles up). The page reads it from raw.githubusercontent.com.
+
+Sources (owner's ask: Tiingo first): the day's price comes from Tiingo's IEX quotes (the TIINGO_KEY secret, one request
+for all tickers; after the close Tiingo's price is the official close), with Yahoo's chart as the backup. The pre-market
+and after-hours price comes from Yahoo's 1-minute chart (every exchange, 4:00 am - 8:00 pm), with Tiingo's IEX last
+sale as the backup (IEX trades only 8:00 - 9:30 am and 4:00 - 5:00 pm).
+
+Display only: nothing in the plan reads it. Usage:
+    python scripts/live_quotes.py            # one snapshot to ./live.json
+    python scripts/live_quotes.py --push     # the workflow: one snapshot pushed to the `live` branch
+"""
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+import urllib.request
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+from mtl.calendar_nyse import is_trading_day, previous_trading_day  # noqa: E402
+
+NY = ZoneInfo('America/New_York')
+TIINGO = 'https://api.tiingo.com/iex/?tickers={t}&token={key}'
+CHART = 'https://query1.finance.yahoo.com/v8/finance/chart/{t}?range=1d&interval=1m&includePrePost=true'
+ALWAYS = ('SPY', 'TLT', 'GLD', 'DBMF')
+HOURS = (4 * 60 + 55, 23 * 60 + 15)   # the hourly run: 5 am - 11 pm New York time (a few minutes' slack either side)
+TICKER = re.compile(r'^[A-Z][A-Z0-9.\-]{0,9}$')
+
+
+def ny_date(ts):
+    return datetime.fromtimestamp(ts, NY).date().isoformat()
+
+
+def entry(chart, now=None):
+    """One ticker's live.json entry from Yahoo's chart response (or None):
+    day: the regular session the price belongs to; reg: its latest regular price (the close once it ended);
+    closed: True once that session has ended; ext: the latest pre-market or after-hours trade {k: 'pre'|'post', d, p, t}."""
+    try:
+        r = chart['chart']['result'][0]
+        m = r['meta']
+        reg, rt = m.get('regularMarketPrice'), m.get('regularMarketTime')
+        if not (isinstance(reg, (int, float)) and reg > 0 and rt):
+            return None
+        per = m.get('currentTradingPeriod') or {}
+        rs, re_ = (per.get('regular') or {}).get('start'), (per.get('regular') or {}).get('end')
+        now = now or time.time()
+        out = {'day': ny_date(rt), 'reg': round(float(reg), 4), 't': int(rt),
+               'closed': not (rs and re_ and rs <= rt < re_ and now < re_)}
+        ts, cl = r.get('timestamp') or [], ((r.get('indicators') or {}).get('quote') or [{}])[0].get('close') or []
+        last = next(((t, c) for t, c in zip(reversed(ts), reversed(cl)) if isinstance(c, (int, float)) and c > 0), None)
+        if last and rs and re_:
+            t, c = last
+            k = 'pre' if t < rs else 'post' if t >= re_ else None
+            if k:
+                out['ext'] = {'k': k, 'd': ny_date(t), 'p': round(float(c), 4), 't': int(t)}
+        return out
+    except (KeyError, IndexError, TypeError, ValueError):
+        return None
+
+
+def tiingo_entries(data, now=None):
+    """{ticker: entry} from Tiingo's IEX quotes, in entry()'s shape: day and reg from tngoLast (the official close once the
+    session ended; before 9:30 am the previous close), and an extended-hours IEX trade as ext."""
+    out, now = {}, now or time.time()
+    for q in data or []:
+        try:
+            t, c, ts = str(q['ticker']).upper(), q.get('tngoLast'), q.get('timestamp')
+            if not ts:
+                continue
+            at = datetime.fromisoformat(ts.replace('Z', '+00:00')).astimezone(NY)
+            mins, d = at.hour * 60 + at.minute, at.date()
+            close_at = datetime(d.year, d.month, d.day, 16, 0, tzinfo=NY).timestamp()
+            if mins < 570:   # before the open: the last regular price is the previous close
+                c, day, closed = q.get('prevClose'), previous_trading_day(d).isoformat(), True
+            else:
+                day, closed = d.isoformat(), mins >= 960 or now >= close_at
+            if not (isinstance(c, (int, float)) and c > 0):
+                continue
+            e = {'day': day, 'reg': round(float(c), 4), 't': int(at.timestamp()), 'closed': closed, 'src': 'tiingo'}
+            ls, lp = q.get('lastSaleTimestamp'), q.get('last')
+            if ls and isinstance(lp, (int, float)) and lp > 0:
+                la = datetime.fromisoformat(ls.replace('Z', '+00:00')).astimezone(NY)
+                lm = la.hour * 60 + la.minute
+                if (lm < 570 or lm >= 960) and la.date() == d:
+                    e['ext'] = {'k': 'pre' if lm < 570 else 'post', 'd': la.date().isoformat(), 'p': round(float(lp), 4), 't': int(la.timestamp())}
+            out[t] = e
+        except (KeyError, TypeError, ValueError):
+            continue
+    return out
+
+
+def fetch_tiingo(tickers):
+    key = os.environ.get('TIINGO_KEY')
+    if not key:
+        return {}
+    try:
+        req = urllib.request.Request(TIINGO.format(t=','.join(t.replace('.', '-') for t in tickers), key=key),
+                                     headers={'Content-Type': 'application/json'})
+        with urllib.request.urlopen(req, timeout=30) as f:
+            return {t.replace('-', '.'): e for t, e in tiingo_entries(json.load(f)).items()}
+    except Exception as ex:  # noqa: BLE001 - Yahoo stands in
+        print(f'Tiingo: {type(ex).__name__}', file=sys.stderr)   # never the URL: it carries the key
+        return {}
+
+
+def merge(ti, ya):
+    """Tiingo's day price, else Yahoo's; Yahoo's extended-hours price (every exchange), else Tiingo's IEX one."""
+    if not ti and not ya:
+        return None
+    e = dict(ti or ya)
+    e.pop('ext', None)
+    x = (ya or {}).get('ext') or (ti or {}).get('ext')
+    if x:
+        e['ext'] = x
+    return e
+
+
+def fetch(t):
+    req = urllib.request.Request(CHART.format(t=t.replace('.', '-')), headers={'User-Agent': 'Mozilla/5.0'})
+    with urllib.request.urlopen(req, timeout=15) as f:
+        return json.load(f)
+
+
+def held_tickers(calls, scan):
+    """What you hold (the latest move in my_calls.json) plus what the default plan holds, plus SPY and the havens."""
+    out = list(ALWAYS)
+    mv = (calls or {}).get('moves') or {}
+    ks = sorted(k for k, v in mv.items() if isinstance(v, dict) and v.get('to') and v.get('m') != 'del')
+    if ks:
+        m = mv[ks[-1]]
+        out += list((m.get('mix') or {}).keys()) if m.get('to') == 'mix' else [m['to']]
+    auto = ((scan or {}).get('plan') or {}).get('auto') or {}
+    out += (auto.get('boostx') or {}).get('holdings') or []
+    w = ((auto.get('rotation') or {}).get('whip') or {})
+    out += [w.get('held'), w.get('half')]
+    seen = []
+    for t in out:
+        t = str(t or '').upper()
+        if TICKER.match(t) and t not in seen:
+            seen.append(t)
+    return seen[:20]
+
+
+def read_main(path):
+    """A file from the checkout of main (each run checks main out fresh, so a newly logged move is picked up)."""
+    p = os.path.join(ROOT, path)
+    return open(p).read() if os.path.exists(p) else ''
+
+
+def previous():
+    """The live.json the `live` branch holds now, if any (a ticker Yahoo misses this time keeps its last entry)."""
+    try:
+        subprocess.run(['git', 'fetch', '-q', '--depth=1', 'origin', 'live'], cwd=ROOT, capture_output=True, check=True)
+        return json.loads(subprocess.run(['git', 'show', 'FETCH_HEAD:live.json'], cwd=ROOT, capture_output=True, text=True, check=True).stdout)
+    except (OSError, ValueError, subprocess.CalledProcessError):
+        return None
+
+
+def inputs():
+    try:
+        calls = json.loads(read_main('docs/my_calls.json') or '{}')
+    except ValueError:
+        calls = {}
+    m = re.search(r'<script type="application/json" id="scan-data">(.*?)</script>', read_main('docs/scanner.html'), re.S)
+    try:
+        scan = json.loads(m.group(1)) if m else {}
+    except ValueError:
+        scan = {}
+    return calls, scan
+
+
+def snapshot(tickers, prev=None):
+    q = dict((prev or {}).get('q') or {})
+    ti = fetch_tiingo(tickers)
+    for t in tickers:
+        try:
+            ya = entry(fetch(t))
+        except Exception as ex:  # noqa: BLE001 - one ticker failing keeps its last entry
+            print(f'{t}: Yahoo {type(ex).__name__}: {ex}', file=sys.stderr)
+            ya = None
+        e = merge(ti.get(t), ya)
+        if e:
+            q[t] = e
+    return {'at': int(time.time()), 'q': {t: q[t] for t in tickers if t in q}}
+
+
+def push(doc):
+    """live.json as the only commit on the `live` branch."""
+    def git(*a, inp=None):
+        return subprocess.run(['git', *a], cwd=ROOT, input=inp, capture_output=True, text=True, check=True).stdout.strip()
+    blob = git('hash-object', '-w', '--stdin', inp=json.dumps(doc, separators=(',', ':')))
+    tree = git('mktree', inp=f'100644 blob {blob}\tlive.json\n')
+    commit = git('commit-tree', tree, '-m', 'Live prices ' + datetime.now(NY).strftime('%Y-%m-%d %H:%M ET'))
+    git('push', '-q', '-f', 'origin', f'{commit}:refs/heads/live')
+
+
+def in_hours(now=None):
+    """The hourly run's window: 5 am - 11 pm New York time on a trading day."""
+    n = now or datetime.now(NY)
+    return is_trading_day(n.date()) and HOURS[0] <= n.hour * 60 + n.minute <= HOURS[1]
+
+
+def main():
+    if '--push' in sys.argv:
+        if os.environ.get('EVENT') == 'schedule' and not in_hours():
+            print('scheduled run outside 5 am - 11 pm New York time on a trading day: nothing to do', file=sys.stderr)
+            return
+        doc = snapshot(held_tickers(*inputs()), previous())
+        push(doc)
+        print(f"pushed {len(doc['q'])} tickers", file=sys.stderr)
+        return
+    doc = snapshot(held_tickers(*inputs()))
+    with open('live.json', 'w') as f:
+        json.dump(doc, f, indent=1)
+    print(json.dumps(doc, indent=1))
+
+
+if __name__ == '__main__':
+    main()
