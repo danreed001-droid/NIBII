@@ -302,7 +302,7 @@ def main():
         print('live prices are fresh (or it is outside 7 am - 11 pm on a trading day)', file=sys.stderr)
         return
     if '--push' in sys.argv:
-        if os.environ.get('EVENT') == 'schedule' and not in_hours():
+        if os.environ.get('EVENT') in ('schedule', 'workflow_run') and not in_hours():
             print('scheduled run outside its hours (5 am - 8 pm on a trading day, 9 pm and 1 am overnight): nothing to do', file=sys.stderr)
             return
         doc = snapshot(held_tickers(*inputs()), previous())
