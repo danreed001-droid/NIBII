@@ -5,7 +5,7 @@ Owner's ask, Dec 13, 2026: show how what you actually hold is doing today (live)
 pre-market and after-hours moves, without anyone having to sign up for a price service. A web page can't read
 Yahoo Finance itself (Yahoo, Nasdaq and Tiingo refuse requests from other sites), so this runs on GitHub's
 machines, when the dashboard asks (on opening, and every 5 minutes while it stays open, if the prices are stale) and
-hourly from 5 am to 11 pm New York time on trading days (.github/workflows/live-quotes.yml), it reads the prices of what
+hourly from 5 am to 8 pm New York time on trading days and every 4 hours overnight (.github/workflows/live-quotes.yml), it reads the prices of what
 you hold (the latest move in docs/my_calls.json),
 what the default plan holds, SPY and the three havens, and force-pushes one file, live.json, as the only commit
 on the `live` branch (no history piles up). The page reads it from raw.githubusercontent.com.
@@ -26,7 +26,7 @@ import subprocess
 import sys
 import time
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -40,7 +40,6 @@ CHART2 = CHART.replace('query1.', 'query2.')   # Yahoo's second server, if the f
 NASDAQ = 'https://api.nasdaq.com/api/quote/{t}/info?assetclass={c}'   # its overnight session (8 pm - 4 am), which Yahoo and Tiingo lack
 ETFS = {'SPY', 'QQQ', 'TLT', 'GLD', 'DBMF', 'BIL', 'IEF', 'SHY', 'SPMO', 'IBB'}
 ALWAYS = ('SPY', 'QQQ', 'TLT', 'GLD', 'DBMF')
-HOURS = (4 * 60 + 55, 23 * 60 + 15)   # the hourly run: 5 am - 11 pm New York time (a few minutes' slack either side)
 TICKER = re.compile(r'^[A-Z][A-Z0-9.\-]{0,9}$')
 
 
@@ -275,9 +274,14 @@ def push(doc):
 
 
 def in_hours(now=None):
-    """The hourly run's window: 5 am - 11 pm New York time on a trading day."""
+    """The scheduled run's window (New York time): hourly from 5 am to 8 pm on a trading day (pre-market, the day, after
+    hours), and every 4 hours overnight (Nasdaq's 8 pm - 4 am session): once at 9 pm on an evening before a trading day
+    and once at 1 am on one (owner's ask, Dec 14, 2026; opening the page fetches fresh prices any time)."""
     n = now or datetime.now(NY)
-    return is_trading_day(n.date()) and HOURS[0] <= n.hour * 60 + n.minute <= HOURS[1]
+    m = n.hour * 60 + n.minute
+    day = is_trading_day(n.date())
+    return ((day and 4 * 60 + 55 <= m <= 20 * 60 + 15) or (day and 90 <= m < 120)   # the :37 runs overnight (not the 9:07 pm one)
+            or (21 * 60 + 30 <= m < 22 * 60 and is_trading_day(n.date() + timedelta(days=1))))
 
 
 def late(doc, now=None, hours=2):
@@ -299,7 +303,7 @@ def main():
         return
     if '--push' in sys.argv:
         if os.environ.get('EVENT') == 'schedule' and not in_hours():
-            print('scheduled run outside 5 am - 11 pm New York time on a trading day: nothing to do', file=sys.stderr)
+            print('scheduled run outside its hours (5 am - 8 pm on a trading day, 9 pm and 1 am overnight): nothing to do', file=sys.stderr)
             return
         doc = snapshot(held_tickers(*inputs()), previous())
         if not doc['fresh']:

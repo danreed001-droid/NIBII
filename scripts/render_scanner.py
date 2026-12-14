@@ -1779,9 +1779,9 @@ __ISSUES__
       var tk = tok();
       if (updating) h += '<div class="mine-key">' + (tokOk ? '<b>Your token works:</b> GitHub started the price job. ' : '') + '<b>Updating prices…</b> GitHub is fetching them (about a minute).</div>';
       else if (tk && askErr) h += '<div class="mine-key"><b>Your GitHub token can’t start the price job</b> (GitHub said ' + askErr + '). Give it <b>Actions: Read and write</b> on NIBII, or paste a new one below.</div>';
-      if (rows.length && !tk) h += '<div class="mine-key">Prices update hourly from 5 am to 11 pm New York time on trading days. To update them each time you open this page, paste a GitHub token with <b>Actions</b> and <b>Contents: Read and write</b> on NIBII. It stays in this browser only.</div>';
+      if (rows.length && !tk) h += '<div class="mine-key">Prices update hourly from 5 am to 8 pm New York time on trading days, and every 4 hours overnight. To update them each time you open this page, paste a GitHub token with <b>Actions</b> and <b>Contents: Read and write</b> on NIBII. It stays in this browser only.</div>';
       if (rows.length && (!tk || askErr)) h += '<div class="mine-key"><input id="mine-tk" type="password" autocomplete="off" placeholder="github_pat_…" aria-label="GitHub token"> <button type="button" id="mine-tks">Save</button></div>';
-      else if (rows.length) h += '<div class="mine-key">Prices update when you open this page, every 5 minutes while it stays open, and hourly from 5 am to 11 pm New York time on trading days.' + (updating ? '' : ' <button type="button" id="mine-up">Update now</button>') + '</div>';
+      else if (rows.length) h += '<div class="mine-key">Prices update when you open this page, every 5 minutes while it stays open in the day, hourly from 5 am to 8 pm New York time on trading days, and every 4 hours overnight.' + (updating ? '' : ' <button type="button" id="mine-up">Update now</button>') + '</div>';
       box.innerHTML = h; box.hidden = false;
       var tks = $('mine-tks'), up = $('mine-up');
       if (up) up.onclick = function () { askErr = 0; refresh(true); };
@@ -1848,7 +1848,7 @@ __ISSUES__
       } else { hold = [[String(m.to).toUpperCase(), 1]]; label = '100% ' + m.to + (NM[m.to] ? ' (' + NM[m.to] + ')' : '') + since; }
       refresh();
       draw();
-      setInterval(function () { if (document.visibilityState === 'visible' && phase() !== 'off') refresh(); }, 300000);
+      setInterval(function () { var f = phase(); if (document.visibilityState === 'visible' && f !== 'off' && f !== 'night') refresh(); }, 300000);   // overnight: hourly, and on opening
       document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && stale()) refresh(); });
     }).catch(function () {});
   })(); });
