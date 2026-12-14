@@ -36,6 +36,7 @@ from mtl.calendar_nyse import is_trading_day, previous_trading_day  # noqa: E402
 NY = ZoneInfo('America/New_York')
 TIINGO = 'https://api.tiingo.com/iex/?tickers={t}&token={key}'
 CHART = 'https://query1.finance.yahoo.com/v8/finance/chart/{t}?range=1d&interval=1m&includePrePost=true'
+CHART2 = CHART.replace('query1.', 'query2.')   # Yahoo's second server, if the first refuses
 ALWAYS = ('SPY', 'QQQ', 'TLT', 'GLD', 'DBMF')
 HOURS = (4 * 60 + 55, 23 * 60 + 15)   # the hourly run: 5 am - 11 pm New York time (a few minutes' slack either side)
 TICKER = re.compile(r'^[A-Z][A-Z0-9.\-]{0,9}$')
@@ -130,9 +131,15 @@ def merge(ti, ya):
 
 
 def fetch(t):
-    req = urllib.request.Request(CHART.format(t=t.replace('.', '-')), headers={'User-Agent': 'Mozilla/5.0'})
-    with urllib.request.urlopen(req, timeout=15) as f:
-        return json.load(f)
+    err = None
+    for url in (CHART, CHART2):
+        try:
+            req = urllib.request.Request(url.format(t=t.replace('.', '-')), headers={'User-Agent': 'Mozilla/5.0'})
+            with urllib.request.urlopen(req, timeout=15) as f:
+                return json.load(f)
+        except Exception as ex:  # noqa: BLE001 - try the other server
+            err = ex
+    raise err
 
 
 def held_tickers(calls, scan):
@@ -184,7 +191,10 @@ def inputs():
 
 
 def snapshot(tickers, prev=None):
+    """Fresh prices over the last file's. `at` moves only when at least one price came in fresh, so the card never
+    shows old prices under a new time; `fresh` counts them."""
     q = dict((prev or {}).get('q') or {})
+    fresh = 0
     ti = fetch_tiingo(tickers)
     for t in tickers:
         try:
@@ -195,7 +205,9 @@ def snapshot(tickers, prev=None):
         e = merge(ti.get(t), ya)
         if e:
             q[t] = e
-    return {'at': int(time.time()), 'q': {t: q[t] for t in tickers if t in q}}
+            fresh += 1
+    at = int(time.time()) if fresh else int((prev or {}).get('at') or 0)
+    return {'at': at, 'fresh': fresh, 'q': {t: q[t] for t in tickers if t in q}}
 
 
 def push(doc):
@@ -214,12 +226,31 @@ def in_hours(now=None):
     return is_trading_day(n.date()) and HOURS[0] <= n.hour * 60 + n.minute <= HOURS[1]
 
 
+def late(doc, now=None, hours=2):
+    """For the watchdog: on a trading day from 7 am to 11 pm New York time, live.json should be under `hours` old
+    (the hourly run starts at 5 am)."""
+    n = now or datetime.now(NY)
+    if not (is_trading_day(n.date()) and 7 * 60 <= n.hour * 60 + n.minute <= 23 * 60):
+        return False
+    return n.timestamp() - int((doc or {}).get('at') or 0) > hours * 3600
+
+
 def main():
+    if '--check' in sys.argv:   # exit 1 when the live prices are late (the watchdog then starts the job)
+        doc = previous()
+        if late(doc):
+            print(f"live prices are late: last update {datetime.fromtimestamp(int((doc or {}).get('at') or 0), NY):%Y-%m-%d %H:%M} ET", file=sys.stderr)
+            sys.exit(1)
+        print('live prices are fresh (or it is outside 7 am - 11 pm on a trading day)', file=sys.stderr)
+        return
     if '--push' in sys.argv:
         if os.environ.get('EVENT') == 'schedule' and not in_hours():
             print('scheduled run outside 5 am - 11 pm New York time on a trading day: nothing to do', file=sys.stderr)
             return
         doc = snapshot(held_tickers(*inputs()), previous())
+        if not doc['fresh']:
+            print('no source answered (Tiingo and Yahoo): the last prices stay as they are', file=sys.stderr)
+            return
         push(doc)
         print(f"pushed {len(doc['q'])} tickers", file=sys.stderr)
         return

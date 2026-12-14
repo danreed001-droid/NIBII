@@ -63,6 +63,19 @@ jobs:
           bash scripts/report_failure.sh "Live site stale $(TZ=America/New_York date +%Y-%m-%d)" \
             "The live pages (GitHub Pages) don't match the repo: a deploy failed or is stuck, so the pages you read may be out of date. Settings, Pages shows the last deploy; re-running the latest pages build and deployment run usually fixes it." run
 
+      # Since Dec 13, 2026: the holdings card's live prices (live.json on the `live` branch) should be under 2 hours old
+      # from 7 am to 11 pm on a trading day. If the hourly job has stopped, start it. Never fails this job.
+      - name: Live prices are fresh
+        id: liveprices
+        continue-on-error: true
+        run: python scripts/live_quotes.py --check
+      - name: Start the live price job if they aren't
+        if: ${{ steps.liveprices.outcome == 'failure' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run live-quotes.yml --ref main && echo "started the live price job"
+
       - name: Last night's run is in
         id: fresh
         run: python scripts/check_scanner_fresh.py watch
