@@ -17,6 +17,11 @@ on:
     - cron: '7 9-23 * * 1-5'   # 9:07-23:07 UTC Mon-Fri: the day hours in New York
     - cron: '7 0-1 * * 2-6'    # 0:07-1:07 UTC Tue-Sat: the evening before in New York, to the end of after hours
     - cron: '37 1,2,5,6 * * 1-5'   # overnight: 9:37 pm and 1:37 am in New York (winter or summer time; the script keeps one each)
+  # Since Dec 14, 2026: GitHub skipped every scheduled slot of this job on its first morning, so it also runs each time the
+  # Daily Market Data Fetch finishes (a run started by another run's end doesn't wait on GitHub's timer); same hours.
+  workflow_run:
+    workflows: ['Daily Market Data Fetch']
+    types: [completed]
   workflow_dispatch: {}
 
 permissions:
