@@ -4428,10 +4428,12 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
       var g = Date.parse(d + 'T00:00:00Z') + (mins + 300) * 60000;
       return g - (nyMin(g) - mins) * 60000;
     }
-    function phase() {   // 'pre' 4:00-9:30, 'reg' 9:30-16:00, 'post' 16:00-20:00 New York time on a weekday, else 'off'
+    function phase() {   // 'pre' 4:00-9:30, 'reg' 9:30-16:00, 'post' 16:00-20:00 New York time on a weekday, 'night' 20:00-4:00 before one, else 'off'
       var n = Date.now(), m = nyMin(n), w = new Date(nyDate(n) + 'T12:00:00Z').getUTCDay();
+      if (m >= 1200) return w <= 4 ? 'night' : 'off';   // Sunday to Thursday evening
+      if (m < 240) return w >= 1 && w <= 5 ? 'night' : 'off';
       if (w === 0 || w === 6) return 'off';
-      return m >= 240 && m < 570 ? 'pre' : m >= 570 && m < 960 ? 'reg' : m >= 960 && m < 1200 ? 'post' : 'off';
+      return m < 570 ? 'pre' : m < 960 ? 'reg' : 'post';
     }
     function closes(t) {   // {date: regular close} from the nightly data, plus today's (live price or close) from live.json
       var o = {}, c = L3 && L3.c[t];
@@ -4445,9 +4447,10 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
       var CMP = ['SPY', 'QQQ'], ts = hold.map(function (h) { return h[0]; }).concat(CMP), cur = null, prev = null, xk = null;
       ts.forEach(function (t) { Object.keys(closes(t)).forEach(function (d) { if (!cur || d > cur) cur = d; }); });
       ts.forEach(function (t) { Object.keys(closes(t)).forEach(function (d) { if (d < cur && (!prev || d > prev)) prev = d; }); });
-      var xo = function (x) { return x.d + (x.k === 'post' ? '2' : '1'); };
+      var xo = function (x) { return x.d + (x.k === 'post' ? '2' : x.k === 'pre' ? '1' : '0'); };   // overnight, then pre-market, then after hours
       ts.forEach(function (t) { var x = X[t]; if (x && (!xk || xo(x) > xo(xk))) xk = x; });
-      if (xk && !((xk.k === 'post' && xk.d === cur) || (xk.k === 'pre' && xk.d > cur))) xk = null;   // only the latest session's
+      var early = function (x) { return x.k === 'pre' || x.k === 'night'; };   // before the session it leads into: against the last close
+      if (xk && !((xk.k === 'post' && xk.d === cur) || (early(xk) && xk.d > cur))) xk = null;   // only the latest session's
       function row(t) {
         var o = closes(t), a = o[cur], b = o[prev], x = X[t], r = { t: t, px: a ? a.p : null, today: a && b ? a.p / b.p - 1 : null, prior: null, ext: null };
         var ds = Object.keys(o).sort(), i = ds.indexOf(prev);
@@ -4455,6 +4458,9 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
         if (xk && x && x.k === xk.k && x.d === xk.d) {
           var ref = xk.k === 'post' ? a : o[ds[ds.length - 1]];   // after hours: against that day's close; pre-market: against the last close
           if (ref) { r.ext = x.p / ref.p - 1; r.xpx = x.p; }
+        } else if (xk && early(xk) && ds.length) {   // no trade yet this session: its latest price (after hours, else the close) vs the last close
+          var lc = o[ds[ds.length - 1]], lp = x && x.k === 'post' && x.d === ds[ds.length - 1] ? x.p : lc && lc.p;
+          if (lc && lp) { r.ext = lp / lc.p - 1; r.xpx = lp; }
         }
         return r;
       }
@@ -4464,17 +4470,17 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
       function tot(k) { var s = 0, w = 0; rows.forEach(function (r) { if (r[k] != null) { s += r.w * r[k]; w += r.w; } }); return w > 0 ? s / w : null; }
       var today = nyDate(Date.now()), ph = phase(), liveNow = cur === today && ph === 'reg' && rows.some(function (r) { var o = closes(r.t)[cur]; return o && o.live; });
       var curL = !cur ? 'Latest close' : cur === today ? (liveNow ? 'Today · live' : 'Today') : fmtDate(cur, wd) + (ph === 'pre' ? ' close' : ' (last close)');
-      var xL = xk ? (xk.k === 'pre' ? 'Pre-market' : 'After hours') + (xk.d === today ? '' : ' ' + fmtDate(xk.d, { weekday: 'short' })) : '';
+      var xL = xk ? (xk.k === 'night' ? 'Overnight' : (xk.k === 'pre' ? 'Pre-market' : 'After hours') + (xk.d === today ? '' : ' ' + fmtDate(xk.d, { weekday: 'short' }))) : '';
       var st = qAt ? '<span class="dot"></span>' + (liveNow ? 'Live' : 'Prices') + ' as of ' + fmtDate(nyDate(qAt * 1000), { weekday: 'short' }) + ' ' + new Date(qAt * 1000).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })
         : cur ? 'Closing prices through ' + fmtDate(cur, wd) : '';
       var h = '<div class="mine-h"><b>Your holdings now: ' + esc(label) + '</b><span class="mine-st">' + st + '</span></div>';
       if (!rows.length) h += '<p class="mine-key">In cash: nothing moves with the market.</p>';
       else {
         var boxes = [[curL, tot('today')], [prev ? fmtDate(prev, wd) : 'Day before', tot('prior')]];
-        if (xk) boxes.splice(xk.k === 'pre' ? 0 : 1, 0, [xL, tot('ext')]);
+        if (xk) boxes.splice(early(xk) ? 0 : 1, 0, [xL, tot('ext')]);
         h += '<div class="mine-tot' + (xk ? ' three' : '') + '">' + boxes.map(function (b) { return '<div><span>' + esc(b[0]) + '</span><b>' + pc(b[1]) + '</b></div>'; }).join('') + '</div>';
         var cols = [['today', cur ? (cur === today ? 'Today' : fmtDate(cur, md)) : 'Today'], ['prior', prev ? fmtDate(prev, md) : 'Before']];
-        if (xk) cols.splice(xk.k === 'pre' ? 0 : 1, 0, ['ext', xk.k === 'pre' ? 'Pre' : 'After']);
+        if (xk) cols.splice(early(xk) ? 0 : 1, 0, ['ext', xk.k === 'night' ? 'Night' : xk.k === 'pre' ? 'Pre' : 'After']);
         h += '<div class="mine-tw"><table><thead><tr><th>Holding</th><th>Share</th><th class="px">Price</th>' + cols.map(function (c) { return '<th>' + esc(c[1]) + '</th>'; }).join('') + '</tr></thead><tbody>' +
           rows.map(function (r) { return '<tr><td><b>' + esc(r.t) + '</b>' + (NM[r.t] ? ' <small class="nm">' + NM[r.t] + '</small>' : '') + '</td><td>' + Math.round(r.w / (tw || 1) * 100) + '%</td><td class="px">' + ((r.xpx || r.px) ? (r.xpx || r.px).toFixed(2) : '–') + '</td>' + cols.map(function (c) { return '<td>' + pc(r[c[0]]) + '</td>'; }).join('') + '</tr>'; }).join('') +
           cmp.map(function (q) { return '<tr><td><small>' + q.t + ' <span class="nm">(compare)</span></small></td><td></td><td class="px"><small>' + ((q.xpx || q.px) ? (q.xpx || q.px).toFixed(2) : '–') + '</small></td>' + cols.map(function (c) { return '<td>' + pc(q[c[0]]) + '</td>'; }).join('') + '</tr>'; }).join('') +

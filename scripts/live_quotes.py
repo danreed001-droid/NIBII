@@ -31,12 +31,14 @@ from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from mtl.calendar_nyse import is_trading_day, previous_trading_day  # noqa: E402
+from mtl.calendar_nyse import is_trading_day, next_trading_day, previous_trading_day  # noqa: E402
 
 NY = ZoneInfo('America/New_York')
 TIINGO = 'https://api.tiingo.com/iex/?tickers={t}&token={key}'
 CHART = 'https://query1.finance.yahoo.com/v8/finance/chart/{t}?range=1d&interval=1m&includePrePost=true'
 CHART2 = CHART.replace('query1.', 'query2.')   # Yahoo's second server, if the first refuses
+NASDAQ = 'https://api.nasdaq.com/api/quote/{t}/info?assetclass={c}'   # its overnight session (8 pm - 4 am), which Yahoo and Tiingo lack
+ETFS = {'SPY', 'QQQ', 'TLT', 'GLD', 'DBMF', 'BIL', 'IEF', 'SHY', 'SPMO', 'IBB'}
 ALWAYS = ('SPY', 'QQQ', 'TLT', 'GLD', 'DBMF')
 HOURS = (4 * 60 + 55, 23 * 60 + 15)   # the hourly run: 5 am - 11 pm New York time (a few minutes' slack either side)
 TICKER = re.compile(r'^[A-Z][A-Z0-9.\-]{0,9}$')
@@ -118,16 +120,67 @@ def fetch_tiingo(tickers):
         return {}
 
 
-def merge(ti, ya):
-    """Tiingo's day price, else Yahoo's; Yahoo's extended-hours price (every exchange), else Tiingo's IEX one."""
+def merge(ti, ya, night=None):
+    """Tiingo's day price, else Yahoo's; Yahoo's extended-hours price (every exchange), else Tiingo's IEX one; and
+    Nasdaq's overnight trade when it is the latest."""
     if not ti and not ya:
         return None
     e = dict(ti or ya)
     e.pop('ext', None)
     x = (ya or {}).get('ext') or (ti or {}).get('ext')
+    if night and (not x or night['t'] > x['t']):
+        x = night
     if x:
         e['ext'] = x
     return e
+
+
+def night_window(now=None):
+    """8 pm - 4:30 am New York time: when an overnight price can be the latest."""
+    n = datetime.fromtimestamp(now or time.time(), NY)
+    m = n.hour * 60 + n.minute
+    return m >= 20 * 60 or m < 4 * 60 + 30
+
+
+def nasdaq_night(info, now=None):
+    """The overnight trade (8 pm - 4 am) from Nasdaq's quote: {k: 'night', d: the session it leads into, p, t}, or None."""
+    try:
+        pd = info['data']['primaryData']
+        p = float(str(pd['lastSalePrice']).replace('$', '').replace(',', ''))
+        when = datetime.strptime(str(pd['lastTradeTimestamp']).replace(' ET', '').strip(), '%b %d, %Y %I:%M %p').replace(tzinfo=NY)
+    except (KeyError, TypeError, ValueError):
+        return None
+    m = when.hour * 60 + when.minute
+    if not p > 0 or 4 * 60 <= m < 20 * 60 or (now or time.time()) - when.timestamp() > 9 * 3600:
+        return None
+    def num(k):
+        try:
+            return float(str(pd.get(k)).replace('$', '').replace(',', ''))
+        except (TypeError, ValueError):
+            return None
+    bid, ask = num('bidPrice'), num('askPrice')   # overnight trading is thin: trust a price only with live quotes on both sides
+    if not (bid and ask and 0 < bid <= ask and ask / bid < 1.02):
+        return None
+    if not bid <= p <= ask:
+        p = (bid + ask) / 2   # a stray trade outside the quotes: the midpoint
+    d = when.date() if m < 4 * 60 and is_trading_day(when.date()) else next_trading_day(when.date())
+    return {'k': 'night', 'd': d.isoformat(), 'p': round(p, 4), 't': int(when.timestamp())}
+
+
+def fetch_night(t):
+    """Nasdaq's quote for one ticker (stocks or ETF), or None."""
+    classes = ('etf', 'stocks') if t in ETFS else ('stocks', 'etf')
+    for c in classes:
+        try:
+            req = urllib.request.Request(NASDAQ.format(t=t, c=c), headers={'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json'})
+            with urllib.request.urlopen(req, timeout=10) as f:
+                j = json.load(f)
+            if j.get('data'):
+                return j
+        except Exception as ex:  # noqa: BLE001 - no overnight price is fine
+            print(f'{t}: Nasdaq {type(ex).__name__}', file=sys.stderr)
+            return None
+    return None
 
 
 def fetch(t):
@@ -194,7 +247,7 @@ def snapshot(tickers, prev=None):
     """Fresh prices over the last file's. `at` moves only when at least one price came in fresh, so the card never
     shows old prices under a new time; `fresh` counts them."""
     q = dict((prev or {}).get('q') or {})
-    fresh = 0
+    fresh, night_on = 0, night_window()
     ti = fetch_tiingo(tickers)
     for t in tickers:
         try:
@@ -202,7 +255,8 @@ def snapshot(tickers, prev=None):
         except Exception as ex:  # noqa: BLE001 - one ticker failing keeps its last entry
             print(f'{t}: Yahoo {type(ex).__name__}: {ex}', file=sys.stderr)
             ya = None
-        e = merge(ti.get(t), ya)
+        night = nasdaq_night(fetch_night(t)) if night_on else None
+        e = merge(ti.get(t), ya, night)
         if e:
             q[t] = e
             fresh += 1
