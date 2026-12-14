@@ -591,8 +591,8 @@
        null
       ]
      ],
-     "maturityClose": 7150.5,
-     "ret": -0.029585,
+     "maturityClose": 7152.0,
+     "ret": -0.029382,
      "correct": true,
      "shadowCorrect": true,
      "preReversionCorrect": true,
@@ -2691,8 +2691,8 @@
        null
       ]
      ],
-     "maturityClose": 106.78125,
-     "ret": 0.005296,
+     "maturityClose": 106.828125,
+     "ret": 0.005737,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5297,8 +5297,8 @@
        false
       ]
      ],
-     "maturityClose": 3730.89990234375,
-     "ret": 0.020515,
+     "maturityClose": 3725.199951171875,
+     "ret": 0.018956,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -7396,8 +7396,8 @@
        true
       ]
      ],
-     "maturityClose": 105.80899810791016,
-     "ret": 0.014001,
+     "maturityClose": 105.76200103759766,
+     "ret": 0.013551,
      "correct": true,
      "shadowCorrect": true,
      "preReversionCorrect": true,
@@ -9541,8 +9541,8 @@
        null
       ]
      ],
-     "maturityClose": 2678.5,
-     "ret": -0.02974,
+     "maturityClose": 2681.39990234375,
+     "ret": -0.028689,
      "correct": true,
      "shadowCorrect": false,
      "preReversionCorrect": true,
@@ -11506,12 +11506,12 @@
       [
        "bear",
        "Over ten sessions the structural reading is the scale of what was lost and how little of it has come back. structure.weekly computes CHOPPY on a sequence that turned over hard: HH 30968.00 (22 June), LL 27201.50 (27 July), LH 30343.00 (17 August), HL 28763.75 (14 September), HH 31616.50 (5 October), LL 24976.50 (16 November) - a higher high on 5 October followed six weeks later by a lower low, a swing of roughly 21% from high to low. The close at 27191.75 has recovered to 8.87% above that lower low and is still 13.99% below the October high, 5.46% below the September higher low, 6.66% below a falling 50-day (29132.13) and 3.70% below the 200-day - and within 0.04% of the 27 July lower low of 27201.50, i.e. back at a level the index first broke in July. Category 13 votes neutral, so this is not an offset to a weight-3 input; it is the reading on its own terms. Over ten sessions, an index that gave back its entire October high, printed a lower low, and has recovered less than half of it while remaining under both moving averages is structurally damaged. Bear.",
-       true
+       false
       ],
       [
        "bear",
        "Over ten sessions the medium-term damage and the concentration are the informative readings and both are negatives. This index fell 4.5% in November and the Nasdaq Composite 3.7%, both WORSE than the S&P 500's 3.1% - so the month belongs to the bears on this index specifically. The session that ended it was driven by five semiconductor and memory names while Nvidia, the single largest member, closed just +0.3% after falling more than 2% early, which the news log reads as 'short-covering and index repair rather than conviction in the biggest AI name'. The measure that would sharpen this does not exist for this index: no Nasdaq-100 version of the percentage of members above their 50- or 200-day moving averages was obtainable from any source, and the S&P 500 versions are in open vendor conflict spanning 5% to 60% on the same quantity - both recorded in nullInputs. The 64-session net-new-52-week-low streak the 27 November board cited from a single Sunday recap could not be updated to S and is not carried forward. A 10-day negative on the facts that are datable.",
-       true
+       false
       ],
       [
        "neu",
@@ -11521,17 +11521,17 @@
       [
        "bear",
        "Over ten sessions the level is the informative reading. The ICE BofA US high-yield option-adjusted spread at 3.68% on 27 November is 45 basis points wider than 13 November's 3.23%, with the 25 and 26 November prints of 3.77% the widest official closes since 1 May 2025, and no observation dated 30 November. Inside this window: a 3-year note auction on 7 December, a 10-year reopening on 8 December and a 30-year reopening on 10 December, all settling 15 December, plus an FOMC decision with new dots and a CPI print. For the longest-duration equity index here, a credit market still sitting 45bp wider than two weeks earlier while three coupon auctions compete for the same capital is a negative, even though this index's own members are overwhelmingly net cash and the channel is therefore risk appetite rather than funding cost. The honest offsets: the last observation tightened 9bp and was taken after the 5.60% equity week, and credit was inert rather than negative on the session itself. Bear.",
-       true
+       false
       ],
       [
        "bear",
        "This is the clearest 10-session rate negative in the document for the longest-duration equity index here, and it is supply rather than sign. The window carries a 3-year note auction on Monday 7 December, a 10-year note reopening on Tuesday 8 December and a 30-year bond reopening on Thursday 10 December, all announced 3 December and settling 15 December, from the Treasury's own tentative auction schedule - with the 10-year already at 4.93%, the 30-year at 5.31%, the 2-year at 4.74% after a 15bp November rise, and 2s10s compressed to 19bp from 25bp leaving very little term premium. The measured sign is the honest offset and it is named rather than buried: the Nasdaq-100's dominant rate correlation is +0.460 to the 10-year, so over the last 21 sessions rising yields have gone WITH this index, not against it, and voting bear here is voting the level and the supply against the measured sign. What makes that defensible at ten sessions rather than at one is that a correlation measured over a 21-session window in which yields and equities both fell says little about how a 4.93% 10-year absorbs three auctions. On the big-2Y-day subset this index carries -0.630. Bear.",
-       true
+       false
       ],
       [
        "bear",
        "The 10-session window contains the decision, the dots and the press conference. The FOMC meets 8-9 December with the statement at 2:00pm on the 9th, new economic projections and a Chair Kevin Warsh press conference, hiking from 3.75%-4.00% to 4.00%-4.25% - a HIKE, fully priced on CME FedWatch with only 1.6% odds of a 50bp move. November CPI lands at 8:30am the following morning from the BLS release schedule, and Broadcom and Adobe report after the close on the 9th, roughly two hours after the decision. The hike is in the price; the projection set and the press conference are not, and the September median dot had year-end 2026 at 4.1% - exactly one more hike - so the 2027 dots are the live question rather than the decision. The backdrop is October core PCE at 3.3% year-on-year with headline at 3.8%, Q3 GDP revised to a 4.3% annualised rate, Polymarket already at 54% for January, and Governor Waller reportedly keeping a 50bp move on the table - that last from a single secondary source, recorded in nullInputs. For the longest-duration equity index in this document, 13.99% below its October high, a hike with a hawkish dot risk followed by a CPI print the next morning is a 10-day negative. Bear.",
-       true
+       false
       ],
       [
        "neu",
@@ -11551,7 +11551,7 @@
       [
        "bear",
        "The densest event block of the quarter, and every date in it is sourced. Inside the window: ISM Manufacturing, JOLTS and the final S&P Global Manufacturing PMI (1 December); ADP (2 December); ISM Services, jobless claims and the three auction announcements, plus Jensen Huang before Senate Banking on export controls (3 December); the November employment report with a consensus of 90,000 against October's 165,000 (4 December); a 3-year note auction (7 December); a 10-year reopening (8 December); the FOMC decision at 2:00pm with new projections and a Warsh press conference, with Broadcom and Adobe after that close (9 December); November CPI at 8:30am from the BLS release schedule and a 30-year reopening (10 December); and the Russell US Indexes reconstitution after the close (11 December). Four first-tier macro events and three coupon auctions in ten sessions, with this index 13.99% below its October high, a 4.93% 10-year and a hike fully priced. This is voted a negative rather than neutral for the same reason as on the S&P 500: every one of those events is a potential repricing and not one of them is a potential easing of the policy path. Bear.",
-       true
+       false
       ],
       [
        "bull",
@@ -11569,11 +11569,11 @@
        null
       ]
      ],
-     "maturityClose": 26351.5,
-     "ret": -0.030901,
-     "correct": true,
-     "shadowCorrect": true,
-     "preReversionCorrect": true,
+     "maturityClose": 26370.25,
+     "ret": -0.030211,
+     "correct": false,
+     "shadowCorrect": false,
+     "preReversionCorrect": false,
      "settlementNote": "graded against NQ=F",
      "provisional": true
     }
