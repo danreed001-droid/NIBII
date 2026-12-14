@@ -1623,7 +1623,7 @@ __ISSUES__
     // live prices: live.json on the `live` branch, written by .github/workflows/live-quotes.yml (Tiingo, Yahoo for the
     // pre-market and after hours). The job runs only when this page asks: on opening and every 5 minutes while it stays
     // open, if the prices are stale, with the GitHub token saved in this browser (the same one the calls sync uses)
-    var L3 = D.last3, P = {}, X = {}, qAt = 0, hold = null, label = '', updating = false, askErr = 0;
+    var L3 = D.last3, P = {}, X = {}, qAt = 0, hold = null, label = '', updating = false, askErr = 0, tokOk = false;
     var LIVE = 'https://raw.githubusercontent.com/danreed001-droid/NIBII/live/live.json', GHA = 'https://api.github.com/repos/danreed001-droid/NIBII/';
     var TK = 'nibii-gh-token', DK = 'nibii-live-asked';
     function tok() { try { return localStorage.getItem(TK) || ''; } catch (e) { return ''; } }
@@ -1698,13 +1698,14 @@ __ISSUES__
           '</tbody></table></div>';
       }
       var tk = tok();
-      if (updating) h += '<div class="mine-key"><b>Updating prices…</b> GitHub is fetching them (about a minute).</div>';
+      if (updating) h += '<div class="mine-key">' + (tokOk ? '<b>Your token works:</b> GitHub started the price job. ' : '') + '<b>Updating prices…</b> GitHub is fetching them (about a minute).</div>';
       else if (tk && askErr) h += '<div class="mine-key"><b>Your GitHub token can’t start the price job</b> (GitHub said ' + askErr + '). Give it <b>Actions: Read and write</b> on NIBII, or paste a new one below.</div>';
       if (rows.length && !tk) h += '<div class="mine-key">Prices update hourly from 5 am to 11 pm New York time on trading days. To update them each time you open this page, paste a GitHub token with <b>Actions</b> and <b>Contents: Read and write</b> on NIBII. It stays in this browser only.</div>';
       if (rows.length && (!tk || askErr)) h += '<div class="mine-key"><input id="mine-tk" type="password" autocomplete="off" placeholder="github_pat_…" aria-label="GitHub token"> <button type="button" id="mine-tks">Save</button></div>';
-      else if (rows.length) h += '<div class="mine-key">Prices update when you open this page, every 5 minutes while it stays open, and hourly from 5 am to 11 pm New York time on trading days.</div>';
+      else if (rows.length) h += '<div class="mine-key">Prices update when you open this page, every 5 minutes while it stays open, and hourly from 5 am to 11 pm New York time on trading days.' + (updating ? '' : ' <button type="button" id="mine-up">Update now</button>') + '</div>';
       box.innerHTML = h; box.hidden = false;
-      var tks = $('mine-tks');
+      var tks = $('mine-tks'), up = $('mine-up');
+      if (up) up.onclick = function () { askErr = 0; refresh(true); };
       if (tks) tks.onclick = function () { var v = ($('mine-tk').value || '').trim(); if (!v) return; try { localStorage.setItem(TK, v); localStorage.removeItem(DK); } catch (e) {} askErr = 0; qAt = 0; refresh(); };
     }
     function readLive() {   // with a token through GitHub's API (never a cached copy), else the public file
@@ -1728,22 +1729,22 @@ __ISSUES__
       return true;
     }
     function stale() { var age = Date.now() / 1000 - qAt; return !qAt || (phase() === 'off' ? age > 12 * 3600 : age > 300); }
-    function ask() {   // start the price job (at most once every 2.5 minutes from this browser)
+    function ask(force) {   // start the price job (on its own at most once every 2.5 minutes from this browser; Update now always asks)
       var tk = tok(), last = 0;
       if (!tk) return Promise.resolve(false);
       try { last = +localStorage.getItem(DK) || 0; } catch (e) {}
-      if (Date.now() - last < 150000) return Promise.resolve(true);
+      if (!force && Date.now() - last < 150000) return Promise.resolve(true);
       try { localStorage.setItem(DK, String(Date.now())); } catch (e) {}
       return fetch(GHA + 'actions/workflows/live-quotes.yml/dispatches', { method: 'POST', headers: { Authorization: 'Bearer ' + tk, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' }, body: JSON.stringify({ ref: 'main' }) })
-        .then(function (r) { askErr = r.ok ? 0 : r.status; if (r.status >= 500) { try { localStorage.removeItem(DK); } catch (e) {} } return r.ok; })
+        .then(function (r) { askErr = r.ok ? 0 : r.status; tokOk = r.ok; if (r.status >= 500) { try { localStorage.removeItem(DK); } catch (e) {} } return r.ok; })
         .catch(function () { return false; });
     }
-    function refresh() {
+    function refresh(force) {
       if (!hold) return;
       readLive().then(apply).catch(function () {}).then(function () {
         draw();
-        if (!stale() || updating || askErr === 401 || askErr === 403 || askErr === 404) return;   // a refused token waits for a new one
-        ask().then(function (ok) {
+        if ((!force && !stale()) || updating || askErr === 401 || askErr === 403 || askErr === 404) return;   // a refused token waits for a new one
+        ask(force).then(function (ok) {
           if (!ok) return draw();
           updating = true; draw();
           var n = 0, poll = setInterval(function () {   // the job takes about a minute
