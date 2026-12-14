@@ -113,8 +113,19 @@
     "MU": 0.182,
     "CRL": 0.091
    },
-   "note": "sold TLT at 10 am and bought the Boost list at 11:30 am on Dec 14 (the plan said at the Dec 14 close), as the whipsaw switch turned off: MRNA 36.4%, OKTA 18.2%, MPWR 18.2%, MU 18.2%, CRL 9.1%",
-   "at": "2026-12-14T16:30:00.000Z"
+   "note": "sold TLT at 10 am and bought the Boost list at 11:30 am on Dec 14 (the plan said at the Dec 14 close), as the whipsaw switch turned off: MRNA 36.4%, OKTA 18.2%, MPWR 18.2%, MU 18.2%, CRL 9.1% (prices: the market price at 10:00 am and 11:30 am)",
+   "at": "2026-12-14T16:30:00.000Z",
+   "px": {
+    "MRNA": 231.67,
+    "OKTA": 197.84,
+    "MPWR": 1347.29,
+    "MU": 784.46,
+    "CRL": 326.08
+   },
+   "sold": {
+    "TLT": 81.895
+   },
+   "soldAt": "2026-12-14T15:00:00.000Z"
   }
  }
 }

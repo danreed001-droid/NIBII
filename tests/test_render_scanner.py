@@ -220,6 +220,7 @@ def test_your_holdings_card_sits_on_top_with_live_and_prior_day():
     assert "'Pre-market' : 'After hours'" in page and 'alpaca' not in page.lower()   # no price-service key in the browser
     assert "actions/workflows/live-quotes.yml/dispatches" in page and "TK = 'nibii-gh-token'" in page   # runs only when the page asks
     assert "var CMP = ['SPY', 'QQQ']" in page   # SPY and QQQ rows to compare
+    assert "boxes.push(['Since you bought', tot('buy')])" in page and "cols.push(['buy', 'Since buy'])" in page   # from the move's buy prices
     assert "xk.k === 'night' ? 'Overnight'" in page and "'night' 20:00-4:00" in page   # Nasdaq's overnight session
     assert 'id="mine-up">Update now' in page and 'Your token works:' in page   # a button to test the token
     assert "send it with Submit' : 'could not reach GitHub, saved in this browser'); submitBar();" in page   # a read-only token falls back to Submit

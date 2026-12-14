@@ -166,6 +166,8 @@ __DOMCSS__
 .mine-st .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--pos); margin-right: 5px; vertical-align: 1px; }
 .mine-tot { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0 8px; }
 .mine-tot.three { grid-template-columns: 1fr 1fr 1fr; } .mine-tot.three b { font-size: 1.15rem; }
+.mine-tot.four { grid-template-columns: repeat(4, 1fr); } .mine-tot.four b { font-size: 1.15rem; }
+@media (max-width: 520px) { .mine-tot.four { grid-template-columns: 1fr 1fr; } }
 .mine-tot div { border: 1px solid var(--hairline); border-radius: 10px; padding: 8px 10px; }
 .mine-tot > div > span { display: block; font-size: 0.72rem; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase; }
 .mine-tot b { font-size: 1.35rem; font-variant-numeric: tabular-nums; }
@@ -1696,7 +1698,7 @@ __ISSUES__
     // live prices: live.json on the `live` branch, written by .github/workflows/live-quotes.yml (Tiingo, Yahoo for the
     // pre-market and after hours). The job runs only when this page asks: on opening and every 5 minutes while it stays
     // open, if the prices are stale, with the GitHub token saved in this browser (the same one the calls sync uses)
-    var L3 = D.last3, P = {}, X = {}, qAt = 0, hold = null, label = '', updating = false, askErr = 0, tokOk = false;
+    var L3 = D.last3, P = {}, X = {}, qAt = 0, hold = null, label = '', updating = false, askErr = 0, tokOk = false, BUY = null, SOLD = null, MVD = '', MVT = '', SOLDT = '';   // BUY / SOLD: the move's buy and sale prices; MVD its date
     var LIVE = 'https://raw.githubusercontent.com/danreed001-droid/NIBII/live/live.json', GHA = 'https://api.github.com/repos/danreed001-droid/NIBII/';
     var TK = 'nibii-gh-token', DK = 'nibii-live-asked';
     function tok() { try { return localStorage.getItem(TK) || ''; } catch (e) { return ''; } }
@@ -1752,6 +1754,8 @@ __ISSUES__
           var lc = o[ds[ds.length - 1]], lp = x && x.k === 'post' && x.d === ds[ds.length - 1] ? x.p : lc && lc.p;
           if (lc && lp) { r.ext = lp / lc.p - 1; r.xpx = lp; }
         }
+        var now_ = r.xpx || r.px;   // its latest price: an extended-hours trade, else today's (or the last close)
+        r.buy = BUY && BUY[t] > 0 && now_ ? now_ / BUY[t] - 1 : null;
         return r;
       }
       var rows = hold.map(function (h) { var r = row(h[0]); r.w = h[1]; return r; });
@@ -1768,9 +1772,19 @@ __ISSUES__
       else {
         var boxes = [[curL, tot('today')], [prev ? fmtDate(prev, wd) : 'Day before', tot('prior')]];
         if (xk) boxes.splice(early(xk) ? 0 : 1, 0, [xL, tot('ext')]);
-        h += '<div class="mine-tot' + (xk ? ' three' : '') + '">' + boxes.map(function (b) { return '<div><span>' + esc(b[0]) + '</span><b>' + pc(b[1]) + '</b></div>'; }).join('') + '</div>';
+        if (BUY) boxes.push(['Since you bought', tot('buy')]);
+        var dayNote = '';
+        if (SOLD && BUY && cur === MVD && prev) {   // the day of the move: what you sold up to the sale, then the new holdings from the buy
+          var ss = 0, sn = 0, sl = [];
+          Object.keys(SOLD).forEach(function (t) { var b = closes(t)[prev]; if (b && b.p > 0) { ss += SOLD[t] / b.p - 1; sn++; sl.push(t + ' at $' + SOLD[t].toFixed(2) + ' (' + pc(SOLD[t] / b.p - 1) + ')'); } });
+          var sb = tot('buy');
+          if (sn && sb != null) { boxes.push(['Your day', (1 + ss / sn) * (1 + sb) - 1]); dayNote = 'Sold ' + sl.join(', ') + (SOLDT ? ' at ' + SOLDT : '') + ', bought the stocks' + (MVT ? ' at ' + MVT : '') + '. Your day counts each part only while you held it.'; }
+        }
+        h += '<div class="mine-tot' + (boxes.length === 3 ? ' three' : boxes.length >= 4 ? ' four' : '') + '">' + boxes.map(function (b) { return '<div><span>' + esc(b[0]) + '</span><b>' + pc(b[1]) + '</b></div>'; }).join('') + '</div>';
+        if (dayNote) h += '<p class="mine-key">' + dayNote + '</p>';
         var cols = [['today', cur ? (cur === today ? 'Today' : fmtDate(cur, md)) : 'Today'], ['prior', prev ? fmtDate(prev, md) : 'Before']];
         if (xk) cols.splice(early(xk) ? 0 : 1, 0, ['ext', xk.k === 'night' ? 'Night' : xk.k === 'pre' ? 'Pre' : 'After']);
+        if (BUY) cols.push(['buy', 'Since buy']);
         h += '<div class="mine-tw"><table><thead><tr><th>Holding</th><th>Share</th><th class="px">Price</th>' + cols.map(function (c) { return '<th>' + esc(c[1]) + '</th>'; }).join('') + '</tr></thead><tbody>' +
           rows.map(function (r) { return '<tr><td><b>' + esc(r.t) + '</b>' + (NM[r.t] ? ' <small class="nm">' + NM[r.t] + '</small>' : '') + '</td><td>' + Math.round(r.w / (tw || 1) * 100) + '%</td><td class="px">' + ((r.xpx || r.px) ? (r.xpx || r.px).toFixed(2) : '–') + '</td>' + cols.map(function (c) { return '<td>' + pc(r[c[0]]) + '</td>'; }).join('') + '</tr>'; }).join('') +
           cmp.map(function (q) { return '<tr><td><small>' + q.t + ' <span class="nm">(compare)</span></small></td><td></td><td class="px"><small>' + ((q.xpx || q.px) ? (q.xpx || q.px).toFixed(2) : '–') + '</small></td>' + cols.map(function (c) { return '<td>' + pc(q[c[0]]) + '</td>'; }).join('') + '</tr>'; }).join('') +
@@ -1835,7 +1849,11 @@ __ISSUES__
     fetch('my_calls.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
       var mv = (j && j.moves) || {}, ks = Object.keys(mv).filter(function (k) { return mv[k] && mv[k].m !== 'del' && mv[k].to; }).sort(), m = ks.length ? mv[ks[ks.length - 1]] : null;
       if (!m) return;
-      var since = ' (since ' + fmtDate(ks[ks.length - 1], md) + ')';
+      var since = ' (since ' + fmtDate(ks[ks.length - 1], md) + (m.px && m.at ? ', ' + new Date(m.at).toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' }).toLowerCase() : '') + ')';
+      var tm = function (iso) { return iso ? new Date(iso).toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' }).toLowerCase() : ''; };
+      MVD = ks[ks.length - 1]; MVT = m.px ? tm(m.at) : '';
+      if (m.sold && typeof m.sold === 'object') { SOLD = {}; Object.keys(m.sold).forEach(function (t) { var v = +m.sold[t]; if (v > 0) SOLD[String(t).toUpperCase()] = v; }); SOLDT = tm(m.soldAt); }
+      if (m.px && typeof m.px === 'object') { BUY = {}; Object.keys(m.px).forEach(function (t) { var v = +m.px[t]; if (v > 0) BUY[String(t).toUpperCase()] = v; }); }   // your buy prices: a Since you bought box and column
       if (m.to === 'mix' && m.mix) { hold = Object.keys(m.mix).map(function (t) { return [String(t).toUpperCase(), +m.mix[t] || 0]; }); label = 'your mix' + since; }
       else if (m.to === 'cash') { hold = []; label = 'cash' + since; }
       else if (m.to === 'plan' || m.to === 'stocks') {
