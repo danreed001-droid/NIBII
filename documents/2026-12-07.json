@@ -467,8 +467,8 @@
        null
       ]
      ],
-     "maturityClose": 7152.0,
-     "ret": -0.012155,
+     "maturityClose": 7160.25,
+     "ret": -0.011015,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -2544,8 +2544,8 @@
        null
       ]
      ],
-     "maturityClose": 106.828125,
-     "ret": 0.006774,
+     "maturityClose": 106.8125,
+     "ret": 0.006626,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5111,7 +5111,7 @@
       [
        "bear",
        "The computed weekly read: structure.weekly is DOWNTREND, no last break recorded; latest swings LH high 4755 (2026-08-24T00:00); LH high 4157.7 (2026-11-09T00:00); LL low 3425.2 (2026-11-23T00:00). Lower weekly highs at 4755.0 and 4157.7 and a lower low at 3425.2 define the downtrend; GC=F at 3800 is -4.36% versus its 50-day (3973.29), -13.19% versus the 200-day (4377.37), 28.55% below the 252-session closing high and 8.10% above the low.",
-       false
+       true
       ],
       [
        "neu",
@@ -5136,7 +5136,7 @@
       [
        "bear",
        "CME FedWatch had >94% on a 25bp hike to 4.00-4.25% on Wednesday 9 December and >5% on 50bp (CappNotes); President Trump posted Sunday calling for a 'giant' cut instead (news log 2026-12-07-2). A hike inside the window raises the carry cost of a non-yielding asset.",
-       false
+       true
       ],
       [
        "neu",
@@ -5146,7 +5146,7 @@
       [
        "bear",
        "Global gold ETFs lost about 20.7 tonnes in the week to 20 November (World Gold Council), the largest weekly outflow since June; nothing fresher was obtainable at or before S. The latest dated flow series is one-directional.",
-       false
+       true
       ],
       [
        "neu",
@@ -5171,11 +5171,11 @@
       [
        "bear",
        "Weekly structure is downtrend - last labeled swings: LL/LH/LH/LL.",
-       false
+       true
       ]
      ],
-     "maturityClose": 3725.199951171875,
-     "ret": -0.019684,
+     "maturityClose": 3718.0,
+     "ret": -0.021579,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7269,8 +7269,8 @@
        true
       ]
      ],
-     "maturityClose": 105.76200103759766,
-     "ret": 0.010018,
+     "maturityClose": 105.76300048828125,
+     "ret": 0.010027,
      "correct": false,
      "shadowCorrect": true,
      "preReversionCorrect": false,
@@ -9392,8 +9392,8 @@
        null
       ]
      ],
-     "maturityClose": 2681.39990234375,
-     "ret": -0.017262,
+     "maturityClose": 2678.60009765625,
+     "ret": -0.018288,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11386,8 +11386,8 @@
        null
       ]
      ],
-     "maturityClose": 26370.25,
-     "ret": -0.010005,
+     "maturityClose": 26457.75,
+     "ret": -0.00672,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
