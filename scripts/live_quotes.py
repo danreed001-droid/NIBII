@@ -36,7 +36,7 @@ from mtl.calendar_nyse import is_trading_day, previous_trading_day  # noqa: E402
 NY = ZoneInfo('America/New_York')
 TIINGO = 'https://api.tiingo.com/iex/?tickers={t}&token={key}'
 CHART = 'https://query1.finance.yahoo.com/v8/finance/chart/{t}?range=1d&interval=1m&includePrePost=true'
-ALWAYS = ('SPY', 'TLT', 'GLD', 'DBMF')
+ALWAYS = ('SPY', 'QQQ', 'TLT', 'GLD', 'DBMF')
 HOURS = (4 * 60 + 55, 23 * 60 + 15)   # the hourly run: 5 am - 11 pm New York time (a few minutes' slack either side)
 TICKER = re.compile(r'^[A-Z][A-Z0-9.\-]{0,9}$')
 
@@ -136,7 +136,7 @@ def fetch(t):
 
 
 def held_tickers(calls, scan):
-    """What you hold (the latest move in my_calls.json) plus what the default plan holds, plus SPY and the havens."""
+    """What you hold (the latest move in my_calls.json) plus what the default plan holds, plus SPY and QQQ to compare and the havens."""
     out = list(ALWAYS)
     mv = (calls or {}).get('moves') or {}
     ks = sorted(k for k, v in mv.items() if isinstance(v, dict) and v.get('to') and v.get('m') != 'del')
