@@ -1620,10 +1620,13 @@ __ISSUES__
   __g("Lmine your holdings now (live)", function () { (function () {   // owner's ask, Dec 13, 2026: how what you actually hold did today (live), the session before, and pre-market / after hours
     var box = $('mine');
     if (!box || !window.fetch) return;
-    // live prices: live.json on the `live` branch, written about every 5 minutes on weekdays from 4 am to 8 pm New York time
-    // by .github/workflows/live-quotes.yml from Yahoo's 1-minute chart (regular session, pre-market and after hours); no key
-    var L3 = D.last3, P = {}, X = {}, qAt = 0, hold = null, label = '';
-    var LIVE = 'https://raw.githubusercontent.com/danreed001-droid/NIBII/live/live.json';
+    // live prices: live.json on the `live` branch, written by .github/workflows/live-quotes.yml (Tiingo, Yahoo for the
+    // pre-market and after hours). The job runs only when this page asks: on opening and every 5 minutes while it stays
+    // open, if the prices are stale, with the GitHub token saved in this browser (the same one the calls sync uses)
+    var L3 = D.last3, P = {}, X = {}, qAt = 0, hold = null, label = '', updating = false, askErr = 0;
+    var LIVE = 'https://raw.githubusercontent.com/danreed001-droid/NIBII/live/live.json', GHA = 'https://api.github.com/repos/danreed001-droid/NIBII/';
+    var TK = 'nibii-gh-token', DK = 'nibii-live-asked';
+    function tok() { try { return localStorage.getItem(TK) || ''; } catch (e) { return ''; } }
     var A = D.plan && D.plan.auto, RT = A && A.rotation, BX = A && A.boostx;
     var NM = { TLT: 'Treasuries', GLD: 'gold', DBMF: 'managed futures', SPY: 'S&P 500' };
     var wd = { weekday: 'short', month: 'short', day: 'numeric' }, md = { month: 'short', day: 'numeric' };
@@ -1693,26 +1696,60 @@ __ISSUES__
           (hold.length === 1 && hold[0][0] === 'SPY' ? '' : '<tr><td><small>SPY <span class="nm">(compare)</span></small></td><td></td><td class="px"><small>' + ((spy.xpx || spy.px) ? (spy.xpx || spy.px).toFixed(2) : '–') + '</small></td>' + cols.map(function (c) { return '<td>' + pc(spy[c[0]]) + '</td>'; }).join('') + '</tr>') +
           '</tbody></table></div>';
       }
-      var age = qAt ? Math.round((Date.now() / 1000 - qAt) / 60) : 0;
-      if (rows.length && qAt && ph !== 'off' && age > 20) h += '<div class="mine-key"><b>These prices are ' + (age < 90 ? age + ' minutes' : Math.round(age / 60) + ' hours') + ' old:</b> GitHub started the price job late or skipped it. The next run catches up.</div>';
-      if (rows.length) h += '<div class="mine-key">Prices refresh every 5 minutes in market hours and every 15 minutes in the pre-market (from 4 am) and after hours (to 8 pm), New York time, on weekdays.</div>';
+      var tk = tok();
+      if (updating) h += '<div class="mine-key"><b>Updating prices…</b> GitHub is fetching them (about a minute).</div>';
+      else if (tk && askErr) h += '<div class="mine-key"><b>Your GitHub token can’t start the price job</b> (GitHub said ' + askErr + '). Give it <b>Actions: Read and write</b> on NIBII, or paste a new one below.</div>';
+      if (rows.length && !tk) h += '<div class="mine-key">Prices update hourly from 5 am to 11 pm New York time on trading days. To update them each time you open this page, paste a GitHub token with <b>Actions</b> and <b>Contents: Read and write</b> on NIBII. It stays in this browser only.</div>';
+      if (rows.length && (!tk || askErr)) h += '<div class="mine-key"><input id="mine-tk" type="password" autocomplete="off" placeholder="github_pat_…" aria-label="GitHub token"> <button type="button" id="mine-tks">Save</button></div>';
+      else if (rows.length) h += '<div class="mine-key">Prices update when you open this page, every 5 minutes while it stays open, and hourly from 5 am to 11 pm New York time on trading days.</div>';
       box.innerHTML = h; box.hidden = false;
+      var tks = $('mine-tks');
+      if (tks) tks.onclick = function () { var v = ($('mine-tk').value || '').trim(); if (!v) return; try { localStorage.setItem(TK, v); localStorage.removeItem(DK); } catch (e) {} askErr = 0; qAt = 0; refresh(); };
+    }
+    function readLive() {   // with a token through GitHub's API (never a cached copy), else the public file
+      var tk = tok(), pub = function () { return fetch(LIVE + '?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }); };
+      if (!tk) return pub();
+      return fetch(GHA + 'contents/live.json?ref=live&t=' + Date.now(), { cache: 'no-store', headers: { Authorization: 'Bearer ' + tk, Accept: 'application/vnd.github.raw+json' } })
+        .then(function (r) { return r.ok ? r.json() : pub(); }).catch(pub);
+    }
+    function apply(j) {
+      if (!j || !j.q) return false;
+      var at = +j.at || 0;
+      if (Date.now() / 1000 - at > 4 * 86400 || at <= qAt) return false;   // an old file, or nothing new
+      P = {}; X = {};
+      Object.keys(j.q).forEach(function (t) {
+        var e = j.q[t];
+        if (!e || !(e.reg > 0) || !e.day) return;
+        P[t] = {}; P[t][e.day] = { p: e.reg, live: !e.closed };
+        if (e.ext && e.ext.p > 0) X[t] = { k: e.ext.k, d: e.ext.d, p: e.ext.p };
+      });
+      qAt = at;
+      return true;
+    }
+    function stale() { var age = Date.now() / 1000 - qAt; return !qAt || (phase() === 'off' ? age > 12 * 3600 : age > 300); }
+    function ask() {   // start the price job (at most once every 2.5 minutes from this browser)
+      var tk = tok(), last = 0;
+      if (!tk) return Promise.resolve(false);
+      try { last = +localStorage.getItem(DK) || 0; } catch (e) {}
+      if (Date.now() - last < 150000) return Promise.resolve(true);
+      try { localStorage.setItem(DK, String(Date.now())); } catch (e) {}
+      return fetch(GHA + 'actions/workflows/live-quotes.yml/dispatches', { method: 'POST', headers: { Authorization: 'Bearer ' + tk, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' }, body: JSON.stringify({ ref: 'main' }) })
+        .then(function (r) { askErr = r.ok ? 0 : r.status; if (r.status >= 500) { try { localStorage.removeItem(DK); } catch (e) {} } return r.ok; })
+        .catch(function () { return false; });
     }
     function refresh() {
       if (!hold) return;
-      fetch(LIVE + '?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
-        if (!j || !j.q) return;
-        var at = +j.at || 0;
-        if (Date.now() / 1000 - at > 4 * 86400) return;   // an old file (the job stopped): closing prices only
-        P = {}; X = {};
-        Object.keys(j.q).forEach(function (t) {
-          var e = j.q[t];
-          if (!e || !(e.reg > 0) || !e.day) return;
-          P[t] = {}; P[t][e.day] = { p: e.reg, live: !e.closed };
-          if (e.ext && e.ext.p > 0) X[t] = { k: e.ext.k, d: e.ext.d, p: e.ext.p };
+      readLive().then(apply).catch(function () {}).then(function () {
+        draw();
+        if (!stale() || updating || askErr === 401 || askErr === 403 || askErr === 404) return;   // a refused token waits for a new one
+        ask().then(function (ok) {
+          if (!ok) return draw();
+          updating = true; draw();
+          var n = 0, poll = setInterval(function () {   // the job takes about a minute
+            readLive().then(function (j) { if (apply(j) || ++n >= 12) { clearInterval(poll); updating = false; draw(); } }).catch(function () {});
+          }, 15000);
         });
-        qAt = at;
-      }).catch(function () {}).then(draw);
+      });
     }
     fetch('my_calls.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
       var mv = (j && j.moves) || {}, ks = Object.keys(mv).filter(function (k) { return mv[k] && mv[k].m !== 'del' && mv[k].to; }).sort(), m = ks.length ? mv[ks[ks.length - 1]] : null;
@@ -1730,8 +1767,8 @@ __ISSUES__
       } else { hold = [[String(m.to).toUpperCase(), 1]]; label = '100% ' + m.to + (NM[m.to] ? ' (' + NM[m.to] + ')' : '') + since; }
       refresh();
       draw();
-      setInterval(function () { if (document.visibilityState === 'visible' && phase() !== 'off') refresh(); }, 120000);
-      document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && Date.now() / 1000 - qAt > 240) refresh(); });
+      setInterval(function () { if (document.visibilityState === 'visible' && phase() !== 'off') refresh(); }, 300000);
+      document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && stale()) refresh(); });
     }).catch(function () {});
   })(); });
   var ch; __g("L697 var ch = D.changes;", function () { ch = D.changes; });

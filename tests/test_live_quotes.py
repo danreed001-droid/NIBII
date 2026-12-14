@@ -42,14 +42,6 @@ def test_tickers_are_your_holdings_the_plans_and_the_havens():
     assert lq.held_tickers(calls, scan) == ['SPY', 'TLT', 'GLD', 'DBMF', 'MRNA', 'BRK.B', 'MU']
 
 
-def test_hours_are_4am_to_805pm_on_trading_days():
-    ny = lq.NY
-    assert lq.in_hours(datetime(2026, 12, 14, 4, 0, tzinfo=ny)) and lq.in_hours(datetime(2026, 12, 14, 20, 4, tzinfo=ny))
-    assert not lq.in_hours(datetime(2026, 12, 14, 3, 50, tzinfo=ny)) and not lq.in_hours(datetime(2026, 12, 14, 20, 6, tzinfo=ny))
-    assert not lq.in_hours(datetime(2026, 12, 13, 12, 0, tzinfo=ny))   # Sunday
-    assert not lq.in_hours(datetime(2026, 12, 25, 12, 0, tzinfo=ny))   # Christmas
-
-
 def test_tiingo_quote_in_market_hours_and_after_the_close():
     q = [{'ticker': 'tlt', 'tngoLast': 82.1, 'timestamp': '2026-12-14T11:04:00-05:00', 'prevClose': 81.78,
           'last': 82.1, 'lastSaleTimestamp': '2026-12-14T11:03:58-05:00'},
@@ -74,3 +66,11 @@ def test_merge_takes_tiingos_day_price_and_yahoos_extended_hours():
     ya = {'day': '2026-12-14', 'reg': 82.19, 't': 1, 'closed': True, 'ext': {'k': 'post', 'd': '2026-12-14', 'p': 82.3, 't': 2}}
     assert lq.merge(ti, ya)['reg'] == 82.2 and lq.merge(ti, ya)['ext']['p'] == 82.3
     assert lq.merge(None, ya)['reg'] == 82.19 and lq.merge(ti, None)['ext']['p'] == 82.25 and lq.merge(None, None) is None
+
+
+def test_hourly_run_is_5am_to_11pm_on_trading_days():
+    ny = lq.NY
+    assert lq.in_hours(datetime(2026, 12, 14, 5, 7, tzinfo=ny)) and lq.in_hours(datetime(2026, 12, 14, 23, 7, tzinfo=ny))
+    assert not lq.in_hours(datetime(2026, 12, 14, 4, 7, tzinfo=ny)) and not lq.in_hours(datetime(2026, 12, 14, 23, 30, tzinfo=ny))
+    assert not lq.in_hours(datetime(2026, 12, 13, 12, 7, tzinfo=ny))   # Sunday
+    assert not lq.in_hours(datetime(2026, 12, 25, 12, 7, tzinfo=ny))   # Christmas

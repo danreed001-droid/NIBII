@@ -218,6 +218,7 @@ def test_your_holdings_card_sits_on_top_with_live_and_prior_day():
     assert page.index('<div class="mine" id="mine" hidden></div>') < page.index('<div class="banner" id="banner"></div>')
     assert "fetch('my_calls.json?t=' + Date.now()" in page and "'https://raw.githubusercontent.com/danreed001-droid/NIBII/live/live.json'" in page
     assert "'Pre-market' : 'After hours'" in page and 'alpaca' not in page.lower()   # no price-service key in the browser
+    assert "actions/workflows/live-quotes.yml/dispatches" in page and "TK = 'nibii-gh-token'" in page   # runs only when the page asks
 
 
 def test_last3_closes_reads_the_last_three_sessions(tmp_path):

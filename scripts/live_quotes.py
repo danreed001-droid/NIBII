@@ -4,8 +4,9 @@
 Owner's ask, Dec 13, 2026: show how what you actually hold is doing today (live), the session before, and the
 pre-market and after-hours moves, without anyone having to sign up for a price service. A web page can't read
 Yahoo Finance itself (Yahoo, Nasdaq and Tiingo refuse requests from other sites), so this runs on GitHub's
-machines: about every 5 minutes from 4:00 am to 8:00 pm New York time on trading days (a short scheduled job; GitHub
-can start scheduled jobs late, and the card shows the time of the prices) it reads the prices of what you hold (the latest move in docs/my_calls.json),
+machines, when the dashboard asks (on opening, and every 5 minutes while it stays open, if the prices are stale) and
+hourly from 5 am to 11 pm New York time on trading days (.github/workflows/live-quotes.yml), it reads the prices of what
+you hold (the latest move in docs/my_calls.json),
 what the default plan holds, SPY and the three havens, and force-pushes one file, live.json, as the only commit
 on the `live` branch (no history piles up). The page reads it from raw.githubusercontent.com.
 
@@ -16,7 +17,7 @@ sale as the backup (IEX trades only 8:00 - 9:30 am and 4:00 - 5:00 pm).
 
 Display only: nothing in the plan reads it. Usage:
     python scripts/live_quotes.py            # one snapshot to ./live.json
-    python scripts/live_quotes.py --push     # the workflow: one snapshot pushed to the `live` branch (in hours only)
+    python scripts/live_quotes.py --push     # the workflow: one snapshot pushed to the `live` branch
 """
 import json
 import os
@@ -36,7 +37,7 @@ NY = ZoneInfo('America/New_York')
 TIINGO = 'https://api.tiingo.com/iex/?tickers={t}&token={key}'
 CHART = 'https://query1.finance.yahoo.com/v8/finance/chart/{t}?range=1d&interval=1m&includePrePost=true'
 ALWAYS = ('SPY', 'TLT', 'GLD', 'DBMF')
-START_MIN, END_MIN = 3 * 60 + 58, 20 * 60 + 5     # New York clock: loop from 3:58 am to 8:05 pm
+HOURS = (4 * 60 + 55, 23 * 60 + 15)   # the hourly run: 5 am - 11 pm New York time (a few minutes' slack either side)
 TICKER = re.compile(r'^[A-Z][A-Z0-9.\-]{0,9}$')
 
 
@@ -208,15 +209,15 @@ def push(doc):
 
 
 def in_hours(now=None):
+    """The hourly run's window: 5 am - 11 pm New York time on a trading day."""
     n = now or datetime.now(NY)
-    mins = n.hour * 60 + n.minute
-    return is_trading_day(n.date()) and START_MIN <= mins < END_MIN
+    return is_trading_day(n.date()) and HOURS[0] <= n.hour * 60 + n.minute <= HOURS[1]
 
 
 def main():
     if '--push' in sys.argv:
-        if not in_hours():
-            print('outside 4:00 am - 8:05 pm New York time on a trading day: nothing to do', file=sys.stderr)
+        if os.environ.get('EVENT') == 'schedule' and not in_hours():
+            print('scheduled run outside 5 am - 11 pm New York time on a trading day: nothing to do', file=sys.stderr)
             return
         doc = snapshot(held_tickers(*inputs()), previous())
         push(doc)
