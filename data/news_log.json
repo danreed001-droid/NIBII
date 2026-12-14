@@ -7437,5 +7437,65 @@
       "time": "Weekend",
       "vsExp": "n/a"
     }
+  },
+  {
+    "id": "2026-12-14-1-ai-stocks-rebound-lifts-futures-nikkei-tankan",
+    "data": {
+      "addedAt": "2026-12-14",
+      "category": "Market",
+      "date": "2026-12-14",
+      "day": "Mon",
+      "direction": "Bullish",
+      "event": "Risk-on start after last week's AI-spending selloff: Nikkei 225 jumped ~2% to near 58,800 as the BoJ Tankan large-manufacturer index hit +27 (highest since 1991) and chip stocks rebounded (Kospi ~+2%, SK Hynix +3%+). Europe edged up (DAX +0.3%, CAC +0.4%, FTSE +0.2%). US futures modestly higher with small caps leading; Oracle (+1.8% pre-mkt) reports FQ2 after the close. Dollar firmer, gold softer. G20 opens in Miami; Fed's Musalem speaks; no major 8:30 US data.",
+      "impact": "Medium",
+      "numbers": "~7:20 ET: S&P fut +0.21%, Nasdaq 100 fut +0.09%, Dow fut +0.22%, Russell 2000 fut +0.43%; Nikkei ~+2% (~58,800); Tankan large mfg +27; DXY +0.27% at 105.79; Feb gold -0.61% at $3,720.80; USD/JPY ~161.40; US 10Y ~4.88-4.91%",
+      "order": 1,
+      "reaction": "Futures modestly green, Asian tech rallies, dollar up, gold down",
+      "region": "Global",
+      "source": "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/",
+      "tickers": "SPY, S&P, QQQ, Nasdaq, IWM, Russell, DXY, USD, dollar, GLD, gold, ORCL",
+      "time": "Pre-market",
+      "vsExp": "Tankan: highest since 1991 (consensus n/a)"
+    }
+  },
+  {
+    "id": "2026-12-14-2-bmy-jnj-milvexian-fails-phase-3-stroke-trial",
+    "data": {
+      "addedAt": "2026-12-14",
+      "category": "Earnings",
+      "date": "2026-12-14",
+      "day": "Mon",
+      "direction": "Bearish",
+      "event": "Bristol Myers Squibb / J&J blood thinner milvexian failed the Phase 3 LIBREXIA STROKE trial: fewer recurrent strokes than placebo but not statistically superior; major bleeding not increased. Second setback after the ACS trial was halted in Nov 2025; LIBREXIA AF readout due Q1 2027.",
+      "impact": "Medium",
+      "numbers": "BMY -8% to -10% pre-market (~$54); JNJ -1.3% to -1.7%",
+      "order": 2,
+      "reaction": "BMY sharply lower pre-market; JNJ modestly lower",
+      "region": "US",
+      "source": "https://www.statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial/",
+      "tickers": "BMY, JNJ",
+      "time": "Pre-market",
+      "vsExp": "Missed primary endpoint"
+    }
+  },
+  {
+    "id": "2026-12-14-3-oil-rebounds-iran-hormuz-mine-claims-denied",
+    "data": {
+      "addedAt": "2026-12-14",
+      "category": "Energy",
+      "date": "2026-12-14",
+      "day": "Mon",
+      "direction": "Mixed",
+      "event": "Oil rebounded from a four-month low after Friday's drop. Iran's Revolutionary Guards claimed five tankers struck mines in the Strait of Hormuz since Sunday; US Central Command denied it, saying no ships were hit and main lanes remain clear. Houthi-attack fears on Saudi Arabia also in focus.",
+      "impact": "Medium",
+      "numbers": "Brent +0.84% to $85.48; WTI +0.78% to $77.80",
+      "order": 3,
+      "reaction": "Crude up ~1%, muted given US denial",
+      "region": "Middle East",
+      "source": "https://mezha.net/eng/news/mezha-088cc11376acd399782e2444_european_stocks_edge",
+      "tickers": "Brent, WTI, USO, XLE",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
   }
 ]
