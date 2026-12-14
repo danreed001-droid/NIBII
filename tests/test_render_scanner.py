@@ -221,6 +221,7 @@ def test_your_holdings_card_sits_on_top_with_live_and_prior_day():
     assert "actions/workflows/live-quotes.yml/dispatches" in page and "TK = 'nibii-gh-token'" in page   # runs only when the page asks
     assert "var CMP = ['SPY', 'QQQ']" in page   # SPY and QQQ rows to compare
     assert 'id="mine-up">Update now' in page and 'Your token works:' in page   # a button to test the token
+    assert "send it with Submit' : 'could not reach GitHub, saved in this browser'); submitBar();" in page   # a read-only token falls back to Submit
 
 
 def test_last3_closes_reads_the_last_three_sessions(tmp_path):
