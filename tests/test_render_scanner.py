@@ -492,3 +492,27 @@ def test_paper_record_and_rotation_note_name_the_whipsaw_holding():
     page = render_scanner.render(SCAN)
     assert "'all in ' + (hn[e.half] || e.half) + ' (whipsaw switch; the stock list on hold: '" in page
     assert 'out of stocks by the whipsaw switch, the whole account in <b>' in page
+
+
+def test_page_has_tabs_and_every_section_sits_in_one():
+    """Dec 13, 2026: Today / Plan / Market / Research / Mine. Each section belongs to the tab of the marker before it."""
+    import re
+    page = render_scanner.PAGE
+    assert 'id="tabbar"' in page and "var TABS = ['today', 'plan', 'market', 'research', 'mine']" in page
+    body = page[page.index('<div class="wrap">'):page.index('<script type="application/json" id="scan-data">')]
+    marks = re.findall(r'<i class="tabmark" data-tab="(\w+)"></i>', body)
+    assert marks[0] == 'today' and marks[-1] == 'all' and set(marks) == {'today', 'plan', 'market', 'research', 'mine', 'all'}
+    tab_of = {}
+    cur = None
+    for line in body.splitlines():
+        m = re.search(r'data-tab="(\w+)"></i>', line)
+        if m:
+            cur = m.group(1)
+        for key in ('id="mine"', 'id="banner"', '__STORY__', '__DROPODDS__', 'id="plan-holdings"', '__ISSUES__', 'Your plan <span', 'Your calls <span',
+                    '__WATCHRULE__', '__RESEARCH__', '__WORLD__', 'Track record <span', '<footer>'):
+            if key in line:
+                tab_of[key] = cur
+    assert tab_of == {'id="mine"': 'today', 'id="banner"': 'today', '__STORY__': 'today', '__DROPODDS__': 'market', 'id="plan-holdings"': 'today',
+                      '__ISSUES__': 'today', 'Your plan <span': 'plan', 'Your calls <span': 'mine', '__WATCHRULE__': 'research',
+                      '__RESEARCH__': 'research', '__WORLD__': 'market', 'Track record <span': 'plan', '<footer>': 'all'}
+    assert '.wrap > .tab-off { height: 0 !important;' in page   # folded, not display:none, so charts keep their width
