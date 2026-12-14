@@ -4369,7 +4369,7 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
     function pc(x) { return x == null || !isFinite(x) ? '<small>–</small>' : '<span class="' + (x > 0.00005 ? 'up' : x < -0.00005 ? 'dn' : '') + '">' + (x > 0 ? '+' : x < 0 ? '−' : '') + Math.abs(x * 100).toFixed(2) + '%</span>'; }
     function draw() {
       if (!hold) return;
-      var ts = hold.map(function (h) { return h[0]; }).concat(['SPY']), cur = null, prev = null, xk = null;
+      var CMP = ['SPY', 'QQQ'], ts = hold.map(function (h) { return h[0]; }).concat(CMP), cur = null, prev = null, xk = null;
       ts.forEach(function (t) { Object.keys(closes(t)).forEach(function (d) { if (!cur || d > cur) cur = d; }); });
       ts.forEach(function (t) { Object.keys(closes(t)).forEach(function (d) { if (d < cur && (!prev || d > prev)) prev = d; }); });
       var xo = function (x) { return x.d + (x.k === 'post' ? '2' : '1'); };
@@ -4385,7 +4385,8 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
         }
         return r;
       }
-      var rows = hold.map(function (h) { var r = row(h[0]); r.w = h[1]; return r; }), spy = row('SPY');
+      var rows = hold.map(function (h) { var r = row(h[0]); r.w = h[1]; return r; });
+      var cmp = CMP.filter(function (t) { return !(hold.length === 1 && hold[0][0] === t); }).map(row);   // SPY and QQQ to compare
       var tw = 0; rows.forEach(function (r) { tw += r.w; });
       function tot(k) { var s = 0, w = 0; rows.forEach(function (r) { if (r[k] != null) { s += r.w * r[k]; w += r.w; } }); return w > 0 ? s / w : null; }
       var today = nyDate(Date.now()), ph = phase(), liveNow = cur === today && ph === 'reg' && rows.some(function (r) { var o = closes(r.t)[cur]; return o && o.live; });
@@ -4403,7 +4404,7 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
         if (xk) cols.splice(xk.k === 'pre' ? 0 : 1, 0, ['ext', xk.k === 'pre' ? 'Pre' : 'After']);
         h += '<div class="mine-tw"><table><thead><tr><th>Holding</th><th>Share</th><th class="px">Price</th>' + cols.map(function (c) { return '<th>' + esc(c[1]) + '</th>'; }).join('') + '</tr></thead><tbody>' +
           rows.map(function (r) { return '<tr><td><b>' + esc(r.t) + '</b>' + (NM[r.t] ? ' <small class="nm">' + NM[r.t] + '</small>' : '') + '</td><td>' + Math.round(r.w / (tw || 1) * 100) + '%</td><td class="px">' + ((r.xpx || r.px) ? (r.xpx || r.px).toFixed(2) : '–') + '</td>' + cols.map(function (c) { return '<td>' + pc(r[c[0]]) + '</td>'; }).join('') + '</tr>'; }).join('') +
-          (hold.length === 1 && hold[0][0] === 'SPY' ? '' : '<tr><td><small>SPY <span class="nm">(compare)</span></small></td><td></td><td class="px"><small>' + ((spy.xpx || spy.px) ? (spy.xpx || spy.px).toFixed(2) : '–') + '</small></td>' + cols.map(function (c) { return '<td>' + pc(spy[c[0]]) + '</td>'; }).join('') + '</tr>') +
+          cmp.map(function (q) { return '<tr><td><small>' + q.t + ' <span class="nm">(compare)</span></small></td><td></td><td class="px"><small>' + ((q.xpx || q.px) ? (q.xpx || q.px).toFixed(2) : '–') + '</small></td>' + cols.map(function (c) { return '<td>' + pc(q[c[0]]) + '</td>'; }).join('') + '</tr>'; }).join('') +
           '</tbody></table></div>';
       }
       var tk = tok();

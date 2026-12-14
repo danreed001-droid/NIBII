@@ -39,7 +39,7 @@ def test_tickers_are_your_holdings_the_plans_and_the_havens():
     calls = {'moves': {'2026-12-07': {'to': 'DBMF'}, '2026-12-14': {'to': 'mix', 'mix': {'MRNA': 0.5, 'brk.b': 0.5}},
                        '2026-12-15': {'m': 'del'}}}
     scan = {'plan': {'auto': {'boostx': {'holdings': ['MU', 'MRNA']}, 'rotation': {'whip': {'held': 'TLT', 'half': None}}}}}
-    assert lq.held_tickers(calls, scan) == ['SPY', 'TLT', 'GLD', 'DBMF', 'MRNA', 'BRK.B', 'MU']
+    assert lq.held_tickers(calls, scan) == ['SPY', 'QQQ', 'TLT', 'GLD', 'DBMF', 'MRNA', 'BRK.B', 'MU']
 
 
 def test_tiingo_quote_in_market_hours_and_after_the_close():
