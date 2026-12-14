@@ -471,6 +471,7 @@ tbody tr:last-child td { border-bottom: 0; }
 #y2-chart svg, #pp-chart svg { width: 100%; height: auto; display: block; }
 #y2-log { font-size: 0.82rem; color: var(--ink-2); margin-top: 6px; }
 .y2-mv-t { margin-top: 14px; } .y2-mv-row { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 0.84rem; color: var(--ink-2); margin: 4px 0 6px; }
+.y2-mv-row label { max-width: 100%; } .y2-mv-row select { max-width: 100%; }
 .y2-mv-row input, .y2-mv-row select { font: inherit; font-size: 16px; background: var(--surface-2); color: var(--ink); border: 1px solid var(--hairline); border-radius: 8px; padding: 4px 6px; margin-left: 4px; }
 .why-note, #mp-in, #mp-name, #mp-pick { width: 100%; font: inherit; font-size: 0.84rem; border: 1px solid var(--hairline); border-radius: 8px; background: var(--surface-2); color: var(--ink); padding: 8px 10px; margin: 4px 0 8px; box-sizing: border-box; }
 .why-note { min-height: 52px; resize: vertical; }

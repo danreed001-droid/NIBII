@@ -74,3 +74,38 @@ def test_hourly_run_is_5am_to_11pm_on_trading_days():
     assert not lq.in_hours(datetime(2026, 12, 14, 4, 7, tzinfo=ny)) and not lq.in_hours(datetime(2026, 12, 14, 23, 30, tzinfo=ny))
     assert not lq.in_hours(datetime(2026, 12, 13, 12, 7, tzinfo=ny))   # Sunday
     assert not lq.in_hours(datetime(2026, 12, 25, 12, 7, tzinfo=ny))   # Christmas
+
+
+def test_no_fresh_price_keeps_the_old_time(monkeypatch):
+    prev = {'at': 1000, 'q': {'SPY': {'day': '2026-12-11', 'reg': 700.0, 't': 1, 'closed': True}}}
+    monkeypatch.setattr(lq, 'fetch_tiingo', lambda ts: {})
+    def boom(t):
+        raise OSError('down')
+    monkeypatch.setattr(lq, 'fetch', boom)
+    doc = lq.snapshot(['SPY'], prev)
+    assert doc['fresh'] == 0 and doc['at'] == 1000 and doc['q']['SPY']['reg'] == 700.0
+
+
+def test_yahoo_falls_back_to_its_second_server(monkeypatch):
+    seen = []
+    class R:
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+        def read(self): return b'{"ok": 1}'
+    def urlopen(req, timeout=0):
+        seen.append(req.full_url.split('/')[2])
+        if 'query1' in req.full_url:
+            raise OSError('refused')
+        return R()
+    monkeypatch.setattr(lq.urllib.request, 'urlopen', urlopen)
+    assert lq.fetch('SPY') == {'ok': 1} and seen == ['query1.finance.yahoo.com', 'query2.finance.yahoo.com']
+
+
+def test_watchdog_calls_live_prices_late_only_in_trading_hours():
+    from datetime import datetime
+    mon_10am = datetime(2026, 12, 14, 10, 0, tzinfo=lq.NY)
+    assert lq.late({'at': mon_10am.timestamp() - 3 * 3600}, mon_10am)
+    assert not lq.late({'at': mon_10am.timestamp() - 3600}, mon_10am)
+    assert not lq.late({'at': 0}, datetime(2026, 12, 13, 12, 0, tzinfo=lq.NY))   # Sunday
+    assert not lq.late({'at': 0}, datetime(2026, 12, 14, 6, 0, tzinfo=lq.NY))    # before 7 am
+    assert lq.late(None, mon_10am)
