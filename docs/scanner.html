@@ -5279,7 +5279,7 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
         if (!r.ok) throw new Error(r.status === 401 || r.status === 403 || r.status === 404 ? 'token' : 'http ' + r.status);
         syncUI('saved to repo ' + new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })); return true;
       }).catch(function (e) {
-        syncUI(e.message === 'token' ? 'repo refused the token — check it can write Contents on NIBII' : 'could not reach GitHub, saved in this browser'); return false;
+        syncUI(e.message === 'token' ? 'saved in this browser: this token can’t write to the repo, so send it with Submit' : 'could not reach GitHub, saved in this browser'); submitBar(); return false;
       });
     }
     var WK = {}; (HU ? HU.weeks : []).forEach(function (w) { WK[w[0]] = w; });
