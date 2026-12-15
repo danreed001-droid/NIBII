@@ -1614,6 +1614,90 @@
    ],
    "coming": [],
    "by": "script"
+  },
+  {
+   "date": "2026-12-14",
+   "headline": "Stocks fall 1.1%",
+   "tape": [
+    {
+     "t": "SPY",
+     "n": "S&P 500",
+     "pct": -0.0112,
+     "close": 697.39
+    },
+    {
+     "t": "QQQ",
+     "n": "Nasdaq-100",
+     "pct": -0.0138
+    },
+    {
+     "t": "RSP",
+     "n": "Equal-weight S&P",
+     "pct": -0.0081
+    }
+   ],
+   "facts": [
+    "SPY is 10.5% under its 1-year high (Tue Oct 6, 2026).",
+    "141 of 503 S&P 500 stocks rose."
+   ],
+   "up": [
+    {
+     "t": "SKYD",
+     "n": "Skydance",
+     "pct": 0.0949
+    },
+    {
+     "t": "DDOG",
+     "n": "Datadog",
+     "pct": 0.0644
+    },
+    {
+     "t": "PCG",
+     "n": "PG&E Corporation",
+     "pct": 0.0603
+    }
+   ],
+   "down": [
+    {
+     "t": "TTWO",
+     "n": "Take-Two Interactive",
+     "pct": -0.0944
+    },
+    {
+     "t": "BMY",
+     "n": "Bristol Myers Squibb",
+     "pct": -0.084
+    },
+    {
+     "t": "EXPE",
+     "n": "Expedia Group",
+     "pct": -0.0604
+    }
+   ],
+   "headlines": [
+    {
+     "src": "AP News",
+     "t": "S&P 500 drops 1.2% after an early gain for US stocks quickly evaporates",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGJfUGgwN2dWV0xCU1Fma2FPdWx4dGo3S1FKb3JtRThUZVBfUzhEbVVhR2U2dUQyYzdXM2lUZzk3RnJ0VjJnUG5hTXFCZ3R6ZGFEdWtnc0ItMXhfWFQ4c0FOS3JESTlCYWp2OWdWSnRhVVN5OWhKZ0g1bmdPNnlhX2VZUFFDR0daRmZ5bncxaTU?oc=5"
+    },
+    {
+     "src": "Reuters",
+     "t": "Wall Street indexes fall 1% as AI concerns persist",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5"
+    },
+    {
+     "src": "Kiplinger",
+     "t": "Dow's Rebound Fails as JPMorgan, Goldman Sachs Slump: Stock Market Today",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZWZtd2ZrOUwya1NmcjJWcVI1dHppSzRMYmFuM0RGYXo1SFZBeFdJN2FKd2xYOV9PX1Q0c2RDMTRhWm9DdkhsX05JbWNGVkF6bkdweEE3ZGdQaHpxaXpRS2JqVkdvUWxqTVphbjBVNFQySGFsSDNxd29TZzhmQkhMMTh6Zi0tQkkxUjRUY2V1dEVKMnk4TUZzNlBGLUNFYlI4djJJVDR3U01pZ3VCOVo1M3VR?oc=5"
+    },
+    {
+     "src": "Barron's",
+     "t": "How Gen Z and Millennials Can Win From a Stock Market Selloff",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSHVFMGlVTVI1NE83VnhpaExoRmhBeWhsNkZZdElaWXFrcE1ZTW04Q1FLMlB2NEdkQzdaZllTeER5d1VXSm44X20tYVlGRUdOS1U0ZjYzSDlXUHEtUHVBQWdCWkthTFNOZ3JWNnlKUGwxVW5fMFphZzNScnpURFpqa2Fsc01XT3dXVEE?oc=5"
+    }
+   ],
+   "coming": [],
+   "by": "script"
   }
  ],
  "about": "Today's story on the scanner page (docs/scanner.html), built each weekday evening by scripts/story_build.py from the scanner's prices (docs/ohlc.json), the saved news headlines (data/headlines_log.json) and the exchange and Fed calendars - no AI writing. Oldest first, the last 60 sessions. Information only: never part of the plan."
