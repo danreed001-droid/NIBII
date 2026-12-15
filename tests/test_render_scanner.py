@@ -527,3 +527,13 @@ def test_update_button_starts_the_scan_from_the_page():
     assert 'id="run-scanner" href="https://github.com/danreed001-droid/NIBII/actions/workflows/scanner.yml"' in page
     assert "actions/workflows/scanner.yml/'" in page and "WF + 'dispatches'" in page and 'id="run-st"' in page
     assert "localStorage.getItem('nibii-gh-token')" in page and 'if (!tk) return;   // no token: the link opens GitHub' in page
+
+
+def test_you2_record_has_a_date_range_and_lines_to_hide():
+    """Dec 15, 2026: the You-2 record chart takes 1W / 1M / 3M / All or a custom From / To range (every line restarts at
+    $100 on the range's first close) and buttons to hide lines; the choice is remembered in this browser."""
+    page = render_scanner.PAGE
+    assert 'id="y2-ctl"' in page and 'id="y2-from"' in page and 'id="y2-to"' in page and 'id="y2-lines"' in page
+    for r in ('data-r="7"', 'data-r="30"', 'data-r="91"', 'data-r="all"'):
+        assert r in page
+    assert "VK = 'nibii-y2-view'" in page and 'function slice(pts)' in page and 'Every line is hidden' in page

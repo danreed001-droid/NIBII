@@ -521,6 +521,14 @@ table.mylog td.num { white-space: nowrap; }
 @media (max-width: 520px) { .years .y-strategy { display: none; } .wk .hide-xs { display: none; } .rec-tiles { gap: 6px; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); } .rec-tile .v { font-size: 1rem; } }
 footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--hairline); color: var(--muted); font-size: 0.8rem; }
 footer li { margin-bottom: 6px; }
+.y2-ctl { display: flex; flex-direction: column; gap: 8px; margin: 6px 0 10px; }
+.y2-rng, .y2-lines { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.y2-ctl button { font: inherit; font-size: 0.8rem; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--hairline); background: transparent; color: var(--muted); cursor: pointer; }
+.y2-ctl button.on { color: var(--ink); border-color: var(--ink); }
+.y2-lines button i { display: inline-block; width: 10px; height: 4px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
+.y2-lines button:not(.on) i { opacity: 0.3; }
+.y2-rng label { font-size: 0.8rem; color: var(--muted); display: inline-flex; align-items: center; gap: 4px; max-width: 100%; }
+.y2-rng input[type=date] { font: inherit; font-size: 0.8rem; max-width: 9.5rem; }
 .refresh-bar { margin: 20px 0 8px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; text-align: center; }
 .refresh-bar .note { margin: 0; }
 .refresh-bar a.btn { text-decoration: none; display: inline-block; }
@@ -674,7 +682,12 @@ __EVENTS__
     </div>
     <div class="card">
       <p class="chart-title">You-2 record</p>
-      <p class="chart-sub">$100 from Oct 14, 2026: You-2 vs the default plan, SPY and QQQ (Nasdaq-100)</p>
+      <p class="chart-sub" id="y2-csub">$100 from Oct 14, 2026: You-2 vs the default plan, SPY and QQQ (Nasdaq-100)</p>
+      <div class="y2-ctl" id="y2-ctl" hidden>
+        <div class="y2-rng" role="group" aria-label="Date range"><button type="button" data-r="7">1W</button><button type="button" data-r="30">1M</button><button type="button" data-r="91">3M</button><button type="button" data-r="all">All</button>
+          <label>From <input type="date" id="y2-from"></label><label>To <input type="date" id="y2-to"></label></div>
+        <div class="y2-lines" id="y2-lines" role="group" aria-label="Lines to show"></div>
+      </div>
       <div id="y2-chart"></div>
       <div id="y2-log"></div>
     </div>
@@ -2026,11 +2039,47 @@ __ISSUES__
         })() : '');
       var C = Y.curve || [];
       if (C.length < 2) $('y2-chart').innerHTML = '<p class="note">The chart starts after the first closes.</p>';
-      else {
-        $('y2-chart').innerHTML = miniLines([['You-2', C, 'var(--s-ccalls)']].concat(Y.mine && Y.mine.length ? [['You (actual)', Y.mine, 'var(--s-boost)']] : [])
+      else (function () {   // a date range (each line restarts at $100 on its first day) and lines to hide, remembered in this browser
+        var SER = [['You-2', C, 'var(--s-ccalls)']].concat(Y.mine && Y.mine.length ? [['You (actual)', Y.mine, 'var(--s-boost)']] : [])
           .concat([['Default plan', Y.plan || [], 'var(--s-rot)'], ['SPY', Y.spy || [], 'var(--s-spy)']])
-          .concat(Y.qqq && Y.qqq.length ? [['QQQ', Y.qqq, 'var(--s-b100)']] : []), 'You-2 vs the default plan, SPY and QQQ (Nasdaq-100) since the start');
-      }
+          .concat(Y.qqq && Y.qqq.length ? [['QQQ', Y.qqq, 'var(--s-b100)']] : []);
+        var first = C[0][0], lastD = C[C.length - 1][0], VK = 'nibii-y2-view', V = { from: first, to: lastD, off: {}, r: 'all' };
+        try { var sv = JSON.parse(localStorage.getItem(VK) || 'null'); if (sv && typeof sv === 'object') { V.off = sv.off || {}; V.r = sv.r || 'all'; if (sv.r === 'custom') { V.from = sv.from || first; V.to = sv.to || lastD; } } } catch (e) {}
+        var fi = $('y2-from'), ti = $('y2-to'), lb = $('y2-lines');
+        fi.min = ti.min = first; fi.max = ti.max = lastD;
+        function back(days) { var d = new Date(lastD + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() - days); var x = d.toISOString().slice(0, 10); return x < first ? first : x; }
+        function save() { try { localStorage.setItem(VK, JSON.stringify(V)); } catch (e) {} }
+        function slice(pts) {   // the points in the range, scaled so the day before the range (or its first day) is $100
+          var base = null, out = [];
+          pts.forEach(function (p) { if (p[0] <= V.from) base = p[1]; if (p[0] >= V.from && p[0] <= V.to) out.push(p); });
+          if (!out.length) return [];
+          if (!(base > 0)) base = out[0][1];
+          if (out[0][0] > V.from || base !== out[0][1]) out.unshift([V.from, base]);
+          return out.map(function (p) { return [p[0], p[1] / base]; });
+        }
+        function draw() {
+          if (V.r !== 'custom') { V.to = lastD; V.from = V.r === 'all' ? first : back(+V.r); }
+          if (V.from < first) V.from = first; if (V.to > lastD) V.to = lastD; if (V.from >= V.to) V.from = first;
+          var snap = first; C.forEach(function (q) { if (q[0] <= V.from) snap = q[0]; }); V.from = snap;   // a weekend or holiday: the close before it
+          fi.value = V.from; ti.value = V.to;
+          [].forEach.call($('y2-ctl').querySelectorAll('.y2-rng button'), function (b) { b.classList.toggle('on', b.getAttribute('data-r') === V.r); });
+          lb.innerHTML = SER.map(function (x) { var on = !V.off[x[0]]; return '<button type="button" class="' + (on ? 'on' : '') + '" aria-pressed="' + on + '" data-n="' + esc(x[0]) + '"><i style="background:' + x[2] + '"></i>' + esc(x[0]) + '</button>'; }).join('');
+          var show = SER.filter(function (x) { return !V.off[x[0]]; }).map(function (x) { return [x[0], slice(x[1]), x[2]]; }).filter(function (x) { return x[1].length > 1; });
+          var f = function (d) { return fmtDate(d, { month: 'short', day: 'numeric', year: 'numeric' }); };
+          $('y2-csub').textContent = '$100 on ' + f(V.from) + (V.to === lastD ? ' to the latest close (' + f(V.to) + ')' : ' to ' + f(V.to)) + ': You-2 vs the default plan, SPY and QQQ (Nasdaq-100)';
+          $('y2-chart').innerHTML = show.length ? miniLines(show, 'You-2 vs the default plan, SPY and QQQ (Nasdaq-100) from ' + f(V.from) + ' to ' + f(V.to)) : '<p class="note">Every line is hidden: tap a name above to show it.</p>';
+        }
+        $('y2-ctl').hidden = false;
+        $('y2-ctl').addEventListener('click', function (ev) {
+          var b = ev.target.closest('button'); if (!b) return;
+          if (b.hasAttribute('data-r')) V.r = b.getAttribute('data-r');
+          else if (b.hasAttribute('data-n')) { var n = b.getAttribute('data-n'); if (V.off[n]) delete V.off[n]; else V.off[n] = 1; }
+          save(); draw();
+        });
+        function pick() { if (fi.value) V.from = fi.value; if (ti.value) V.to = ti.value; V.r = 'custom'; if (V.from > V.to) { var t = V.from; V.from = V.to; V.to = t; } save(); draw(); }
+        fi.addEventListener('change', pick); ti.addEventListener('change', pick);
+        draw();
+      })();
       $('y2-log').innerHTML = 'Your lists: ' + (Y.entries || []).map(function (e) { return fmtDate(e[0], { month: 'short', day: 'numeric', year: 'numeric' }) + ': ' + esc(e[1].join(', ')) + (e[2] ? ' <i>(“' + esc(e[2]) + '”)</i>' : ''); }).join(' · ');
       if (Y.moves && Y.moves.length) $('y2-log').innerHTML += '<br>Your moves: ' + Y.moves.map(function (e) { return fmtDate(e[0], { month: 'short', day: 'numeric', year: 'numeric' }) + ': ' + esc(e[1] === 'plan' ? 'back to the plan’s timing' : hname(e[1] === 'cash' ? 'CASH' : e[1])) + (e[2] ? ' <i>(“' + esc(e[2]) + '”)</i>' : ''); }).join(' · ');
     }
