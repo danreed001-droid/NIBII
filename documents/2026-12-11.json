@@ -320,7 +320,7 @@
       [
        "bull",
        "The VIX closed 23.25 (engine ^VIX fetch), down from 26.23 on 10 December (Tapeboard: -11.36%). Implied volatility falling back by more than 10% after Thursday's spike eases hedging pressure into the next session; mildly supportive. Not a percentile or record, so volRegime stays 0.",
-       true
+       false
       ],
       [
        "neu",
@@ -335,7 +335,7 @@
       [
        "bear",
        "Fed speakers on S were hawkish: Waller called the dot plot 'appropriately hawkish', discussed two or three more hikes in 2027 and saw little progress on core inflation; Goolsbee said inflation progress has stalled and the Fed 'might already be late'; Cook said 'at least two or three' more hikes could be in order; Barkin said firms plan to pass on cost increases, with a potentially significant impact in Q1 (investingLive wrap dated S; news log 2026-12-11-4). CME FedWatch priced an 83% chance of a January hike (Stocktwits, 11 December 7:44pm ET). The Fed hiked 25bp to 4.00-4.25% on 9 December with two more hikes in the 2027 dots (news log 2026-12-10-3). Officials leaned against any relief and a January hike stays the base case; ES=F's big-2Y-day correlation is -0.618 (engine). Bearish.",
-       false
+       true
       ],
       [
        "neu",
@@ -365,7 +365,7 @@
       [
        "bull",
        "The dollar fell against all seven majors on S (investingLive): EUR/USD 1.0783 (+0.20%, intraday high 1.0849), USD/JPY 161.40 (-0.13%), USD/CHF -0.30%, NZD/USD +0.50%. DXY 105.49 (-0.17%, Tapeboard) or 105.135 (-0.19%, Coinotag); DX-Y.NYB 105.51, -0.09% (engine fetch), 0.15% below its 252-session closing high. The Bloomberg dollar index still logged a seventh straight weekly gain, its longest streak since late 2024 (Stocktwits). WTI fell $4.95 (-6.04%) to $76.96, its lowest since August, on Iran de-escalation hopes after the US House voted to limit military action against Iran and Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister (investingLive; news log 2026-12-11-2). A softer dollar and a 6% oil drop that eases inflation pressure loosen conditions into the next session; mildly supportive.",
-       true
+       false
       ],
       [
        "neu",
@@ -373,13 +373,12 @@
        null
       ]
      ],
-     "maturityClose": 7160.25,
-     "ret": 0.012944,
+     "maturityClose": 6991.75,
+     "ret": -0.010893,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ES=F",
-     "provisional": true
+     "settlementNote": "graded against ES=F"
     },
     {
      "h": 5,
@@ -2399,13 +2398,12 @@
        false
       ]
      ],
-     "maturityClose": 106.8125,
-     "ret": -0.000292,
+     "maturityClose": 107.015625,
+     "ret": 0.001609,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against ZN=F",
-     "provisional": true
+     "settlementNote": "graded against ZN=F"
     },
     {
      "h": 5,
@@ -4929,7 +4927,7 @@
       [
        "bear",
        "Fed speakers on S were hawkish: Waller called the dot plot 'appropriately hawkish', discussed two or three more hikes in 2027 and saw little progress on core inflation; Goolsbee said inflation progress has stalled and the Fed 'might already be late'; Cook said 'at least two or three' more hikes could be in order; Barkin said firms plan to pass on cost increases, with a potentially significant impact in Q1 (investingLive wrap dated S; news log 2026-12-11-4). CME FedWatch priced an 83% chance of a January hike (Stocktwits, 11 December 7:44pm ET). The Fed hiked 25bp to 4.00-4.25% on 9 December with two more hikes in the 2027 dots (news log 2026-12-10-3). A January hike near fully priced and officials discussing two or three more raise the opportunity cost of non-yielding gold; gold's big-2Y-day correlation is -0.720 (engine). A headwind.",
-       false
+       true
       ],
       [
        "neu",
@@ -4967,13 +4965,12 @@
        null
       ]
      ],
-     "maturityClose": 3718.0,
-     "ret": -0.006865,
+     "maturityClose": 3689.60009765625,
+     "ret": -0.014451,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against GC=F",
-     "provisional": true
+     "settlementNote": "graded against GC=F"
     },
     {
      "h": 5,
@@ -7005,13 +7002,12 @@
        null
       ]
      ],
-     "maturityClose": 105.76300048828125,
-     "ret": 0.002398,
+     "maturityClose": 105.91999816894531,
+     "ret": 0.003886,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against DX-Y.NYB",
-     "provisional": true
+     "settlementNote": "graded against DX-Y.NYB"
     },
     {
      "h": 5,
@@ -9068,7 +9064,7 @@
       [
        "bear",
        "Fed speakers on S were hawkish: Waller called the dot plot 'appropriately hawkish', discussed two or three more hikes in 2027 and saw little progress on core inflation; Goolsbee said inflation progress has stalled and the Fed 'might already be late'; Cook said 'at least two or three' more hikes could be in order; Barkin said firms plan to pass on cost increases, with a potentially significant impact in Q1 (investingLive wrap dated S; news log 2026-12-11-4). CME FedWatch priced an 83% chance of a January hike (Stocktwits, 11 December 7:44pm ET). The Fed hiked 25bp to 4.00-4.25% on 9 December with two more hikes in the 2027 dots (news log 2026-12-10-3). Officials leaned against any relief and a January hike stays the base case; RTY=F's big-2Y-day correlation is -0.557 (engine). Bearish.",
-       false
+       true
       ],
       [
        "neu",
@@ -9106,13 +9102,12 @@
        null
       ]
      ],
-     "maturityClose": 2678.60009765625,
-     "ret": 0.012168,
+     "maturityClose": 2623.199951171875,
+     "ret": -0.008767,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against RTY=F",
-     "provisional": true
+     "settlementNote": "graded against RTY=F"
     },
     {
      "h": 5,
@@ -11042,7 +11037,7 @@
       [
        "bear",
        "Fed speakers on S were hawkish: Waller called the dot plot 'appropriately hawkish', discussed two or three more hikes in 2027 and saw little progress on core inflation; Goolsbee said inflation progress has stalled and the Fed 'might already be late'; Cook said 'at least two or three' more hikes could be in order; Barkin said firms plan to pass on cost increases, with a potentially significant impact in Q1 (investingLive wrap dated S; news log 2026-12-11-4). CME FedWatch priced an 83% chance of a January hike (Stocktwits, 11 December 7:44pm ET). The Fed hiked 25bp to 4.00-4.25% on 9 December with two more hikes in the 2027 dots (news log 2026-12-10-3). Officials leaned against any relief and a January hike stays the base case; NQ=F's big-2Y-day correlation is -0.605 (engine). Bearish.",
-       false
+       true
       ],
       [
        "neu",
@@ -11080,13 +11075,12 @@
        null
       ]
      ],
-     "maturityClose": 26457.75,
-     "ret": 0.005138,
+     "maturityClose": 25987.25,
+     "ret": -0.012736,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against NQ=F",
-     "provisional": true
+     "settlementNote": "graded against NQ=F"
     },
     {
      "h": 5,

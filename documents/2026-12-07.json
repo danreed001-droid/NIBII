@@ -424,12 +424,12 @@
       [
        "bear",
        "Treasuries edged firmer: the 10-year about 5.00% (-2bp; Weekend Spread has 5.003%, -1.8bp), the 2-year about 4.79-4.80% (-1bp), the 30-year about 5.37% (-1bp) (CappNotes; Weekend Spread); Investrade has the 10-year 5.02% unchanged. ZN=F +0.18% (engine fetch). The 10-year has now closed at or about 5% for a fifth straight session, and the window holds $61bn of 10- and 30-year supply. Elevated long yields remain a valuation headwind over a week.",
-       false
+       true
       ],
       [
        "bear",
        "CME FedWatch had >94% on a 25bp hike to 4.00-4.25% on Wednesday 9 December and >5% on 50bp (CappNotes); President Trump posted Sunday calling for a 'giant' cut instead (news log 2026-12-07-2). A hike on 9 December, inside the window, with new projections; the market has not been offered a pause.",
-       false
+       true
       ],
       [
        "neu",
@@ -444,7 +444,7 @@
       [
        "bear",
        "Nvidia fell 5.72% to $130.87, a fourth straight decline (CappNotes; Swingfolio): its late-filing notice of 4 December said it found material weaknesses in internal control tied to the board's investigation of Jensen Huang's relationship with a former Megaspeed executive, withdrew reliance on prior control assessments, and plans to file the 10-Q within the extension, by 9 December (The Next Web; StockAnalysis; Finimize); a CBS report of a DOJ probe tied to the former Megaspeed executive hit it pre-market (news log 2026-12-07-1). The extended 10-Q deadline (9 December) and Huang's classified House hearing (10 December) both fall inside the window, with material weaknesses already disclosed.",
-       false
+       true
       ],
       [
        "neu",
@@ -454,7 +454,7 @@
       [
        "bear",
        "Both multi-session windows end before late December (14 December is the 10th trading day, 21 December the 15th); StoneX's note dated 1 December puts the strongest S&P futures December gains only from around the 17th trading day - carried from earlier boards, not re-verified on S.",
-       false
+       true
       ],
       [
        "neu",
@@ -467,13 +467,12 @@
        null
       ]
      ],
-     "maturityClose": 7160.25,
-     "ret": -0.011015,
+     "maturityClose": 6991.75,
+     "ret": -0.034289,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ES=F",
-     "provisional": true
+     "settlementNote": "graded against ES=F"
     },
     {
      "h": 10,
@@ -2511,7 +2510,7 @@
       [
        "bull",
        "ZN=F is 1.83% above its 252-session closing low (104.2031) with a hike fully priced: the hawkish case is heavily discounted.",
-       false
+       true
       ],
       [
        "neu",
@@ -2544,13 +2543,12 @@
        null
       ]
      ],
-     "maturityClose": 106.8125,
-     "ret": 0.006626,
+     "maturityClose": 107.015625,
+     "ret": 0.008541,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ZN=F",
-     "provisional": true
+     "settlementNote": "graded against ZN=F"
     },
     {
      "h": 10,
@@ -5174,13 +5172,12 @@
        true
       ]
      ],
-     "maturityClose": 3718.0,
-     "ret": -0.021579,
+     "maturityClose": 3689.60009765625,
+     "ret": -0.029053,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against GC=F",
-     "provisional": true
+     "settlementNote": "graded against GC=F"
     },
     {
      "h": 10,
@@ -7269,13 +7266,12 @@
        true
       ]
      ],
-     "maturityClose": 105.76300048828125,
-     "ret": 0.010027,
+     "maturityClose": 105.91999816894531,
+     "ret": 0.011527,
      "correct": false,
      "shadowCorrect": true,
      "preReversionCorrect": false,
-     "settlementNote": "graded against DX-Y.NYB",
-     "provisional": true
+     "settlementNote": "graded against DX-Y.NYB"
     },
     {
      "h": 10,
@@ -9392,13 +9388,12 @@
        null
       ]
      ],
-     "maturityClose": 2678.60009765625,
-     "ret": -0.018288,
+     "maturityClose": 2623.199951171875,
+     "ret": -0.038593,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against RTY=F",
-     "provisional": true
+     "settlementNote": "graded against RTY=F"
     },
     {
      "h": 10,
@@ -11343,12 +11338,12 @@
       [
        "bear",
        "Treasuries edged firmer: the 10-year about 5.00% (-2bp; Weekend Spread has 5.003%, -1.8bp), the 2-year about 4.79-4.80% (-1bp), the 30-year about 5.37% (-1bp) (CappNotes; Weekend Spread); Investrade has the 10-year 5.02% unchanged. ZN=F +0.18% (engine fetch). Long yields pinned at about 5% through a supply week weigh on long-duration growth equities.",
-       false
+       true
       ],
       [
        "bear",
        "CME FedWatch had >94% on a 25bp hike to 4.00-4.25% on Wednesday 9 December and >5% on 50bp (CappNotes); President Trump posted Sunday calling for a 'giant' cut instead (news log 2026-12-07-2). The hike lands inside the window.",
-       false
+       true
       ],
       [
        "neu",
@@ -11363,7 +11358,7 @@
       [
        "bear",
        "Nvidia fell 5.72% to $130.87, a fourth straight decline (CappNotes; Swingfolio): its late-filing notice of 4 December said it found material weaknesses in internal control tied to the board's investigation of Jensen Huang's relationship with a former Megaspeed executive, withdrew reliance on prior control assessments, and plans to file the 10-Q within the extension, by 9 December (The Next Web; StockAnalysis; Finimize); a CBS report of a DOJ probe tied to the former Megaspeed executive hit it pre-market (news log 2026-12-07-1). The 9 December filing deadline and Huang's 10 December classified hearing both fall inside the window.",
-       false
+       true
       ],
       [
        "neu",
@@ -11373,7 +11368,7 @@
       [
        "bear",
        "Both multi-session windows end before late December (14 December is the 10th trading day, 21 December the 15th); StoneX's note dated 1 December puts the strongest S&P futures December gains only from around the 17th trading day - carried from earlier boards, not re-verified on S.",
-       false
+       true
       ],
       [
        "neu",
@@ -11386,13 +11381,12 @@
        null
       ]
      ],
-     "maturityClose": 26457.75,
-     "ret": -0.00672,
+     "maturityClose": 25987.25,
+     "ret": -0.024384,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against NQ=F",
-     "provisional": true
+     "settlementNote": "graded against NQ=F"
     },
     {
      "h": 10,
