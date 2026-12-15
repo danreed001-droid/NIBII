@@ -887,9 +887,45 @@ __ISSUES__
   </ul></footer>
   <div class="refresh-bar"><a class="btn" id="run-scanner" href="https://github.com/danreed001-droid/NIBII/actions/workflows/scanner.yml" target="_blank" rel="noopener">▶ Update the report now ↗</a>
     <button type="button" class="btn ghost" id="page-refresh" onclick="var u=location.pathname+'?r='+Date.now()+location.hash;location.replace(u);">↻ Refresh page</button></div>
-  <p class="note refresh-help"><b>Update the report now</b> opens GitHub: tap <b>Run workflow</b>, then the green <b>Run workflow</b> button. The run takes about 10 minutes; then tap <b>Refresh page</b> here to see it.
+  <p class="note refresh-help" id="run-st" hidden></p>
+  <p class="note refresh-help"><b>Update the report now</b> starts the scan in one tap when your GitHub token is saved in this browser (the box on the holdings card), then reloads this page when it is done (about 10 minutes). Without a token it opens GitHub: tap <b>Run workflow</b>, then the green <b>Run workflow</b> button, and tap <b>Refresh page</b> here when it is done.
     It rebuilds everything on this page from the latest closes. Before the day’s close it uses the previous close, and the day’s decision is only logged after the close, so running it during the day changes nothing in the plan.</p>
 </div>
+<script>
+(function () {   // Update the report now: one tap starts the scan with the GitHub token saved in this browser (the holdings card's); without one the link opens GitHub
+  var b = document.getElementById('run-scanner'), st = document.getElementById('run-st'), busy = false;
+  var WF = 'https://api.github.com/repos/danreed001-droid/NIBII/actions/workflows/scanner.yml/';
+  if (!b || !st) return;
+  function tok() { try { return localStorage.getItem('nibii-gh-token') || ''; } catch (e) { return ''; } }
+  function say(h) { st.innerHTML = h; st.hidden = false; }
+  var gh = ' <a href="' + b.href + '" target="_blank" rel="noopener">Start it on GitHub ↗</a>';
+  if (tok()) b.textContent = '▶ Update the report now';
+  b.addEventListener('click', function (ev) {
+    var tk = tok();
+    if (!tk) return;   // no token: the link opens GitHub
+    ev.preventDefault();
+    if (busy) return;
+    busy = true;
+    var t0 = Date.now(), H = { Authorization: 'Bearer ' + tk, Accept: 'application/vnd.github+json' };
+    say('Starting the scan…');
+    fetch(WF + 'dispatches', { method: 'POST', headers: { Authorization: H.Authorization, Accept: H.Accept, 'Content-Type': 'application/json' }, body: JSON.stringify({ ref: 'main' }) }).then(function (r) {
+      if (!r.ok) { busy = false; say('GitHub refused it (' + r.status + '): the token needs <b>Actions: Read and write</b> on NIBII.' + gh); return; }
+      say('<b>Started.</b> The scan takes about 10 minutes; this page reloads itself when it is done.');
+      var n = 0, poll = setInterval(function () {
+        if (++n > 60) { clearInterval(poll); busy = false; say('Still running after 30 minutes: tap <b>Refresh page</b> later.'); return; }
+        fetch(WF + 'runs?event=workflow_dispatch&per_page=1&t=' + Date.now(), { headers: H, cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+          var w = j && j.workflow_runs && j.workflow_runs[0];
+          if (!w || Date.parse(w.created_at) < t0 - 60000) return;   // not this tap's run yet
+          if (w.status !== 'completed') { say('<b>Running</b>: ' + Math.max(1, Math.round((Date.now() - t0) / 60000)) + ' min so far (about 10 in all). This page reloads itself when it is done.'); return; }
+          clearInterval(poll); busy = false;
+          if (w.conclusion === 'success') { say('<b>Done.</b> Reloading in about a minute, once GitHub has published the page…'); setTimeout(function () { location.replace(location.pathname + '?r=' + Date.now() + location.hash); }, 90000); }
+          else say('The scan ended with “' + w.conclusion + '”. <a href="' + w.html_url + '" target="_blank" rel="noopener">See it on GitHub ↗</a>');
+        }).catch(function () {});
+      }, 30000);
+    }).catch(function () { busy = false; say('Couldn’t reach GitHub.' + gh); });
+  });
+})();
+</script>
 <script>
 (function () {   // the page's tabs: each section belongs to the tab of the marker (<i class="tabmark">) before it
   var wrap = document.querySelector('.wrap'), bar = document.getElementById('tabbar');

@@ -518,3 +518,12 @@ def test_page_has_tabs_and_every_section_sits_in_one():
                       '__ISSUES__': 'today', 'Your plan <span': 'plan', 'Your calls <span': 'mine', '__WATCHRULE__': 'research',
                       '__RESEARCH__': 'research', '__WORLD__': 'market', 'Track record <span': 'plan', '<footer>': 'all'}
     assert '.wrap > .tab-off { height: 0 !important;' in page   # folded, not display:none, so charts keep their width
+
+
+def test_update_button_starts_the_scan_from_the_page():
+    """Dec 14, 2026: with the GitHub token saved in this browser, Update the report now starts scanner.yml in one tap and
+    reloads the page when the run is done; without one it still opens GitHub."""
+    page = render_scanner.PAGE
+    assert 'id="run-scanner" href="https://github.com/danreed001-droid/NIBII/actions/workflows/scanner.yml"' in page
+    assert "actions/workflows/scanner.yml/'" in page and "WF + 'dispatches'" in page and 'id="run-st"' in page
+    assert "localStorage.getItem('nibii-gh-token')" in page and 'if (!tk) return;   // no token: the link opens GitHub' in page
