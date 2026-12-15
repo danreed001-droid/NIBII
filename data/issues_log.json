@@ -64,6 +64,12 @@
    "src": "scan",
    "text": "1 S&P 500 member stopped trading, most likely delisted after a buyout or merger: TECH (last close 2026-12-01). Left out of the ranking from then on; the S&P list drops it at its next refresh.",
    "at": "2026-12-04T23:49:35+00:00"
+  },
+  {
+   "d": "2026-12-14",
+   "src": "run",
+   "text": "The nightly scanner run failed or timed out, so that night's decision, dashboard or trade alert may be missing. Check the run log before trading.",
+   "at": "2026-12-15T01:05:20+00:00"
   }
  ]
 }
