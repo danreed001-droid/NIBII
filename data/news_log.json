@@ -7577,5 +7577,85 @@
       "time": "Pre-market",
       "vsExp": "China IP 4.6% vs 5.0% exp; retail sales 0.5% vs 0.7%; FAI -8.9% vs -8.3%; ZEW below exp"
     }
+  },
+  {
+    "id": "2026-12-16-1-november-retail-sales-flat-control-0-7pct",
+    "data": {
+      "addedAt": "2026-12-16",
+      "category": "Macro",
+      "date": "2026-12-16",
+      "day": "Wed",
+      "direction": "Mixed",
+      "event": "November retail sales were flat at $748.7B as a 5.3% drop at gas stations offset gains elsewhere. Underlying spending was stronger: the control group rose 0.7% and October was revised up. The consumer looks firm, which supports the Fed's hike path.",
+      "impact": "High",
+      "numbers": "Headline 0.0% m/m (Oct rev 0.3% from 0.2%); ex-autos 0.0%; ex-autos & gas +0.7%; control group +0.7% (Oct 0.3%); y/y +6.2%",
+      "order": 1,
+      "reaction": "2Y yield ~4.69% little changed; dollar edged up",
+      "region": "US",
+      "source": "https://www.actionforex.com/live-comments/664375-us-retail-sales-flat-in-november-but-ex-autos-and-gasoline-sales-rise-0-7/",
+      "tickers": "SPY, S&P, XRT, 2Y yield, Treasury, DXY, USD",
+      "time": "Pre-market",
+      "vsExp": "Headline 0.0% in line; ex-autos 0.0% vs -0.1% exp; control +0.7% vs ~+0.4% exp (beat)"
+    }
+  },
+  {
+    "id": "2026-12-16-2-futures-rebound-chips-lead-after-sp-low",
+    "data": {
+      "addedAt": "2026-12-16",
+      "category": "Market",
+      "date": "2026-12-16",
+      "day": "Wed",
+      "direction": "Bullish",
+      "event": "US futures bounced after Tuesday's selloff, which left the S&P 500 at its lowest close since April. Chips and tech led on hopes for US-China export relief. Micron reports after the close.",
+      "impact": "Medium",
+      "numbers": "Tue: S&P -1.3% (6,893.46), Dow -1.6% (47,713.51), Nasdaq -0.9% (23,106.43), NVDA -3.5%; pre-mkt ~7:50 ET: ES +0.7%, NQ +1.4%, YM +0.2%",
+      "order": 2,
+      "reaction": "Tech-led relief bid pre-open",
+      "region": "US",
+      "source": "https://www.xtb.com/cy/market-analysis/news-and-research/morning-wrap-s-p-500-lowest-since-april-asia-recovers-morning-losses-16-12-2026",
+      "tickers": "SPY, S&P, QQQ, Nasdaq, NVDA, MU, SOX",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-16-3-oil-rebounds-gold-slips-dollar-firm",
+    "data": {
+      "addedAt": "2026-12-16",
+      "category": "Energy",
+      "date": "2026-12-16",
+      "day": "Wed",
+      "direction": "Mixed",
+      "event": "Oil edged up from four-month lows after Brent's roughly 30% slide over six weeks. Gold fell about 1% as the trade-weighted dollar held near its highest level since March 2025, with USD/JPY testing 162. Bitcoin fell below $45K.",
+      "impact": "Medium",
+      "numbers": "Brent ~$83.40 (+0.3%); spot gold -1.1% to ~$3,662; USD/JPY ~162; BTC < $45K",
+      "order": 3,
+      "reaction": "Strong dollar weighs on gold",
+      "region": "Global",
+      "source": "https://www.rttnews.com/3723743/wall-street-targets-to-open-positive.aspx",
+      "tickers": "GLD, gold, DXY, USD, dollar, USO, Brent, WTI",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-16-4-asia-recovers-early-losses-europe-lower",
+    "data": {
+      "addedAt": "2026-12-16",
+      "category": "Market",
+      "date": "2026-12-16",
+      "day": "Wed",
+      "direction": "Mixed",
+      "event": "MSCI Asia Pacific hit its lowest level since April before tech recovered: Taiex and Kospi turned positive, while the ASX fell for a fourth straight day. Europe traded mostly lower. Japan's November exports missed forecasts.",
+      "impact": "Low",
+      "numbers": "Taiex +2.1%; Kospi +0.6%; Nikkei -0.3% (58,033); Hang Seng -0.8%; ASX -1.3%; DAX -0.45%, CAC -0.8%, Euro Stoxx 50 -0.3%; Japan exports +11.5% y/y",
+      "order": 4,
+      "reaction": "Overseas losses pared; limited spillover to US futures",
+      "region": "Asia/Europe",
+      "source": "https://www.rttnews.com/3723743/wall-street-targets-to-open-positive.aspx",
+      "tickers": "EWJ, EWY, EWT, FXI, Nikkei, Kospi, STOXX 600",
+      "time": "Pre-market",
+      "vsExp": "Japan exports +11.5% vs +15.1% exp"
+    }
   }
 ]
