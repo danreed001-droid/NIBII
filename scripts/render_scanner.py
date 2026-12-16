@@ -521,9 +521,6 @@ table.mylog td.num { white-space: nowrap; }
 @media (max-width: 520px) { .years .y-strategy { display: none; } .wk .hide-xs { display: none; } .rec-tiles { gap: 6px; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); } .rec-tile .v { font-size: 1rem; } }
 footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--hairline); color: var(--muted); font-size: 0.8rem; }
 footer li { margin-bottom: 6px; }
-.y2-all { margin-top: 6px; }
-.y2-all summary { cursor: pointer; color: var(--muted); font-size: 0.85rem; }
-.y2-all p { margin: 6px 0 0; }
 .y2-ctl { display: flex; flex-direction: column; gap: 8px; margin: 6px 0 10px; }
 .y2-rng, .y2-lines { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .y2-ctl button { font: inherit; font-size: 0.8rem; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--hairline); background: transparent; color: var(--muted); cursor: pointer; }
@@ -2083,16 +2080,13 @@ __ISSUES__
         fi.addEventListener('change', pick); ti.addEventListener('change', pick);
         draw();
       })();
-      (function () {   // the latest list and the latest move; the earlier ones behind Show all
+      (function () {   // only the latest list and the latest move (every one stays in docs/my_calls.json)
         var fd = function (d) { return fmtDate(d, { month: 'short', day: 'numeric', year: 'numeric' }); };
         var li = function (e) { return fd(e[0]) + ': ' + esc(e[1].join(', ')) + (e[2] ? ' <i>(“' + esc(e[2]) + '”)</i>' : ''); };
         var mo = function (e) { return fd(e[0]) + ': ' + esc(e[1] === 'plan' ? 'back to the plan’s timing' : hname(e[1] === 'cash' ? 'CASH' : e[1])) + (e[2] ? ' <i>(“' + esc(e[2]) + '”)</i>' : ''); };
         var E = Y.entries || [], M = Y.moves || [], h = '';
         if (E.length) h += 'Your list: ' + li(E[E.length - 1]);
         if (M.length) h += (h ? '<br>' : '') + 'Your latest move: ' + mo(M[M.length - 1]);
-        var more = E.length + M.length - (E.length ? 1 : 0) - (M.length ? 1 : 0);
-        if (more > 0) h += '<details class="y2-all"><summary>Show all (' + E.length + ' list' + (E.length === 1 ? '' : 's') + ', ' + M.length + ' move' + (M.length === 1 ? '' : 's') + ')</summary>' +
-          (E.length ? '<p>Your lists: ' + E.slice().reverse().map(li).join(' · ') + '</p>' : '') + (M.length ? '<p>Your moves: ' + M.slice().reverse().map(mo).join(' · ') + '</p>' : '') + '</details>';
         $('y2-log').innerHTML = h;
       })();
     }
