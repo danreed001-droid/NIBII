@@ -451,13 +451,12 @@
        null
       ]
      ],
-     "maturityClose": 7056.25,
-     "ret": -0.024673,
+     "maturityClose": 6899.0,
+     "ret": -0.046408,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ES=F",
-     "provisional": true
+     "settlementNote": "graded against ES=F"
     },
     {
      "h": 10,
@@ -2507,13 +2506,12 @@
        null
       ]
      ],
-     "maturityClose": 106.90625,
-     "ret": 0.009293,
+     "maturityClose": 107.1875,
+     "ret": 0.011949,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ZN=F",
-     "provisional": true
+     "settlementNote": "graded against ZN=F"
     },
     {
      "h": 10,
@@ -5110,13 +5108,12 @@
        false
       ]
      ],
-     "maturityClose": 3714.800048828125,
-     "ret": -0.015791,
+     "maturityClose": 3738.10009765625,
+     "ret": -0.009617,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against GC=F",
-     "provisional": true
+     "settlementNote": "graded against GC=F"
     },
     {
      "h": 10,
@@ -9272,13 +9269,12 @@
        null
       ]
      ],
-     "maturityClose": 2646.89990234375,
-     "ret": -0.02422,
+     "maturityClose": 2588.60009765625,
+     "ret": -0.045713,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against RTY=F",
-     "provisional": true
+     "settlementNote": "graded against RTY=F"
     },
     {
      "h": 10,
@@ -11221,7 +11217,7 @@
       [
        "bear",
        "Futures priced about 95% on a 25bp hike to 4.00-4.25% at the FOMC decision on Wednesday 9 December, about 5% on 50bp (Kitco; Vista; CNBC citing CME FedWatch; news log 2026-12-08-2). Deutsche Bank expects the hike and a dot plot signalling more tightening, with 50bp more via January and March 2027 hikes in its baseline (CNBC). NQ=F's big-rate-day correlation is -0.663 (engine); a hike with hawkish dots inside the 5-session window is a headwind.",
-       false
+       true
       ],
       [
        "neu",
@@ -11246,7 +11242,7 @@
       [
        "bear",
        "Both multi-session windows end before late December (15 December is December's 11th trading day, 22 December the 16th); StoneX's note dated 1 December puts the strongest S&P futures December gains only from around the 17th trading day - carried from earlier boards, not re-verified on S. A mild headwind.",
-       false
+       true
       ],
       [
        "neu",
@@ -11259,13 +11255,12 @@
        null
       ]
      ],
-     "maturityClose": 26343.0,
-     "ret": -0.00873,
+     "maturityClose": 25748.5,
+     "ret": -0.031101,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against NQ=F",
-     "provisional": true
+     "settlementNote": "graded against NQ=F"
     },
     {
      "h": 10,

@@ -582,13 +582,12 @@
        null
       ]
      ],
-     "maturityClose": 7056.25,
-     "ret": -0.048414,
+     "maturityClose": 6899.0,
+     "ret": -0.06962,
      "correct": false,
      "shadowCorrect": true,
      "preReversionCorrect": false,
-     "settlementNote": "graded against ES=F",
-     "provisional": true
+     "settlementNote": "graded against ES=F"
     }
    ],
    "structure": {
@@ -2608,7 +2607,7 @@
       [
        "bull",
        "The same contrarian reading as at five sessions and it has more room to pay out over a fortnight, because the event that would price the path out sits inside this window rather than outside it. The dated fact is Bloomberg's 1 December report that swaps were pricing at least three more quarter-point hikes through the end of next year, with the 9 December hike fully priced and a 27 January follow-up at 60-67%. The 9 December decision and projections fall inside this horizon, so a committee that validates less tightening than is already in the curve has ten sessions to be reflected in the note price. This is the deliberate opposite inference from the Fed path vote, which reads the same expectation as a mechanism; the two sit in different vote families and this category exists to carry the other side. The price extreme - 1.56% above the 252-session closing low - is NOT re-voted here because the overlay's range component already scores it at -1. Bullish.",
-       false
+       true
       ],
       [
        "neu",
@@ -2641,13 +2640,12 @@
        null
       ]
      ],
-     "maturityClose": 106.90625,
-     "ret": 0.010188,
+     "maturityClose": 107.1875,
+     "ret": 0.012845,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against ZN=F",
-     "provisional": true
+     "settlementNote": "graded against ZN=F"
     }
    ],
    "structure": {
@@ -5197,13 +5195,12 @@
        false
       ]
      ],
-     "maturityClose": 3714.800048828125,
-     "ret": 0.02401,
+     "maturityClose": 3738.10009765625,
+     "ret": 0.030433,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against GC=F",
-     "provisional": true
+     "settlementNote": "graded against GC=F"
     }
    ],
    "structure": {
@@ -9367,13 +9364,12 @@
        null
       ]
      ],
-     "maturityClose": 2646.89990234375,
-     "ret": -0.04482,
+     "maturityClose": 2588.60009765625,
+     "ret": -0.065858,
      "correct": true,
      "shadowCorrect": true,
      "preReversionCorrect": true,
-     "settlementNote": "graded against RTY=F",
-     "provisional": true
+     "settlementNote": "graded against RTY=F"
     }
    ],
    "structure": {
@@ -11346,13 +11342,12 @@
        null
       ]
      ],
-     "maturityClose": 26343.0,
-     "ret": -0.044271,
+     "maturityClose": 25748.5,
+     "ret": -0.065839,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against NQ=F",
-     "provisional": true
+     "settlementNote": "graded against NQ=F"
     }
    ],
    "structure": {

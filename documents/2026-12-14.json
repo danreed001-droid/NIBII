@@ -300,12 +300,12 @@
       [
        "bear",
        "Swingfolio's large-cap tally dated S shows 67 advancers against 182 decliners (182 of 250 large caps fell); the equal-weight RSP (-0.79%) fell less than the cap-weighted S&P 500 (-1.15%) (Strategitz). No exchange-wide advance/decline or new-high/new-low count dated S was obtained. With roughly three of four large caps lower and the index closing at the day's low (investingLive), participation was weak into the close; bearish for one session.",
-       false
+       true
       ],
       [
        "bear",
        "The VIX closed 24.61 (engine ^VIX; Swingfolio +5.86%), up from 23.25 on Friday. Implied volatility rising into a close at the lows points to continued hedging demand next session. Not a percentile or record, so volRegime stays 0.",
-       false
+       true
       ],
       [
        "neu",
@@ -320,7 +320,7 @@
       [
        "bear",
        "St. Louis Fed President Musalem said on S that the economy is strong enough to support rate hikes, with core inflation near 3.5% and broad (investingLive Americas wrap headline, dated S). The Fed hiked 25bp to 4.00-4.25% on 9 December with two more hikes in the 2027 dots (news log 2026-12-10-3), and Waller, Goolsbee and Cook leaned hawkish on 11 December. Futures priced roughly an 83% chance of a January hike (FXStreet 14 December, 82.7%, via search; 83% per Stocktwits on 11 December). Goldman cut its 2027 US GDP forecast to 2.0% from 2.3% (investingLive wrap, S). A hawkish speaker on S on top of last week's hike keeps the policy path a headwind; bearish.",
-       false
+       true
       ],
       [
        "neu",
@@ -335,7 +335,7 @@
       [
        "bull",
        "After the close Oracle reported fiscal Q2 revenue of $22.1bn (+38%) and adjusted EPS of $2.04, both ahead of consensus, and traded about 4-6% higher after hours (Strategitz; Swingfolio; investingLive wrap, all dated S); it had risen 1.5% in the regular session. A beat from a key AI-infrastructure bellwether after a session that closed at the lows is a dated after-hours catalyst for the next session; mildly bullish. Against it, Nvidia fell 3.07% on S amid export scrutiny (Swingfolio, Rates.my).",
-       true
+       false
       ],
       [
        "neu",
@@ -350,7 +350,7 @@
       [
        "bear",
        "The dollar was broadly stronger on S ('USD leads, AUD lags', investingLive wrap): DXY 105.92-105.93 (+0.39-0.40%; Swingfolio, Strategitz), described as a 21-month high in FX headlines found via search; DX-Y.NYB 105.92, +0.39% (engine fetch), at its 252-session closing high. The euro fell 0.40% and sterling 0.56% against the dollar (Strategitz); FXStreet (14 December, via search, not verified) has EUR/USD below 1.0750, its lowest since March 2025. A dollar at its 252-session closing high tightens financial conditions; together with silver -3.99% and copper -2.87% (Strategitz) the cross-asset tone on S was risk-off. Bearish.",
-       false
+       true
       ],
       [
        "neu",
@@ -358,13 +358,12 @@
        null
       ]
      ],
-     "maturityClose": 7056.25,
-     "ret": 0.009225,
+     "maturityClose": 6899.0,
+     "ret": -0.013266,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ES=F",
-     "provisional": true
+     "settlementNote": "graded against ES=F"
     },
     {
      "h": 5,
@@ -2376,13 +2375,12 @@
        false
       ]
      ],
-     "maturityClose": 106.90625,
-     "ret": -0.001022,
+     "maturityClose": 107.1875,
+     "ret": 0.001606,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against ZN=F",
-     "provisional": true
+     "settlementNote": "graded against ZN=F"
     },
     {
      "h": 5,
@@ -4922,13 +4920,12 @@
        null
       ]
      ],
-     "maturityClose": 3714.800048828125,
-     "ret": 0.00683,
+     "maturityClose": 3738.10009765625,
+     "ret": 0.013145,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against GC=F",
-     "provisional": true
+     "settlementNote": "graded against GC=F"
     },
     {
      "h": 5,
@@ -8942,12 +8939,12 @@
       [
        "bear",
        "Swingfolio's large-cap tally dated S shows 67 advancers against 182 decliners (182 of 250 large caps fell); the equal-weight RSP (-0.79%) fell less than the cap-weighted S&P 500 (-1.15%) (Strategitz). No exchange-wide advance/decline or new-high/new-low count dated S was obtained. Bearish for one session.",
-       false
+       true
       ],
       [
        "bear",
        "RVX for S is not yet published; FRED's latest is 23.84 on 11 December, down from 26.02 on 10 December (RVXCLS, read this run). The VIX closed 24.61 (engine ^VIX; Swingfolio +5.86%), up from 23.25 on Friday. Equity volatility rose on S; bearish for one session.",
-       false
+       true
       ],
       [
        "neu",
@@ -8962,7 +8959,7 @@
       [
        "bear",
        "St. Louis Fed President Musalem said on S that the economy is strong enough to support rate hikes, with core inflation near 3.5% and broad (investingLive Americas wrap headline, dated S). The Fed hiked 25bp to 4.00-4.25% on 9 December with two more hikes in the 2027 dots (news log 2026-12-10-3), and Waller, Goolsbee and Cook leaned hawkish on 11 December. Futures priced roughly an 83% chance of a January hike (FXStreet 14 December, 82.7%, via search; 83% per Stocktwits on 11 December). Goldman cut its 2027 US GDP forecast to 2.0% from 2.3% (investingLive wrap, S). Small caps are the most rate-sensitive equity segment; bearish.",
-       false
+       true
       ],
       [
        "neu",
@@ -9000,13 +8997,12 @@
        null
       ]
      ],
-     "maturityClose": 2646.89990234375,
-     "ret": 0.009035,
+     "maturityClose": 2588.60009765625,
+     "ret": -0.01319,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against RTY=F",
-     "provisional": true
+     "settlementNote": "graded against RTY=F"
     },
     {
      "h": 5,
@@ -10950,7 +10946,7 @@
       [
        "bull",
        "After the close Oracle reported fiscal Q2 revenue of $22.1bn (+38%) and adjusted EPS of $2.04, both ahead of consensus, and traded about 4-6% higher after hours (Strategitz; Swingfolio; investingLive wrap, all dated S); it had risen 1.5% in the regular session. Oracle is a Nasdaq-100 AI-infrastructure name and its after-hours beat is a dated next-session catalyst; mildly bullish, against Nvidia's -3.07% on export scrutiny.",
-       true
+       false
       ],
       [
        "neu",
@@ -10973,13 +10969,12 @@
        null
       ]
      ],
-     "maturityClose": 26343.0,
-     "ret": 0.013689,
+     "maturityClose": 25748.5,
+     "ret": -0.009187,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against NQ=F",
-     "provisional": true
+     "settlementNote": "graded against NQ=F"
     },
     {
      "h": 5,
