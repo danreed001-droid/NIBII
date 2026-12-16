@@ -1706,46 +1706,46 @@
     {
      "t": "SPY",
      "n": "S&P 500",
-     "pct": -0.0127,
-     "close": 688.57
+     "pct": -0.0128,
+     "close": 688.53
     },
     {
      "t": "QQQ",
      "n": "Nasdaq-100",
-     "pct": -0.0083
+     "pct": -0.0086
     },
     {
      "t": "RSP",
      "n": "Equal-weight S&P",
-     "pct": -0.0133
+     "pct": -0.0135
     }
    ],
    "facts": [
     "SPY is 11.6% under its 1-year high (Tue Oct 6, 2026).",
-    "77 of 503 S&P 500 stocks rose."
+    "79 of 503 S&P 500 stocks rose."
    ],
    "up": [
     {
      "t": "ORCL",
      "n": "Oracle Corporation",
-     "pct": 0.0986
+     "pct": 0.099
     },
     {
      "t": "DDOG",
      "n": "Datadog",
-     "pct": 0.0627
+     "pct": 0.0628
     },
     {
      "t": "OKTA",
      "n": "Okta, Inc.",
-     "pct": 0.052
+     "pct": 0.0517
     }
    ],
    "down": [
     {
      "t": "AZO",
      "n": "AutoZone",
-     "pct": -0.057
+     "pct": -0.0578
     },
     {
      "t": "JKHY",
@@ -1755,7 +1755,7 @@
     {
      "t": "ULTA",
      "n": "Ulta Beauty",
-     "pct": -0.0512
+     "pct": -0.0509
     }
    ],
    "headlines": [
@@ -1765,19 +1765,19 @@
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5"
     },
     {
+     "src": "AP News",
+     "t": "Stocks fall again on Wall Street as Big Tech remains unsteady",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcUk4ZHhfOGFCcG5ncmd5Yl8wcVA3cmZoOFVfcVlGa2lVVWlfTFN5UHZ0U3NGNTVDMDJtMlpad0FfZXJ4WUVZTnQxZ3J6WWQyajc0LUY3QVhCaWVCVHlvU3VVZFl0b09UY3BRT21FV2RjTE8tdEdncFhlUmk0WHZPaVdTZndNNXd0WDR3SC01Mm9paGs?oc=5"
+    },
+    {
      "src": "Kiplinger",
      "t": "Dow Dives 786 Points as American Express, Visa Slide: Stock Market Today",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3lUUl9JZTVqN3FHeHVCZHJVMXp3RkRjTVZLVjQxRHdNNG91MmdTTHhZSXJXR1pxdXFFYS1wOGx4VjJTcFd2bUJPX09pNlp4Y2JhVVZEekRZX3k2WTdmeWJjdzdELTdyWTh3U05Qek9pR3RxcVcyMkZtbmhlazNPOUwzbUN4RUtNelFOTVZzT2NaUXNER0JnSkd4b2x3dUQ0OW8wMlZxdnhXRFVzVDZFQ292cw?oc=5"
     },
     {
      "src": "CNBC",
-     "t": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY0JjdXVveFFGVEpBeElJM1hVZktRYXp5RTl0QU5HVXpNSVVLUmJjTEZ2YmpQSjlYOU5KRkM0VktWQnliUHhfenJnOVFTSzM4bVRDVTdjSFZFTERyb1VaSUNDZDhNTGhFZkduVHZFYjgta2FoSEx0Yk1fNzctaUxXa1Nfa2s0aWN1NmfSAY8BQVVfeXFMT0d6TUY2a3UzMG5wMXRQa0hMajVJS1ZFSHVYVU5GUlZfaGc3WVRqQVI1RFJCTW1oeWZKMzMtRUZFRUZCUVJreTNIbjdwUmk0QkdBSjFoOUNSMFlKbEstWU54Q2pPSzRzMmJudEozaFRGZ0RhLTFnMFpWbGY1NGozdGtQYkhTQWpLeG5jVEdPbEk?oc=5"
-    },
-    {
-     "src": "Bloomberg.com",
-     "t": "Wall Street’s New Problem Is Too Much Stock",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNjlmbDlCTnVpaGlScU9Rb2pHYTFtY1VPSUxlYjRveW5CUlJ3SjRyWWMwVmZieW1fQ1UxclN0alZLcTl1ZjBKdDc4Z0kyRlBETjFJdXllVXl2QTlQR0pwWDl6V3kzQy1jTmpKanc5bEJxTHF0ZnlrTGc0a2FvaUZCd3l5S3ZXekwzeWlmTUVkRkdNY0d3ZjJ2MjhuT0Y2Zw?oc=5"
+     "t": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2luODF6Y25TMWZwWWhnVmNSSGl6NHloSmRnZ0Zsc3B5T0NBVWo0TzdLb0p2VlFzcTFHSlI3ZmswMjNzX3J4LVVkYjJRU1JMVzVNdml1MDJwbS1qMzRxY0wwVEt2bFktMk5JczlCdm9YMTVuNFl0NlBUNURlX0VZU053anM3RV9TNmpr0gGQAUFVX3lxTFBEanpibGdXRXZuLWF2c191NXNKaXdhSU40bktkVU1GRFpPMVQ1cWlqWmk4cWhEX3ZjQXVxR3NMLXg0ZU55RERaYmthcVJzaWlSV2F2Vl9hbXNJejdFQVlKMlUwdTlXa0dzVDNVOGN6YmZlSVpPUFJwSldUaHh3T0hvbnFOZW9yQmJZVG5ORkZ1cA?oc=5"
     }
    ],
    "coming": [],

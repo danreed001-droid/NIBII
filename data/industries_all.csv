@@ -543,6 +543,7 @@ ATLQR,Blank Checks
 ATLQU,Blank Checks
 ATLQW,Blank Checks
 ATLX,Mining & Quarrying of Nonmetallic Minerals (No Fuels)
+ATMP,Commercial Banks
 ATMU,Auto Parts:O.E.M.
 ATNI,Telecommunications Equipment
 ATNM,Biotechnology: Pharmaceutical Preparations
@@ -823,6 +824,7 @@ BIPJ,Marine Transportation
 BIRD,Apparel
 BIRK,Shoe Manufacturing
 BIT,Trusts Except Educational Religious and Charitable
+BITA,EDP Services
 BIVI,Biotechnology: Pharmaceutical Preparations
 BIVIW,Biotechnology: Pharmaceutical Preparations
 BIXIU,Blank Checks
@@ -2035,6 +2037,8 @@ ESYN,Other Pharmaceuticals
 ETB,Investment Bankers/Brokers/Service
 ETD,Home Furnishings
 ETG,Investment Managers
+ETHA,Investment Bankers/Brokers/Service
+ETHB,Investment Bankers/Brokers/Service
 ETJ,Finance Companies
 ETN,Industrial Machinery/Components
 ETO,Investment Managers
@@ -2413,6 +2417,7 @@ GASS,Marine Transportation
 GATX,Transportation Services
 GAU,Mining & Quarrying of Nonmetallic Minerals (No Fuels)
 GAUZ,Industrial Machinery/Components
+GAVA,Investment Bankers/Brokers/Service
 GBAB,Investment Managers
 GBC,Major Banks
 GBCI,Major Banks
@@ -2520,6 +2525,7 @@ GLAS,Medicinal Chemicals and Botanical Products
 GLBE,Computer Software: Prepackaged Software
 GLBS,Marine Transportation
 GLDG,Precious Metals
+GLDI,Investment Bankers/Brokers/Service
 GLE,EDP Services
 GLED,Blank Checks
 GLED-U,Blank Checks
@@ -2704,6 +2710,7 @@ HBIO,Biotechnology: Laboratory Analytical Instruments
 HBM,Metal Mining
 HBNB,Hotels/Resorts
 HBNC,Major Banks
+HBR,Finance: Consumer Services
 HBT,Major Banks
 HCA,Hospital/Nursing Management
 HCAC,Blank Checks
@@ -3521,6 +3528,7 @@ LSTA,Biotechnology: Pharmaceutical Preparations
 LSTR,Trucking Freight/Courier Services
 LTBR,Major Chemicals
 LTC,Real Estate Investment Trusts
+LTCC,Investment Bankers/Brokers/Service
 LTGO,Biotechnology: Pharmaceutical Preparations
 LTGR,Blank Checks
 LTGRU,Blank Checks
@@ -3990,6 +3998,7 @@ NCA,Investment Managers
 NCEL,Biotechnology: Pharmaceutical Preparations
 NCEW,Integrated Freight & Logistics
 NCI,Apparel
+NCIQ,Investment Bankers/Brokers/Service
 NCLH,Marine Transportation
 NCMI,Advertising
 NCNA,Biotechnology: Pharmaceutical Preparations
@@ -4284,10 +4293,12 @@ OBE,Oil & Gas Production
 OBIO,Medicinal Chemicals and Botanical Products
 OBMT,Major Banks
 OBT,Major Banks
+OBTC,Investment Bankers/Brokers/Service
 OBX,Biotechnology: Pharmaceutical Preparations
 OC,Industrial Machinery/Components
 OCAC,Blank Checks
 OCAC-U,Blank Checks
+OCAC-WS,Blank Checks
 OCC,Telecommunications Equipment
 OCCI,Trusts Except Educational Religious and Charitable
 OCCIN,Trusts Except Educational Religious and Charitable
@@ -5378,6 +5389,7 @@ SLRC,Finance/Investors Services
 SLS,Biotechnology: Pharmaceutical Preparations
 SLSN,Package Goods/Cosmetics
 SLVM,Paper
+SLVO,Investment Bankers/Brokers/Service
 SLXN,Biotechnology: Biological Products (No Diagnostic Substances)
 SLXNW,Biotechnology: Biological Products (No Diagnostic Substances)
 SM,Oil & Gas Production
@@ -5706,6 +5718,7 @@ TDF,Finance/Investors Services
 TDG,Military/Government/Technical
 TDIC,Other Consumer Services
 TDOC,Medical/Nursing Services
+TDOT,Investment Bankers/Brokers/Service
 TDS,Telecommunications Equipment
 TDTH,Business Services
 TDUP,Catalog/Specialty Distribution
@@ -5761,6 +5774,7 @@ THQ,Finance Companies
 THRM,Auto Parts:O.E.M.
 THRY,Advertising
 THW,Finance Companies
+THYP,Investment Bankers/Brokers/Service
 TIC,Business Services
 TIGO,Telecommunications Equipment
 TIGR,Investment Bankers/Brokers/Service
@@ -5905,8 +5919,10 @@ TSLA,Auto Manufacturing
 TSLX,Investment Managers
 TSM,Semiconductors
 TSN,Meat/Poultry/Fish
+TSOL,Investment Bankers/Brokers/Service
 TSQ,Broadcasting
 TSSI,Professional Services
+TSUI,Investment Bankers/Brokers/Service
 TT,Auto Parts:O.E.M.
 TTAM,Mining & Quarrying of Nonmetallic Minerals (No Fuels)
 TTAN,Computer Software: Prepackaged Software
@@ -6049,6 +6065,7 @@ USGO,Precious Metals
 USIO,Investment Bankers/Brokers/Service
 USLM,Mining & Quarrying of Nonmetallic Minerals (No Fuels)
 USNA,Medicinal Chemicals and Botanical Products
+USOI,Investment Bankers/Brokers/Service
 USPH,Medical/Nursing Services
 UTF,Finance Companies
 UTG,Investment Managers
@@ -6078,8 +6095,10 @@ VALN,Biotechnology: Biological Products (No Diagnostic Substances)
 VALU,Investment Managers
 VANI,Biotechnology: Electromedical & Electrotherapeutic Apparatus
 VATE,Metal Fabrications
+VAVX,Investment Bankers/Brokers/Service
 VBF,Trusts Except Educational Religious and Charitable
 VBIO,Biotechnology: Electromedical & Electrotherapeutic Apparatus
+VBNB,Investment Bankers/Brokers/Service
 VC,Auto Parts:O.E.M.
 VCEL,Biotechnology: Biological Products (No Diagnostic Substances)
 VCIG,Diversified Commercial Services
@@ -6204,6 +6223,7 @@ VSAT,Telecommunications Equipment
 VSEC,Military/Government/Technical
 VSH,Electrical Products
 VSNT,Broadcasting
+VSOL,Investment Bankers/Brokers/Service
 VST,Electric Utilities: Central
 VSTM,Biotechnology: Pharmaceutical Preparations
 VSTS,Consumer Specialties
@@ -6226,6 +6246,8 @@ VVVV,Medical/Dental Instruments
 VVX,Diversified Commercial Services
 VWAV,Computer Software: Prepackaged Software
 VWAVW,Computer Software: Prepackaged Software
+VXX,Commercial Banks
+VXZ,Commercial Banks
 VYGR,Biotechnology: Biological Products (No Diagnostic Substances)
 VYLR,Farming/Seeds/Milling
 VYX,Office Equipment/Supplies/Services
