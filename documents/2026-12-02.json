@@ -575,8 +575,8 @@
        null
       ]
      ],
-     "maturityClose": 6999.0,
-     "ret": -0.056071,
+     "maturityClose": 6996.25,
+     "ret": -0.056442,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -2625,7 +2625,7 @@
       [
        "bull",
        "The contrarian case travels over a fortnight: ZN=F is 1.39% above its 252-session closing low and swaps already price at least three more hikes through end-2027 (Bloomberg, 1 December). A 'hike and signal a pause' outcome would have room to rally the note.",
-       false
+       true
       ],
       [
        "neu",
@@ -2658,8 +2658,8 @@
        null
       ]
      ],
-     "maturityClose": 106.859375,
-     "ret": 0.011387,
+     "maturityClose": 106.90625,
+     "ret": 0.011831,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5229,8 +5229,8 @@
        false
       ]
      ],
-     "maturityClose": 3659.699951171875,
-     "ret": -0.005381,
+     "maturityClose": 3659.60009765625,
+     "ret": -0.005408,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -7305,8 +7305,8 @@
        true
       ]
      ],
-     "maturityClose": 106.33799743652344,
-     "ret": 0.014288,
+     "maturityClose": 106.3030014038086,
+     "ret": 0.013955,
      "correct": false,
      "shadowCorrect": true,
      "preReversionCorrect": true,
@@ -9408,8 +9408,8 @@
        null
       ]
      ],
-     "maturityClose": 2616.199951171875,
-     "ret": -0.060779,
+     "maturityClose": 2615.199951171875,
+     "ret": -0.061138,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11412,8 +11412,8 @@
        null
       ]
      ],
-     "maturityClose": 26376.75,
-     "ret": -0.037872,
+     "maturityClose": 26369.5,
+     "ret": -0.038136,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,

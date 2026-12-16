@@ -309,62 +309,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LL 7038.75 (2026-12-14 16:00), LH 7126 (2026-12-15 02:00), HL 7077.25 (2026-12-15 05:00), LH 7118.5 (2026-12-15 08:00). Overnight ES made a lower high at 7126 and 7118.5 around a higher low at 7077.25, before S's cash-session slide took the close to 6899 - no consistent run; neutral (category 13 carries the same choppy read at weight 3)."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LL 7038.75 (2026-12-14 16:00), LH 7126 (2026-12-15 02:00), HL 7077.25 (2026-12-15 05:00), LH 7118.5 (2026-12-15 08:00). Overnight ES made a lower high at 7126 and 7118.5 around a higher low at 7077.25, before S's cash-session slide took the close to 6899 - no consistent run; neutral (category 13 carries the same choppy read at weight 3).",
+       null
       ],
       [
        "bear",
-       "Swingfolio's large-cap tally dated S shows 43 advancers against 207 decliners (207 of 250 large caps fell), worse than Monday's 67/182; the equal-weight RSP (-1.35%) fell slightly more than the cap-weighted S&P 500 (-1.30%) (Strategitz), and all 11 sectors closed lower. No exchange-wide advance/decline or new-high/new-low count dated S was obtained. About five of every six large caps fell and the equal-weight index lagged; bearish for one session."
+       "Swingfolio's large-cap tally dated S shows 43 advancers against 207 decliners (207 of 250 large caps fell), worse than Monday's 67/182; the equal-weight RSP (-1.35%) fell slightly more than the cap-weighted S&P 500 (-1.30%) (Strategitz), and all 11 sectors closed lower. No exchange-wide advance/decline or new-high/new-low count dated S was obtained. About five of every six large caps fell and the equal-weight index lagged; bearish for one session.",
+       false
       ],
       [
        "bear",
-       "The VIX closed 25.40 (engine ^VIX; Swingfolio +3.21%), up from 24.61 on Monday - a third straight rise. Rising implied volatility into a close near the day's lows (the S&P peaked in the first hour, Swingfolio) points to continued hedging demand next session. Not a percentile or record, so volRegime stays 0."
+       "The VIX closed 25.40 (engine ^VIX; Swingfolio +3.21%), up from 24.61 on Monday - a third straight rise. Rising implied volatility into a close near the day's lows (the S&P peaked in the first hour, Swingfolio) points to continued hedging demand next session. Not a percentile or record, so volRegime stays 0.",
+       false
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.85% on 14 December, +5bp on the day and +37bp from 3.48% on 2-3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. Strategitz (S) collects AI-financing stress markers: Oracle burned $24.4bn of cash last quarter and its 5-year CDS is about 400bp versus 50-120bp for other hyperscalers (Nomura); in BofA's fund manager survey 42% name AI bonds as the likeliest source of a systemic credit event. Bank of Canada Governor Macklem warned on S that layered AI borrowing could spread losses from a tech correction beyond the sector (investingLive). S's own spread is unknown and the latest daily move (+5bp) is modest; neutral for one session."
+       "ICE BofA US high-yield OAS was 3.85% on 14 December, +5bp on the day and +37bp from 3.48% on 2-3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. Strategitz (S) collects AI-financing stress markers: Oracle burned $24.4bn of cash last quarter and its 5-year CDS is about 400bp versus 50-120bp for other hyperscalers (Nomura); in BofA's fund manager survey 42% name AI bonds as the likeliest source of a systemic credit event. Bank of Canada Governor Macklem warned on S that layered AI borrowing could spread losses from a tech correction beyond the sector (investingLive). S's own spread is unknown and the latest daily move (+5bp) is modest; neutral for one session.",
+       null
       ],
       [
        "neu",
-       "Treasuries firmed at the front end on S: 2-year 4.683% (-5.3bp), 5-year 4.666% (-4.0bp), 10-year 4.837% (-2.2bp), 30-year 5.24% (about unchanged), so 2s10s steepened to about 15bp (investingLive wrap, S; Strategitz has 4.67%/4.66%/4.84%/5.24%). ZN=F +0.16% to 107.1875 (engine fetch). ES=F's 21-session correlation with the 10-year yield is +0.519 (engine driver regime: stocks have tended to rise with yields), so lower yields on a risk-off day are not a tailwind. Neutral."
+       "Treasuries firmed at the front end on S: 2-year 4.683% (-5.3bp), 5-year 4.666% (-4.0bp), 10-year 4.837% (-2.2bp), 30-year 5.24% (about unchanged), so 2s10s steepened to about 15bp (investingLive wrap, S; Strategitz has 4.67%/4.66%/4.84%/5.24%). ZN=F +0.16% to 107.1875 (engine fetch). ES=F's 21-session correlation with the 10-year yield is +0.519 (engine driver regime: stocks have tended to rise with yields), so lower yields on a risk-off day are not a tailwind. Neutral.",
+       null
       ],
       [
        "bear",
-       "New York Fed President Williams said on S that progress on core services inflation has stalled and some further tightening is likely appropriate in 2027; he sees inflation at 2.5% next year and 2% only in 2029 (investingLive wrap, S). Pricing cited on S: about 80% for a January hike and 51.6% for March (investingLive). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3). November PPI fell 0.1% m/m (-0.2% expected) and 5.7% y/y (5.9% expected), but core ex food, energy and trade rose 0.4%, a second straight 0.4%; the Empire State index jumped to 15.9 (10.0 expected) with prices received at 35.5, the highest since June 2022 (news log 2026-12-15-1; investingLive, S). A sticky core PPI plus a hawkish Williams keeps a January hike priced; bearish for one session."
+       "New York Fed President Williams said on S that progress on core services inflation has stalled and some further tightening is likely appropriate in 2027; he sees inflation at 2.5% next year and 2% only in 2029 (investingLive wrap, S). Pricing cited on S: about 80% for a January hike and 51.6% for March (investingLive). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3). November PPI fell 0.1% m/m (-0.2% expected) and 5.7% y/y (5.9% expected), but core ex food, energy and trade rose 0.4%, a second straight 0.4%; the Empire State index jumped to 15.9 (10.0 expected) with prices received at 35.5, the highest since June 2022 (news log 2026-12-15-1; investingLive, S). A sticky core PPI plus a hawkish Williams keeps a January hike priced; bearish for one session.",
+       false
       ],
       [
        "neu",
-       "BofA's fund manager survey (via Strategitz, S): average cash 3.5% from 3.6%, below the 4% level that triggers BofA's contrarian 'Sell' signal; AI bubble (35%) and an AI hyperscaler credit event (34%) are the top tail risks; 56% expect a hyperscaler capex cut within six months. AAII's survey for the week ended 9 December (published 10 December, the latest before S): bulls 41.5%, bears 35.8%, against long-run averages of 37.5% and 31.5%. No one-session trigger; neutral."
+       "BofA's fund manager survey (via Strategitz, S): average cash 3.5% from 3.6%, below the 4% level that triggers BofA's contrarian 'Sell' signal; AI bubble (35%) and an AI hyperscaler credit event (34%) are the top tail risks; 56% expect a hyperscaler capex cut within six months. AAII's survey for the week ended 9 December (published 10 December, the latest before S): bulls 41.5%, bears 35.8%, against long-run averages of 37.5% and 31.5%. No one-session trigger; neutral.",
+       null
       ],
       [
        "neu",
-       "Isabelnet (via Strategitz, S) puts CTA equity allocation at the 32nd percentile as of 10 December - not stretched. Goldman Sachs Prime Brokerage (published 8 December, window to 3 December, carried a fourth board) had overall net leverage at the 8th percentile of the past year. Friday 18 December is the year's last triple-witching expiry. Low systematic exposure limits forced selling but is no one-session trigger; neutral."
+       "Isabelnet (via Strategitz, S) puts CTA equity allocation at the 32nd percentile as of 10 December - not stretched. Goldman Sachs Prime Brokerage (published 8 December, window to 3 December, carried a fourth board) had overall net leverage at the 8th percentile of the past year. Friday 18 December is the year's last triple-witching expiry. Low systematic exposure limits forced selling but is no one-session trigger; neutral.",
+       null
       ],
       [
        "neu",
-       "Oracle +9.86% to $108.32 after its fiscal Q2 beat (cloud infrastructure revenue +146%, investingLive), Cloudflare +10.3%, AMD +1.8%; Nvidia -3.56% to $119.22 after Reuters reported it halted shipments of several export-compliant AI chips to China (news log 2026-12-15-3); Pfizer -4.9%, Exxon -3.0%, Visa -2.7% (Swingfolio, Strategitz, S). After the close HEICO and Worthington beat (Swingfolio, S); Micron reports Thursday 17 December after the close. Oracle's 10% gain failed to lift the market while Nvidia hit a fresh low on the China shipment halt; two-sided for one session. Neutral."
+       "Oracle +9.86% to $108.32 after its fiscal Q2 beat (cloud infrastructure revenue +146%, investingLive), Cloudflare +10.3%, AMD +1.8%; Nvidia -3.56% to $119.22 after Reuters reported it halted shipments of several export-compliant AI chips to China (news log 2026-12-15-3); Pfizer -4.9%, Exxon -3.0%, Visa -2.7% (Swingfolio, Strategitz, S). After the close HEICO and Worthington beat (Swingfolio, S); Micron reports Thursday 17 December after the close. Oracle's 10% gain failed to lift the market while Nvidia hit a fresh low on the China shipment halt; two-sided for one session. Neutral.",
+       null
       ],
       [
        "neu",
-       "Ahead, from sources dated at or before S: November retail sales, industrial production and flash PMIs Wednesday 16 December; housing starts, Philly Fed, jobless claims and the ECB and BoE decisions Thursday, with Micron after Thursday's close; the BoJ meets 17-18 December; final UMich and triple witching Friday 18 December (Swingfolio, S; Finviz week ahead, news log 2026-12-12-2). Horizons mature 16, 22 and 30 December (closed 25 December). Retail sales are the only top-tier release before the 1-session cell matures; no dated expectation implies a direction. Neutral."
+       "Ahead, from sources dated at or before S: November retail sales, industrial production and flash PMIs Wednesday 16 December; housing starts, Philly Fed, jobless claims and the ECB and BoE decisions Thursday, with Micron after Thursday's close; the BoJ meets 17-18 December; final UMich and triple witching Friday 18 December (Swingfolio, S; Finviz week ahead, news log 2026-12-12-2). Horizons mature 16, 22 and 30 December (closed 25 December). Retail sales are the only top-tier release before the 1-session cell matures; no dated expectation implies a direction. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated seasonal statistic for December's 12th session was obtainable. Neutral."
+       "No dated seasonal statistic for December's 12th session was obtainable. Neutral.",
+       null
       ],
       [
        "bear",
-       "Overseas risk-off preceded the US session: the Kospi sank about 4.2% below 5,000 on memory chips, China's November data missed across the board and German ZEW fell to 24.0 (news log 2026-12-15-4); European indexes closed 0.7-1.4% lower (investingLive) and EEM fell 1.60% (Strategitz). WTI settled $76.08 (-1.9%), a four-month low (investingLive headline, S), even as Iran ordered forces to target US warships; Brent $83.14 (-1.93%) (Strategitz). Bitcoin about $45,250 (-0.9% to -2.4%). Global equity risk-off and energy weakness (XLE -2.26%, S's worst sector) on falling oil both point lower next session; bearish."
+       "Overseas risk-off preceded the US session: the Kospi sank about 4.2% below 5,000 on memory chips, China's November data missed across the board and German ZEW fell to 24.0 (news log 2026-12-15-4); European indexes closed 0.7-1.4% lower (investingLive) and EEM fell 1.60% (Strategitz). WTI settled $76.08 (-1.9%), a four-month low (investingLive headline, S), even as Iran ordered forces to target US warships; Brent $83.14 (-1.93%) (Strategitz). Bitcoin about $45,250 (-0.9% to -2.4%). Global equity risk-off and energy weakness (XLE -2.26%, S's worst sector) on falling oil both point lower next session; bearish.",
+       false
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 6996.25,
+     "ret": 0.014096,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against ES=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -2313,62 +2328,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HL 106.859 (2026-12-15 02:00), LH 107 (2026-12-15 04:00), LL 106.797 (2026-12-15 08:00), HH 107.203 (2026-12-15 13:00). A lower low at 106.797 in the morning, then a higher high at 107.203 into the afternoon; mixed, so neutral."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HL 106.859 (2026-12-15 02:00), LH 107 (2026-12-15 04:00), LL 106.797 (2026-12-15 08:00), HH 107.203 (2026-12-15 13:00). A lower low at 106.797 in the morning, then a higher high at 107.203 into the afternoon; mixed, so neutral.",
+       null
       ],
       [
        "neu",
-       "Equity breadth gives no clean read for Treasuries (S had 43 advancers to 207 decliners among large caps, Swingfolio, but the 10-year moved only 2bp). Neutral."
+       "Equity breadth gives no clean read for Treasuries (S had 43 advancers to 207 decliners among large caps, Swingfolio, but the 10-year moved only 2bp). Neutral.",
+       null
       ],
       [
        "bull",
-       "The VIX closed 25.40 (engine ^VIX; Swingfolio +3.21%), up from 24.61 on Monday - a third straight rise. TLT 30-day implied volatility eased to 11.3% from 13.2% a month earlier (OptionCharts, S). Rising equity volatility alongside calmer rate volatility favours haven demand next session; mildly bullish."
+       "The VIX closed 25.40 (engine ^VIX; Swingfolio +3.21%), up from 24.61 on Monday - a third straight rise. TLT 30-day implied volatility eased to 11.3% from 13.2% a month earlier (OptionCharts, S). Rising equity volatility alongside calmer rate volatility favours haven demand next session; mildly bullish.",
+       false
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.85% on 14 December, +5bp on the day and +37bp from 3.48% on 2-3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. S's own spread is unknown; neutral for one session."
+       "ICE BofA US high-yield OAS was 3.85% on 14 December, +5bp on the day and +37bp from 3.48% on 2-3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. S's own spread is unknown; neutral for one session.",
+       null
       ],
       [
        "bull",
-       "Treasuries firmed at the front end on S: 2-year 4.683% (-5.3bp), 5-year 4.666% (-4.0bp), 10-year 4.837% (-2.2bp), 30-year 5.24% (about unchanged), so 2s10s steepened to about 15bp (investingLive wrap, S; Strategitz has 4.67%/4.66%/4.84%/5.24%). ZN=F +0.16% to 107.1875 (engine fetch). The front-end-led rally (2-year -5.3bp) on a hot core PPI day shows the market leaning toward growth risk; mildly bullish for one session."
+       "Treasuries firmed at the front end on S: 2-year 4.683% (-5.3bp), 5-year 4.666% (-4.0bp), 10-year 4.837% (-2.2bp), 30-year 5.24% (about unchanged), so 2s10s steepened to about 15bp (investingLive wrap, S; Strategitz has 4.67%/4.66%/4.84%/5.24%). ZN=F +0.16% to 107.1875 (engine fetch). The front-end-led rally (2-year -5.3bp) on a hot core PPI day shows the market leaning toward growth risk; mildly bullish for one session.",
+       false
       ],
       [
        "bear",
-       "New York Fed President Williams said on S that progress on core services inflation has stalled and some further tightening is likely appropriate in 2027; he sees inflation at 2.5% next year and 2% only in 2029 (investingLive wrap, S). Pricing cited on S: about 80% for a January hike and 51.6% for March (investingLive). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3). November PPI fell 0.1% m/m (-0.2% expected) and 5.7% y/y (5.9% expected), but core ex food, energy and trade rose 0.4%, a second straight 0.4%; the Empire State index jumped to 15.9 (10.0 expected) with prices received at 35.5, the highest since June 2022 (news log 2026-12-15-1; investingLive, S). Hot core producer prices and a hawkish Williams cap any rally; bearish for one session."
+       "New York Fed President Williams said on S that progress on core services inflation has stalled and some further tightening is likely appropriate in 2027; he sees inflation at 2.5% next year and 2% only in 2029 (investingLive wrap, S). Pricing cited on S: about 80% for a January hike and 51.6% for March (investingLive). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3). November PPI fell 0.1% m/m (-0.2% expected) and 5.7% y/y (5.9% expected), but core ex food, energy and trade rose 0.4%, a second straight 0.4%; the Empire State index jumped to 15.9 (10.0 expected) with prices received at 35.5, the highest since June 2022 (news log 2026-12-15-1; investingLive, S). Hot core producer prices and a hawkish Williams cap any rally; bearish for one session.",
+       false
       ],
       [
        "neu",
-       "No dated Treasury sentiment survey or percentile was obtainable. Neutral."
+       "No dated Treasury sentiment survey or percentile was obtainable. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated Treasury fund-flow or CFTC Treasury positioning figure for the latest week was obtainable. Neutral."
+       "No dated Treasury fund-flow or CFTC Treasury positioning figure for the latest week was obtainable. Neutral.",
+       null
       ],
       [
        "neu",
-       "No earnings catalyst bears on Treasuries in the window. Neutral."
+       "No earnings catalyst bears on Treasuries in the window. Neutral.",
+       null
       ],
       [
        "neu",
-       "Ahead, from sources dated at or before S: November retail sales, industrial production and flash PMIs Wednesday 16 December; housing starts, Philly Fed, jobless claims and the ECB and BoE decisions Thursday, with Micron after Thursday's close; the BoJ meets 17-18 December; final UMich and triple witching Friday 18 December (Swingfolio, S; Finviz week ahead, news log 2026-12-12-2). Horizons mature 16, 22 and 30 December (closed 25 December). Retail sales Wednesday can move yields either way; no dated expectation implies a direction. Neutral."
+       "Ahead, from sources dated at or before S: November retail sales, industrial production and flash PMIs Wednesday 16 December; housing starts, Philly Fed, jobless claims and the ECB and BoE decisions Thursday, with Micron after Thursday's close; the BoJ meets 17-18 December; final UMich and triple witching Friday 18 December (Swingfolio, S; Finviz week ahead, news log 2026-12-12-2). Horizons mature 16, 22 and 30 December (closed 25 December). Retail sales Wednesday can move yields either way; no dated expectation implies a direction. Neutral.",
+       null
       ],
       [
        "neu",
-       "No Treasury or rates seasonal statistic covering December was obtainable. Neutral."
+       "No Treasury or rates seasonal statistic covering December was obtainable. Neutral.",
+       null
       ],
       [
        "bull",
-       "Overseas risk-off preceded the US session: the Kospi sank about 4.2% below 5,000 on memory chips, China's November data missed across the board and German ZEW fell to 24.0 (news log 2026-12-15-4); European indexes closed 0.7-1.4% lower (investingLive) and EEM fell 1.60% (Strategitz). WTI settled $76.08 (-1.9%), a four-month low (investingLive headline, S), even as Iran ordered forces to target US warships; Brent $83.14 (-1.93%) (Strategitz). Bitcoin about $45,250 (-0.9% to -2.4%). Falling oil at a four-month low eases the inflation impulse and global equity risk-off adds haven demand; mildly bullish for one session."
+       "Overseas risk-off preceded the US session: the Kospi sank about 4.2% below 5,000 on memory chips, China's November data missed across the board and German ZEW fell to 24.0 (news log 2026-12-15-4); European indexes closed 0.7-1.4% lower (investingLive) and EEM fell 1.60% (Strategitz). WTI settled $76.08 (-1.9%), a four-month low (investingLive headline, S), even as Iran ordered forces to target US warships; Brent $83.14 (-1.93%) (Strategitz). Bitcoin about $45,250 (-0.9% to -2.4%). Falling oil at a four-month low eases the inflation impulse and global equity risk-off adds haven demand; mildly bullish for one session.",
+       false
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 106.90625,
+     "ret": -0.002624,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against ZN=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -4865,62 +4895,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LH 3733.4 (2026-12-15 02:00), HH 3734.5 (2026-12-15 08:00), HL 3693 (2026-12-15 09:00), HH 3748.2 (2026-12-15 13:00). Higher high, higher low and higher high on S itself (3693 low, 3748.2 high), after a lower high overnight; the read is still classed choppy, so neutral."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LH 3733.4 (2026-12-15 02:00), HH 3734.5 (2026-12-15 08:00), HL 3693 (2026-12-15 09:00), HH 3748.2 (2026-12-15 13:00). Higher high, higher low and higher high on S itself (3693 low, 3748.2 high), after a lower high overnight; the read is still classed choppy, so neutral.",
+       null
       ],
       [
        "neu",
-       "Equity breadth does not bear directly on gold. Neutral."
+       "Equity breadth does not bear directly on gold. Neutral.",
+       null
       ],
       [
        "neu",
-       "The GVZ closed 30.58 on 14 December (engine ^GVZ, the latest in the fetch), up from 29.47. No percentile or record named; neutral."
+       "The GVZ closed 30.58 on 14 December (engine ^GVZ, the latest in the fetch), up from 29.47. No percentile or record named; neutral.",
+       null
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.85% on 14 December, +5bp on the day and +37bp from 3.48% on 2-3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. No clear transmission to gold; neutral."
+       "ICE BofA US high-yield OAS was 3.85% on 14 December, +5bp on the day and +37bp from 3.48% on 2-3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. No clear transmission to gold; neutral.",
+       null
       ],
       [
        "neu",
-       "Treasuries firmed at the front end on S: 2-year 4.683% (-5.3bp), 5-year 4.666% (-4.0bp), 10-year 4.837% (-2.2bp), 30-year 5.24% (about unchanged), so 2s10s steepened to about 15bp (investingLive wrap, S; Strategitz has 4.67%/4.66%/4.84%/5.24%). ZN=F +0.16% to 107.1875 (engine fetch). Gold's 21-session correlation with the 10-year yield is +0.463 (engine driver regime), so the usual lower-yields-help-gold link is not holding; neutral."
+       "Treasuries firmed at the front end on S: 2-year 4.683% (-5.3bp), 5-year 4.666% (-4.0bp), 10-year 4.837% (-2.2bp), 30-year 5.24% (about unchanged), so 2s10s steepened to about 15bp (investingLive wrap, S; Strategitz has 4.67%/4.66%/4.84%/5.24%). ZN=F +0.16% to 107.1875 (engine fetch). Gold's 21-session correlation with the 10-year yield is +0.463 (engine driver regime), so the usual lower-yields-help-gold link is not holding; neutral.",
+       null
       ],
       [
        "bear",
-       "New York Fed President Williams said on S that progress on core services inflation has stalled and some further tightening is likely appropriate in 2027; he sees inflation at 2.5% next year and 2% only in 2029 (investingLive wrap, S). Pricing cited on S: about 80% for a January hike and 51.6% for March (investingLive). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3). November PPI fell 0.1% m/m (-0.2% expected) and 5.7% y/y (5.9% expected), but core ex food, energy and trade rose 0.4%, a second straight 0.4%; the Empire State index jumped to 15.9 (10.0 expected) with prices received at 35.5, the highest since June 2022 (news log 2026-12-15-1; investingLive, S). Kitco (S) notes gold rose despite the hotter core PPI, but the hike path is still a headwind; bearish."
+       "New York Fed President Williams said on S that progress on core services inflation has stalled and some further tightening is likely appropriate in 2027; he sees inflation at 2.5% next year and 2% only in 2029 (investingLive wrap, S). Pricing cited on S: about 80% for a January hike and 51.6% for March (investingLive). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3). November PPI fell 0.1% m/m (-0.2% expected) and 5.7% y/y (5.9% expected), but core ex food, energy and trade rose 0.4%, a second straight 0.4%; the Empire State index jumped to 15.9 (10.0 expected) with prices received at 35.5, the highest since June 2022 (news log 2026-12-15-1; investingLive, S). Kitco (S) notes gold rose despite the hotter core PPI, but the hike path is still a headwind; bearish.",
+       true
       ],
       [
        "neu",
-       "No dated gold sentiment percentile was obtainable. Neutral."
+       "No dated gold sentiment percentile was obtainable. Neutral.",
+       null
       ],
       [
        "neu",
-       "The RBA headline that Australia's central bank is selling nearly half its gold reserves (CNBC item in the investingLive ticker since 10 December) carries no tonnage or timetable; no dated ETF-flow or CFTC gold figure for S was obtained. Neutral for one session."
+       "The RBA headline that Australia's central bank is selling nearly half its gold reserves (CNBC item in the investingLive ticker since 10 December) carries no tonnage or timetable; no dated ETF-flow or CFTC gold figure for S was obtained. Neutral for one session.",
+       null
       ],
       [
        "neu",
-       "No earnings catalyst bears on gold. Neutral."
+       "No earnings catalyst bears on gold. Neutral.",
+       null
       ],
       [
        "neu",
-       "Ahead, from sources dated at or before S: November retail sales, industrial production and flash PMIs Wednesday 16 December; housing starts, Philly Fed, jobless claims and the ECB and BoE decisions Thursday, with Micron after Thursday's close; the BoJ meets 17-18 December; final UMich and triple witching Friday 18 December (Swingfolio, S; Finviz week ahead, news log 2026-12-12-2). Horizons mature 16, 22 and 30 December (closed 25 December). Neutral."
+       "Ahead, from sources dated at or before S: November retail sales, industrial production and flash PMIs Wednesday 16 December; housing starts, Philly Fed, jobless claims and the ECB and BoE decisions Thursday, with Micron after Thursday's close; the BoJ meets 17-18 December; final UMich and triple witching Friday 18 December (Swingfolio, S; Finviz week ahead, news log 2026-12-12-2). Horizons mature 16, 22 and 30 December (closed 25 December). Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated gold seasonal statistic covering December was obtainable. Neutral."
+       "No dated gold seasonal statistic covering December was obtainable. Neutral.",
+       null
       ],
       [
        "bull",
-       "The dollar eased on S: DXY about 105.8 (-0.11% Swingfolio; -0.14% Strategitz) after briefly trading above 106 to a fresh 21-month high early in the session (Kitco/Traderfactor coverage found via search, not verified); EUR/USD +0.27% to 1.0770, AUD -0.26%, USD/JPY 161.77 (investingLive, S). The engine's DX-Y.NYB close (105.92) is Monday's - S's own bar was not in the fetch. Gold rebounded: GC=F 3738.1, +1.31% from 3689.6 (engine fetch); spot $3,706.45 (+1.13%), silver +2.17% (investingLive, S). Kitco (S) noted the rebound came despite the hotter core PPI. The dollar's pullback from its 21-month high and silver's +2.2% give gold a firmer cross-asset backdrop for one session; mildly bullish."
+       "The dollar eased on S: DXY about 105.8 (-0.11% Swingfolio; -0.14% Strategitz) after briefly trading above 106 to a fresh 21-month high early in the session (Kitco/Traderfactor coverage found via search, not verified); EUR/USD +0.27% to 1.0770, AUD -0.26%, USD/JPY 161.77 (investingLive, S). The engine's DX-Y.NYB close (105.92) is Monday's - S's own bar was not in the fetch. Gold rebounded: GC=F 3738.1, +1.31% from 3689.6 (engine fetch); spot $3,706.45 (+1.13%), silver +2.17% (investingLive, S). Kitco (S) noted the rebound came despite the hotter core PPI. The dollar's pullback from its 21-month high and silver's +2.2% give gold a firmer cross-asset backdrop for one session; mildly bullish.",
+       false
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 3659.60009765625,
+     "ret": -0.021,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against GC=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -6858,62 +6903,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HH 106.077 (2026-12-15 01:00), LL 105.888 (2026-12-15 03:00), HH 106.11 (2026-12-15 07:00), LL 105.669 (2026-12-15 13:00). Alternating higher highs (106.077, 106.11) and lower lows (105.888, 105.669) on S; a widening range, so neutral."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HH 106.077 (2026-12-15 01:00), LL 105.888 (2026-12-15 03:00), HH 106.11 (2026-12-15 07:00), LL 105.669 (2026-12-15 13:00). Alternating higher highs (106.077, 106.11) and lower lows (105.888, 105.669) on S; a widening range, so neutral.",
+       null
       ],
       [
        "neu",
-       "Equity breadth does not bear directly on the dollar index. Neutral."
+       "Equity breadth does not bear directly on the dollar index. Neutral.",
+       null
       ],
       [
        "neu",
-       "No FX implied-volatility figure dated S was obtainable (a CME video dated 10 December says EUR CVOL rose but gives no number). Neutral."
+       "No FX implied-volatility figure dated S was obtainable (a CME video dated 10 December says EUR CVOL rose but gives no number). Neutral.",
+       null
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.85% on 14 December, +5bp on the day and +37bp from 3.48% on 2-3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. Neutral."
+       "ICE BofA US high-yield OAS was 3.85% on 14 December, +5bp on the day and +37bp from 3.48% on 2-3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. Neutral.",
+       null
       ],
       [
        "bear",
-       "Treasuries firmed at the front end on S: 2-year 4.683% (-5.3bp), 5-year 4.666% (-4.0bp), 10-year 4.837% (-2.2bp), 30-year 5.24% (about unchanged), so 2s10s steepened to about 15bp (investingLive wrap, S; Strategitz has 4.67%/4.66%/4.84%/5.24%). ZN=F +0.16% to 107.1875 (engine fetch). The 2-year fell 5.3bp, narrowing the front-end rate advantage that has driven the dollar (DX-Y.NYB's 21-session correlation is +0.385 with the 2-year, and +0.952 on big 2-year days, engine driver regime); mildly bearish for one session."
+       "Treasuries firmed at the front end on S: 2-year 4.683% (-5.3bp), 5-year 4.666% (-4.0bp), 10-year 4.837% (-2.2bp), 30-year 5.24% (about unchanged), so 2s10s steepened to about 15bp (investingLive wrap, S; Strategitz has 4.67%/4.66%/4.84%/5.24%). ZN=F +0.16% to 107.1875 (engine fetch). The 2-year fell 5.3bp, narrowing the front-end rate advantage that has driven the dollar (DX-Y.NYB's 21-session correlation is +0.385 with the 2-year, and +0.952 on big 2-year days, engine driver regime); mildly bearish for one session.",
+       false
       ],
       [
        "bull",
-       "New York Fed President Williams said on S that progress on core services inflation has stalled and some further tightening is likely appropriate in 2027; he sees inflation at 2.5% next year and 2% only in 2029 (investingLive wrap, S). Pricing cited on S: about 80% for a January hike and 51.6% for March (investingLive). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3). November PPI fell 0.1% m/m (-0.2% expected) and 5.7% y/y (5.9% expected), but core ex food, energy and trade rose 0.4%, a second straight 0.4%; the Empire State index jumped to 15.9 (10.0 expected) with prices received at 35.5, the highest since June 2022 (news log 2026-12-15-1; investingLive, S). Williams' call for further 2027 tightening keeps the US policy-rate path the steepest in the G10; bullish."
+       "New York Fed President Williams said on S that progress on core services inflation has stalled and some further tightening is likely appropriate in 2027; he sees inflation at 2.5% next year and 2% only in 2029 (investingLive wrap, S). Pricing cited on S: about 80% for a January hike and 51.6% for March (investingLive). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3). November PPI fell 0.1% m/m (-0.2% expected) and 5.7% y/y (5.9% expected), but core ex food, energy and trade rose 0.4%, a second straight 0.4%; the Empire State index jumped to 15.9 (10.0 expected) with prices received at 35.5, the highest since June 2022 (news log 2026-12-15-1; investingLive, S). Williams' call for further 2027 tightening keeps the US policy-rate path the steepest in the G10; bullish.",
+       true
       ],
       [
        "neu",
-       "No dated dollar sentiment survey or percentile was obtainable. (An investingLive sidebar headline calling long USD 'the most crowded trade for the first time since January 2023' traces to a January 2025 article, not to S, and is not used.) Neutral."
+       "No dated dollar sentiment survey or percentile was obtainable. (An investingLive sidebar headline calling long USD 'the most crowded trade for the first time since January 2023' traces to a January 2025 article, not to S, and is not used.) Neutral.",
+       null
       ],
       [
        "neu",
-       "Saxo's COT update (positions as of 1 December, carried): combined speculative dollar net long USD 28.2bn, below this year's peaks. No newer dated figure obtained. Neutral."
+       "Saxo's COT update (positions as of 1 December, carried): combined speculative dollar net long USD 28.2bn, below this year's peaks. No newer dated figure obtained. Neutral.",
+       null
       ],
       [
        "neu",
-       "No earnings catalyst bears on the dollar index. Neutral."
+       "No earnings catalyst bears on the dollar index. Neutral.",
+       null
       ],
       [
        "neu",
-       "Ahead, from sources dated at or before S: November retail sales, industrial production and flash PMIs Wednesday 16 December; housing starts, Philly Fed, jobless claims and the ECB and BoE decisions Thursday, with Micron after Thursday's close; the BoJ meets 17-18 December; final UMich and triple witching Friday 18 December (Swingfolio, S; Finviz week ahead, news log 2026-12-12-2). Horizons mature 16, 22 and 30 December (closed 25 December). Retail sales can move the 2-year either way; neutral."
+       "Ahead, from sources dated at or before S: November retail sales, industrial production and flash PMIs Wednesday 16 December; housing starts, Philly Fed, jobless claims and the ECB and BoE decisions Thursday, with Micron after Thursday's close; the BoJ meets 17-18 December; final UMich and triple witching Friday 18 December (Swingfolio, S; Finviz week ahead, news log 2026-12-12-2). Horizons mature 16, 22 and 30 December (closed 25 December). Retail sales can move the 2-year either way; neutral.",
+       null
       ],
       [
        "neu",
-       "No dollar seasonal statistic covering December was obtainable. Neutral."
+       "No dollar seasonal statistic covering December was obtainable. Neutral.",
+       null
       ],
       [
        "neu",
-       "The dollar eased on S: DXY about 105.8 (-0.11% Swingfolio; -0.14% Strategitz) after briefly trading above 106 to a fresh 21-month high early in the session (Kitco/Traderfactor coverage found via search, not verified); EUR/USD +0.27% to 1.0770, AUD -0.26%, USD/JPY 161.77 (investingLive, S). The engine's DX-Y.NYB close (105.92) is Monday's - S's own bar was not in the fetch. Gold rebounded: GC=F 3738.1, +1.31% from 3689.6 (engine fetch); spot $3,706.45 (+1.13%), silver +2.17% (investingLive, S). Kitco (S) noted the rebound came despite the hotter core PPI. Overseas risk-off preceded the US session: the Kospi sank about 4.2% below 5,000 on memory chips, China's November data missed across the board and German ZEW fell to 24.0 (news log 2026-12-15-4); European indexes closed 0.7-1.4% lower (investingLive) and EEM fell 1.60% (Strategitz). Global risk-off would normally help the dollar, yet it slipped on S while gold and the euro rose; two-sided. Neutral."
+       "The dollar eased on S: DXY about 105.8 (-0.11% Swingfolio; -0.14% Strategitz) after briefly trading above 106 to a fresh 21-month high early in the session (Kitco/Traderfactor coverage found via search, not verified); EUR/USD +0.27% to 1.0770, AUD -0.26%, USD/JPY 161.77 (investingLive, S). The engine's DX-Y.NYB close (105.92) is Monday's - S's own bar was not in the fetch. Gold rebounded: GC=F 3738.1, +1.31% from 3689.6 (engine fetch); spot $3,706.45 (+1.13%), silver +2.17% (investingLive, S). Kitco (S) noted the rebound came despite the hotter core PPI. Overseas risk-off preceded the US session: the Kospi sank about 4.2% below 5,000 on memory chips, China's November data missed across the board and German ZEW fell to 24.0 (news log 2026-12-15-4); European indexes closed 0.7-1.4% lower (investingLive) and EEM fell 1.60% (Strategitz). Global risk-off would normally help the dollar, yet it slipped on S while gold and the euro rose; two-sided. Neutral.",
+       null
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 106.3030014038086,
+     "ret": 0.003616,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against DX-Y.NYB",
+     "provisional": true
     },
     {
      "h": 5,
@@ -8931,62 +8991,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LH 2658.3 (2026-12-14 22:00), HH 2663.2 (2026-12-15 02:00), HL 2648.3 (2026-12-15 05:00), LH 2661.5 (2026-12-15 08:00). Lower high, higher high, higher low, lower high overnight; mixed, so neutral."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LH 2658.3 (2026-12-14 22:00), HH 2663.2 (2026-12-15 02:00), HL 2648.3 (2026-12-15 05:00), LH 2661.5 (2026-12-15 08:00). Lower high, higher high, higher low, lower high overnight; mixed, so neutral.",
+       null
       ],
       [
        "bear",
-       "Swingfolio's large-cap tally dated S shows 43 advancers against 207 decliners (207 of 250 large caps fell), worse than Monday's 67/182; the equal-weight RSP (-1.35%) fell slightly more than the cap-weighted S&P 500 (-1.30%) (Strategitz), and all 11 sectors closed lower. No exchange-wide advance/decline or new-high/new-low count dated S was obtained. About five of every six large caps fell and the equal-weight index lagged; bearish for one session."
+       "Swingfolio's large-cap tally dated S shows 43 advancers against 207 decliners (207 of 250 large caps fell), worse than Monday's 67/182; the equal-weight RSP (-1.35%) fell slightly more than the cap-weighted S&P 500 (-1.30%) (Strategitz), and all 11 sectors closed lower. No exchange-wide advance/decline or new-high/new-low count dated S was obtained. About five of every six large caps fell and the equal-weight index lagged; bearish for one session.",
+       false
       ],
       [
        "bear",
-       "The VIX closed 25.40 (engine ^VIX; Swingfolio +3.21%), up from 24.61 on Monday - a third straight rise. RVX was 24.71 on 14 December (FRED RVXCLS, read this run), up from 23.84; S's own print was not yet published. Rising implied volatility into a close near the day's lows (the S&P peaked in the first hour, Swingfolio) points to continued hedging demand next session. Not a percentile or record, so volRegime stays 0."
+       "The VIX closed 25.40 (engine ^VIX; Swingfolio +3.21%), up from 24.61 on Monday - a third straight rise. RVX was 24.71 on 14 December (FRED RVXCLS, read this run), up from 23.84; S's own print was not yet published. Rising implied volatility into a close near the day's lows (the S&P peaked in the first hour, Swingfolio) points to continued hedging demand next session. Not a percentile or record, so volRegime stays 0.",
+       false
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.85% on 14 December, +5bp on the day and +37bp from 3.48% on 2-3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published.  S's own spread is unknown and the latest daily move (+5bp) is modest; neutral for one session."
+       "ICE BofA US high-yield OAS was 3.85% on 14 December, +5bp on the day and +37bp from 3.48% on 2-3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published.  S's own spread is unknown and the latest daily move (+5bp) is modest; neutral for one session.",
+       null
       ],
       [
        "neu",
-       "Treasuries firmed at the front end on S: 2-year 4.683% (-5.3bp), 5-year 4.666% (-4.0bp), 10-year 4.837% (-2.2bp), 30-year 5.24% (about unchanged), so 2s10s steepened to about 15bp (investingLive wrap, S; Strategitz has 4.67%/4.66%/4.84%/5.24%). ZN=F +0.16% to 107.1875 (engine fetch). RTY=F's 21-session correlation with the 10-year yield is +0.428 (engine driver regime: stocks have tended to rise with yields), so lower yields on a risk-off day are not a tailwind. Neutral."
+       "Treasuries firmed at the front end on S: 2-year 4.683% (-5.3bp), 5-year 4.666% (-4.0bp), 10-year 4.837% (-2.2bp), 30-year 5.24% (about unchanged), so 2s10s steepened to about 15bp (investingLive wrap, S; Strategitz has 4.67%/4.66%/4.84%/5.24%). ZN=F +0.16% to 107.1875 (engine fetch). RTY=F's 21-session correlation with the 10-year yield is +0.428 (engine driver regime: stocks have tended to rise with yields), so lower yields on a risk-off day are not a tailwind. Neutral.",
+       null
       ],
       [
        "bear",
-       "New York Fed President Williams said on S that progress on core services inflation has stalled and some further tightening is likely appropriate in 2027; he sees inflation at 2.5% next year and 2% only in 2029 (investingLive wrap, S). Pricing cited on S: about 80% for a January hike and 51.6% for March (investingLive). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3). November PPI fell 0.1% m/m (-0.2% expected) and 5.7% y/y (5.9% expected), but core ex food, energy and trade rose 0.4%, a second straight 0.4%; the Empire State index jumped to 15.9 (10.0 expected) with prices received at 35.5, the highest since June 2022 (news log 2026-12-15-1; investingLive, S). A sticky core PPI plus a hawkish Williams keeps a January hike priced; bearish for one session."
+       "New York Fed President Williams said on S that progress on core services inflation has stalled and some further tightening is likely appropriate in 2027; he sees inflation at 2.5% next year and 2% only in 2029 (investingLive wrap, S). Pricing cited on S: about 80% for a January hike and 51.6% for March (investingLive). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3). November PPI fell 0.1% m/m (-0.2% expected) and 5.7% y/y (5.9% expected), but core ex food, energy and trade rose 0.4%, a second straight 0.4%; the Empire State index jumped to 15.9 (10.0 expected) with prices received at 35.5, the highest since June 2022 (news log 2026-12-15-1; investingLive, S). A sticky core PPI plus a hawkish Williams keeps a January hike priced; bearish for one session.",
+       false
       ],
       [
        "neu",
-       "BofA's fund manager survey (via Strategitz, S): average cash 3.5% from 3.6%, below the 4% level that triggers BofA's contrarian 'Sell' signal; AI bubble (35%) and an AI hyperscaler credit event (34%) are the top tail risks; 56% expect a hyperscaler capex cut within six months. AAII's survey for the week ended 9 December (published 10 December, the latest before S): bulls 41.5%, bears 35.8%, against long-run averages of 37.5% and 31.5%. No one-session trigger; neutral."
+       "BofA's fund manager survey (via Strategitz, S): average cash 3.5% from 3.6%, below the 4% level that triggers BofA's contrarian 'Sell' signal; AI bubble (35%) and an AI hyperscaler credit event (34%) are the top tail risks; 56% expect a hyperscaler capex cut within six months. AAII's survey for the week ended 9 December (published 10 December, the latest before S): bulls 41.5%, bears 35.8%, against long-run averages of 37.5% and 31.5%. No one-session trigger; neutral.",
+       null
       ],
       [
        "neu",
-       "Isabelnet (via Strategitz, S) puts CTA equity allocation at the 32nd percentile as of 10 December - not stretched. Goldman Sachs Prime Brokerage (published 8 December, window to 3 December, carried a fourth board) had overall net leverage at the 8th percentile of the past year. Friday 18 December is the year's last triple-witching expiry. None of these is a small-cap-specific positioning figure, and no dated Russell 2000 flow figure was obtainable; neutral."
+       "Isabelnet (via Strategitz, S) puts CTA equity allocation at the 32nd percentile as of 10 December - not stretched. Goldman Sachs Prime Brokerage (published 8 December, window to 3 December, carried a fourth board) had overall net leverage at the 8th percentile of the past year. Friday 18 December is the year's last triple-witching expiry. None of these is a small-cap-specific positioning figure, and no dated Russell 2000 flow figure was obtainable; neutral.",
+       null
       ],
       [
        "neu",
-       "After S's close Worthington Enterprises rose more than 12% after hours on an adjusted EPS beat (90c vs 71c) and HEICO beat (Swingfolio, S); Micron reports Thursday. No dated small-cap aggregate earnings read; neutral."
+       "After S's close Worthington Enterprises rose more than 12% after hours on an adjusted EPS beat (90c vs 71c) and HEICO beat (Swingfolio, S); Micron reports Thursday. No dated small-cap aggregate earnings read; neutral.",
+       null
       ],
       [
        "neu",
-       "Ahead, from sources dated at or before S: November retail sales, industrial production and flash PMIs Wednesday 16 December; housing starts, Philly Fed, jobless claims and the ECB and BoE decisions Thursday, with Micron after Thursday's close; the BoJ meets 17-18 December; final UMich and triple witching Friday 18 December (Swingfolio, S; Finviz week ahead, news log 2026-12-12-2). Horizons mature 16, 22 and 30 December (closed 25 December). Retail sales are the only top-tier release before the 1-session cell matures; no dated expectation implies a direction. Neutral."
+       "Ahead, from sources dated at or before S: November retail sales, industrial production and flash PMIs Wednesday 16 December; housing starts, Philly Fed, jobless claims and the ECB and BoE decisions Thursday, with Micron after Thursday's close; the BoJ meets 17-18 December; final UMich and triple witching Friday 18 December (Swingfolio, S; Finviz week ahead, news log 2026-12-12-2). Horizons mature 16, 22 and 30 December (closed 25 December). Retail sales are the only top-tier release before the 1-session cell matures; no dated expectation implies a direction. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated seasonal statistic for December's 12th session was obtainable. Neutral."
+       "No dated seasonal statistic for December's 12th session was obtainable. Neutral.",
+       null
       ],
       [
        "bear",
-       "Overseas risk-off preceded the US session: the Kospi sank about 4.2% below 5,000 on memory chips, China's November data missed across the board and German ZEW fell to 24.0 (news log 2026-12-15-4); European indexes closed 0.7-1.4% lower (investingLive) and EEM fell 1.60% (Strategitz). WTI settled $76.08 (-1.9%), a four-month low (investingLive headline, S), even as Iran ordered forces to target US warships; Brent $83.14 (-1.93%) (Strategitz). Bitcoin about $45,250 (-0.9% to -2.4%). Global equity risk-off and energy weakness (XLE -2.26%, S's worst sector) on falling oil both point lower next session; bearish."
+       "Overseas risk-off preceded the US session: the Kospi sank about 4.2% below 5,000 on memory chips, China's November data missed across the board and German ZEW fell to 24.0 (news log 2026-12-15-4); European indexes closed 0.7-1.4% lower (investingLive) and EEM fell 1.60% (Strategitz). WTI settled $76.08 (-1.9%), a four-month low (investingLive headline, S), even as Iran ordered forces to target US warships; Brent $83.14 (-1.93%) (Strategitz). Bitcoin about $45,250 (-0.9% to -2.4%). Global equity risk-off and energy weakness (XLE -2.26%, S's worst sector) on falling oil both point lower next session; bearish.",
+       false
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 2615.199951171875,
+     "ret": 0.010276,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against RTY=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -10898,62 +10973,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HL 26247 (2026-12-14 21:00), LH 26524 (2026-12-15 02:00), HL 26340.75 (2026-12-15 05:00), HH 26579 (2026-12-15 08:00). Alternating higher lows and a lower high overnight with a marginal higher high at 26579; mixed, so neutral."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HL 26247 (2026-12-14 21:00), LH 26524 (2026-12-15 02:00), HL 26340.75 (2026-12-15 05:00), HH 26579 (2026-12-15 08:00). Alternating higher lows and a lower high overnight with a marginal higher high at 26579; mixed, so neutral.",
+       null
       ],
       [
        "bear",
-       "Swingfolio's large-cap tally dated S shows 43 advancers against 207 decliners (207 of 250 large caps fell), worse than Monday's 67/182; the equal-weight RSP (-1.35%) fell slightly more than the cap-weighted S&P 500 (-1.30%) (Strategitz), and all 11 sectors closed lower. No exchange-wide advance/decline or new-high/new-low count dated S was obtained. The Nasdaq 100 (-0.86%) fell less than the S&P 500 as software (IGV +0.62%) and Oracle offset chips, but with 207 of 250 large caps lower the tape had no broad support; bearish for one session."
+       "Swingfolio's large-cap tally dated S shows 43 advancers against 207 decliners (207 of 250 large caps fell), worse than Monday's 67/182; the equal-weight RSP (-1.35%) fell slightly more than the cap-weighted S&P 500 (-1.30%) (Strategitz), and all 11 sectors closed lower. No exchange-wide advance/decline or new-high/new-low count dated S was obtained. The Nasdaq 100 (-0.86%) fell less than the S&P 500 as software (IGV +0.62%) and Oracle offset chips, but with 207 of 250 large caps lower the tape had no broad support; bearish for one session.",
+       false
       ],
       [
        "bear",
-       "The VIX closed 25.40 (engine ^VIX; Swingfolio +3.21%), up from 24.61 on Monday - a third straight rise. The VXN closed 31.72 on 14 December (engine ^VXN, the latest in the fetch). Rising implied volatility into a close near the day's lows (the S&P peaked in the first hour, Swingfolio) points to continued hedging demand next session. Not a percentile or record, so volRegime stays 0."
+       "The VIX closed 25.40 (engine ^VIX; Swingfolio +3.21%), up from 24.61 on Monday - a third straight rise. The VXN closed 31.72 on 14 December (engine ^VXN, the latest in the fetch). Rising implied volatility into a close near the day's lows (the S&P peaked in the first hour, Swingfolio) points to continued hedging demand next session. Not a percentile or record, so volRegime stays 0.",
+       false
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.85% on 14 December, +5bp on the day and +37bp from 3.48% on 2-3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. Strategitz (S) collects AI-financing stress markers: Oracle burned $24.4bn of cash last quarter and its 5-year CDS is about 400bp versus 50-120bp for other hyperscalers (Nomura); in BofA's fund manager survey 42% name AI bonds as the likeliest source of a systemic credit event. Bank of Canada Governor Macklem warned on S that layered AI borrowing could spread losses from a tech correction beyond the sector (investingLive). S's own spread is unknown and the latest daily move (+5bp) is modest; neutral for one session."
+       "ICE BofA US high-yield OAS was 3.85% on 14 December, +5bp on the day and +37bp from 3.48% on 2-3 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. Strategitz (S) collects AI-financing stress markers: Oracle burned $24.4bn of cash last quarter and its 5-year CDS is about 400bp versus 50-120bp for other hyperscalers (Nomura); in BofA's fund manager survey 42% name AI bonds as the likeliest source of a systemic credit event. Bank of Canada Governor Macklem warned on S that layered AI borrowing could spread losses from a tech correction beyond the sector (investingLive). S's own spread is unknown and the latest daily move (+5bp) is modest; neutral for one session.",
+       null
       ],
       [
        "neu",
-       "Treasuries firmed at the front end on S: 2-year 4.683% (-5.3bp), 5-year 4.666% (-4.0bp), 10-year 4.837% (-2.2bp), 30-year 5.24% (about unchanged), so 2s10s steepened to about 15bp (investingLive wrap, S; Strategitz has 4.67%/4.66%/4.84%/5.24%). ZN=F +0.16% to 107.1875 (engine fetch). NQ=F's 21-session correlation with the 10-year yield is +0.536 (engine driver regime: stocks have tended to rise with yields), so lower yields on a risk-off day are not a tailwind. Neutral."
+       "Treasuries firmed at the front end on S: 2-year 4.683% (-5.3bp), 5-year 4.666% (-4.0bp), 10-year 4.837% (-2.2bp), 30-year 5.24% (about unchanged), so 2s10s steepened to about 15bp (investingLive wrap, S; Strategitz has 4.67%/4.66%/4.84%/5.24%). ZN=F +0.16% to 107.1875 (engine fetch). NQ=F's 21-session correlation with the 10-year yield is +0.536 (engine driver regime: stocks have tended to rise with yields), so lower yields on a risk-off day are not a tailwind. Neutral.",
+       null
       ],
       [
        "bear",
-       "New York Fed President Williams said on S that progress on core services inflation has stalled and some further tightening is likely appropriate in 2027; he sees inflation at 2.5% next year and 2% only in 2029 (investingLive wrap, S). Pricing cited on S: about 80% for a January hike and 51.6% for March (investingLive). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3). November PPI fell 0.1% m/m (-0.2% expected) and 5.7% y/y (5.9% expected), but core ex food, energy and trade rose 0.4%, a second straight 0.4%; the Empire State index jumped to 15.9 (10.0 expected) with prices received at 35.5, the highest since June 2022 (news log 2026-12-15-1; investingLive, S). A sticky core PPI plus a hawkish Williams keeps a January hike priced; bearish for one session."
+       "New York Fed President Williams said on S that progress on core services inflation has stalled and some further tightening is likely appropriate in 2027; he sees inflation at 2.5% next year and 2% only in 2029 (investingLive wrap, S). Pricing cited on S: about 80% for a January hike and 51.6% for March (investingLive). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3). November PPI fell 0.1% m/m (-0.2% expected) and 5.7% y/y (5.9% expected), but core ex food, energy and trade rose 0.4%, a second straight 0.4%; the Empire State index jumped to 15.9 (10.0 expected) with prices received at 35.5, the highest since June 2022 (news log 2026-12-15-1; investingLive, S). A sticky core PPI plus a hawkish Williams keeps a January hike priced; bearish for one session.",
+       false
       ],
       [
        "neu",
-       "BofA's fund manager survey (via Strategitz, S): average cash 3.5% from 3.6%, below the 4% level that triggers BofA's contrarian 'Sell' signal; AI bubble (35%) and an AI hyperscaler credit event (34%) are the top tail risks; 56% expect a hyperscaler capex cut within six months. AAII's survey for the week ended 9 December (published 10 December, the latest before S): bulls 41.5%, bears 35.8%, against long-run averages of 37.5% and 31.5%. No one-session trigger; neutral."
+       "BofA's fund manager survey (via Strategitz, S): average cash 3.5% from 3.6%, below the 4% level that triggers BofA's contrarian 'Sell' signal; AI bubble (35%) and an AI hyperscaler credit event (34%) are the top tail risks; 56% expect a hyperscaler capex cut within six months. AAII's survey for the week ended 9 December (published 10 December, the latest before S): bulls 41.5%, bears 35.8%, against long-run averages of 37.5% and 31.5%. No one-session trigger; neutral.",
+       null
       ],
       [
        "neu",
-       "Isabelnet (via Strategitz, S) puts CTA equity allocation at the 32nd percentile as of 10 December - not stretched. Goldman Sachs Prime Brokerage (published 8 December, window to 3 December, carried a fourth board) had overall net leverage at the 8th percentile of the past year. Friday 18 December is the year's last triple-witching expiry. Low systematic exposure limits forced selling but is no one-session trigger; neutral."
+       "Isabelnet (via Strategitz, S) puts CTA equity allocation at the 32nd percentile as of 10 December - not stretched. Goldman Sachs Prime Brokerage (published 8 December, window to 3 December, carried a fourth board) had overall net leverage at the 8th percentile of the past year. Friday 18 December is the year's last triple-witching expiry. Low systematic exposure limits forced selling but is no one-session trigger; neutral.",
+       null
       ],
       [
        "neu",
-       "Oracle +9.86% to $108.32 after its fiscal Q2 beat (cloud infrastructure revenue +146%, investingLive), Cloudflare +10.3%, AMD +1.8%; Nvidia -3.56% to $119.22 after Reuters reported it halted shipments of several export-compliant AI chips to China (news log 2026-12-15-3); Pfizer -4.9%, Exxon -3.0%, Visa -2.7% (Swingfolio, Strategitz, S). After the close HEICO and Worthington beat (Swingfolio, S); Micron reports Thursday 17 December after the close. Oracle's 10% gain failed to lift the market while Nvidia hit a fresh low on the China shipment halt; two-sided for one session. Neutral."
+       "Oracle +9.86% to $108.32 after its fiscal Q2 beat (cloud infrastructure revenue +146%, investingLive), Cloudflare +10.3%, AMD +1.8%; Nvidia -3.56% to $119.22 after Reuters reported it halted shipments of several export-compliant AI chips to China (news log 2026-12-15-3); Pfizer -4.9%, Exxon -3.0%, Visa -2.7% (Swingfolio, Strategitz, S). After the close HEICO and Worthington beat (Swingfolio, S); Micron reports Thursday 17 December after the close. Oracle's 10% gain failed to lift the market while Nvidia hit a fresh low on the China shipment halt; two-sided for one session. Neutral.",
+       null
       ],
       [
        "neu",
-       "Ahead, from sources dated at or before S: November retail sales, industrial production and flash PMIs Wednesday 16 December; housing starts, Philly Fed, jobless claims and the ECB and BoE decisions Thursday, with Micron after Thursday's close; the BoJ meets 17-18 December; final UMich and triple witching Friday 18 December (Swingfolio, S; Finviz week ahead, news log 2026-12-12-2). Horizons mature 16, 22 and 30 December (closed 25 December). Retail sales are the only top-tier release before the 1-session cell matures; no dated expectation implies a direction. Neutral."
+       "Ahead, from sources dated at or before S: November retail sales, industrial production and flash PMIs Wednesday 16 December; housing starts, Philly Fed, jobless claims and the ECB and BoE decisions Thursday, with Micron after Thursday's close; the BoJ meets 17-18 December; final UMich and triple witching Friday 18 December (Swingfolio, S; Finviz week ahead, news log 2026-12-12-2). Horizons mature 16, 22 and 30 December (closed 25 December). Retail sales are the only top-tier release before the 1-session cell matures; no dated expectation implies a direction. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated seasonal statistic for December's 12th session was obtainable. Neutral."
+       "No dated seasonal statistic for December's 12th session was obtainable. Neutral.",
+       null
       ],
       [
        "bear",
-       "Overseas risk-off preceded the US session: the Kospi sank about 4.2% below 5,000 on memory chips, China's November data missed across the board and German ZEW fell to 24.0 (news log 2026-12-15-4); European indexes closed 0.7-1.4% lower (investingLive) and EEM fell 1.60% (Strategitz). WTI settled $76.08 (-1.9%), a four-month low (investingLive headline, S), even as Iran ordered forces to target US warships; Brent $83.14 (-1.93%) (Strategitz). Bitcoin about $45,250 (-0.9% to -2.4%). Global equity risk-off and energy weakness (XLE -2.26%, S's worst sector) on falling oil both point lower next session; bearish."
+       "Overseas risk-off preceded the US session: the Kospi sank about 4.2% below 5,000 on memory chips, China's November data missed across the board and German ZEW fell to 24.0 (news log 2026-12-15-4); European indexes closed 0.7-1.4% lower (investingLive) and EEM fell 1.60% (Strategitz). WTI settled $76.08 (-1.9%), a four-month low (investingLive headline, S), even as Iran ordered forces to target US warships; Brent $83.14 (-1.93%) (Strategitz). Bitcoin about $45,250 (-0.9% to -2.4%). Global equity risk-off and energy weakness (XLE -2.26%, S's worst sector) on falling oil both point lower next session; bearish.",
+       false
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 26369.5,
+     "ret": 0.024118,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against NQ=F",
+     "provisional": true
     },
     {
      "h": 5,
