@@ -1,7 +1,7 @@
 {
  "date": "2026-12-01",
  "basisDate": "2026-12-01",
- "scored": false,
+ "scored": true,
  "generatedAt": "2026-12-02T15:00:57Z",
  "generationLag": null,
  "schema": "multi-asset-v4",
@@ -7264,13 +7264,12 @@
        true
       ]
      ],
-     "maturityClose": 105.88200378417969,
-     "ret": 0.011096,
+     "maturityClose": 105.72000122070312,
+     "ret": 0.009549,
      "correct": true,
      "shadowCorrect": true,
      "preReversionCorrect": true,
-     "settlementNote": "graded against DX-Y.NYB",
-     "provisional": true
+     "settlementNote": "graded against DX-Y.NYB"
     }
    ],
    "structure": {
