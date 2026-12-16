@@ -539,7 +539,8 @@ def test_you2_record_has_a_date_range_and_lines_to_hide():
     assert "VK = 'nibii-y2-view'" in page and 'function slice(pts)' in page and 'Every line is hidden' in page
 
 
-def test_you2_log_shows_the_latest_list_and_move_with_the_rest_behind_show_all():
-    """Dec 16, 2026: the You-2 card shows only your latest list and latest move; every earlier one is under Show all."""
+def test_you2_log_shows_only_the_latest_list_and_move():
+    """Dec 16, 2026: the You-2 card shows only your latest list and latest move (the full history stays in
+    docs/my_calls.json, so the card doesn't grow over the years)."""
     page = render_scanner.PAGE
-    assert "'Your latest move: '" in page and '<details class="y2-all"><summary>Show all (' in page
+    assert "'Your latest move: '" in page and 'y2-all' not in page
