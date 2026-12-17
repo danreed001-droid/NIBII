@@ -1868,6 +1868,93 @@
     "Thu Dec 24: half day (closes 1pm ET)"
    ],
    "by": "script"
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "Stocks surge 3.3%",
+   "tape": [
+    {
+     "t": "SPY",
+     "n": "S&P 500",
+     "pct": 0.033,
+     "close": 719.14
+    },
+    {
+     "t": "QQQ",
+     "n": "Nasdaq-100",
+     "pct": 0.0445
+    },
+    {
+     "t": "RSP",
+     "n": "Equal-weight S&P",
+     "pct": 0.0173
+    }
+   ],
+   "facts": [
+    "SPY is 7.7% under its 1-year high (Tue Oct 6, 2026).",
+    "414 of 503 S&P 500 stocks rose."
+   ],
+   "up": [
+    {
+     "t": "HOOD",
+     "n": "Robinhood Markets",
+     "pct": 0.1212
+    },
+    {
+     "t": "NVDA",
+     "n": "Nvidia",
+     "pct": 0.1175
+    },
+    {
+     "t": "AMD",
+     "n": "Advanced Micro Devices",
+     "pct": 0.116
+    }
+   ],
+   "down": [
+    {
+     "t": "LEN",
+     "n": "Lennar",
+     "pct": -0.0549
+    },
+    {
+     "t": "TKO",
+     "n": "TKO Group Holdings",
+     "pct": -0.0486
+    },
+    {
+     "t": "FICO",
+     "n": "Fair Isaac",
+     "pct": -0.0378
+    }
+   ],
+   "headlines": [
+    {
+     "src": "Reuters",
+     "t": "Stocks surge, Nasdaq jumps nearly 4% as tech rally heats up",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5"
+    },
+    {
+     "src": "WSJ",
+     "t": "The Search for Value in the Stock Market Has Become Really Weird",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX1BPU1JtNVkwd2pCN29nMEhHQ2V3bDg0a1FWWWZjbnJUTHpXX3NPTTBpQTJuN0hmRmdTVktLWnZ4clBlV2VYUlFQeV95NlI1WFQ5cnU3Wjk1N21xTlhxUy1QeEljay1QelRrNlUxY3hBcXdRWVNEYm9CYjJhVWtIUXBsQmQ3NDIxMDRELUxpamxZOU02cm1tQVVTSEZRVldPc0Q0MGV4ME15d1RB?oc=5"
+    },
+    {
+     "src": "Kiplinger",
+     "t": "Dow Gains 1,057 Points as Nvidia Stock Soars: Stock Market Today",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFI2aHpwS25HeTRjeWw0aE56ZmdtYVZZMUdyVzd0aXo3NWNSc21Ka0ZXWTY4WjljeTd1NXBrMnIxenViQm55QzlNdnBYckctVS1oTXlBSlVTSHBFM1ZlUG5Pdzhxb0I5RUJld1NyNTlXYVBYekRhcnFjQWJtcGhtX3FHc3RpeEFGNGh0ZkdBU0NDS19Na1lxSGs5dzlpSjJzVkY1UzBlTUtHQQ?oc=5"
+    },
+    {
+     "src": "Bloomberg.com",
+     "t": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5"
+    }
+   ],
+   "coming": [
+    "Thu Dec 24: half day (closes 1pm ET)",
+    "Fri Dec 25: market closed (Christmas)"
+   ],
+   "by": "script"
   }
  ],
  "about": "Today's story on the scanner page (docs/scanner.html), built each weekday evening by scripts/story_build.py from the scanner's prices (docs/ohlc.json), the saved news headlines (data/headlines_log.json) and the exchange and Fed calendars - no AI writing. Oldest first, the last 60 sessions. Information only: never part of the plan."

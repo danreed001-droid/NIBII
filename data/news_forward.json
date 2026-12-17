@@ -1,6 +1,6 @@
 {
  "about": "News forward test: fixed guesses about what follows each day's news, written before the next open and scored afterwards (mtl/news_forward.py). Information only.",
- "updated": "2026-12-16T23:46:13+00:00",
+ "updated": "2026-12-17T23:11:56+00:00",
  "version": 1,
  "started": "2026-10-31",
  "minN": 20,
@@ -1684,7 +1684,9 @@
    "asset": "TLT",
    "h": 5,
    "call": 1,
-   "at": "2026-12-11T03:29:02+00:00"
+   "at": "2026-12-11T03:29:02+00:00",
+   "res": -0.01189,
+   "hit": false
   },
   {
    "d": "2026-12-10",
@@ -1762,7 +1764,9 @@
    "asset": "TLT",
    "h": 1,
    "call": -1,
-   "at": "2026-12-16T23:35:24+00:00"
+   "at": "2026-12-16T23:35:24+00:00",
+   "res": -0.01298,
+   "hit": true
   },
   {
    "d": "2026-12-16",
@@ -1770,7 +1774,9 @@
    "asset": "GLD",
    "h": 1,
    "call": -1,
-   "at": "2026-12-16T23:35:24+00:00"
+   "at": "2026-12-16T23:35:24+00:00",
+   "res": 0.01224,
+   "hit": false
   },
   {
    "d": "2026-12-16",
@@ -1778,7 +1784,9 @@
    "asset": "SPY",
    "h": 1,
    "call": 1,
-   "at": "2026-12-16T23:35:24+00:00"
+   "at": "2026-12-16T23:35:24+00:00",
+   "res": 0.03302,
+   "hit": true
   },
   {
    "d": "2026-12-16",
@@ -1787,6 +1795,38 @@
    "h": 2,
    "call": 1,
    "at": "2026-12-16T23:35:24+00:00"
+  },
+  {
+   "d": "2026-12-17",
+   "id": "tone_tlt",
+   "asset": "TLT",
+   "h": 1,
+   "call": -1,
+   "at": "2026-12-17T23:11:56+00:00"
+  },
+  {
+   "d": "2026-12-17",
+   "id": "tone_gld",
+   "asset": "GLD",
+   "h": 1,
+   "call": -1,
+   "at": "2026-12-17T23:11:56+00:00"
+  },
+  {
+   "d": "2026-12-17",
+   "id": "tone_spy",
+   "asset": "SPY",
+   "h": 1,
+   "call": 1,
+   "at": "2026-12-17T23:11:56+00:00"
+  },
+  {
+   "d": "2026-12-17",
+   "id": "tone_qqq",
+   "asset": "QQQ",
+   "h": 2,
+   "call": 1,
+   "at": "2026-12-17T23:11:56+00:00"
   }
  ],
  "days": [
@@ -2086,6 +2126,15 @@
    "bearHi": 0,
    "fedBear": false,
    "calls": 4
+  },
+  {
+   "d": "2026-12-17",
+   "at": "2026-12-17T23:11:56+00:00",
+   "n": 4,
+   "tone": 2,
+   "bearHi": 0,
+   "fedBear": false,
+   "calls": 4
   }
  ],
  "summary": {
@@ -2096,12 +2145,12 @@
     "text": "Upbeat news day → long Treasuries lower the next day (downbeat → higher)",
     "asset": "TLT",
     "h": 1,
-    "calls": 29,
-    "n": 28,
-    "hits": 17,
-    "rate": 0.607,
-    "p": 0.3449,
-    "avg": 0.00239,
+    "calls": 30,
+    "n": 29,
+    "hits": 18,
+    "rate": 0.621,
+    "p": 0.2649,
+    "avg": 0.00276,
     "verdict": "no edge so far"
    },
    {
@@ -2109,12 +2158,12 @@
     "text": "Upbeat news day → gold lower the next day (downbeat → higher)",
     "asset": "GLD",
     "h": 1,
-    "calls": 29,
-    "n": 28,
+    "calls": 30,
+    "n": 29,
     "hits": 20,
-    "rate": 0.714,
-    "p": 0.0357,
-    "avg": 0.00547,
+    "rate": 0.69,
+    "p": 0.0614,
+    "avg": 0.00486,
     "verdict": "no edge so far"
    },
    {
@@ -2122,12 +2171,12 @@
     "text": "The news tone carries into the S&P 500 the next day",
     "asset": "SPY",
     "h": 1,
-    "calls": 29,
-    "n": 28,
-    "hits": 13,
-    "rate": 0.464,
-    "p": 0.8506,
-    "avg": -0.00353,
+    "calls": 30,
+    "n": 29,
+    "hits": 14,
+    "rate": 0.483,
+    "p": 1.0,
+    "avg": -0.00227,
     "verdict": "no edge so far"
    },
    {
@@ -2135,7 +2184,7 @@
     "text": "The news tone carries into the Nasdaq-100 over the next 2 days",
     "asset": "QQQ",
     "h": 2,
-    "calls": 29,
+    "calls": 30,
     "n": 28,
     "hits": 13,
     "rate": 0.464,
@@ -2162,11 +2211,11 @@
     "asset": "TLT",
     "h": 5,
     "calls": 11,
-    "n": 10,
+    "n": 11,
     "hits": 5,
-    "rate": 0.5,
+    "rate": 0.455,
     "p": 1.0,
-    "avg": -0.00571,
+    "avg": -0.00627,
     "verdict": "too few"
    },
    {
