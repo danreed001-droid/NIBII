@@ -445,7 +445,7 @@
       [
        "bull",
        "Goldman Sachs Prime Brokerage, published 8 December for 27 November-3 December (via Tickmill): overall net leverage 71.4%, 8th percentile of the past year; US fundamental long/short gross leverage 203.0%, 3rd percentile; US TMT net buying +1.4 SD; hedge funds net buyers of US equities for the first time in a month while still adding ETF shorts. Positioning already near one-year lows leaves less to liquidate; a modest support over the window.",
-       false
+       true
       ],
       [
        "neu",
@@ -473,8 +473,8 @@
        null
       ]
      ],
-     "maturityClose": 7116.5,
-     "ret": 0.013746,
+     "maturityClose": 7245.5,
+     "ret": 0.032123,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -2512,8 +2512,8 @@
        null
       ]
      ],
-     "maturityClose": 106.375,
-     "ret": -0.003513,
+     "maturityClose": 106.171875,
+     "ret": -0.005416,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5108,8 +5108,8 @@
        false
       ]
      ],
-     "maturityClose": 3686.199951171875,
-     "ret": 0.004387,
+     "maturityClose": 3732.89990234375,
+     "ret": 0.017111,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7188,8 +7188,8 @@
        true
       ]
      ],
-     "maturityClose": 106.3219985961914,
-     "ret": 0.006742,
+     "maturityClose": 106.17900085449219,
+     "ret": 0.005388,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -9303,8 +9303,8 @@
        null
       ]
      ],
-     "maturityClose": 2640.699951171875,
-     "ret": -0.00121,
+     "maturityClose": 2685.10009765625,
+     "ret": 0.015583,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11304,8 +11304,8 @@
        null
       ]
      ],
-     "maturityClose": 26991.5,
-     "ret": 0.046669,
+     "maturityClose": 27581.0,
+     "ret": 0.069528,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,

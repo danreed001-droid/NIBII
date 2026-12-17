@@ -377,8 +377,8 @@
        null
       ]
      ],
-     "maturityClose": 7116.5,
-     "ret": 0.010328,
+     "maturityClose": 7245.5,
+     "ret": 0.028642,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -2382,12 +2382,12 @@
       [
        "bear",
        "Treasuries sold off on S: 2-year 4.71% (+4bp), 5-year 4.73% (+7bp), 10-year 4.90% (+6bp), 30-year 5.30% (+6bp) (Strategitz, S; the Fed Up Report has the 10-year at 4.895% near 3pm, intraday high 4.911%); TLT -0.84%. ZN=F fell to 106.671875 from 107.1875 (-0.48%, engine fetch). Yields rose across the curve on S and the 10-year touched 4.911% intraday; bearish for one session.",
-       false
+       true
       ],
       [
        "bear",
        "Fed Governor Bowman said on S that inflation 'remains elevated and more persistent than I expected' and that policy 'is not on a preset course' (Fed Up Report, S). CME FedWatch priced a 25bp January hike at 82.7%, up from 74.1% a week earlier (Closing Look, S); Reuters reported Goldman Sachs moved its call for the cycle's final hike up to January (via Fed Up Report, S). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3); New York Fed President Williams said on 15 December further 2027 tightening is likely. An 82.7% January hike price and a hawkish governor keep pressure on the note; bearish.",
-       false
+       true
       ],
       [
        "neu",
@@ -2417,7 +2417,7 @@
       [
        "bear",
        "Cross-asset on S: DXY +0.82% to 106.59, intraday 106.62, its highest since March 2025 (Closing Look); EUR/USD -0.96% to 1.0670, GBP/USD 1.2757, USD/JPY 162.20. WTI settled $78.34 (+2.97%) and Brent $86.18 (+3.62%), Brent's biggest one-day gain since 5 November (Fed Up Report, Closing Look). GC=F -1.61% to 3677.7; silver -1.81%; bitcoin about $43,761-44,000 (-1.1% to -2.6%), below $43,000 intraday. Asia's tech rebound: Taiex +2.1%, Kospi +0.6% after early losses, EWY +3.47%, EEM +1.96%; Europe lower - the Stoxx 600 fell a fifth straight session to its lowest close since 26 November (news log 2026-12-16-4, Strategitz, Closing Look). Brent's biggest gain since 5 November lifts the inflation impulse, and the 10-year's dominant driver in the engine regime is its own yield (oil correlation -0.309); mildly bearish for one session.",
-       false
+       true
       ],
       [
        "neu",
@@ -2425,8 +2425,8 @@
        null
       ]
      ],
-     "maturityClose": 106.375,
-     "ret": -0.002783,
+     "maturityClose": 106.171875,
+     "ret": -0.004687,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5033,8 +5033,8 @@
        null
       ]
      ],
-     "maturityClose": 3686.199951171875,
-     "ret": 0.002311,
+     "maturityClose": 3732.89990234375,
+     "ret": 0.015009,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7055,8 +7055,8 @@
        null
       ]
      ],
-     "maturityClose": 106.3219985961914,
-     "ret": -0.002215,
+     "maturityClose": 106.17900085449219,
+     "ret": -0.003557,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -9109,7 +9109,7 @@
       [
        "bull",
        "RVX (Cboe Russell 2000 Volatility Index) closed 25.87 on 15 December (FRED RVXCLS, read this run), up from 24.71; S's print was not yet published. The VIX fell 6.42% to 23.77 on S. No percentile or record is named. Equity implied volatility fell sharply on S; mildly bullish for one session.",
-       false
+       true
       ],
       [
        "neu",
@@ -9162,8 +9162,8 @@
        null
       ]
      ],
-     "maturityClose": 2640.699951171875,
-     "ret": 0.005139,
+     "maturityClose": 2685.10009765625,
+     "ret": 0.022039,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11187,8 +11187,8 @@
        null
       ]
      ],
-     "maturityClose": 26991.5,
-     "ret": 0.01574,
+     "maturityClose": 27581.0,
+     "ret": 0.037923,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
