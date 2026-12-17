@@ -7657,5 +7657,85 @@
       "time": "Pre-market",
       "vsExp": "Japan exports +11.5% vs +15.1% exp"
     }
+  },
+  {
+    "id": "2026-12-17-1-futures-surge-chips-ai-deals-micron",
+    "data": {
+      "addedAt": "2026-12-17",
+      "category": "Market",
+      "date": "2026-12-17",
+      "day": "Thu",
+      "direction": "Bullish",
+      "event": "US futures extended Wednesday's rebound, led by chips. A wave of AI deals helped: Samsung plans up to $133B of US chipmaking, and Apple and Micron signed an $8.5B memory deal. Micron reports after the close (about $62B revenue expected). Commerce Secretary Lutnick testifies to the Senate on alleged smuggling of Nvidia chips into China.",
+      "impact": "High",
+      "numbers": "Wed: S&P +1.2% (6,974), SOX +6%; pre-mkt ~8:00 ET: ES +1.3%, NQ +1.9%, YM +0.7%; NVDA +4-5%, MU +3%, ACN +7%, MRNA +26-40%, LEN -6%, MLKN -18%",
+      "order": 1,
+      "reaction": "Broad tech-led bid pre-open; megacaps +0.5% to +3%",
+      "region": "US",
+      "source": "https://www.zerohedge.com/markets/futures-surge-ai-deal-blitz-ahead-lutnick-grilling-and-micron-earnings-boe-surprises-hold",
+      "tickers": "SPY, S&P, QQQ, Nasdaq, NVDA, MU, SOX, ACN, LEN",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-17-2-jobless-claims-181k-philly-fed-misses",
+    "data": {
+      "addedAt": "2026-12-17",
+      "category": "Macro",
+      "date": "2026-12-17",
+      "day": "Thu",
+      "direction": "Mixed",
+      "event": "Initial jobless claims fell to 181K, and the four-week average dropped to 187K, the lowest since 1969, so the labor market stays tight. But the Philly Fed factory index slumped to 2.3, well below forecasts, and building permits fell 8.2% to 1.191M.",
+      "impact": "High",
+      "numbers": "Claims 181K (prior ~195K); 4-wk avg 187K; Philly Fed 2.3; permits 1.191M SAAR (-8.2%)",
+      "order": 2,
+      "reaction": "n/a (10Y ~4.94% heading into the release)",
+      "region": "US",
+      "source": "https://globaleye24.com/news/us-jobless-claims-fall-to-181k-as-housing-and-philly-fed-disappoint-5831",
+      "tickers": "SPY, S&P, TLT, 10Y, yield, Treasury, IWM, Russell, XHB",
+      "time": "Pre-market",
+      "vsExp": "Claims 181K vs 195K exp (beat); Philly Fed 2.3 vs 12.3 exp (miss); permits 1.191M vs 1.310M exp (miss)"
+    }
+  },
+  {
+    "id": "2026-12-17-3-ecb-hikes-to-2-75pct-boe-holds-5-4",
+    "data": {
+      "addedAt": "2026-12-17",
+      "category": "Rates",
+      "date": "2026-12-17",
+      "day": "Thu",
+      "direction": "Mixed",
+      "event": "The ECB raised rates 25bp to a 2.75% deposit rate, its third hike of 2026, and lifted its 2027 inflation forecast to 3.1% on the energy shock from the Iran war. The Bank of England unexpectedly held at 4%, but the 5-4 vote had four members wanting a hike, and officials flagged a possible February hike.",
+      "impact": "Medium",
+      "numbers": "ECB depo 2.50% -> 2.75% (MRO 2.90%, MLF 3.15%); 2027 HICP f'cast 3.1% (from 2.5%); BoE 4.00% hold, 5-4 vote; German 2Y +6bp to 2.97%; UK 10Y ~5.0%",
+      "order": 3,
+      "reaction": "EUR/USD ~1.07 (+0.3%); GBP -0.1% to 1.2747; Bloomberg dollar index -0.3%",
+      "region": "Europe",
+      "source": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/",
+      "tickers": "DXY, USD, dollar, FXE, EUR, GBP",
+      "time": "Pre-market",
+      "vsExp": "ECB hike in line; BoE hold vs hike expected (surprise)"
+    }
+  },
+  {
+    "id": "2026-12-17-4-oil-gold-yields-up-nikkei-jumps-3pct",
+    "data": {
+      "addedAt": "2026-12-17",
+      "category": "Energy",
+      "date": "2026-12-17",
+      "day": "Thu",
+      "direction": "Mixed",
+      "event": "Oil, gold and yields all rose as the dollar slipped. Asia rallied on tech: the Nikkei jumped 3% (SoftBank +11%) and the Taiex rose as much as 4.2%. Japan's 10Y yield climbed about 10bp to 2.64%.",
+      "impact": "Medium",
+      "numbers": "WTI +1.9% ~$79.82; Brent +1.4% $87.41; gold +0.7% $3,682; silver +2% $43.31; US 10Y 4.94% (+4bp), 2Y 4.74%; BTC +2.8% >$45K; Nikkei +3% (59,766); Kospi +2.3%; Hang Seng -0.4%; Stoxx 600 +0.7%",
+      "order": 4,
+      "reaction": "Yields higher even with the risk-on tone",
+      "region": "Global",
+      "source": "https://www.zerohedge.com/markets/futures-surge-ai-deal-blitz-ahead-lutnick-grilling-and-micron-earnings-boe-surprises-hold",
+      "tickers": "USO, WTI, Brent, GLD, gold, TLT, 10Y, yield, Treasury, EWJ, Nikkei, Kospi",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
   }
 ]
