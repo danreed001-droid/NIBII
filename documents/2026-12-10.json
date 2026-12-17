@@ -473,13 +473,12 @@
        null
       ]
      ],
-     "maturityClose": 7251.5,
-     "ret": 0.032977,
+     "maturityClose": 7247.5,
+     "ret": 0.032407,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against ES=F",
-     "provisional": true
+     "settlementNote": "graded against ES=F"
     },
     {
      "h": 10,
@@ -2517,8 +2516,7 @@
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ZN=F",
-     "provisional": true
+     "settlementNote": "graded against ZN=F"
     },
     {
      "h": 10,
@@ -5108,13 +5106,12 @@
        false
       ]
      ],
-     "maturityClose": 3713.800048828125,
-     "ret": 0.011907,
+     "maturityClose": 3714.199951171875,
+     "ret": 0.012016,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against GC=F",
-     "provisional": true
+     "settlementNote": "graded against GC=F"
     },
     {
      "h": 10,
@@ -7125,7 +7122,7 @@
       [
        "bull",
        "The computed weekly read (structure.weekly): weekly UPTREND - last labeled swings: HL 98.56 (2026-08-17), HL 98.6 (2026-09-08), HH 102.95 (2026-10-12), HL 101.1 (2026-11-02). The sequence points up over this horizon. Close 105.61 is +2.63% vs the 50-day and +5.11% vs the 200-day; RSI 72.71.",
-       true
+       false
       ],
       [
        "neu",
@@ -7150,7 +7147,7 @@
       [
        "bull",
        "The Fed hiked 25bp to 4.00-4.25% on Wednesday 9 December (12-0) with a dot plot showing two more hikes in 2027 (federalreserve.gov; news log 2026-12-10-3). After November CPI on S, futures priced about an 80% chance of another hike in January (Vista); Polymarket's January-hike odds rose to 71% from 67% (Tokenpost). A Fed still hiking into 2027 while Japanese yields fall (Political.org: JGB yields at a near-six-month low) widens the rate advantage; supportive.",
-       true
+       false
       ],
       [
        "neu",
@@ -7185,16 +7182,15 @@
       [
        "bull",
        "Weekly structure is uptrend - last labeled swings: HL/HL/HH/HL.",
-       true
+       false
       ]
      ],
-     "maturityClose": 106.06500244140625,
-     "ret": 0.004308,
+     "maturityClose": 106.052001953125,
+     "ret": 0.004185,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against DX-Y.NYB",
-     "provisional": true
+     "settlementNote": "graded against DX-Y.NYB"
     },
     {
      "h": 10,
@@ -9303,13 +9299,12 @@
        null
       ]
      ],
-     "maturityClose": 2688.0,
-     "ret": 0.01668,
+     "maturityClose": 2688.5,
+     "ret": 0.016869,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against RTY=F",
-     "provisional": true
+     "settlementNote": "graded against RTY=F"
     },
     {
      "h": 10,
@@ -11304,13 +11299,12 @@
        null
       ]
      ],
-     "maturityClose": 27554.25,
-     "ret": 0.068491,
+     "maturityClose": 27545.25,
+     "ret": 0.068142,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against NQ=F",
-     "provisional": true
+     "settlementNote": "graded against NQ=F"
     },
     {
      "h": 10,
