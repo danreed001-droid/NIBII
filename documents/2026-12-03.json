@@ -566,8 +566,8 @@
        null
       ]
      ],
-     "maturityClose": 7073.0,
-     "ret": -0.046187,
+     "maturityClose": 7124.75,
+     "ret": -0.039208,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -2643,8 +2643,8 @@
        null
       ]
      ],
-     "maturityClose": 106.53125,
-     "ret": 0.008431,
+     "maturityClose": 106.421875,
+     "ret": 0.007395,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5219,8 +5219,8 @@
        false
       ]
      ],
-     "maturityClose": 3699.300048828125,
-     "ret": -0.018987,
+     "maturityClose": 3703.699951171875,
+     "ret": -0.017821,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -7273,8 +7273,8 @@
        true
       ]
      ],
-     "maturityClose": 106.49700164794922,
-     "ret": 0.013871,
+     "maturityClose": 106.26000213623047,
+     "ret": 0.011615,
      "correct": false,
      "shadowCorrect": true,
      "preReversionCorrect": true,
@@ -9351,8 +9351,8 @@
        null
       ]
      ],
-     "maturityClose": 2631.199951171875,
-     "ret": -0.05441,
+     "maturityClose": 2646.300048828125,
+     "ret": -0.048983,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11316,12 +11316,12 @@
       [
        "bear",
        "Treasury closes for S disagree on the sign but agree the move was small: CappNotes has the 2-year unchanged at 4.86%, the 10-year +1bp to 5.08% and the 30-year unchanged at 5.42%; The Weekend Spread has the 10-year at 5.059% (-1.7bp), the 2-year 4.852% and the 30-year 5.403%. Either way the 10-year closed above 5% for a third straight session, after a pre-market haven dip to about 5.03% (news log 2026-12-03-2) was not held.",
-       true
+       false
       ],
       [
        "bear",
        "CME FedWatch (via CNBC, S) still puts a 25bp hike on 9 December at 91.5% and a 50bp hike at 8.5%, unchanged from the previous board; the decision and guidance are inside this window.",
-       true
+       false
       ],
       [
        "neu",
@@ -11341,12 +11341,12 @@
       [
        "bear",
        "Inside the ten-session window (matures 17 December), all scheduled at or before S: November payrolls on 4 December (consensus about +86,000 to +90,000, unemployment 4.1%), UMich sentiment 4 December, the 3-year auction 7 December, the 10-year reopening and SPCX lockup expiry 8 December, and the FOMC decision 9 December; beyond it, the Russell reconstitution after the close on 11 December and the Senate Banking Committee's authorised subpoena for Commerce Secretary Lutnick dated 17 December.",
-       true
+       false
       ],
       [
        "bear",
        "This window matures 17 December, the thirteenth trading day of December - still short of the 15th-to-17th-day zone where StoneX (1 December) and Nationwide place the month's gains (carried from the previous board, not re-verified on S). The favourable whole-month statistics mostly describe days after this window.",
-       true
+       false
       ],
       [
        "neu",
@@ -11359,8 +11359,8 @@
        null
       ]
      ],
-     "maturityClose": 26799.25,
-     "ret": -0.030996,
+     "maturityClose": 27041.5,
+     "ret": -0.022237,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
