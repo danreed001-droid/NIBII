@@ -313,62 +313,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LH 7010.25 (2026-12-16 00:00), HH 7017.75 (2026-12-16 04:00), HL 6948.75 (2026-12-16 11:00), HH 7058.5 (2026-12-16 13:00). A higher high at 7017.75 overnight, a higher low at 6948.75 in the morning and a higher high at 7058.5 in the afternoon on S, after a lower high at midnight; the engine still classes the sequence choppy, so neutral (category 13 carries the same read at weight 3)."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LH 7010.25 (2026-12-16 00:00), HH 7017.75 (2026-12-16 04:00), HL 6948.75 (2026-12-16 11:00), HH 7058.5 (2026-12-16 13:00). A higher high at 7017.75 overnight, a higher low at 6948.75 in the morning and a higher high at 7058.5 in the afternoon on S, after a lower high at midnight; the engine still classes the sequence choppy, so neutral (category 13 carries the same read at weight 3).",
+       null
       ],
       [
        "neu",
-       "Breadth on S was positive but narrow: S&P 500 advancers 301 vs 199 decliners (Closing Look); Swingfolio's large-cap tally 146 up / 104 down; NYSE 945/871 and Nasdaq 1,556/1,523 - roughly even - with 593 new 52-week lows against 34 new highs across all exchanges and only 23.9% of stocks above their 50-day average (Fed Up Report, S). Equal-weight RSP (+0.73%) lagged the cap-weighted S&P 500 (+1.17%), and semiconductors alone added about 53bp of the S&P's 117bp gain (Swingfolio coverage via search). A positive day that was led by one industry and left new lows far ahead of new highs; neutral for one session."
+       "Breadth on S was positive but narrow: S&P 500 advancers 301 vs 199 decliners (Closing Look); Swingfolio's large-cap tally 146 up / 104 down; NYSE 945/871 and Nasdaq 1,556/1,523 - roughly even - with 593 new 52-week lows against 34 new highs across all exchanges and only 23.9% of stocks above their 50-day average (Fed Up Report, S). Equal-weight RSP (+0.73%) lagged the cap-weighted S&P 500 (+1.17%), and semiconductors alone added about 53bp of the S&P's 117bp gain (Swingfolio coverage via search). A positive day that was led by one industry and left new lows far ahead of new highs; neutral for one session.",
+       null
       ],
       [
        "bull",
-       "The VIX closed 23.77 (engine ^VIX, dated S; Swingfolio -6.42%), down from 25.40 on Tuesday, ending a three-session rise. No source ranks it as a percentile or record, so volRegime stays 0. A drop of that size after a three-day rise points to hedges being lifted; mildly bullish for one session."
+       "The VIX closed 23.77 (engine ^VIX, dated S; Swingfolio -6.42%), down from 25.40 on Tuesday, ending a three-session rise. No source ranks it as a percentile or record, so volRegime stays 0. A drop of that size after a three-day rise points to hedges being lifted; mildly bullish for one session.",
+       true
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.91% on 15 December, +6bp on the day and +36bp from 3.55% on 4 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. The Fed Up Report (S) has the BBB spread at 1.28% on 15 December, up from 1.26%. Strategitz (S) cites MUFG: hyperscaler CDS stress has risen to its highest since at least 2022, and Apollo: AI-linked 5-year CDS led by Oracle and CoreWeave widened (no spread values given). S's own spread is unknown and the latest daily move (+6bp) came before S's rebound; neutral for one session."
+       "ICE BofA US high-yield OAS was 3.91% on 15 December, +6bp on the day and +36bp from 3.55% on 4 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. The Fed Up Report (S) has the BBB spread at 1.28% on 15 December, up from 1.26%. Strategitz (S) cites MUFG: hyperscaler CDS stress has risen to its highest since at least 2022, and Apollo: AI-linked 5-year CDS led by Oracle and CoreWeave widened (no spread values given). S's own spread is unknown and the latest daily move (+6bp) came before S's rebound; neutral for one session.",
+       null
       ],
       [
        "neu",
-       "Treasuries sold off on S: 2-year 4.71% (+4bp), 5-year 4.73% (+7bp), 10-year 4.90% (+6bp), 30-year 5.30% (+6bp) (Strategitz, S; the Fed Up Report has the 10-year at 4.895% near 3pm, intraday high 4.911%); TLT -0.84%. ZN=F fell to 106.671875 from 107.1875 (-0.48%, engine fetch). ES=F's 21-session correlation with the 10-year yield is +0.556 (engine driver regime: stocks have tended to rise with yields), so the yield rise on a risk-on day is not by itself a headwind. Neutral."
+       "Treasuries sold off on S: 2-year 4.71% (+4bp), 5-year 4.73% (+7bp), 10-year 4.90% (+6bp), 30-year 5.30% (+6bp) (Strategitz, S; the Fed Up Report has the 10-year at 4.895% near 3pm, intraday high 4.911%); TLT -0.84%. ZN=F fell to 106.671875 from 107.1875 (-0.48%, engine fetch). ES=F's 21-session correlation with the 10-year yield is +0.556 (engine driver regime: stocks have tended to rise with yields), so the yield rise on a risk-on day is not by itself a headwind. Neutral.",
+       null
       ],
       [
        "bear",
-       "Fed Governor Bowman said on S that inflation 'remains elevated and more persistent than I expected' and that policy 'is not on a preset course' (Fed Up Report, S). CME FedWatch priced a 25bp January hike at 82.7%, up from 74.1% a week earlier (Closing Look, S); Reuters reported Goldman Sachs moved its call for the cycle's final hike up to January (via Fed Up Report, S). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3); New York Fed President Williams said on 15 December further 2027 tightening is likely. A firming January hike price and a hawkish governor cap the rebound; bearish."
+       "Fed Governor Bowman said on S that inflation 'remains elevated and more persistent than I expected' and that policy 'is not on a preset course' (Fed Up Report, S). CME FedWatch priced a 25bp January hike at 82.7%, up from 74.1% a week earlier (Closing Look, S); Reuters reported Goldman Sachs moved its call for the cycle's final hike up to January (via Fed Up Report, S). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3); New York Fed President Williams said on 15 December further 2027 tightening is likely. A firming January hike price and a hawkish governor cap the rebound; bearish.",
+       false
       ],
       [
        "neu",
-       "BofA's December fund manager survey (via Strategitz, 15 December): average cash 3.5%, below the 4% level that triggers BofA's contrarian 'Sell' signal; long US dollar overtook long global semiconductors as the most crowded trade (Strategitz, S). HSBC's news-based AI sentiment index is about -80, its lowest since at least 2022 (Strategitz, S). AAII's 10 December release (the latest before S): bulls 41.5%, bears 35.8%. Sell-signal cash levels and record-poor AI news sentiment pull in opposite directions; neutral for one session."
+       "BofA's December fund manager survey (via Strategitz, 15 December): average cash 3.5%, below the 4% level that triggers BofA's contrarian 'Sell' signal; long US dollar overtook long global semiconductors as the most crowded trade (Strategitz, S). HSBC's news-based AI sentiment index is about -80, its lowest since at least 2022 (Strategitz, S). AAII's 10 December release (the latest before S): bulls 41.5%, bears 35.8%. Sell-signal cash levels and record-poor AI news sentiment pull in opposite directions; neutral for one session.",
+       null
       ],
       [
        "neu",
-       "Isabelnet (via Strategitz, 15 December) puts CTA equity allocation at the 32nd percentile as of 10 December - not stretched. Goldman Sachs Prime Brokerage (published 8 December, carried a fifth board) had overall net leverage at the 8th percentile of the past year. Against that, US equity ETFs took in about $41bn in the week ended 11 December while inverse ETFs lost $327m (Closing Look, S). Friday 18 December is triple-witching expiry. Mixed for one session; neutral."
+       "Isabelnet (via Strategitz, 15 December) puts CTA equity allocation at the 32nd percentile as of 10 December - not stretched. Goldman Sachs Prime Brokerage (published 8 December, carried a fifth board) had overall net leverage at the 8th percentile of the past year. Against that, US equity ETFs took in about $41bn in the week ended 11 December while inverse ETFs lost $327m (Closing Look, S). Friday 18 December is triple-witching expiry. Mixed for one session; neutral.",
+       null
       ],
       [
        "neu",
-       "Micron reports after Thursday's close, having risen 7.87% to $801.79 on S; AMD +9.30%. After S's close Lennar fell about 7% in extended trading and MillerKnoll more than 17% (Swingfolio, S); Jabil posted its best day since 2008 (Closing Look, S). Micron is a two-sided binary after a 7.9% run-up into the print; neutral for one session."
+       "Micron reports after Thursday's close, having risen 7.87% to $801.79 on S; AMD +9.30%. After S's close Lennar fell about 7% in extended trading and MillerKnoll more than 17% (Swingfolio, S); Jabil posted its best day since 2008 (Closing Look, S). Micron is a two-sided binary after a 7.9% run-up into the print; neutral for one session.",
+       null
       ],
       [
        "neu",
-       "Data on S: November retail sales flat as gas-station sales fell 5.3%, but the control group rose 0.7% (about 0.4% expected) and October was revised up (news log 2026-12-16-1); S&P Global's December flash composite PMI fell to 51.3 from 53.7 (54.2 expected), a nine-month low, with services 51.7 (54.4 expected), manufacturing 52.2 (54.0 expected), factory output 49.2 - the first contraction since May 2025 - and input prices 62.1 (Kitco, StockAnalysis, Fed Up Report, S); NAHB homebuilder index 24 from 25, its lowest since April 2012 (Closing Look, S). Ahead, from sources dated at or before S: Thursday 17 December - jobless claims, Philly Fed, housing starts, the ECB and BoE decisions, Commerce Secretary Lutnick's Senate testimony and Micron after the close; Friday 18 December - the BoJ decision (about 97% priced for a hike to 1.50%, Fed Up Report) and the year's last triple-witching expiry; the US-China tariff truce expires 10 January with no extension announced (Swingfolio, S). Horizons mature 17 December, 23 December and 31 December (closed 25 December). Thursday's claims and Philly Fed can move the index either way; neutral."
+       "Data on S: November retail sales flat as gas-station sales fell 5.3%, but the control group rose 0.7% (about 0.4% expected) and October was revised up (news log 2026-12-16-1); S&P Global's December flash composite PMI fell to 51.3 from 53.7 (54.2 expected), a nine-month low, with services 51.7 (54.4 expected), manufacturing 52.2 (54.0 expected), factory output 49.2 - the first contraction since May 2025 - and input prices 62.1 (Kitco, StockAnalysis, Fed Up Report, S); NAHB homebuilder index 24 from 25, its lowest since April 2012 (Closing Look, S). Ahead, from sources dated at or before S: Thursday 17 December - jobless claims, Philly Fed, housing starts, the ECB and BoE decisions, Commerce Secretary Lutnick's Senate testimony and Micron after the close; Friday 18 December - the BoJ decision (about 97% priced for a hike to 1.50%, Fed Up Report) and the year's last triple-witching expiry; the US-China tariff truce expires 10 January with no extension announced (Swingfolio, S). Horizons mature 17 December, 23 December and 31 December (closed 25 December). Thursday's claims and Philly Fed can move the index either way; neutral.",
+       null
       ],
       [
        "neu",
-       "StoneX's note dated 1 December puts the strongest S&P futures December gains from around the 17th trading day (carried from earlier boards, not re-verified on S). S is December's 12th session. The one-session window (17 December, the 13th session) falls before that stretch; neutral."
+       "StoneX's note dated 1 December puts the strongest S&P futures December gains from around the 17th trading day (carried from earlier boards, not re-verified on S). S is December's 12th session. The one-session window (17 December, the 13th session) falls before that stretch; neutral.",
+       null
       ],
       [
        "neu",
-       "Cross-asset on S: DXY +0.82% to 106.59, intraday 106.62, its highest since March 2025 (Closing Look); EUR/USD -0.96% to 1.0670, GBP/USD 1.2757, USD/JPY 162.20. WTI settled $78.34 (+2.97%) and Brent $86.18 (+3.62%), Brent's biggest one-day gain since 5 November (Fed Up Report, Closing Look). GC=F -1.61% to 3677.7; silver -1.81%; bitcoin about $43,761-44,000 (-1.1% to -2.6%), below $43,000 intraday. Asia's tech rebound: Taiex +2.1%, Kospi +0.6% after early losses, EWY +3.47%, EEM +1.96%; Europe lower - the Stoxx 600 fell a fifth straight session to its lowest close since 26 November (news log 2026-12-16-4, Strategitz, Closing Look). Asia's chip rebound helps, but a 3-4% oil jump and a 21-month dollar high tighten conditions; neutral."
+       "Cross-asset on S: DXY +0.82% to 106.59, intraday 106.62, its highest since March 2025 (Closing Look); EUR/USD -0.96% to 1.0670, GBP/USD 1.2757, USD/JPY 162.20. WTI settled $78.34 (+2.97%) and Brent $86.18 (+3.62%), Brent's biggest one-day gain since 5 November (Fed Up Report, Closing Look). GC=F -1.61% to 3677.7; silver -1.81%; bitcoin about $43,761-44,000 (-1.1% to -2.6%), below $43,000 intraday. Asia's tech rebound: Taiex +2.1%, Kospi +0.6% after early losses, EWY +3.47%, EEM +1.96%; Europe lower - the Stoxx 600 fell a fifth straight session to its lowest close since 26 November (news log 2026-12-16-4, Strategitz, Closing Look). Asia's chip rebound helps, but a 3-4% oil jump and a 21-month dollar high tighten conditions; neutral.",
+       null
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 7116.5,
+     "ret": 0.010328,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against ES=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -2346,62 +2361,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HL 106.953 (2026-12-16 00:00), LH 107.141 (2026-12-16 03:00), LH 107.094 (2026-12-16 09:00), LL 106.641 (2026-12-16 12:00). Lower highs at 107.141 and 107.094 and a lower low at 106.641 through S's session, after a higher low at midnight; leaning lower, but the engine classes it choppy, so neutral."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HL 106.953 (2026-12-16 00:00), LH 107.141 (2026-12-16 03:00), LH 107.094 (2026-12-16 09:00), LL 106.641 (2026-12-16 12:00). Lower highs at 107.141 and 107.094 and a lower low at 106.641 through S's session, after a higher low at midnight; leaning lower, but the engine classes it choppy, so neutral.",
+       null
       ],
       [
        "neu",
-       "Equity breadth gives no clean read for Treasuries (S&P advancers 301 vs 199 on S, Closing Look). Neutral."
+       "Equity breadth gives no clean read for Treasuries (S&P advancers 301 vs 199 on S, Closing Look). Neutral.",
+       null
       ],
       [
        "neu",
-       "The VIX closed 23.77 (engine ^VIX, dated S; Swingfolio -6.42%), down from 25.40 on Tuesday, ending a three-session rise. No source ranks it as a percentile or record, so volRegime stays 0. TLT 30-day implied volatility was 11.2% on S, down from 13.2% on 17 November (OptionCharts, S); no IV rank or percentile is shown. No MOVE print for S was obtained. Lower equity volatility removes some haven demand, but rate volatility is calm; neutral."
+       "The VIX closed 23.77 (engine ^VIX, dated S; Swingfolio -6.42%), down from 25.40 on Tuesday, ending a three-session rise. No source ranks it as a percentile or record, so volRegime stays 0. TLT 30-day implied volatility was 11.2% on S, down from 13.2% on 17 November (OptionCharts, S); no IV rank or percentile is shown. No MOVE print for S was obtained. Lower equity volatility removes some haven demand, but rate volatility is calm; neutral.",
+       null
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.91% on 15 December, +6bp on the day and +36bp from 3.55% on 4 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. The Fed Up Report (S) has the BBB spread at 1.28% on 15 December, up from 1.26%. Strategitz (S) cites MUFG: hyperscaler CDS stress has risen to its highest since at least 2022, and Apollo: AI-linked 5-year CDS led by Oracle and CoreWeave widened (no spread values given). Neutral for one session."
+       "ICE BofA US high-yield OAS was 3.91% on 15 December, +6bp on the day and +36bp from 3.55% on 4 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. The Fed Up Report (S) has the BBB spread at 1.28% on 15 December, up from 1.26%. Strategitz (S) cites MUFG: hyperscaler CDS stress has risen to its highest since at least 2022, and Apollo: AI-linked 5-year CDS led by Oracle and CoreWeave widened (no spread values given). Neutral for one session.",
+       null
       ],
       [
        "bear",
-       "Treasuries sold off on S: 2-year 4.71% (+4bp), 5-year 4.73% (+7bp), 10-year 4.90% (+6bp), 30-year 5.30% (+6bp) (Strategitz, S; the Fed Up Report has the 10-year at 4.895% near 3pm, intraday high 4.911%); TLT -0.84%. ZN=F fell to 106.671875 from 107.1875 (-0.48%, engine fetch). Yields rose across the curve on S and the 10-year touched 4.911% intraday; bearish for one session."
+       "Treasuries sold off on S: 2-year 4.71% (+4bp), 5-year 4.73% (+7bp), 10-year 4.90% (+6bp), 30-year 5.30% (+6bp) (Strategitz, S; the Fed Up Report has the 10-year at 4.895% near 3pm, intraday high 4.911%); TLT -0.84%. ZN=F fell to 106.671875 from 107.1875 (-0.48%, engine fetch). Yields rose across the curve on S and the 10-year touched 4.911% intraday; bearish for one session.",
+       false
       ],
       [
        "bear",
-       "Fed Governor Bowman said on S that inflation 'remains elevated and more persistent than I expected' and that policy 'is not on a preset course' (Fed Up Report, S). CME FedWatch priced a 25bp January hike at 82.7%, up from 74.1% a week earlier (Closing Look, S); Reuters reported Goldman Sachs moved its call for the cycle's final hike up to January (via Fed Up Report, S). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3); New York Fed President Williams said on 15 December further 2027 tightening is likely. An 82.7% January hike price and a hawkish governor keep pressure on the note; bearish."
+       "Fed Governor Bowman said on S that inflation 'remains elevated and more persistent than I expected' and that policy 'is not on a preset course' (Fed Up Report, S). CME FedWatch priced a 25bp January hike at 82.7%, up from 74.1% a week earlier (Closing Look, S); Reuters reported Goldman Sachs moved its call for the cycle's final hike up to January (via Fed Up Report, S). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3); New York Fed President Williams said on 15 December further 2027 tightening is likely. An 82.7% January hike price and a hawkish governor keep pressure on the note; bearish.",
+       false
       ],
       [
        "neu",
-       "No dated Treasury sentiment survey or percentile was obtainable. Neutral."
+       "No dated Treasury sentiment survey or percentile was obtainable. Neutral.",
+       null
       ],
       [
        "neu",
-       "Strategitz (S), citing Bloomberg and Deutsche Bank data, puts CTA bond exposure at the 18th percentile historically as of 10 December - light, though not at a documented extreme. Neutral for one session."
+       "Strategitz (S), citing Bloomberg and Deutsche Bank data, puts CTA bond exposure at the 18th percentile historically as of 10 December - light, though not at a documented extreme. Neutral for one session.",
+       null
       ],
       [
        "neu",
-       "No earnings catalyst bears on Treasuries in the window. Neutral."
+       "No earnings catalyst bears on Treasuries in the window. Neutral.",
+       null
       ],
       [
        "neu",
-       "Data on S: November retail sales flat as gas-station sales fell 5.3%, but the control group rose 0.7% (about 0.4% expected) and October was revised up (news log 2026-12-16-1); S&P Global's December flash composite PMI fell to 51.3 from 53.7 (54.2 expected), a nine-month low, with services 51.7 (54.4 expected), manufacturing 52.2 (54.0 expected), factory output 49.2 - the first contraction since May 2025 - and input prices 62.1 (Kitco, StockAnalysis, Fed Up Report, S); NAHB homebuilder index 24 from 25, its lowest since April 2012 (Closing Look, S). Ahead, from sources dated at or before S: Thursday 17 December - jobless claims, Philly Fed, housing starts, the ECB and BoE decisions, Commerce Secretary Lutnick's Senate testimony and Micron after the close; Friday 18 December - the BoJ decision (about 97% priced for a hike to 1.50%, Fed Up Report) and the year's last triple-witching expiry; the US-China tariff truce expires 10 January with no extension announced (Swingfolio, S). Horizons mature 17 December, 23 December and 31 December (closed 25 December). A weak PMI against a strong control group nets out; Thursday's claims can move yields either way; neutral."
+       "Data on S: November retail sales flat as gas-station sales fell 5.3%, but the control group rose 0.7% (about 0.4% expected) and October was revised up (news log 2026-12-16-1); S&P Global's December flash composite PMI fell to 51.3 from 53.7 (54.2 expected), a nine-month low, with services 51.7 (54.4 expected), manufacturing 52.2 (54.0 expected), factory output 49.2 - the first contraction since May 2025 - and input prices 62.1 (Kitco, StockAnalysis, Fed Up Report, S); NAHB homebuilder index 24 from 25, its lowest since April 2012 (Closing Look, S). Ahead, from sources dated at or before S: Thursday 17 December - jobless claims, Philly Fed, housing starts, the ECB and BoE decisions, Commerce Secretary Lutnick's Senate testimony and Micron after the close; Friday 18 December - the BoJ decision (about 97% priced for a hike to 1.50%, Fed Up Report) and the year's last triple-witching expiry; the US-China tariff truce expires 10 January with no extension announced (Swingfolio, S). Horizons mature 17 December, 23 December and 31 December (closed 25 December). A weak PMI against a strong control group nets out; Thursday's claims can move yields either way; neutral.",
+       null
       ],
       [
        "neu",
-       "No Treasury or rates seasonal statistic covering December was obtainable. Neutral."
+       "No Treasury or rates seasonal statistic covering December was obtainable. Neutral.",
+       null
       ],
       [
        "bear",
-       "Cross-asset on S: DXY +0.82% to 106.59, intraday 106.62, its highest since March 2025 (Closing Look); EUR/USD -0.96% to 1.0670, GBP/USD 1.2757, USD/JPY 162.20. WTI settled $78.34 (+2.97%) and Brent $86.18 (+3.62%), Brent's biggest one-day gain since 5 November (Fed Up Report, Closing Look). GC=F -1.61% to 3677.7; silver -1.81%; bitcoin about $43,761-44,000 (-1.1% to -2.6%), below $43,000 intraday. Asia's tech rebound: Taiex +2.1%, Kospi +0.6% after early losses, EWY +3.47%, EEM +1.96%; Europe lower - the Stoxx 600 fell a fifth straight session to its lowest close since 26 November (news log 2026-12-16-4, Strategitz, Closing Look). Brent's biggest gain since 5 November lifts the inflation impulse, and the 10-year's dominant driver in the engine regime is its own yield (oil correlation -0.309); mildly bearish for one session."
+       "Cross-asset on S: DXY +0.82% to 106.59, intraday 106.62, its highest since March 2025 (Closing Look); EUR/USD -0.96% to 1.0670, GBP/USD 1.2757, USD/JPY 162.20. WTI settled $78.34 (+2.97%) and Brent $86.18 (+3.62%), Brent's biggest one-day gain since 5 November (Fed Up Report, Closing Look). GC=F -1.61% to 3677.7; silver -1.81%; bitcoin about $43,761-44,000 (-1.1% to -2.6%), below $43,000 intraday. Asia's tech rebound: Taiex +2.1%, Kospi +0.6% after early losses, EWY +3.47%, EEM +1.96%; Europe lower - the Stoxx 600 fell a fifth straight session to its lowest close since 26 November (news log 2026-12-16-4, Strategitz, Closing Look). Brent's biggest gain since 5 November lifts the inflation impulse, and the 10-year's dominant driver in the engine regime is its own yield (oil correlation -0.309); mildly bearish for one session.",
+       false
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 106.375,
+     "ret": -0.002783,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against ZN=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -4939,62 +4969,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HL 3693 (2026-12-15 09:00), HH 3748.2 (2026-12-15 13:00), LL 3690.5 (2026-12-15 21:00), LL 3632.7 (2026-12-16 11:00). Two successive lower lows (3690.5 overnight, 3632.7 at 11:00 on S) after Tuesday's higher high at 3748.2; leaning lower, but the engine classes it choppy, so neutral."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HL 3693 (2026-12-15 09:00), HH 3748.2 (2026-12-15 13:00), LL 3690.5 (2026-12-15 21:00), LL 3632.7 (2026-12-16 11:00). Two successive lower lows (3690.5 overnight, 3632.7 at 11:00 on S) after Tuesday's higher high at 3748.2; leaning lower, but the engine classes it choppy, so neutral.",
+       null
       ],
       [
        "neu",
-       "Equity breadth does not bear directly on gold. Neutral."
+       "Equity breadth does not bear directly on gold. Neutral.",
+       null
       ],
       [
        "neu",
-       "The GVZ closed 29.34 (engine ^GVZ, dated S), down from 30.58. No percentile or record is named. Neutral."
+       "The GVZ closed 29.34 (engine ^GVZ, dated S), down from 30.58. No percentile or record is named. Neutral.",
+       null
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.91% on 15 December, +6bp on the day and +36bp from 3.55% on 4 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. The Fed Up Report (S) has the BBB spread at 1.28% on 15 December, up from 1.26%. Strategitz (S) cites MUFG: hyperscaler CDS stress has risen to its highest since at least 2022, and Apollo: AI-linked 5-year CDS led by Oracle and CoreWeave widened (no spread values given). No clear transmission to gold; neutral."
+       "ICE BofA US high-yield OAS was 3.91% on 15 December, +6bp on the day and +36bp from 3.55% on 4 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. The Fed Up Report (S) has the BBB spread at 1.28% on 15 December, up from 1.26%. Strategitz (S) cites MUFG: hyperscaler CDS stress has risen to its highest since at least 2022, and Apollo: AI-linked 5-year CDS led by Oracle and CoreWeave widened (no spread values given). No clear transmission to gold; neutral.",
+       null
       ],
       [
        "neu",
-       "Treasuries sold off on S: 2-year 4.71% (+4bp), 5-year 4.73% (+7bp), 10-year 4.90% (+6bp), 30-year 5.30% (+6bp) (Strategitz, S; the Fed Up Report has the 10-year at 4.895% near 3pm, intraday high 4.911%); TLT -0.84%. ZN=F fell to 106.671875 from 107.1875 (-0.48%, engine fetch). Gold's 21-session correlation with the 10-year yield is +0.392 (engine driver regime), so the usual higher-yields-hurt-gold link is not holding; neutral."
+       "Treasuries sold off on S: 2-year 4.71% (+4bp), 5-year 4.73% (+7bp), 10-year 4.90% (+6bp), 30-year 5.30% (+6bp) (Strategitz, S; the Fed Up Report has the 10-year at 4.895% near 3pm, intraday high 4.911%); TLT -0.84%. ZN=F fell to 106.671875 from 107.1875 (-0.48%, engine fetch). Gold's 21-session correlation with the 10-year yield is +0.392 (engine driver regime), so the usual higher-yields-hurt-gold link is not holding; neutral.",
+       null
       ],
       [
        "bear",
-       "Fed Governor Bowman said on S that inflation 'remains elevated and more persistent than I expected' and that policy 'is not on a preset course' (Fed Up Report, S). CME FedWatch priced a 25bp January hike at 82.7%, up from 74.1% a week earlier (Closing Look, S); Reuters reported Goldman Sachs moved its call for the cycle's final hike up to January (via Fed Up Report, S). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3); New York Fed President Williams said on 15 December further 2027 tightening is likely. The firming hike path is a headwind; bearish."
+       "Fed Governor Bowman said on S that inflation 'remains elevated and more persistent than I expected' and that policy 'is not on a preset course' (Fed Up Report, S). CME FedWatch priced a 25bp January hike at 82.7%, up from 74.1% a week earlier (Closing Look, S); Reuters reported Goldman Sachs moved its call for the cycle's final hike up to January (via Fed Up Report, S). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3); New York Fed President Williams said on 15 December further 2027 tightening is likely. The firming hike path is a headwind; bearish.",
+       false
       ],
       [
        "neu",
-       "No dated gold sentiment percentile was obtainable. Neutral."
+       "No dated gold sentiment percentile was obtainable. Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated gold ETF-flow, CFTC or central-bank purchase figure for S was obtained. Neutral."
+       "No dated gold ETF-flow, CFTC or central-bank purchase figure for S was obtained. Neutral.",
+       null
       ],
       [
        "neu",
-       "No earnings catalyst bears on gold. Neutral."
+       "No earnings catalyst bears on gold. Neutral.",
+       null
       ],
       [
        "neu",
-       "Data on S: November retail sales flat as gas-station sales fell 5.3%, but the control group rose 0.7% (about 0.4% expected) and October was revised up (news log 2026-12-16-1); S&P Global's December flash composite PMI fell to 51.3 from 53.7 (54.2 expected), a nine-month low, with services 51.7 (54.4 expected), manufacturing 52.2 (54.0 expected), factory output 49.2 - the first contraction since May 2025 - and input prices 62.1 (Kitco, StockAnalysis, Fed Up Report, S); NAHB homebuilder index 24 from 25, its lowest since April 2012 (Closing Look, S). Ahead, from sources dated at or before S: Thursday 17 December - jobless claims, Philly Fed, housing starts, the ECB and BoE decisions, Commerce Secretary Lutnick's Senate testimony and Micron after the close; Friday 18 December - the BoJ decision (about 97% priced for a hike to 1.50%, Fed Up Report) and the year's last triple-witching expiry; the US-China tariff truce expires 10 January with no extension announced (Swingfolio, S). Horizons mature 17 December, 23 December and 31 December (closed 25 December). Neutral."
+       "Data on S: November retail sales flat as gas-station sales fell 5.3%, but the control group rose 0.7% (about 0.4% expected) and October was revised up (news log 2026-12-16-1); S&P Global's December flash composite PMI fell to 51.3 from 53.7 (54.2 expected), a nine-month low, with services 51.7 (54.4 expected), manufacturing 52.2 (54.0 expected), factory output 49.2 - the first contraction since May 2025 - and input prices 62.1 (Kitco, StockAnalysis, Fed Up Report, S); NAHB homebuilder index 24 from 25, its lowest since April 2012 (Closing Look, S). Ahead, from sources dated at or before S: Thursday 17 December - jobless claims, Philly Fed, housing starts, the ECB and BoE decisions, Commerce Secretary Lutnick's Senate testimony and Micron after the close; Friday 18 December - the BoJ decision (about 97% priced for a hike to 1.50%, Fed Up Report) and the year's last triple-witching expiry; the US-China tariff truce expires 10 January with no extension announced (Swingfolio, S). Horizons mature 17 December, 23 December and 31 December (closed 25 December). Neutral.",
+       null
       ],
       [
        "neu",
-       "No dated gold seasonal statistic covering December was obtainable. Neutral."
+       "No dated gold seasonal statistic covering December was obtainable. Neutral.",
+       null
       ],
       [
        "bear",
-       "GC=F fell 1.61% to 3677.7 (engine fetch; Swingfolio 3,677.80) and touched a two-week low near $3,658 (Closing Look, S); spot traded about $3,646 after the flash PMI (Kitco, S); silver -1.81%, GDX -0.85%. The dollar rose 0.82% to 106.59, its highest since March 2025, and gold's dominant driver in the engine regime is oil (21-session correlation -0.422); WTI +2.97%. A dollar at a 21-month high and rising oil both lean against gold for one session; bearish."
+       "GC=F fell 1.61% to 3677.7 (engine fetch; Swingfolio 3,677.80) and touched a two-week low near $3,658 (Closing Look, S); spot traded about $3,646 after the flash PMI (Kitco, S); silver -1.81%, GDX -0.85%. The dollar rose 0.82% to 106.59, its highest since March 2025, and gold's dominant driver in the engine regime is oil (21-session correlation -0.422); WTI +2.97%. A dollar at a 21-month high and rising oil both lean against gold for one session; bearish.",
+       false
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 3686.199951171875,
+     "ret": 0.002311,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against GC=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -6946,62 +6991,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LL 105.669 (2026-12-15 13:00), HL 105.865 (2026-12-16 03:00), HL 106.235 (2026-12-16 09:00), HH 106.65 (2026-12-16 13:00). Higher lows at 105.865 and 106.235 and a higher high at 106.65 through S, after Tuesday's 105.669 low; leaning higher, but the engine classes it choppy, so neutral."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LL 105.669 (2026-12-15 13:00), HL 105.865 (2026-12-16 03:00), HL 106.235 (2026-12-16 09:00), HH 106.65 (2026-12-16 13:00). Higher lows at 105.865 and 106.235 and a higher high at 106.65 through S, after Tuesday's 105.669 low; leaning higher, but the engine classes it choppy, so neutral.",
+       null
       ],
       [
        "neu",
-       "Equity breadth does not bear directly on the dollar index. Neutral."
+       "Equity breadth does not bear directly on the dollar index. Neutral.",
+       null
       ],
       [
        "neu",
-       "No FX implied-volatility figure dated 1-16 December was obtainable (a CME video dated 10 December says EUR CVOL rose but gives no number). Neutral."
+       "No FX implied-volatility figure dated 1-16 December was obtainable (a CME video dated 10 December says EUR CVOL rose but gives no number). Neutral.",
+       null
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.91% on 15 December, +6bp on the day and +36bp from 3.55% on 4 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. The Fed Up Report (S) has the BBB spread at 1.28% on 15 December, up from 1.26%. Strategitz (S) cites MUFG: hyperscaler CDS stress has risen to its highest since at least 2022, and Apollo: AI-linked 5-year CDS led by Oracle and CoreWeave widened (no spread values given). Neutral."
+       "ICE BofA US high-yield OAS was 3.91% on 15 December, +6bp on the day and +36bp from 3.55% on 4 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. The Fed Up Report (S) has the BBB spread at 1.28% on 15 December, up from 1.26%. Strategitz (S) cites MUFG: hyperscaler CDS stress has risen to its highest since at least 2022, and Apollo: AI-linked 5-year CDS led by Oracle and CoreWeave widened (no spread values given). Neutral.",
+       null
       ],
       [
        "bull",
-       "Treasuries sold off on S: 2-year 4.71% (+4bp), 5-year 4.73% (+7bp), 10-year 4.90% (+6bp), 30-year 5.30% (+6bp) (Strategitz, S; the Fed Up Report has the 10-year at 4.895% near 3pm, intraday high 4.911%); TLT -0.84%. ZN=F fell to 106.671875 from 107.1875 (-0.48%, engine fetch). The 2-year rose 4bp and the 5-year 7bp, widening the front-end rate advantage; DX-Y.NYB's 21-session correlation with the 10-year yield is +0.433 (engine driver regime). Mildly bullish for one session."
+       "Treasuries sold off on S: 2-year 4.71% (+4bp), 5-year 4.73% (+7bp), 10-year 4.90% (+6bp), 30-year 5.30% (+6bp) (Strategitz, S; the Fed Up Report has the 10-year at 4.895% near 3pm, intraday high 4.911%); TLT -0.84%. ZN=F fell to 106.671875 from 107.1875 (-0.48%, engine fetch). The 2-year rose 4bp and the 5-year 7bp, widening the front-end rate advantage; DX-Y.NYB's 21-session correlation with the 10-year yield is +0.433 (engine driver regime). Mildly bullish for one session.",
+       false
       ],
       [
        "bull",
-       "Fed Governor Bowman said on S that inflation 'remains elevated and more persistent than I expected' and that policy 'is not on a preset course' (Fed Up Report, S). CME FedWatch priced a 25bp January hike at 82.7%, up from 74.1% a week earlier (Closing Look, S); Reuters reported Goldman Sachs moved its call for the cycle's final hike up to January (via Fed Up Report, S). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3); New York Fed President Williams said on 15 December further 2027 tightening is likely. The firmest US hike path in the G10 supports the dollar; bullish."
+       "Fed Governor Bowman said on S that inflation 'remains elevated and more persistent than I expected' and that policy 'is not on a preset course' (Fed Up Report, S). CME FedWatch priced a 25bp January hike at 82.7%, up from 74.1% a week earlier (Closing Look, S); Reuters reported Goldman Sachs moved its call for the cycle's final hike up to January (via Fed Up Report, S). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3); New York Fed President Williams said on 15 December further 2027 tightening is likely. The firmest US hike path in the G10 supports the dollar; bullish.",
+       false
       ],
       [
        "neu",
-       "BofA's December fund manager survey (via Strategitz, S): long US dollar overtook long global semiconductors as the most crowded trade. No percentage or percentile is given, so it is not used for the crowd component. Neutral for one session."
+       "BofA's December fund manager survey (via Strategitz, S): long US dollar overtook long global semiconductors as the most crowded trade. No percentage or percentile is given, so it is not used for the crowd component. Neutral for one session.",
+       null
       ],
       [
        "neu",
-       "Saxo's COT update (positions as of 1 December, carried): combined speculative dollar net long USD 28.2bn, below this year's peaks. No newer dated figure obtained. Neutral."
+       "Saxo's COT update (positions as of 1 December, carried): combined speculative dollar net long USD 28.2bn, below this year's peaks. No newer dated figure obtained. Neutral.",
+       null
       ],
       [
        "neu",
-       "No earnings catalyst bears on the dollar index. Neutral."
+       "No earnings catalyst bears on the dollar index. Neutral.",
+       null
       ],
       [
        "neu",
-       "Data on S: November retail sales flat as gas-station sales fell 5.3%, but the control group rose 0.7% (about 0.4% expected) and October was revised up (news log 2026-12-16-1); S&P Global's December flash composite PMI fell to 51.3 from 53.7 (54.2 expected), a nine-month low, with services 51.7 (54.4 expected), manufacturing 52.2 (54.0 expected), factory output 49.2 - the first contraction since May 2025 - and input prices 62.1 (Kitco, StockAnalysis, Fed Up Report, S); NAHB homebuilder index 24 from 25, its lowest since April 2012 (Closing Look, S). Ahead, from sources dated at or before S: Thursday 17 December - jobless claims, Philly Fed, housing starts, the ECB and BoE decisions, Commerce Secretary Lutnick's Senate testimony and Micron after the close; Friday 18 December - the BoJ decision (about 97% priced for a hike to 1.50%, Fed Up Report) and the year's last triple-witching expiry; the US-China tariff truce expires 10 January with no extension announced (Swingfolio, S). Horizons mature 17 December, 23 December and 31 December (closed 25 December). The ECB and BoE decisions Thursday can move the euro and sterling either way; neutral."
+       "Data on S: November retail sales flat as gas-station sales fell 5.3%, but the control group rose 0.7% (about 0.4% expected) and October was revised up (news log 2026-12-16-1); S&P Global's December flash composite PMI fell to 51.3 from 53.7 (54.2 expected), a nine-month low, with services 51.7 (54.4 expected), manufacturing 52.2 (54.0 expected), factory output 49.2 - the first contraction since May 2025 - and input prices 62.1 (Kitco, StockAnalysis, Fed Up Report, S); NAHB homebuilder index 24 from 25, its lowest since April 2012 (Closing Look, S). Ahead, from sources dated at or before S: Thursday 17 December - jobless claims, Philly Fed, housing starts, the ECB and BoE decisions, Commerce Secretary Lutnick's Senate testimony and Micron after the close; Friday 18 December - the BoJ decision (about 97% priced for a hike to 1.50%, Fed Up Report) and the year's last triple-witching expiry; the US-China tariff truce expires 10 January with no extension announced (Swingfolio, S). Horizons mature 17 December, 23 December and 31 December (closed 25 December). The ECB and BoE decisions Thursday can move the euro and sterling either way; neutral.",
+       null
       ],
       [
        "neu",
-       "No dollar seasonal statistic covering December was obtainable. Neutral."
+       "No dollar seasonal statistic covering December was obtainable. Neutral.",
+       null
       ],
       [
        "neu",
-       "Cross-asset on S: DXY +0.82% to 106.59, intraday 106.62, its highest since March 2025 (Closing Look); EUR/USD -0.96% to 1.0670, GBP/USD 1.2757, USD/JPY 162.20. WTI settled $78.34 (+2.97%) and Brent $86.18 (+3.62%), Brent's biggest one-day gain since 5 November (Fed Up Report, Closing Look). GC=F -1.61% to 3677.7; silver -1.81%; bitcoin about $43,761-44,000 (-1.1% to -2.6%), below $43,000 intraday. Asia's tech rebound: Taiex +2.1%, Kospi +0.6% after early losses, EWY +3.47%, EEM +1.96%; Europe lower - the Stoxx 600 fell a fifth straight session to its lowest close since 26 November (news log 2026-12-16-4, Strategitz, Closing Look). The euro and sterling fell 0.7-1.0% while Europe's equities slid; two-sided going into Thursday's ECB/BoE decisions. Neutral."
+       "Cross-asset on S: DXY +0.82% to 106.59, intraday 106.62, its highest since March 2025 (Closing Look); EUR/USD -0.96% to 1.0670, GBP/USD 1.2757, USD/JPY 162.20. WTI settled $78.34 (+2.97%) and Brent $86.18 (+3.62%), Brent's biggest one-day gain since 5 November (Fed Up Report, Closing Look). GC=F -1.61% to 3677.7; silver -1.81%; bitcoin about $43,761-44,000 (-1.1% to -2.6%), below $43,000 intraday. Asia's tech rebound: Taiex +2.1%, Kospi +0.6% after early losses, EWY +3.47%, EEM +1.96%; Europe lower - the Stoxx 600 fell a fifth straight session to its lowest close since 26 November (news log 2026-12-16-4, Strategitz, Closing Look). The euro and sterling fell 0.7-1.0% while Europe's equities slid; two-sided going into Thursday's ECB/BoE decisions. Neutral.",
+       null
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 106.3219985961914,
+     "ret": -0.002215,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against DX-Y.NYB",
+     "provisional": true
     },
     {
      "h": 5,
@@ -9038,62 +9098,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HL 2608.9 (2026-12-16 05:00), HH 2621.6 (2026-12-16 07:00), LL 2594.5 (2026-12-16 11:00), HH 2634.4 (2026-12-16 15:00). A higher high at 2621.6 early, a lower low at 2594.5 at 11:00, then a higher high at 2634.4 at 15:00; alternating, so neutral."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HL 2608.9 (2026-12-16 05:00), HH 2621.6 (2026-12-16 07:00), LL 2594.5 (2026-12-16 11:00), HH 2634.4 (2026-12-16 15:00). A higher high at 2621.6 early, a lower low at 2594.5 at 11:00, then a higher high at 2634.4 at 15:00; alternating, so neutral.",
+       null
       ],
       [
        "neu",
-       "The Russell 2000 rose 0.82% (2,606.77) against the Nasdaq 100's 2.04%; 593 new 52-week lows vs 34 highs across exchanges (Fed Up Report, S). The KBW regional bank index fell for a 12th straight session, a record streak in data back to 2000 (Closing Look, S). Neutral for one session."
+       "The Russell 2000 rose 0.82% (2,606.77) against the Nasdaq 100's 2.04%; 593 new 52-week lows vs 34 highs across exchanges (Fed Up Report, S). The KBW regional bank index fell for a 12th straight session, a record streak in data back to 2000 (Closing Look, S). Neutral for one session.",
+       null
       ],
       [
        "bull",
-       "RVX (Cboe Russell 2000 Volatility Index) closed 25.87 on 15 December (FRED RVXCLS, read this run), up from 24.71; S's print was not yet published. The VIX fell 6.42% to 23.77 on S. No percentile or record is named. Equity implied volatility fell sharply on S; mildly bullish for one session."
+       "RVX (Cboe Russell 2000 Volatility Index) closed 25.87 on 15 December (FRED RVXCLS, read this run), up from 24.71; S's print was not yet published. The VIX fell 6.42% to 23.77 on S. No percentile or record is named. Equity implied volatility fell sharply on S; mildly bullish for one session.",
+       false
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.91% on 15 December, +6bp on the day and +36bp from 3.55% on 4 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. The Fed Up Report (S) has the BBB spread at 1.28% on 15 December, up from 1.26%. Strategitz (S) cites MUFG: hyperscaler CDS stress has risen to its highest since at least 2022, and Apollo: AI-linked 5-year CDS led by Oracle and CoreWeave widened (no spread values given). Neutral for one session."
+       "ICE BofA US high-yield OAS was 3.91% on 15 December, +6bp on the day and +36bp from 3.55% on 4 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. The Fed Up Report (S) has the BBB spread at 1.28% on 15 December, up from 1.26%. Strategitz (S) cites MUFG: hyperscaler CDS stress has risen to its highest since at least 2022, and Apollo: AI-linked 5-year CDS led by Oracle and CoreWeave widened (no spread values given). Neutral for one session.",
+       null
       ],
       [
        "neu",
-       "Treasuries sold off on S: 2-year 4.71% (+4bp), 5-year 4.73% (+7bp), 10-year 4.90% (+6bp), 30-year 5.30% (+6bp) (Strategitz, S; the Fed Up Report has the 10-year at 4.895% near 3pm, intraday high 4.911%); TLT -0.84%. ZN=F fell to 106.671875 from 107.1875 (-0.48%, engine fetch). RTY=F's 21-session correlation with the 10-year yield is +0.462 (engine driver regime); neutral."
+       "Treasuries sold off on S: 2-year 4.71% (+4bp), 5-year 4.73% (+7bp), 10-year 4.90% (+6bp), 30-year 5.30% (+6bp) (Strategitz, S; the Fed Up Report has the 10-year at 4.895% near 3pm, intraday high 4.911%); TLT -0.84%. ZN=F fell to 106.671875 from 107.1875 (-0.48%, engine fetch). RTY=F's 21-session correlation with the 10-year yield is +0.462 (engine driver regime); neutral.",
+       null
       ],
       [
        "bear",
-       "Fed Governor Bowman said on S that inflation 'remains elevated and more persistent than I expected' and that policy 'is not on a preset course' (Fed Up Report, S). CME FedWatch priced a 25bp January hike at 82.7%, up from 74.1% a week earlier (Closing Look, S); Reuters reported Goldman Sachs moved its call for the cycle's final hike up to January (via Fed Up Report, S). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3); New York Fed President Williams said on 15 December further 2027 tightening is likely. Rate-sensitive small caps feel a January hike most; bearish."
+       "Fed Governor Bowman said on S that inflation 'remains elevated and more persistent than I expected' and that policy 'is not on a preset course' (Fed Up Report, S). CME FedWatch priced a 25bp January hike at 82.7%, up from 74.1% a week earlier (Closing Look, S); Reuters reported Goldman Sachs moved its call for the cycle's final hike up to January (via Fed Up Report, S). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3); New York Fed President Williams said on 15 December further 2027 tightening is likely. Rate-sensitive small caps feel a January hike most; bearish.",
+       false
       ],
       [
        "neu",
-       "BofA's December fund manager survey (via Strategitz, 15 December): average cash 3.5%, below the 4% level that triggers BofA's contrarian 'Sell' signal; long US dollar overtook long global semiconductors as the most crowded trade (Strategitz, S). HSBC's news-based AI sentiment index is about -80, its lowest since at least 2022 (Strategitz, S). AAII's 10 December release (the latest before S): bulls 41.5%, bears 35.8%. Neutral."
+       "BofA's December fund manager survey (via Strategitz, 15 December): average cash 3.5%, below the 4% level that triggers BofA's contrarian 'Sell' signal; long US dollar overtook long global semiconductors as the most crowded trade (Strategitz, S). HSBC's news-based AI sentiment index is about -80, its lowest since at least 2022 (Strategitz, S). AAII's 10 December release (the latest before S): bulls 41.5%, bears 35.8%. Neutral.",
+       null
       ],
       [
        "neu",
-       "Isabelnet (via Strategitz, 15 December) puts CTA equity allocation at the 32nd percentile as of 10 December - not stretched. Goldman Sachs Prime Brokerage (published 8 December, carried a fifth board) had overall net leverage at the 8th percentile of the past year. Against that, US equity ETFs took in about $41bn in the week ended 11 December while inverse ETFs lost $327m (Closing Look, S). Friday 18 December is triple-witching expiry. No small-cap-specific positioning figure was obtained; neutral."
+       "Isabelnet (via Strategitz, 15 December) puts CTA equity allocation at the 32nd percentile as of 10 December - not stretched. Goldman Sachs Prime Brokerage (published 8 December, carried a fifth board) had overall net leverage at the 8th percentile of the past year. Against that, US equity ETFs took in about $41bn in the week ended 11 December while inverse ETFs lost $327m (Closing Look, S). Friday 18 December is triple-witching expiry. No small-cap-specific positioning figure was obtained; neutral.",
+       null
       ],
       [
        "bear",
-       "Lennar fell about 7% after the close on S and MillerKnoll more than 17% (Swingfolio, S); the NAHB homebuilder index fell to 24, its lowest since April 2012 (Closing Look, S). No small-cap index earnings aggregate dated S was obtained. Housing-linked after-hours losses weigh on the next session; mildly bearish."
+       "Lennar fell about 7% after the close on S and MillerKnoll more than 17% (Swingfolio, S); the NAHB homebuilder index fell to 24, its lowest since April 2012 (Closing Look, S). No small-cap index earnings aggregate dated S was obtained. Housing-linked after-hours losses weigh on the next session; mildly bearish.",
+       false
       ],
       [
        "neu",
-       "Data on S: November retail sales flat as gas-station sales fell 5.3%, but the control group rose 0.7% (about 0.4% expected) and October was revised up (news log 2026-12-16-1); S&P Global's December flash composite PMI fell to 51.3 from 53.7 (54.2 expected), a nine-month low, with services 51.7 (54.4 expected), manufacturing 52.2 (54.0 expected), factory output 49.2 - the first contraction since May 2025 - and input prices 62.1 (Kitco, StockAnalysis, Fed Up Report, S); NAHB homebuilder index 24 from 25, its lowest since April 2012 (Closing Look, S). Ahead, from sources dated at or before S: Thursday 17 December - jobless claims, Philly Fed, housing starts, the ECB and BoE decisions, Commerce Secretary Lutnick's Senate testimony and Micron after the close; Friday 18 December - the BoJ decision (about 97% priced for a hike to 1.50%, Fed Up Report) and the year's last triple-witching expiry; the US-China tariff truce expires 10 January with no extension announced (Swingfolio, S). Horizons mature 17 December, 23 December and 31 December (closed 25 December). Neutral for one session."
+       "Data on S: November retail sales flat as gas-station sales fell 5.3%, but the control group rose 0.7% (about 0.4% expected) and October was revised up (news log 2026-12-16-1); S&P Global's December flash composite PMI fell to 51.3 from 53.7 (54.2 expected), a nine-month low, with services 51.7 (54.4 expected), manufacturing 52.2 (54.0 expected), factory output 49.2 - the first contraction since May 2025 - and input prices 62.1 (Kitco, StockAnalysis, Fed Up Report, S); NAHB homebuilder index 24 from 25, its lowest since April 2012 (Closing Look, S). Ahead, from sources dated at or before S: Thursday 17 December - jobless claims, Philly Fed, housing starts, the ECB and BoE decisions, Commerce Secretary Lutnick's Senate testimony and Micron after the close; Friday 18 December - the BoJ decision (about 97% priced for a hike to 1.50%, Fed Up Report) and the year's last triple-witching expiry; the US-China tariff truce expires 10 January with no extension announced (Swingfolio, S). Horizons mature 17 December, 23 December and 31 December (closed 25 December). Neutral for one session.",
+       null
       ],
       [
        "neu",
-       "No dated small-cap seasonal statistic covering December was obtainable (StoneX's note is S&P-specific). Neutral."
+       "No dated small-cap seasonal statistic covering December was obtainable (StoneX's note is S&P-specific). Neutral.",
+       null
       ],
       [
        "neu",
-       "Cross-asset on S: DXY +0.82% to 106.59, intraday 106.62, its highest since March 2025 (Closing Look); EUR/USD -0.96% to 1.0670, GBP/USD 1.2757, USD/JPY 162.20. WTI settled $78.34 (+2.97%) and Brent $86.18 (+3.62%), Brent's biggest one-day gain since 5 November (Fed Up Report, Closing Look). GC=F -1.61% to 3677.7; silver -1.81%; bitcoin about $43,761-44,000 (-1.1% to -2.6%), below $43,000 intraday. Asia's tech rebound: Taiex +2.1%, Kospi +0.6% after early losses, EWY +3.47%, EEM +1.96%; Europe lower - the Stoxx 600 fell a fifth straight session to its lowest close since 26 November (news log 2026-12-16-4, Strategitz, Closing Look). Neutral for one session."
+       "Cross-asset on S: DXY +0.82% to 106.59, intraday 106.62, its highest since March 2025 (Closing Look); EUR/USD -0.96% to 1.0670, GBP/USD 1.2757, USD/JPY 162.20. WTI settled $78.34 (+2.97%) and Brent $86.18 (+3.62%), Brent's biggest one-day gain since 5 November (Fed Up Report, Closing Look). GC=F -1.61% to 3677.7; silver -1.81%; bitcoin about $43,761-44,000 (-1.1% to -2.6%), below $43,000 intraday. Asia's tech rebound: Taiex +2.1%, Kospi +0.6% after early losses, EWY +3.47%, EEM +1.96%; Europe lower - the Stoxx 600 fell a fifth straight session to its lowest close since 26 November (news log 2026-12-16-4, Strategitz, Closing Look). Neutral for one session.",
+       null
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 2640.699951171875,
+     "ret": 0.005139,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against RTY=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -11048,62 +11123,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LH 26363 (2026-12-16 00:00), HL 26209.8 (2026-12-16 05:00), HH 26424.2 (2026-12-16 09:00), LL 26062 (2026-12-16 11:00). A higher low at 26209.75 and a higher high at 26424.25 overnight, then a lower low at 26062 at 11:00 before the afternoon chip rally; the engine classes it choppy, so neutral."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LH 26363 (2026-12-16 00:00), HL 26209.8 (2026-12-16 05:00), HH 26424.2 (2026-12-16 09:00), LL 26062 (2026-12-16 11:00). A higher low at 26209.75 and a higher high at 26424.25 overnight, then a lower low at 26062 at 11:00 before the afternoon chip rally; the engine classes it choppy, so neutral.",
+       null
       ],
       [
        "neu",
-       "Nasdaq 100 +2.04% against an equal-weight S&P +0.73%: SMH +5.54%, SOX +5.86%, memory (DRAM ETF) +7.53% (Strategitz, Fed Up Report, S). Nasdaq advancers 1,556 vs 1,523 decliners - about even (Fed Up Report, S). Strong index leadership on even Nasdaq breadth; neutral for one session."
+       "Nasdaq 100 +2.04% against an equal-weight S&P +0.73%: SMH +5.54%, SOX +5.86%, memory (DRAM ETF) +7.53% (Strategitz, Fed Up Report, S). Nasdaq advancers 1,556 vs 1,523 decliners - about even (Fed Up Report, S). Strong index leadership on even Nasdaq breadth; neutral for one session.",
+       null
       ],
       [
        "bull",
-       "The VXN closed 30.5 (engine ^VXN, dated S); the VIX fell 6.42% to 23.77. No percentile or record is named, so volRegime stays 0. Falling implied volatility after the selloff supports a follow-through session; mildly bullish."
+       "The VXN closed 30.5 (engine ^VXN, dated S); the VIX fell 6.42% to 23.77. No percentile or record is named, so volRegime stays 0. Falling implied volatility after the selloff supports a follow-through session; mildly bullish.",
+       true
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.91% on 15 December, +6bp on the day and +36bp from 3.55% on 4 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. The Fed Up Report (S) has the BBB spread at 1.28% on 15 December, up from 1.26%. Strategitz (S) cites MUFG: hyperscaler CDS stress has risen to its highest since at least 2022, and Apollo: AI-linked 5-year CDS led by Oracle and CoreWeave widened (no spread values given). Neutral for one session."
+       "ICE BofA US high-yield OAS was 3.91% on 15 December, +6bp on the day and +36bp from 3.55% on 4 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. The Fed Up Report (S) has the BBB spread at 1.28% on 15 December, up from 1.26%. Strategitz (S) cites MUFG: hyperscaler CDS stress has risen to its highest since at least 2022, and Apollo: AI-linked 5-year CDS led by Oracle and CoreWeave widened (no spread values given). Neutral for one session.",
+       null
       ],
       [
        "neu",
-       "Treasuries sold off on S: 2-year 4.71% (+4bp), 5-year 4.73% (+7bp), 10-year 4.90% (+6bp), 30-year 5.30% (+6bp) (Strategitz, S; the Fed Up Report has the 10-year at 4.895% near 3pm, intraday high 4.911%); TLT -0.84%. ZN=F fell to 106.671875 from 107.1875 (-0.48%, engine fetch). NQ=F's 21-session correlation with the 10-year yield is +0.571 (engine driver regime), so rising yields are not a direct headwind here; neutral."
+       "Treasuries sold off on S: 2-year 4.71% (+4bp), 5-year 4.73% (+7bp), 10-year 4.90% (+6bp), 30-year 5.30% (+6bp) (Strategitz, S; the Fed Up Report has the 10-year at 4.895% near 3pm, intraday high 4.911%); TLT -0.84%. ZN=F fell to 106.671875 from 107.1875 (-0.48%, engine fetch). NQ=F's 21-session correlation with the 10-year yield is +0.571 (engine driver regime), so rising yields are not a direct headwind here; neutral.",
+       null
       ],
       [
        "bear",
-       "Fed Governor Bowman said on S that inflation 'remains elevated and more persistent than I expected' and that policy 'is not on a preset course' (Fed Up Report, S). CME FedWatch priced a 25bp January hike at 82.7%, up from 74.1% a week earlier (Closing Look, S); Reuters reported Goldman Sachs moved its call for the cycle's final hike up to January (via Fed Up Report, S). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3); New York Fed President Williams said on 15 December further 2027 tightening is likely. Bearish."
+       "Fed Governor Bowman said on S that inflation 'remains elevated and more persistent than I expected' and that policy 'is not on a preset course' (Fed Up Report, S). CME FedWatch priced a 25bp January hike at 82.7%, up from 74.1% a week earlier (Closing Look, S); Reuters reported Goldman Sachs moved its call for the cycle's final hike up to January (via Fed Up Report, S). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3); New York Fed President Williams said on 15 December further 2027 tightening is likely. Bearish.",
+       false
       ],
       [
        "neu",
-       "BofA's December fund manager survey (via Strategitz, 15 December): average cash 3.5%, below the 4% level that triggers BofA's contrarian 'Sell' signal; long US dollar overtook long global semiconductors as the most crowded trade (Strategitz, S). HSBC's news-based AI sentiment index is about -80, its lowest since at least 2022 (Strategitz, S). AAII's 10 December release (the latest before S): bulls 41.5%, bears 35.8%. Neutral for one session."
+       "BofA's December fund manager survey (via Strategitz, 15 December): average cash 3.5%, below the 4% level that triggers BofA's contrarian 'Sell' signal; long US dollar overtook long global semiconductors as the most crowded trade (Strategitz, S). HSBC's news-based AI sentiment index is about -80, its lowest since at least 2022 (Strategitz, S). AAII's 10 December release (the latest before S): bulls 41.5%, bears 35.8%. Neutral for one session.",
+       null
       ],
       [
        "neu",
-       "Isabelnet (via Strategitz, 15 December) puts CTA equity allocation at the 32nd percentile as of 10 December - not stretched. Goldman Sachs Prime Brokerage (published 8 December, carried a fifth board) had overall net leverage at the 8th percentile of the past year. Against that, US equity ETFs took in about $41bn in the week ended 11 December while inverse ETFs lost $327m (Closing Look, S). Friday 18 December is triple-witching expiry. Neutral for one session."
+       "Isabelnet (via Strategitz, 15 December) puts CTA equity allocation at the 32nd percentile as of 10 December - not stretched. Goldman Sachs Prime Brokerage (published 8 December, carried a fifth board) had overall net leverage at the 8th percentile of the past year. Against that, US equity ETFs took in about $41bn in the week ended 11 December while inverse ETFs lost $327m (Closing Look, S). Friday 18 December is triple-witching expiry. Neutral for one session.",
+       null
       ],
       [
        "neu",
-       "Micron reports after Thursday's close (+7.87% to $801.79 on S); AMD +9.30%, Nvidia +3.41%, Broadcom +3.07%, Meta +3.07%, Apple -0.34% (Swingfolio, S). Commerce Secretary Lutnick testifies Thursday; the US-China tariff truce expires 10 January (Swingfolio, S). Micron's print falls after this horizon closes; neutral."
+       "Micron reports after Thursday's close (+7.87% to $801.79 on S); AMD +9.30%, Nvidia +3.41%, Broadcom +3.07%, Meta +3.07%, Apple -0.34% (Swingfolio, S). Commerce Secretary Lutnick testifies Thursday; the US-China tariff truce expires 10 January (Swingfolio, S). Micron's print falls after this horizon closes; neutral.",
+       null
       ],
       [
        "neu",
-       "Data on S: November retail sales flat as gas-station sales fell 5.3%, but the control group rose 0.7% (about 0.4% expected) and October was revised up (news log 2026-12-16-1); S&P Global's December flash composite PMI fell to 51.3 from 53.7 (54.2 expected), a nine-month low, with services 51.7 (54.4 expected), manufacturing 52.2 (54.0 expected), factory output 49.2 - the first contraction since May 2025 - and input prices 62.1 (Kitco, StockAnalysis, Fed Up Report, S); NAHB homebuilder index 24 from 25, its lowest since April 2012 (Closing Look, S). Ahead, from sources dated at or before S: Thursday 17 December - jobless claims, Philly Fed, housing starts, the ECB and BoE decisions, Commerce Secretary Lutnick's Senate testimony and Micron after the close; Friday 18 December - the BoJ decision (about 97% priced for a hike to 1.50%, Fed Up Report) and the year's last triple-witching expiry; the US-China tariff truce expires 10 January with no extension announced (Swingfolio, S). Horizons mature 17 December, 23 December and 31 December (closed 25 December). Neutral for one session."
+       "Data on S: November retail sales flat as gas-station sales fell 5.3%, but the control group rose 0.7% (about 0.4% expected) and October was revised up (news log 2026-12-16-1); S&P Global's December flash composite PMI fell to 51.3 from 53.7 (54.2 expected), a nine-month low, with services 51.7 (54.4 expected), manufacturing 52.2 (54.0 expected), factory output 49.2 - the first contraction since May 2025 - and input prices 62.1 (Kitco, StockAnalysis, Fed Up Report, S); NAHB homebuilder index 24 from 25, its lowest since April 2012 (Closing Look, S). Ahead, from sources dated at or before S: Thursday 17 December - jobless claims, Philly Fed, housing starts, the ECB and BoE decisions, Commerce Secretary Lutnick's Senate testimony and Micron after the close; Friday 18 December - the BoJ decision (about 97% priced for a hike to 1.50%, Fed Up Report) and the year's last triple-witching expiry; the US-China tariff truce expires 10 January with no extension announced (Swingfolio, S). Horizons mature 17 December, 23 December and 31 December (closed 25 December). Neutral for one session.",
+       null
       ],
       [
        "neu",
-       "StoneX's note dated 1 December puts the strongest S&P futures December gains from around the 17th trading day (carried from earlier boards, not re-verified on S). S is December's 12th session. Neutral for one session."
+       "StoneX's note dated 1 December puts the strongest S&P futures December gains from around the 17th trading day (carried from earlier boards, not re-verified on S). S is December's 12th session. Neutral for one session.",
+       null
       ],
       [
        "bull",
-       "Cross-asset on S: DXY +0.82% to 106.59, intraday 106.62, its highest since March 2025 (Closing Look); EUR/USD -0.96% to 1.0670, GBP/USD 1.2757, USD/JPY 162.20. WTI settled $78.34 (+2.97%) and Brent $86.18 (+3.62%), Brent's biggest one-day gain since 5 November (Fed Up Report, Closing Look). GC=F -1.61% to 3677.7; silver -1.81%; bitcoin about $43,761-44,000 (-1.1% to -2.6%), below $43,000 intraday. Asia's tech rebound: Taiex +2.1%, Kospi +0.6% after early losses, EWY +3.47%, EEM +1.96%; Europe lower - the Stoxx 600 fell a fifth straight session to its lowest close since 26 November (news log 2026-12-16-4, Strategitz, Closing Look). The Asian chip rebound (EWY +3.47%, Taiex +2.1%) backs the semiconductor leadership into the next session; mildly bullish."
+       "Cross-asset on S: DXY +0.82% to 106.59, intraday 106.62, its highest since March 2025 (Closing Look); EUR/USD -0.96% to 1.0670, GBP/USD 1.2757, USD/JPY 162.20. WTI settled $78.34 (+2.97%) and Brent $86.18 (+3.62%), Brent's biggest one-day gain since 5 November (Fed Up Report, Closing Look). GC=F -1.61% to 3677.7; silver -1.81%; bitcoin about $43,761-44,000 (-1.1% to -2.6%), below $43,000 intraday. Asia's tech rebound: Taiex +2.1%, Kospi +0.6% after early losses, EWY +3.47%, EEM +1.96%; Europe lower - the Stoxx 600 fell a fifth straight session to its lowest close since 26 November (news log 2026-12-16-4, Strategitz, Closing Look). The Asian chip rebound (EWY +3.47%, Taiex +2.1%) backs the semiconductor leadership into the next session; mildly bullish.",
+       true
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 26991.5,
+     "ret": 0.01574,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against NQ=F",
+     "provisional": true
     },
     {
      "h": 5,
