@@ -468,8 +468,8 @@
        null
       ]
      ],
-     "maturityClose": 7229.25,
-     "ret": 0.022706,
+     "maturityClose": 7247.0,
+     "ret": 0.025217,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -2508,8 +2508,8 @@
        null
       ]
      ],
-     "maturityClose": 106.234375,
-     "ret": -0.005703,
+     "maturityClose": 106.125,
+     "ret": -0.006727,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5027,7 +5027,7 @@
       [
        "bear",
        "The computed weekly read (structure.weekly): weekly DOWNTREND - last labeled swings: LL 3955.4 (2026-06-29), LH 4755 (2026-08-24), LH 4157.7 (2026-11-09), LL 3425.2 (2026-11-23). Lower highs at 4755 and 4157.7 and a lower low at 3425.2; the weekly downtrend is intact despite Friday's bounce (category 13 carries the same read at weight 3). Close 3743.7 is -4.98% vs the 50-day and -13.91% vs the 200-day; RSI 44.97.",
-       false
+       true
       ],
       [
        "neu",
@@ -5052,7 +5052,7 @@
       [
        "bear",
        "Fed speakers on S were hawkish: Waller called the dot plot 'appropriately hawkish', discussed two or three more hikes in 2027 and saw little progress on core inflation; Goolsbee said inflation progress has stalled and the Fed 'might already be late'; Cook said 'at least two or three' more hikes could be in order; Barkin said firms plan to pass on cost increases, with a potentially significant impact in Q1 (investingLive wrap dated S; news log 2026-12-11-4). CME FedWatch priced an 83% chance of a January hike (Stocktwits, 11 December 7:44pm ET). The Fed hiked 25bp to 4.00-4.25% on 9 December with two more hikes in the 2027 dots (news log 2026-12-10-3). A January hike near fully priced and officials discussing two or three more raise the opportunity cost of non-yielding gold; gold's big-2Y-day correlation is -0.720 (engine). A headwind.",
-       false
+       true
       ],
       [
        "neu",
@@ -5087,11 +5087,11 @@
       [
        "bear",
        "Weekly structure is downtrend - last labeled swings: LL/LH/LH/LL.",
-       false
+       true
       ]
      ],
-     "maturityClose": 3688.800048828125,
-     "ret": -0.014665,
+     "maturityClose": 3654.60009765625,
+     "ret": -0.0238,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7142,8 +7142,8 @@
        true
       ]
      ],
-     "maturityClose": 106.0459976196289,
-     "ret": 0.00508,
+     "maturityClose": 106.2770004272461,
+     "ret": 0.007269,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -9257,8 +9257,8 @@
        null
       ]
      ],
-     "maturityClose": 2681.800048828125,
-     "ret": 0.013377,
+     "maturityClose": 2687.199951171875,
+     "ret": 0.015417,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11245,8 +11245,8 @@
        null
       ]
      ],
-     "maturityClose": 27457.5,
-     "ret": 0.043119,
+     "maturityClose": 27513.25,
+     "ret": 0.045237,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
