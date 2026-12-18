@@ -7737,5 +7737,65 @@
       "time": "Pre-market",
       "vsExp": "n/a"
     }
+  },
+  {
+    "id": "2026-12-18-1-micron-slides-drags-futures-quad-witching",
+    "data": {
+      "addedAt": "2026-12-18",
+      "category": "Earnings",
+      "date": "2026-12-18",
+      "day": "Fri",
+      "direction": "Bearish",
+      "event": "Micron fell in pre-market trading even though its quarter beat estimates, because its guidance only narrowly beat. That pulled Nasdaq futures lower after Thursday's big chip rally. Today is the year's final quad witching: about $7.7T of options expire, and the December ES/NQ contracts settle at the 9:30 open.",
+      "impact": "High",
+      "numbers": "FQ1 adj EPS $39.93 (est $38.34); revenue $63.61B (est $62.12B); MU -5.3% pre-mkt (-7% after hours); NQ fut -0.57%, ES -0.28%, Dow -32pts; NVDA -1.9%, AMD -2.1%, INTC -2.7%",
+      "order": 1,
+      "reaction": "Chip names giving back part of Thursday's rally into a heavy options expiry",
+      "region": "US",
+      "source": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+      "tickers": "MU, NVDA, AMD, INTC, SMH, QQQ, Nasdaq, SPY, S&P",
+      "time": "Pre-market",
+      "vsExp": "Beat; guidance only narrowly above estimates"
+    }
+  },
+  {
+    "id": "2026-12-18-2-boj-hikes-to-1-5pct-31-year-high",
+    "data": {
+      "addedAt": "2026-12-18",
+      "category": "Central Banks",
+      "date": "2026-12-18",
+      "day": "Fri",
+      "direction": "Neutral",
+      "event": "The Bank of Japan raised its policy rate 25bp to 1.5%, a 31-year high and its third hike of 2026, as widely expected. Two members dissented in favor of holding. The bank said it will keep raising rates if its outlook holds. Separately, Japan's November core CPI came in at 2.6%, in line, and UK November retail sales rose 0.3% m/m versus an expected -0.2%.",
+      "impact": "Medium",
+      "numbers": "BOJ rate 1.25% -> 1.5% (effective Dec 21); vote 7-2 (Asada, Sato dissented); Japan core CPI 2.6% y/y; UK retail sales +0.3% m/m (est -0.2%)",
+      "order": 2,
+      "reaction": "An expected hike; Ueda gave no clear signal on the timing of the next move",
+      "region": "Japan",
+      "source": "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/",
+      "tickers": "EWJ, Nikkei, FXY, yen, DXY, USD, dollar",
+      "time": "Pre-market",
+      "vsExp": "In line (fully priced)"
+    }
+  },
+  {
+    "id": "2026-12-18-3-nike-misses-china-sales-down-29pct",
+    "data": {
+      "addedAt": "2026-12-18",
+      "category": "Earnings",
+      "date": "2026-12-18",
+      "day": "Fri",
+      "direction": "Bearish",
+      "event": "Nike missed on both revenue and EPS: sales fell in every key region, and Greater China dropped 29%. It kept its full-year outlook of a high-single-digit revenue decline. The CFO said, \"We are not where we want to be.\"",
+      "impact": "Low",
+      "numbers": "FQ2 EPS $0.37 (est $0.38); revenue $11.02B (est $11.10B), -11% y/y; Greater China $1.01B (-29%); FY adj EPS guide $1.15-$1.35; NKE ~-2-3% after hours (close $34.01)",
+      "order": 3,
+      "reaction": "Shares lower after hours; the stock is down about 50% YTD",
+      "region": "US",
+      "source": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+      "tickers": "NKE, XLY",
+      "time": "Pre-market",
+      "vsExp": "Miss"
+    }
   }
 ]
