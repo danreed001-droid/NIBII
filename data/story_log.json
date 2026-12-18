@@ -1955,6 +1955,93 @@
     "Fri Dec 25: market closed (Christmas)"
    ],
    "by": "script"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Stocks rise 1.1%; 3rd gain in a row",
+   "tape": [
+    {
+     "t": "SPY",
+     "n": "S&P 500",
+     "pct": 0.0115,
+     "close": 727.39
+    },
+    {
+     "t": "QQQ",
+     "n": "Nasdaq-100",
+     "pct": 0.0157
+    },
+    {
+     "t": "RSP",
+     "n": "Equal-weight S&P",
+     "pct": 0.0116
+    }
+   ],
+   "facts": [
+    "SPY is 6.6% under its 1-year high (Tue Oct 6, 2026).",
+    "405 of 503 S&P 500 stocks rose."
+   ],
+   "up": [
+    {
+     "t": "APP",
+     "n": "AppLovin",
+     "pct": 0.0925
+    },
+    {
+     "t": "RDDT",
+     "n": "Reddit",
+     "pct": 0.0727
+    },
+    {
+     "t": "NCLH",
+     "n": "Norwegian Cruise Line Holdings",
+     "pct": 0.0696
+    }
+   ],
+   "down": [
+    {
+     "t": "NKE",
+     "n": "Nike, Inc.",
+     "pct": -0.0665
+    },
+    {
+     "t": "MU",
+     "n": "Micron Technology",
+     "pct": -0.0622
+    },
+    {
+     "t": "TWLO",
+     "n": "Twilio",
+     "pct": -0.0467
+    }
+   ],
+   "headlines": [
+    {
+     "src": "Reuters",
+     "t": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5"
+    },
+    {
+     "src": "WSJ",
+     "t": "U.S. Stocks Mixed as Major Indexes Slide for the Week",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVlld21lQ2g1NjNrRXgwRDY2dGFfazVDQ1huVll4S2VPY3hTUzFlN0VqWkwxcm1MSm5LTEtiRTBHdXFJYTFvTzdyMWRYNUItMFVXSUNjTHNCQmJYcVNOTmFQenZ3eGpTV013SDJwQ0VESExTd3NoN2wyX1Uyc0xiSG1Ba0NvdlRwRWxyOVJOV2NmWE1lck1nYW9hazU?oc=5"
+    },
+    {
+     "src": "CNBC",
+     "t": "Micron earnings test tech-fueled stock market rally",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QOG5NVkhmbFdDd3NwejZaSzhZQTBpOWs5NFhVd3RXZjF3V3BpU1o2ODR3WU9MSTFtVFpGMjhrcVBvSGxxZ0h0X0FWSlV3UFZXMFRJWk1UN21nVUZhcnBJTWdNeGRydHJNWWRYZkYzM1ptME83YXNoekRn0gF_QVVfeXFMTWltcENLWndYWkU3dks3b3BSbHRuaXp4YTllWk94ZWJuZEpRZG51NEtEeE5Icm9lU0NFdS1peXZ1UllZOW1aRG1JeWQ2ZzZzY2pENm11WnE5dkw5TVNPa29waXNINFJZQjZTeGdnWXZlZEhOOU43bmlBaTNUaDhRVQ?oc=5"
+    },
+    {
+     "src": "Kiplinger",
+     "t": "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY2EtQ1ZUVENwcnNQc25WVnFpN09JRmRGQWRDb0dhUXgtNmlSbDRHWHg5Yi1jWjg5Slo3b1FaMERWUlhWc2cxZ2lDYXMxY3ZsS3FzbWdwcmZMYzRHYldZWmdzUVNJR3Ixc1R6SFlkQ2NqempIcmd5NV9mMzF0T3BLT0prR2R1dGRseUJGN0RWVEFqUWgxQ1FKOWJOdjBza2tMb0ZsQzhlV0M?oc=5"
+    }
+   ],
+   "coming": [
+    "Thu Dec 24: half day (closes 1pm ET)",
+    "Fri Dec 25: market closed (Christmas)"
+   ],
+   "by": "script"
   }
  ],
  "about": "Today's story on the scanner page (docs/scanner.html), built each weekday evening by scripts/story_build.py from the scanner's prices (docs/ohlc.json), the saved news headlines (data/headlines_log.json) and the exchange and Fed calendars - no AI writing. Oldest first, the last 60 sessions. Information only: never part of the plan."

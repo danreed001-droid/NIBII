@@ -64,6 +64,24 @@
    "src": "run",
    "text": "The nightly scanner run failed or timed out, so that night's decision, dashboard or trade alert may be missing. Check the run log before trading.",
    "at": "2026-12-15T01:05:20+00:00"
+  },
+  {
+   "d": "2026-12-18",
+   "src": "scan",
+   "text": "The dominoes data (curve) could not be downloaded in full, so the stretched-and-warned exit could not be checked tonight: the plan follows its other rules. Check the dominoes and SPY by hand before trading.",
+   "at": "2026-12-18T23:04:43+00:00"
+  },
+  {
+   "d": "2026-12-18",
+   "src": "events",
+   "text": "No data for CPIAUCSL, SAHMREALTIME tonight, so those macro signals (oil, dollar, credit, yield curve, inflation, jobs) are skipped until it is back (it never affects the plan).",
+   "at": "2026-12-18T23:11:34+00:00"
+  },
+  {
+   "d": "2026-12-18",
+   "src": "dominoes",
+   "text": "No full history for cpi tonight, so the dominoes card shows the last good reading (the card never affects the plan; the scan reads the dominoes for its rule itself).",
+   "at": "2026-12-18T23:12:23+00:00"
   }
  ]
 }

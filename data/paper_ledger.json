@@ -941,6 +941,28 @@
    "at": "2026-12-17T23:04:20+00:00",
    "fp": "1d06935a71dc8c0b",
    "src": "scanner run"
+  },
+  {
+   "d": "2026-12-18",
+   "mode": "boost",
+   "half": null,
+   "list": [
+    "CRL",
+    "JBL",
+    "MPWR",
+    "MRNA",
+    "OKTA"
+   ],
+   "w": {
+    "MRNA": 0.333333,
+    "CRL": 0.083333,
+    "OKTA": 0.166667,
+    "MPWR": 0.083333,
+    "JBL": 0.333333
+   },
+   "at": "2026-12-18T23:04:43+00:00",
+   "fp": "1d06935a71dc8c0b",
+   "src": "scanner run"
   }
  ],
  "updates": [

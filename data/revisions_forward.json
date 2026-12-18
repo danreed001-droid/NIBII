@@ -1,7 +1,7 @@
 {
  "about": "Analyst-revisions forward test: do the ranked stocks with the biggest rises in estimates beat the rest over the next 4 weeks? (mtl/revisions_forward.py). Information only.",
- "updated": "2026-12-17T23:12:03+00:00",
- "asOf": "2026-12-17",
+ "updated": "2026-12-18T23:12:34+00:00",
+ "asOf": "2026-12-18",
  "started": "2026-10-31",
  "minN": 20,
  "h": 20,
@@ -293,6 +293,25 @@
      "n_a": 6
     }
    }
+  },
+  {
+   "d": "2026-12-18",
+   "calls": {
+    "top25": {
+     "waiting": true,
+     "n_a": 13,
+     "n_b": 14
+    },
+    "top10": {
+     "waiting": true,
+     "n_a": 5,
+     "n_b": 5
+    },
+    "cut": {
+     "waiting": true,
+     "n_a": 7
+    }
+   }
   }
  ],
  "summary": {
@@ -301,7 +320,7 @@
    {
     "id": "top25",
     "text": "Of the top 25 ranked stocks, the half with the bigger rise in analysts' estimates beats the other half over the next 4 weeks",
-    "calls": 10,
+    "calls": 11,
     "n": 6,
     "hits": 0,
     "rate": 0.0,
@@ -312,7 +331,7 @@
    {
     "id": "top10",
     "text": "Of the top 10 ranked, the 5 with the bigger rise in estimates beat the other 5 over the next 4 weeks",
-    "calls": 10,
+    "calls": 11,
     "n": 6,
     "hits": 0,
     "rate": 0.0,
@@ -323,7 +342,7 @@
    {
     "id": "cut",
     "text": "Ranked stocks whose estimates were cut trail the S&P 500 over the next 4 weeks",
-    "calls": 10,
+    "calls": 11,
     "n": 6,
     "hits": 3,
     "rate": 0.5,
