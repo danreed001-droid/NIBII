@@ -315,62 +315,77 @@
      "votes": [
       [
        "bull",
-       "The computed hourly read (structure.hourly): hourly UPTREND - last labeled swings: HL 6948.75 (2026-12-16 11:00); HH 7058.5 (2026-12-16 13:00); HL 7100.5 (2026-12-17 08:00); HH 7276.75 (2026-12-17 16:00). Close 7228.25 vs 50-day 7473.72 and 200-day 7405.75, RSI 48.36 (engine, dated S). A higher low at 7100.5 overnight and a higher high at 7276.75 at the 16:00 bar on S extend the hourly up-sequence; bullish for one session (category 13 carries the same read at weight 3)."
+       "The computed hourly read (structure.hourly): hourly UPTREND - last labeled swings: HL 6948.75 (2026-12-16 11:00); HH 7058.5 (2026-12-16 13:00); HL 7100.5 (2026-12-17 08:00); HH 7276.75 (2026-12-17 16:00). Close 7228.25 vs 50-day 7473.72 and 200-day 7405.75, RSI 48.36 (engine, dated S). A higher low at 7100.5 overnight and a higher high at 7276.75 at the 16:00 bar on S extend the hourly up-sequence; bullish for one session (category 13 carries the same read at weight 3).",
+       false
       ],
       [
        "bull",
-       "Breadth on S was broad: all exchanges 4,035 advancing vs 1,117 declining (3.61 ratio), NYSE 1,488/331 (4.5), Nasdaq 2,368/730 (3.24) (Fed Up Report, InsiderFinance data, S); Swingfolio's large-cap tally 221 up / 28 down; RSP +1.73%. But new 52-week lows still outnumbered highs, 208 to 70, and only 29.1% of stocks sat above their 50-day average and 27.9% above their 200-day (Fed Up Report, S; up from 23.9% above the 50-day on 16 December). Avalon (S) has NYSE 2,098/587 with 156 new lows vs 18 highs and Nasdaq 3,779/1,222 with 215 lows vs 102 highs - a different universe, same picture. A 4.5-to-1 NYSE up day with every sector higher and the equal-weight index up 1.73% is broad participation, not a one-industry move; bullish for one session."
+       "Breadth on S was broad: all exchanges 4,035 advancing vs 1,117 declining (3.61 ratio), NYSE 1,488/331 (4.5), Nasdaq 2,368/730 (3.24) (Fed Up Report, InsiderFinance data, S); Swingfolio's large-cap tally 221 up / 28 down; RSP +1.73%. But new 52-week lows still outnumbered highs, 208 to 70, and only 29.1% of stocks sat above their 50-day average and 27.9% above their 200-day (Fed Up Report, S; up from 23.9% above the 50-day on 16 December). Avalon (S) has NYSE 2,098/587 with 156 new lows vs 18 highs and Nasdaq 3,779/1,222 with 215 lows vs 102 highs - a different universe, same picture. A 4.5-to-1 NYSE up day with every sector higher and the equal-weight index up 1.73% is broad participation, not a one-industry move; bullish for one session.",
+       false
       ],
       [
        "bull",
-       "The VIX closed 20.38 (engine ^VIX, dated S; Swingfolio and Avalon -14.26%; the Fed Up Report has 20.24, -14.85%), down from 23.77. No source ranks it as a percentile or record, so volRegime stays 0. A 14% one-day collapse in the VIX into Friday's expiry points to hedges being lifted; mildly bullish for one session."
+       "The VIX closed 20.38 (engine ^VIX, dated S; Swingfolio and Avalon -14.26%; the Fed Up Report has 20.24, -14.85%), down from 23.77. No source ranks it as a percentile or record, so volRegime stays 0. A 14% one-day collapse in the VIX into Friday's expiry points to hedges being lifted; mildly bullish for one session.",
+       false
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.89% on 16 December, -2bp from 3.91% but +34bp from 3.55% on 4 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. The Fed Up Report (S) has the BBB spread at 1.29% on 16 December (from 1.28%) and CDX HY at 383bp (+3bp). BofA's December fund manager survey (4-10 December, published 15-16 December) found 34% of respondents naming a credit event involving AI hyperscalers as the biggest tail risk (Hedgeweek, 16 December). The latest print narrowed 2bp but CDX HY widened 3bp and S's own spread is unknown; neutral for one session."
+       "ICE BofA US high-yield OAS was 3.89% on 16 December, -2bp from 3.91% but +34bp from 3.55% on 4 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. The Fed Up Report (S) has the BBB spread at 1.29% on 16 December (from 1.28%) and CDX HY at 383bp (+3bp). BofA's December fund manager survey (4-10 December, published 15-16 December) found 34% of respondents naming a credit event involving AI hyperscalers as the biggest tail risk (Hedgeweek, 16 December). The latest print narrowed 2bp but CDX HY widened 3bp and S's own spread is unknown; neutral for one session.",
+       null
       ],
       [
        "neu",
-       "Treasuries sold off on S: 5-year 4.805% (+8.0bp), 10-year 4.971% (+7.6bp), 30-year 5.364% (+6.6bp), 3-month bill 4.280% flat (Fed Up Report via Yahoo, S); 2-year 4.81% (+10bp, Avalon, S). ZN=F fell to 106.21875 from 106.671875 (-0.42%, engine fetch). Abroad, the ECB hiked and German 2-year yields rose 6bp to 2.97%, Japan's 10-year rose about 10bp to 2.64% and UK 10-year yields were near 5.0% (news log 2026-12-17-3, 2026-12-17-4). ES=F's 21-session correlation with the 10-year yield is +0.60 (engine driver regime: stocks have tended to rise with yields), and S's 3% rally came alongside an 8bp rise; neutral for one session."
+       "Treasuries sold off on S: 5-year 4.805% (+8.0bp), 10-year 4.971% (+7.6bp), 30-year 5.364% (+6.6bp), 3-month bill 4.280% flat (Fed Up Report via Yahoo, S); 2-year 4.81% (+10bp, Avalon, S). ZN=F fell to 106.21875 from 106.671875 (-0.42%, engine fetch). Abroad, the ECB hiked and German 2-year yields rose 6bp to 2.97%, Japan's 10-year rose about 10bp to 2.64% and UK 10-year yields were near 5.0% (news log 2026-12-17-3, 2026-12-17-4). ES=F's 21-session correlation with the 10-year yield is +0.60 (engine driver regime: stocks have tended to rise with yields), and S's 3% rally came alongside an 8bp rise; neutral for one session.",
+       null
       ],
       [
        "bear",
-       "No Fed speaker remarks dated S were found. The Fed Up Report (S) cites Reuters that 'markets expect the Fed to raise rates again in January'; CME FedWatch was at 82.7% for a 25bp January hike on 16 December (Closing Look, carried; no S reading obtained). S's data leaned hawkish on prices and jobs: initial claims 181,000 vs 195,000 expected, matching their lowest since 1969, with the four-week average at 187,000 (news log 2026-12-17-2, Fed Up Report); November import prices +0.8% vs -0.4% expected (Swingfolio, Fed Up Report). The 2-year rose 10bp to 4.81% (Avalon). The Fed hiked to 4.00-4.25% on 9 December (news log 2026-12-10-3); BofA's survey has 59% expecting the hiking cycle to end in Q1 2027 (Hedgeweek, 16 December). A labour market at 1969-level claims and a hot import-price print keep the January hike priced; bearish for one session."
+       "No Fed speaker remarks dated S were found. The Fed Up Report (S) cites Reuters that 'markets expect the Fed to raise rates again in January'; CME FedWatch was at 82.7% for a 25bp January hike on 16 December (Closing Look, carried; no S reading obtained). S's data leaned hawkish on prices and jobs: initial claims 181,000 vs 195,000 expected, matching their lowest since 1969, with the four-week average at 187,000 (news log 2026-12-17-2, Fed Up Report); November import prices +0.8% vs -0.4% expected (Swingfolio, Fed Up Report). The 2-year rose 10bp to 4.81% (Avalon). The Fed hiked to 4.00-4.25% on 9 December (news log 2026-12-10-3); BofA's survey has 59% expecting the hiking cycle to end in Q1 2027 (Hedgeweek, 16 December). A labour market at 1969-level claims and a hot import-price print keep the January hike priced; bearish for one session.",
+       false
       ],
       [
        "neu",
-       "AAII's survey released on S (week ending 16 December): bulls 39.2%, neutral 20.6%, bears 40.2% - bears above bulls, a bull-bear spread of -1.0 against its 6.5 historical average - after 41.5% / 22.6% / 35.8% the week before (aaii.com, read this run). BofA's December fund manager survey (4-10 December; Hedgeweek and XTB, 15-16 December): cash 3.5%, below the 4% level of BofA's contrarian 'Sell' signal, global equity allocation one standard deviation above its average, net 51% overweight equities; 35% named an AI bubble the top risk. Retail bears edging above bulls and institutional cash below BofA's sell trigger point opposite ways; neutral for one session."
+       "AAII's survey released on S (week ending 16 December): bulls 39.2%, neutral 20.6%, bears 40.2% - bears above bulls, a bull-bear spread of -1.0 against its 6.5 historical average - after 41.5% / 22.6% / 35.8% the week before (aaii.com, read this run). BofA's December fund manager survey (4-10 December; Hedgeweek and XTB, 15-16 December): cash 3.5%, below the 4% level of BofA's contrarian 'Sell' signal, global equity allocation one standard deviation above its average, net 51% overweight equities; 35% named an AI bubble the top risk. Retail bears edging above bulls and institutional cash below BofA's sell trigger point opposite ways; neutral for one session.",
+       null
       ],
       [
        "neu",
-       "BofA's December fund manager survey (4-10 December, via Bloomberg, Hedgeweek 16 December): equity long/short hedge funds cut net stock exposure to the lowest since February 2009, even as the broader survey sat one standard deviation overweight equities. Isabelnet (via Strategitz, 15 December, carried) had CTA equity allocation at the 32nd percentile as of 10 December. Friday 18 December is the year's last triple-witching expiry. Triple-witching flows are two-sided and no dealer-gamma figure for S was obtained; neutral for one session."
+       "BofA's December fund manager survey (4-10 December, via Bloomberg, Hedgeweek 16 December): equity long/short hedge funds cut net stock exposure to the lowest since February 2009, even as the broader survey sat one standard deviation overweight equities. Isabelnet (via Strategitz, 15 December, carried) had CTA equity allocation at the 32nd percentile as of 10 December. Friday 18 December is the year's last triple-witching expiry. Triple-witching flows are two-sided and no dealer-gamma figure for S was obtained; neutral for one session.",
+       null
       ],
       [
        "bear",
-       "After S's close: Micron reported fiscal Q1 revenue $63.61B vs about $62.1-62.3B expected and adjusted EPS $39.93 vs about $38.3-38.5, guided Q2 revenue to about $68.0B (+/-$1.5B) vs $67.64B expected and added $36B to its buyback, yet fell about 5% in extended trading ($814-818 vs its $859.81 close) (Swingfolio, Avalon, Fed Up Report, S). Nike's fiscal Q2 revenue fell 11% to $11.0B (about $11.11B expected) with EPS $0.37 vs $0.38-0.39; shares -0.9% after hours (Avalon). Accenture fell 3.13% on S after guiding Q2 revenue to $17.85-18.50B vs $18.67B consensus (Swingfolio). Pre-market on S: Samsung announced up to $133B of US chipmaking and Apple and Micron signed an $8.5B memory deal (news log 2026-12-17-1). Micron fell about 5% after hours despite a beat and raise, and chips supplied over a third of S's gain; the leadership group opens Friday on the back foot; bearish for one session."
+       "After S's close: Micron reported fiscal Q1 revenue $63.61B vs about $62.1-62.3B expected and adjusted EPS $39.93 vs about $38.3-38.5, guided Q2 revenue to about $68.0B (+/-$1.5B) vs $67.64B expected and added $36B to its buyback, yet fell about 5% in extended trading ($814-818 vs its $859.81 close) (Swingfolio, Avalon, Fed Up Report, S). Nike's fiscal Q2 revenue fell 11% to $11.0B (about $11.11B expected) with EPS $0.37 vs $0.38-0.39; shares -0.9% after hours (Avalon). Accenture fell 3.13% on S after guiding Q2 revenue to $17.85-18.50B vs $18.67B consensus (Swingfolio). Pre-market on S: Samsung announced up to $133B of US chipmaking and Apple and Micron signed an $8.5B memory deal (news log 2026-12-17-1). Micron fell about 5% after hours despite a beat and raise, and chips supplied over a third of S's gain; the leadership group opens Friday on the back foot; bearish for one session.",
+       false
       ],
       [
        "neu",
-       "Data on S: initial claims 181,000 (195,000 expected; four-week average 187,000, lowest since 1969); Philly Fed 2.3 (about 12 expected, from 6.3); housing starts 1.191M (1.254M expected), single-family 786,000, the lowest since May 2020, permits -8.2%; import prices +0.8% (-0.4% expected) (news log 2026-12-17-2, Swingfolio, Fed Up Report, Avalon, S). The ECB raised its deposit rate 25bp to 2.75% and lifted its 2027 inflation forecast to 3.1%; the Bank of England held at 4.00% on a 5-4 vote with four members wanting a hike (news log 2026-12-17-3). Ahead, from sources dated at or before S: Japan's November CPI overnight and the Bank of Japan decision Friday, expected to be a 25bp hike to 1.50% (Fed Up Report, S); triple witching Friday 18 December. A strong claims print against a Philly Fed miss and the weakest single-family starts since 2020, with the BoJ hike widely expected; neutral for one session."
+       "Data on S: initial claims 181,000 (195,000 expected; four-week average 187,000, lowest since 1969); Philly Fed 2.3 (about 12 expected, from 6.3); housing starts 1.191M (1.254M expected), single-family 786,000, the lowest since May 2020, permits -8.2%; import prices +0.8% (-0.4% expected) (news log 2026-12-17-2, Swingfolio, Fed Up Report, Avalon, S). The ECB raised its deposit rate 25bp to 2.75% and lifted its 2027 inflation forecast to 3.1%; the Bank of England held at 4.00% on a 5-4 vote with four members wanting a hike (news log 2026-12-17-3). Ahead, from sources dated at or before S: Japan's November CPI overnight and the Bank of Japan decision Friday, expected to be a 25bp hike to 1.50% (Fed Up Report, S); triple witching Friday 18 December. A strong claims print against a Philly Fed miss and the weakest single-family starts since 2020, with the BoJ hike widely expected; neutral for one session.",
+       null
       ],
       [
        "neu",
-       "S is December's 13th session; Friday is triple-witching expiry. No dated statistic gives a reliable sign for a single expiry Friday; neutral for one session."
+       "S is December's 13th session; Friday is triple-witching expiry. No dated statistic gives a reliable sign for a single expiry Friday; neutral for one session.",
+       null
       ],
       [
        "bull",
-       "Cross-asset on S: DXY 106.04 (-0.52%; Fed Up Report, Swingfolio 106.05), EUR/USD 1.0731 (+0.57%), USD/JPY 161.53 (-0.41%), GBP/USD 1.2794 (+0.29%). WTI settled $81.51 (+4.05%) and Brent $89.66 (+4.04%); gold $3,724.7 (+2.36% on the Fed Up Report's basis; GC=F +1.22% in the engine), silver $43.785 (+4.83%), copper $5.4935 (+3.79%); bitcoin about $46,060 (+4.7%), ether +9.5% (Fed Up Report, S). Asia led the tech bid: the Nikkei rose about 3% (SoftBank +11%), the Taiex as much as 4.2%, the Kospi 2.3%; the Stoxx 600 was +0.7% in the morning (news log 2026-12-17-4). A softer dollar, copper +3.8% and bitcoin +4.7% alongside Asia's tech rally is a coherent risk-on tape; bullish for one session."
+       "Cross-asset on S: DXY 106.04 (-0.52%; Fed Up Report, Swingfolio 106.05), EUR/USD 1.0731 (+0.57%), USD/JPY 161.53 (-0.41%), GBP/USD 1.2794 (+0.29%). WTI settled $81.51 (+4.05%) and Brent $89.66 (+4.04%); gold $3,724.7 (+2.36% on the Fed Up Report's basis; GC=F +1.22% in the engine), silver $43.785 (+4.83%), copper $5.4935 (+3.79%); bitcoin about $46,060 (+4.7%), ether +9.5% (Fed Up Report, S). Asia led the tech bid: the Nikkei rose about 3% (SoftBank +11%), the Taiex as much as 4.2%, the Kospi 2.3%; the Stoxx 600 was +0.7% in the morning (news log 2026-12-17-4). A softer dollar, copper +3.8% and bitcoin +4.7% alongside Asia's tech rally is a coherent risk-on tape; bullish for one session.",
+       false
       ],
       [
        "bull",
-       "1H structure is uptrend - last labeled swings: HL/HH/HL/HH."
+       "1H structure is uptrend - last labeled swings: HL/HH/HL/HH.",
+       false
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 7272.25,
+     "ret": 0.006087,
+     "correct": false,
+     "shadowCorrect": false,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against ES=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -2351,62 +2366,77 @@
      "votes": [
       [
        "bear",
-       "The computed hourly read (structure.hourly): hourly DOWNTREND - last labeled swings: LH 106.469 (2026-12-17 08:00); LL 106.141 (2026-12-17 11:00); LH 106.266 (2026-12-17 14:00); LL 106.078 (2026-12-17 15:00). Close 106.219 vs 50-day 106.088 and 200-day 108.436, RSI 47.77 (engine, dated S). Lower highs at 106.47 and 106.27 and lower lows at 106.14 and 106.08 through S's session; bearish for one session (category 13 carries the same read at weight 3)."
+       "The computed hourly read (structure.hourly): hourly DOWNTREND - last labeled swings: LH 106.469 (2026-12-17 08:00); LL 106.141 (2026-12-17 11:00); LH 106.266 (2026-12-17 14:00); LL 106.078 (2026-12-17 15:00). Close 106.219 vs 50-day 106.088 and 200-day 108.436, RSI 47.77 (engine, dated S). Lower highs at 106.47 and 106.27 and lower lows at 106.14 and 106.08 through S's session; bearish for one session (category 13 carries the same read at weight 3).",
+       false
       ],
       [
        "neu",
-       "Equity breadth is not a Treasury input and no Treasury-specific breadth measure (auction tails, curve-wide participation) dated S was obtained; neutral."
+       "Equity breadth is not a Treasury input and no Treasury-specific breadth measure (auction tails, curve-wide participation) dated S was obtained; neutral.",
+       null
       ],
       [
        "neu",
-       "TLT 30-day implied volatility was 11.0% on S, down from 12.4% on 18 November (OptionCharts, S); no IV rank or percentile is shown. The VIX closed 20.38 (engine ^VIX, dated S; Swingfolio and Avalon -14.26%; the Fed Up Report has 20.24, -14.85%), down from 23.77. No source ranks it as a percentile or record, so volRegime stays 0. Lower volatility on both sides; neutral for one session."
+       "TLT 30-day implied volatility was 11.0% on S, down from 12.4% on 18 November (OptionCharts, S); no IV rank or percentile is shown. The VIX closed 20.38 (engine ^VIX, dated S; Swingfolio and Avalon -14.26%; the Fed Up Report has 20.24, -14.85%), down from 23.77. No source ranks it as a percentile or record, so volRegime stays 0. Lower volatility on both sides; neutral for one session.",
+       null
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.89% on 16 December, -2bp from 3.91% but +34bp from 3.55% on 4 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. The Fed Up Report (S) has the BBB spread at 1.29% on 16 December (from 1.28%) and CDX HY at 383bp (+3bp). BofA's December fund manager survey (4-10 December, published 15-16 December) found 34% of respondents naming a credit event involving AI hyperscalers as the biggest tail risk (Hedgeweek, 16 December). Spread moves were small and mixed; no haven signal for one session; neutral."
+       "ICE BofA US high-yield OAS was 3.89% on 16 December, -2bp from 3.91% but +34bp from 3.55% on 4 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. The Fed Up Report (S) has the BBB spread at 1.29% on 16 December (from 1.28%) and CDX HY at 383bp (+3bp). BofA's December fund manager survey (4-10 December, published 15-16 December) found 34% of respondents naming a credit event involving AI hyperscalers as the biggest tail risk (Hedgeweek, 16 December). Spread moves were small and mixed; no haven signal for one session; neutral.",
+       null
       ],
       [
        "bear",
-       "Treasuries sold off on S: 5-year 4.805% (+8.0bp), 10-year 4.971% (+7.6bp), 30-year 5.364% (+6.6bp), 3-month bill 4.280% flat (Fed Up Report via Yahoo, S); 2-year 4.81% (+10bp, Avalon, S). ZN=F fell to 106.21875 from 106.671875 (-0.42%, engine fetch). Abroad, the ECB hiked and German 2-year yields rose 6bp to 2.97%, Japan's 10-year rose about 10bp to 2.64% and UK 10-year yields were near 5.0% (news log 2026-12-17-3, 2026-12-17-4). An 8-10bp rise across the front and belly on S with global yields climbing; bearish for one session."
+       "Treasuries sold off on S: 5-year 4.805% (+8.0bp), 10-year 4.971% (+7.6bp), 30-year 5.364% (+6.6bp), 3-month bill 4.280% flat (Fed Up Report via Yahoo, S); 2-year 4.81% (+10bp, Avalon, S). ZN=F fell to 106.21875 from 106.671875 (-0.42%, engine fetch). Abroad, the ECB hiked and German 2-year yields rose 6bp to 2.97%, Japan's 10-year rose about 10bp to 2.64% and UK 10-year yields were near 5.0% (news log 2026-12-17-3, 2026-12-17-4). An 8-10bp rise across the front and belly on S with global yields climbing; bearish for one session.",
+       false
       ],
       [
        "bear",
-       "No Fed speaker remarks dated S were found. The Fed Up Report (S) cites Reuters that 'markets expect the Fed to raise rates again in January'; CME FedWatch was at 82.7% for a 25bp January hike on 16 December (Closing Look, carried; no S reading obtained). S's data leaned hawkish on prices and jobs: initial claims 181,000 vs 195,000 expected, matching their lowest since 1969, with the four-week average at 187,000 (news log 2026-12-17-2, Fed Up Report); November import prices +0.8% vs -0.4% expected (Swingfolio, Fed Up Report). The 2-year rose 10bp to 4.81% (Avalon). The Fed hiked to 4.00-4.25% on 9 December (news log 2026-12-10-3); BofA's survey has 59% expecting the hiking cycle to end in Q1 2027 (Hedgeweek, 16 December). Hawkish data on S keep the January hike priced; bearish for the note for one session."
+       "No Fed speaker remarks dated S were found. The Fed Up Report (S) cites Reuters that 'markets expect the Fed to raise rates again in January'; CME FedWatch was at 82.7% for a 25bp January hike on 16 December (Closing Look, carried; no S reading obtained). S's data leaned hawkish on prices and jobs: initial claims 181,000 vs 195,000 expected, matching their lowest since 1969, with the four-week average at 187,000 (news log 2026-12-17-2, Fed Up Report); November import prices +0.8% vs -0.4% expected (Swingfolio, Fed Up Report). The 2-year rose 10bp to 4.81% (Avalon). The Fed hiked to 4.00-4.25% on 9 December (news log 2026-12-10-3); BofA's survey has 59% expecting the hiking cycle to end in Q1 2027 (Hedgeweek, 16 December). Hawkish data on S keep the January hike priced; bearish for the note for one session.",
+       false
       ],
       [
        "neu",
-       "No dated Treasury-specific sentiment survey for S was obtained; BofA's survey has 59% expecting the hiking cycle to end in Q1 2027 (Hedgeweek, 16 December). Neutral."
+       "No dated Treasury-specific sentiment survey for S was obtained; BofA's survey has 59% expecting the hiking cycle to end in Q1 2027 (Hedgeweek, 16 December). Neutral.",
+       null
       ],
       [
        "neu",
-       "Strategitz (15 December), citing Bloomberg and Deutsche Bank, put CTA bond exposure at the 18th percentile as of 10 December - light, not a documented extreme; no dated CFTC or flow figure newer was obtained. Neutral for one session."
+       "Strategitz (15 December), citing Bloomberg and Deutsche Bank, put CTA bond exposure at the 18th percentile as of 10 December - light, not a documented extreme; no dated CFTC or flow figure newer was obtained. Neutral for one session.",
+       null
       ],
       [
        "neu",
-       "Corporate earnings are not a direct Treasury input; Micron's results after S's close have no clear rates read; neutral."
+       "Corporate earnings are not a direct Treasury input; Micron's results after S's close have no clear rates read; neutral.",
+       null
       ],
       [
        "neu",
-       "Data on S: initial claims 181,000 (195,000 expected; four-week average 187,000, lowest since 1969); Philly Fed 2.3 (about 12 expected, from 6.3); housing starts 1.191M (1.254M expected), single-family 786,000, the lowest since May 2020, permits -8.2%; import prices +0.8% (-0.4% expected) (news log 2026-12-17-2, Swingfolio, Fed Up Report, Avalon, S). The ECB raised its deposit rate 25bp to 2.75% and lifted its 2027 inflation forecast to 3.1%; the Bank of England held at 4.00% on a 5-4 vote with four members wanting a hike (news log 2026-12-17-3). Ahead, from sources dated at or before S: Japan's November CPI overnight and the Bank of Japan decision Friday, expected to be a 25bp hike to 1.50% (Fed Up Report, S); triple witching Friday 18 December. Strong claims and hot import prices against weak Philly Fed and housing; the BoJ hike is widely expected; neutral for one session."
+       "Data on S: initial claims 181,000 (195,000 expected; four-week average 187,000, lowest since 1969); Philly Fed 2.3 (about 12 expected, from 6.3); housing starts 1.191M (1.254M expected), single-family 786,000, the lowest since May 2020, permits -8.2%; import prices +0.8% (-0.4% expected) (news log 2026-12-17-2, Swingfolio, Fed Up Report, Avalon, S). The ECB raised its deposit rate 25bp to 2.75% and lifted its 2027 inflation forecast to 3.1%; the Bank of England held at 4.00% on a 5-4 vote with four members wanting a hike (news log 2026-12-17-3). Ahead, from sources dated at or before S: Japan's November CPI overnight and the Bank of Japan decision Friday, expected to be a 25bp hike to 1.50% (Fed Up Report, S); triple witching Friday 18 December. Strong claims and hot import prices against weak Philly Fed and housing; the BoJ hike is widely expected; neutral for one session.",
+       null
       ],
       [
        "neu",
-       "No dated Treasury seasonal statistic for late December was obtained; neutral."
+       "No dated Treasury seasonal statistic for late December was obtained; neutral.",
+       null
       ],
       [
        "bear",
-       "Cross-asset on S: DXY 106.04 (-0.52%; Fed Up Report, Swingfolio 106.05), EUR/USD 1.0731 (+0.57%), USD/JPY 161.53 (-0.41%), GBP/USD 1.2794 (+0.29%). WTI settled $81.51 (+4.05%) and Brent $89.66 (+4.04%); gold $3,724.7 (+2.36% on the Fed Up Report's basis; GC=F +1.22% in the engine), silver $43.785 (+4.83%), copper $5.4935 (+3.79%); bitcoin about $46,060 (+4.7%), ether +9.5% (Fed Up Report, S). Asia led the tech bid: the Nikkei rose about 3% (SoftBank +11%), the Taiex as much as 4.2%, the Kospi 2.3%; the Stoxx 600 was +0.7% in the morning (news log 2026-12-17-4). ZN=F's 21-session correlation with WTI is -0.359 (engine driver regime). A 4% oil jump and a 3% equity rally both pull against the note for one session; bearish."
+       "Cross-asset on S: DXY 106.04 (-0.52%; Fed Up Report, Swingfolio 106.05), EUR/USD 1.0731 (+0.57%), USD/JPY 161.53 (-0.41%), GBP/USD 1.2794 (+0.29%). WTI settled $81.51 (+4.05%) and Brent $89.66 (+4.04%); gold $3,724.7 (+2.36% on the Fed Up Report's basis; GC=F +1.22% in the engine), silver $43.785 (+4.83%), copper $5.4935 (+3.79%); bitcoin about $46,060 (+4.7%), ether +9.5% (Fed Up Report, S). Asia led the tech bid: the Nikkei rose about 3% (SoftBank +11%), the Taiex as much as 4.2%, the Kospi 2.3%; the Stoxx 600 was +0.7% in the morning (news log 2026-12-17-4). ZN=F's 21-session correlation with WTI is -0.359 (engine driver regime). A 4% oil jump and a 3% equity rally both pull against the note for one session; bearish.",
+       false
       ],
       [
        "bear",
-       "1H structure is downtrend - last labeled swings: LH/LL/LH/LL."
+       "1H structure is downtrend - last labeled swings: LH/LL/LH/LL.",
+       false
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 106.140625,
+     "ret": -0.000736,
+     "correct": false,
+     "shadowCorrect": false,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against ZN=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -4958,62 +4988,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HL 3689.4 (2026-12-17 03:00); HH 3718.2 (2026-12-17 08:00); LL 3679.5 (2026-12-17 10:00); HH 3739.1 (2026-12-17 13:00). Close 3722.4 vs 50-day 3902.85 and 200-day 4318.48, RSI 46.05 (engine, dated S). A higher low, a higher high, then a lower low at 3679.5 and a higher high at 3739.1 on S - mixed; neutral for one session."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HL 3689.4 (2026-12-17 03:00); HH 3718.2 (2026-12-17 08:00); LL 3679.5 (2026-12-17 10:00); HH 3739.1 (2026-12-17 13:00). Close 3722.4 vs 50-day 3902.85 and 200-day 4318.48, RSI 46.05 (engine, dated S). A higher low, a higher high, then a lower low at 3679.5 and a higher high at 3739.1 on S - mixed; neutral for one session.",
+       null
       ],
       [
        "bull",
-       "GC=F closed 3722.4 on S, +1.22% from 3677.7 (engine fetch); the Fed Up Report (S) has gold at $3,724.7 (+2.36% on its own basis) with silver +4.83% and copper +3.79%. The GVZ closed 27.65 (engine ^GVZ, dated S), down from 29.34. Silver +4.8% and copper +3.8% alongside gold is broad metals participation; mildly bullish for one session."
+       "GC=F closed 3722.4 on S, +1.22% from 3677.7 (engine fetch); the Fed Up Report (S) has gold at $3,724.7 (+2.36% on its own basis) with silver +4.83% and copper +3.79%. The GVZ closed 27.65 (engine ^GVZ, dated S), down from 29.34. Silver +4.8% and copper +3.8% alongside gold is broad metals participation; mildly bullish for one session.",
+       false
       ],
       [
        "neu",
-       "GC=F closed 3722.4 on S, +1.22% from 3677.7 (engine fetch); the Fed Up Report (S) has gold at $3,724.7 (+2.36% on its own basis) with silver +4.83% and copper +3.79%. The GVZ closed 27.65 (engine ^GVZ, dated S), down from 29.34. No source ranks the GVZ; neutral for one session."
+       "GC=F closed 3722.4 on S, +1.22% from 3677.7 (engine fetch); the Fed Up Report (S) has gold at $3,724.7 (+2.36% on its own basis) with silver +4.83% and copper +3.79%. The GVZ closed 27.65 (engine ^GVZ, dated S), down from 29.34. No source ranks the GVZ; neutral for one session.",
+       null
       ],
       [
        "neu",
-       "Credit spreads are not a direct gold driver and moved little on S; neutral."
+       "Credit spreads are not a direct gold driver and moved little on S; neutral.",
+       null
       ],
       [
        "neu",
-       "Treasuries sold off on S: 5-year 4.805% (+8.0bp), 10-year 4.971% (+7.6bp), 30-year 5.364% (+6.6bp), 3-month bill 4.280% flat (Fed Up Report via Yahoo, S); 2-year 4.81% (+10bp, Avalon, S). ZN=F fell to 106.21875 from 106.671875 (-0.42%, engine fetch). Abroad, the ECB hiked and German 2-year yields rose 6bp to 2.97%, Japan's 10-year rose about 10bp to 2.64% and UK 10-year yields were near 5.0% (news log 2026-12-17-3, 2026-12-17-4). Gold's 21-session correlation with the 10-year yield is +0.409 (engine driver regime: gold has tended to rise with yields). Neutral for one session."
+       "Treasuries sold off on S: 5-year 4.805% (+8.0bp), 10-year 4.971% (+7.6bp), 30-year 5.364% (+6.6bp), 3-month bill 4.280% flat (Fed Up Report via Yahoo, S); 2-year 4.81% (+10bp, Avalon, S). ZN=F fell to 106.21875 from 106.671875 (-0.42%, engine fetch). Abroad, the ECB hiked and German 2-year yields rose 6bp to 2.97%, Japan's 10-year rose about 10bp to 2.64% and UK 10-year yields were near 5.0% (news log 2026-12-17-3, 2026-12-17-4). Gold's 21-session correlation with the 10-year yield is +0.409 (engine driver regime: gold has tended to rise with yields). Neutral for one session.",
+       null
       ],
       [
        "bear",
-       "No Fed speaker remarks dated S were found. The Fed Up Report (S) cites Reuters that 'markets expect the Fed to raise rates again in January'; CME FedWatch was at 82.7% for a 25bp January hike on 16 December (Closing Look, carried; no S reading obtained). S's data leaned hawkish on prices and jobs: initial claims 181,000 vs 195,000 expected, matching their lowest since 1969, with the four-week average at 187,000 (news log 2026-12-17-2, Fed Up Report); November import prices +0.8% vs -0.4% expected (Swingfolio, Fed Up Report). The 2-year rose 10bp to 4.81% (Avalon). The Fed hiked to 4.00-4.25% on 9 December (news log 2026-12-10-3); BofA's survey has 59% expecting the hiking cycle to end in Q1 2027 (Hedgeweek, 16 December). A Fed still hiking raises the carry cost of gold; bearish for one session."
+       "No Fed speaker remarks dated S were found. The Fed Up Report (S) cites Reuters that 'markets expect the Fed to raise rates again in January'; CME FedWatch was at 82.7% for a 25bp January hike on 16 December (Closing Look, carried; no S reading obtained). S's data leaned hawkish on prices and jobs: initial claims 181,000 vs 195,000 expected, matching their lowest since 1969, with the four-week average at 187,000 (news log 2026-12-17-2, Fed Up Report); November import prices +0.8% vs -0.4% expected (Swingfolio, Fed Up Report). The 2-year rose 10bp to 4.81% (Avalon). The Fed hiked to 4.00-4.25% on 9 December (news log 2026-12-10-3); BofA's survey has 59% expecting the hiking cycle to end in Q1 2027 (Hedgeweek, 16 December). A Fed still hiking raises the carry cost of gold; bearish for one session.",
+       true
       ],
       [
        "neu",
-       "BofA's December survey (4-10 December): a record net 33% of fund managers say gold is undervalued (investingLive, 16 December). A valuation opinion with no short-term timing signal; neutral for one session."
+       "BofA's December survey (4-10 December): a record net 33% of fund managers say gold is undervalued (investingLive, 16 December). A valuation opinion with no short-term timing signal; neutral for one session.",
+       null
       ],
       [
        "neu",
-       "No dated gold ETF-flow, CFTC or central-bank figure for S was obtained; neutral."
+       "No dated gold ETF-flow, CFTC or central-bank figure for S was obtained; neutral.",
+       null
       ],
       [
        "neu",
-       "No earnings input for gold; neutral."
+       "No earnings input for gold; neutral.",
+       null
       ],
       [
        "neu",
-       "Data on S: initial claims 181,000 (195,000 expected; four-week average 187,000, lowest since 1969); Philly Fed 2.3 (about 12 expected, from 6.3); housing starts 1.191M (1.254M expected), single-family 786,000, the lowest since May 2020, permits -8.2%; import prices +0.8% (-0.4% expected) (news log 2026-12-17-2, Swingfolio, Fed Up Report, Avalon, S). The ECB raised its deposit rate 25bp to 2.75% and lifted its 2027 inflation forecast to 3.1%; the Bank of England held at 4.00% on a 5-4 vote with four members wanting a hike (news log 2026-12-17-3). Ahead, from sources dated at or before S: Japan's November CPI overnight and the Bank of Japan decision Friday, expected to be a 25bp hike to 1.50% (Fed Up Report, S); triple witching Friday 18 December. Neutral for one session."
+       "Data on S: initial claims 181,000 (195,000 expected; four-week average 187,000, lowest since 1969); Philly Fed 2.3 (about 12 expected, from 6.3); housing starts 1.191M (1.254M expected), single-family 786,000, the lowest since May 2020, permits -8.2%; import prices +0.8% (-0.4% expected) (news log 2026-12-17-2, Swingfolio, Fed Up Report, Avalon, S). The ECB raised its deposit rate 25bp to 2.75% and lifted its 2027 inflation forecast to 3.1%; the Bank of England held at 4.00% on a 5-4 vote with four members wanting a hike (news log 2026-12-17-3). Ahead, from sources dated at or before S: Japan's November CPI overnight and the Bank of Japan decision Friday, expected to be a 25bp hike to 1.50% (Fed Up Report, S); triple witching Friday 18 December. Neutral for one session.",
+       null
       ],
       [
        "neu",
-       "No dated gold seasonal statistic was obtained; neutral."
+       "No dated gold seasonal statistic was obtained; neutral.",
+       null
       ],
       [
        "bull",
-       "Cross-asset on S: DXY 106.04 (-0.52%; Fed Up Report, Swingfolio 106.05), EUR/USD 1.0731 (+0.57%), USD/JPY 161.53 (-0.41%), GBP/USD 1.2794 (+0.29%). WTI settled $81.51 (+4.05%) and Brent $89.66 (+4.04%); gold $3,724.7 (+2.36% on the Fed Up Report's basis; GC=F +1.22% in the engine), silver $43.785 (+4.83%), copper $5.4935 (+3.79%); bitcoin about $46,060 (+4.7%), ether +9.5% (Fed Up Report, S). Asia led the tech bid: the Nikkei rose about 3% (SoftBank +11%), the Taiex as much as 4.2%, the Kospi 2.3%; the Stoxx 600 was +0.7% in the morning (news log 2026-12-17-4). A 0.5% drop in the dollar and a yen rally ahead of the BoJ support gold for one session; mildly bullish."
+       "Cross-asset on S: DXY 106.04 (-0.52%; Fed Up Report, Swingfolio 106.05), EUR/USD 1.0731 (+0.57%), USD/JPY 161.53 (-0.41%), GBP/USD 1.2794 (+0.29%). WTI settled $81.51 (+4.05%) and Brent $89.66 (+4.04%); gold $3,724.7 (+2.36% on the Fed Up Report's basis; GC=F +1.22% in the engine), silver $43.785 (+4.83%), copper $5.4935 (+3.79%); bitcoin about $46,060 (+4.7%), ether +9.5% (Fed Up Report, S). Asia led the tech bid: the Nikkei rose about 3% (SoftBank +11%), the Taiex as much as 4.2%, the Kospi 2.3%; the Stoxx 600 was +0.7% in the morning (news log 2026-12-17-4). A 0.5% drop in the dollar and a yen rally ahead of the BoJ support gold for one session; mildly bullish.",
+       false
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 3654.800048828125,
+     "ret": -0.01816,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against GC=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -6982,62 +7027,77 @@
      "votes": [
       [
        "bear",
-       "The computed hourly read (structure.hourly): hourly DOWNTREND - last labeled swings: LH 106.529 (2026-12-17 02:00); LL 106.09 (2026-12-17 08:00); LH 106.432 (2026-12-17 09:00); LL 106.008 (2026-12-17 15:00). Close 105.966 vs 50-day 103.298 and 200-day 100.668, RSI 65.54 (engine, dated S). Lower highs at 106.53 and 106.43, lower lows at 106.09 and 106.01 through S; bearish for one session (category 13 carries the same read at weight 3)."
+       "The computed hourly read (structure.hourly): hourly DOWNTREND - last labeled swings: LH 106.529 (2026-12-17 02:00); LL 106.09 (2026-12-17 08:00); LH 106.432 (2026-12-17 09:00); LL 106.008 (2026-12-17 15:00). Close 105.966 vs 50-day 103.298 and 200-day 100.668, RSI 65.54 (engine, dated S). Lower highs at 106.53 and 106.43, lower lows at 106.09 and 106.01 through S; bearish for one session (category 13 carries the same read at weight 3).",
+       false
       ],
       [
        "bear",
-       "DX-Y.NYB closed 105.966 on S, -0.56% from 106.558 (engine fetch); cash DXY 106.04 (-0.52%) after Wednesday's 21-month high (Fed Up Report, S). EUR/USD +0.57%, USD/JPY -0.41%, GBP/USD +0.29% (Fed Up Report, S). The dollar fell against all three majors; bearish for one session."
+       "DX-Y.NYB closed 105.966 on S, -0.56% from 106.558 (engine fetch); cash DXY 106.04 (-0.52%) after Wednesday's 21-month high (Fed Up Report, S). EUR/USD +0.57%, USD/JPY -0.41%, GBP/USD +0.29% (Fed Up Report, S). The dollar fell against all three majors; bearish for one session.",
+       false
       ],
       [
        "neu",
-       "No FX implied-volatility figure dated S was obtained; neutral."
+       "No FX implied-volatility figure dated S was obtained; neutral.",
+       null
       ],
       [
        "neu",
-       "Credit is not a direct dollar input on S; neutral."
+       "Credit is not a direct dollar input on S; neutral.",
+       null
       ],
       [
        "neu",
-       "Treasuries sold off on S: 5-year 4.805% (+8.0bp), 10-year 4.971% (+7.6bp), 30-year 5.364% (+6.6bp), 3-month bill 4.280% flat (Fed Up Report via Yahoo, S); 2-year 4.81% (+10bp, Avalon, S). ZN=F fell to 106.21875 from 106.671875 (-0.42%, engine fetch). Abroad, the ECB hiked and German 2-year yields rose 6bp to 2.97%, Japan's 10-year rose about 10bp to 2.64% and UK 10-year yields were near 5.0% (news log 2026-12-17-3, 2026-12-17-4). US 2-year yields rose 10bp but German and Japanese yields rose too; differentials little changed; neutral for one session."
+       "Treasuries sold off on S: 5-year 4.805% (+8.0bp), 10-year 4.971% (+7.6bp), 30-year 5.364% (+6.6bp), 3-month bill 4.280% flat (Fed Up Report via Yahoo, S); 2-year 4.81% (+10bp, Avalon, S). ZN=F fell to 106.21875 from 106.671875 (-0.42%, engine fetch). Abroad, the ECB hiked and German 2-year yields rose 6bp to 2.97%, Japan's 10-year rose about 10bp to 2.64% and UK 10-year yields were near 5.0% (news log 2026-12-17-3, 2026-12-17-4). US 2-year yields rose 10bp but German and Japanese yields rose too; differentials little changed; neutral for one session.",
+       null
       ],
       [
        "bear",
-       "No Fed speaker remarks dated S were found. The Fed Up Report (S) cites Reuters that 'markets expect the Fed to raise rates again in January'; CME FedWatch was at 82.7% for a 25bp January hike on 16 December (Closing Look, carried; no S reading obtained). S's data leaned hawkish on prices and jobs: initial claims 181,000 vs 195,000 expected, matching their lowest since 1969, with the four-week average at 187,000 (news log 2026-12-17-2, Fed Up Report); November import prices +0.8% vs -0.4% expected (Swingfolio, Fed Up Report). The 2-year rose 10bp to 4.81% (Avalon). The Fed hiked to 4.00-4.25% on 9 December (news log 2026-12-10-3); BofA's survey has 59% expecting the hiking cycle to end in Q1 2027 (Hedgeweek, 16 December). Data on S: initial claims 181,000 (195,000 expected; four-week average 187,000, lowest since 1969); Philly Fed 2.3 (about 12 expected, from 6.3); housing starts 1.191M (1.254M expected), single-family 786,000, the lowest since May 2020, permits -8.2%; import prices +0.8% (-0.4% expected) (news log 2026-12-17-2, Swingfolio, Fed Up Report, Avalon, S). The ECB raised its deposit rate 25bp to 2.75% and lifted its 2027 inflation forecast to 3.1%; the Bank of England held at 4.00% on a 5-4 vote with four members wanting a hike (news log 2026-12-17-3). Ahead, from sources dated at or before S: Japan's November CPI overnight and the Bank of Japan decision Friday, expected to be a 25bp hike to 1.50% (Fed Up Report, S); triple witching Friday 18 December. With the ECB hiking, the BoE one vote from a hike and the BoJ expected to hike Friday, the policy gap narrowed on S; bearish for one session."
+       "No Fed speaker remarks dated S were found. The Fed Up Report (S) cites Reuters that 'markets expect the Fed to raise rates again in January'; CME FedWatch was at 82.7% for a 25bp January hike on 16 December (Closing Look, carried; no S reading obtained). S's data leaned hawkish on prices and jobs: initial claims 181,000 vs 195,000 expected, matching their lowest since 1969, with the four-week average at 187,000 (news log 2026-12-17-2, Fed Up Report); November import prices +0.8% vs -0.4% expected (Swingfolio, Fed Up Report). The 2-year rose 10bp to 4.81% (Avalon). The Fed hiked to 4.00-4.25% on 9 December (news log 2026-12-10-3); BofA's survey has 59% expecting the hiking cycle to end in Q1 2027 (Hedgeweek, 16 December). Data on S: initial claims 181,000 (195,000 expected; four-week average 187,000, lowest since 1969); Philly Fed 2.3 (about 12 expected, from 6.3); housing starts 1.191M (1.254M expected), single-family 786,000, the lowest since May 2020, permits -8.2%; import prices +0.8% (-0.4% expected) (news log 2026-12-17-2, Swingfolio, Fed Up Report, Avalon, S). The ECB raised its deposit rate 25bp to 2.75% and lifted its 2027 inflation forecast to 3.1%; the Bank of England held at 4.00% on a 5-4 vote with four members wanting a hike (news log 2026-12-17-3). Ahead, from sources dated at or before S: Japan's November CPI overnight and the Bank of Japan decision Friday, expected to be a 25bp hike to 1.50% (Fed Up Report, S); triple witching Friday 18 December. With the ECB hiking, the BoE one vote from a hike and the BoJ expected to hike Friday, the policy gap narrowed on S; bearish for one session.",
+       false
       ],
       [
        "neu",
-       "BofA's December survey (4-10 December) named long US dollar the most crowded trade for the first time since January 2023 (investingLive, Hedgeweek, 15-16 December); no percentage is given. Neutral for one session."
+       "BofA's December survey (4-10 December) named long US dollar the most crowded trade for the first time since January 2023 (investingLive, Hedgeweek, 15-16 December); no percentage is given. Neutral for one session.",
+       null
       ],
       [
        "neu",
-       "Saxo's COT update (positions as of 1 December, carried) had speculative dollar net long USD 28.2bn; no newer dated figure; neutral."
+       "Saxo's COT update (positions as of 1 December, carried) had speculative dollar net long USD 28.2bn; no newer dated figure; neutral.",
+       null
       ],
       [
        "neu",
-       "No earnings input for the dollar; neutral."
+       "No earnings input for the dollar; neutral.",
+       null
       ],
       [
        "neu",
-       "Data on S: initial claims 181,000 (195,000 expected; four-week average 187,000, lowest since 1969); Philly Fed 2.3 (about 12 expected, from 6.3); housing starts 1.191M (1.254M expected), single-family 786,000, the lowest since May 2020, permits -8.2%; import prices +0.8% (-0.4% expected) (news log 2026-12-17-2, Swingfolio, Fed Up Report, Avalon, S). The ECB raised its deposit rate 25bp to 2.75% and lifted its 2027 inflation forecast to 3.1%; the Bank of England held at 4.00% on a 5-4 vote with four members wanting a hike (news log 2026-12-17-3). Ahead, from sources dated at or before S: Japan's November CPI overnight and the Bank of Japan decision Friday, expected to be a 25bp hike to 1.50% (Fed Up Report, S); triple witching Friday 18 December. Neutral for one session beyond the central-bank read in Fed path."
+       "Data on S: initial claims 181,000 (195,000 expected; four-week average 187,000, lowest since 1969); Philly Fed 2.3 (about 12 expected, from 6.3); housing starts 1.191M (1.254M expected), single-family 786,000, the lowest since May 2020, permits -8.2%; import prices +0.8% (-0.4% expected) (news log 2026-12-17-2, Swingfolio, Fed Up Report, Avalon, S). The ECB raised its deposit rate 25bp to 2.75% and lifted its 2027 inflation forecast to 3.1%; the Bank of England held at 4.00% on a 5-4 vote with four members wanting a hike (news log 2026-12-17-3). Ahead, from sources dated at or before S: Japan's November CPI overnight and the Bank of Japan decision Friday, expected to be a 25bp hike to 1.50% (Fed Up Report, S); triple witching Friday 18 December. Neutral for one session beyond the central-bank read in Fed path.",
+       null
       ],
       [
        "neu",
-       "No dated dollar seasonal statistic was obtained; neutral."
+       "No dated dollar seasonal statistic was obtained; neutral.",
+       null
       ],
       [
        "bear",
-       "Cross-asset on S: DXY 106.04 (-0.52%; Fed Up Report, Swingfolio 106.05), EUR/USD 1.0731 (+0.57%), USD/JPY 161.53 (-0.41%), GBP/USD 1.2794 (+0.29%). WTI settled $81.51 (+4.05%) and Brent $89.66 (+4.04%); gold $3,724.7 (+2.36% on the Fed Up Report's basis; GC=F +1.22% in the engine), silver $43.785 (+4.83%), copper $5.4935 (+3.79%); bitcoin about $46,060 (+4.7%), ether +9.5% (Fed Up Report, S). Asia led the tech bid: the Nikkei rose about 3% (SoftBank +11%), the Taiex as much as 4.2%, the Kospi 2.3%; the Stoxx 600 was +0.7% in the morning (news log 2026-12-17-4). A 3% equity rally and a commodity bid drain haven demand; bearish for one session."
+       "Cross-asset on S: DXY 106.04 (-0.52%; Fed Up Report, Swingfolio 106.05), EUR/USD 1.0731 (+0.57%), USD/JPY 161.53 (-0.41%), GBP/USD 1.2794 (+0.29%). WTI settled $81.51 (+4.05%) and Brent $89.66 (+4.04%); gold $3,724.7 (+2.36% on the Fed Up Report's basis; GC=F +1.22% in the engine), silver $43.785 (+4.83%), copper $5.4935 (+3.79%); bitcoin about $46,060 (+4.7%), ether +9.5% (Fed Up Report, S). Asia led the tech bid: the Nikkei rose about 3% (SoftBank +11%), the Taiex as much as 4.2%, the Kospi 2.3%; the Stoxx 600 was +0.7% in the morning (news log 2026-12-17-4). A 3% equity rally and a commodity bid drain haven demand; bearish for one session.",
+       false
       ],
       [
        "bear",
-       "1H structure is downtrend - last labeled swings: LH/LL/LH/LL."
+       "1H structure is downtrend - last labeled swings: LH/LL/LH/LL.",
+       false
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 106.32499694824219,
+     "ret": 0.003388,
+     "correct": false,
+     "shadowCorrect": false,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against DX-Y.NYB",
+     "provisional": true
     },
     {
      "h": 5,
@@ -9084,62 +9144,77 @@
      "votes": [
       [
        "bull",
-       "The computed hourly read (structure.hourly): hourly UPTREND - last labeled swings: HH 2637 (2026-12-16 21:00); HL 2628.6 (2026-12-17 00:00); HL 2636.9 (2026-12-17 08:00); HH 2693.2 (2026-12-17 16:00). Close 2681.9 vs 50-day 2756.4 and 200-day 2826.98, RSI 46.32 (engine, dated S). Higher lows at 2628.6 and 2636.9 and a higher high at 2693.2 at the 16:00 bar on S; bullish for one session (category 13 carries the same read at weight 3)."
+       "The computed hourly read (structure.hourly): hourly UPTREND - last labeled swings: HH 2637 (2026-12-16 21:00); HL 2628.6 (2026-12-17 00:00); HL 2636.9 (2026-12-17 08:00); HH 2693.2 (2026-12-17 16:00). Close 2681.9 vs 50-day 2756.4 and 200-day 2826.98, RSI 46.32 (engine, dated S). Higher lows at 2628.6 and 2636.9 and a higher high at 2693.2 at the 16:00 bar on S; bullish for one session (category 13 carries the same read at weight 3).",
+       false
       ],
       [
        "bull",
-       "Breadth on S was broad: all exchanges 4,035 advancing vs 1,117 declining (3.61 ratio), NYSE 1,488/331 (4.5), Nasdaq 2,368/730 (3.24) (Fed Up Report, InsiderFinance data, S); Swingfolio's large-cap tally 221 up / 28 down; RSP +1.73%. But new 52-week lows still outnumbered highs, 208 to 70, and only 29.1% of stocks sat above their 50-day average and 27.9% above their 200-day (Fed Up Report, S; up from 23.9% above the 50-day on 16 December). Avalon (S) has NYSE 2,098/587 with 156 new lows vs 18 highs and Nasdaq 3,779/1,222 with 215 lows vs 102 highs - a different universe, same picture. Broad advance-decline participation helps small caps most; bullish for one session."
+       "Breadth on S was broad: all exchanges 4,035 advancing vs 1,117 declining (3.61 ratio), NYSE 1,488/331 (4.5), Nasdaq 2,368/730 (3.24) (Fed Up Report, InsiderFinance data, S); Swingfolio's large-cap tally 221 up / 28 down; RSP +1.73%. But new 52-week lows still outnumbered highs, 208 to 70, and only 29.1% of stocks sat above their 50-day average and 27.9% above their 200-day (Fed Up Report, S; up from 23.9% above the 50-day on 16 December). Avalon (S) has NYSE 2,098/587 with 156 new lows vs 18 highs and Nasdaq 3,779/1,222 with 215 lows vs 102 highs - a different universe, same picture. Broad advance-decline participation helps small caps most; bullish for one session.",
+       false
       ],
       [
        "bull",
-       "RTY=F closed 2681.9 on S, +2.08% from 2627.2 (engine fetch); the Russell 2000 rose 2.34% to 2,667.86, lagging the S&P 500's 3.19% and the Nasdaq's 4.14%. RVX closed 24.23 on 16 December (FRED RVXCLS, read this run), down from 25.87; S's print was not yet published. The VIX closed 20.38 (engine ^VIX, dated S; Swingfolio and Avalon -14.26%; the Fed Up Report has 20.24, -14.85%), down from 23.77. No source ranks it as a percentile or record, so volRegime stays 0. Falling implied volatility; mildly bullish for one session."
+       "RTY=F closed 2681.9 on S, +2.08% from 2627.2 (engine fetch); the Russell 2000 rose 2.34% to 2,667.86, lagging the S&P 500's 3.19% and the Nasdaq's 4.14%. RVX closed 24.23 on 16 December (FRED RVXCLS, read this run), down from 25.87; S's print was not yet published. The VIX closed 20.38 (engine ^VIX, dated S; Swingfolio and Avalon -14.26%; the Fed Up Report has 20.24, -14.85%), down from 23.77. No source ranks it as a percentile or record, so volRegime stays 0. Falling implied volatility; mildly bullish for one session.",
+       false
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.89% on 16 December, -2bp from 3.91% but +34bp from 3.55% on 4 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. The Fed Up Report (S) has the BBB spread at 1.29% on 16 December (from 1.28%) and CDX HY at 383bp (+3bp). BofA's December fund manager survey (4-10 December, published 15-16 December) found 34% of respondents naming a credit event involving AI hyperscalers as the biggest tail risk (Hedgeweek, 16 December). Neutral for one session."
+       "ICE BofA US high-yield OAS was 3.89% on 16 December, -2bp from 3.91% but +34bp from 3.55% on 4 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. The Fed Up Report (S) has the BBB spread at 1.29% on 16 December (from 1.28%) and CDX HY at 383bp (+3bp). BofA's December fund manager survey (4-10 December, published 15-16 December) found 34% of respondents naming a credit event involving AI hyperscalers as the biggest tail risk (Hedgeweek, 16 December). Neutral for one session.",
+       null
       ],
       [
        "neu",
-       "Treasuries sold off on S: 5-year 4.805% (+8.0bp), 10-year 4.971% (+7.6bp), 30-year 5.364% (+6.6bp), 3-month bill 4.280% flat (Fed Up Report via Yahoo, S); 2-year 4.81% (+10bp, Avalon, S). ZN=F fell to 106.21875 from 106.671875 (-0.42%, engine fetch). Abroad, the ECB hiked and German 2-year yields rose 6bp to 2.97%, Japan's 10-year rose about 10bp to 2.64% and UK 10-year yields were near 5.0% (news log 2026-12-17-3, 2026-12-17-4). RTY=F's 21-session correlation with the 10-year yield is +0.515 (engine). Neutral for one session."
+       "Treasuries sold off on S: 5-year 4.805% (+8.0bp), 10-year 4.971% (+7.6bp), 30-year 5.364% (+6.6bp), 3-month bill 4.280% flat (Fed Up Report via Yahoo, S); 2-year 4.81% (+10bp, Avalon, S). ZN=F fell to 106.21875 from 106.671875 (-0.42%, engine fetch). Abroad, the ECB hiked and German 2-year yields rose 6bp to 2.97%, Japan's 10-year rose about 10bp to 2.64% and UK 10-year yields were near 5.0% (news log 2026-12-17-3, 2026-12-17-4). RTY=F's 21-session correlation with the 10-year yield is +0.515 (engine). Neutral for one session.",
+       null
       ],
       [
        "bear",
-       "No Fed speaker remarks dated S were found. The Fed Up Report (S) cites Reuters that 'markets expect the Fed to raise rates again in January'; CME FedWatch was at 82.7% for a 25bp January hike on 16 December (Closing Look, carried; no S reading obtained). S's data leaned hawkish on prices and jobs: initial claims 181,000 vs 195,000 expected, matching their lowest since 1969, with the four-week average at 187,000 (news log 2026-12-17-2, Fed Up Report); November import prices +0.8% vs -0.4% expected (Swingfolio, Fed Up Report). The 2-year rose 10bp to 4.81% (Avalon). The Fed hiked to 4.00-4.25% on 9 December (news log 2026-12-10-3); BofA's survey has 59% expecting the hiking cycle to end in Q1 2027 (Hedgeweek, 16 December). Small caps carry more floating-rate debt; a priced January hike is a headwind; bearish for one session."
+       "No Fed speaker remarks dated S were found. The Fed Up Report (S) cites Reuters that 'markets expect the Fed to raise rates again in January'; CME FedWatch was at 82.7% for a 25bp January hike on 16 December (Closing Look, carried; no S reading obtained). S's data leaned hawkish on prices and jobs: initial claims 181,000 vs 195,000 expected, matching their lowest since 1969, with the four-week average at 187,000 (news log 2026-12-17-2, Fed Up Report); November import prices +0.8% vs -0.4% expected (Swingfolio, Fed Up Report). The 2-year rose 10bp to 4.81% (Avalon). The Fed hiked to 4.00-4.25% on 9 December (news log 2026-12-10-3); BofA's survey has 59% expecting the hiking cycle to end in Q1 2027 (Hedgeweek, 16 December). Small caps carry more floating-rate debt; a priced January hike is a headwind; bearish for one session.",
+       false
       ],
       [
        "neu",
-       "AAII's survey released on S (week ending 16 December): bulls 39.2%, neutral 20.6%, bears 40.2% - bears above bulls, a bull-bear spread of -1.0 against its 6.5 historical average - after 41.5% / 22.6% / 35.8% the week before (aaii.com, read this run). BofA's December fund manager survey (4-10 December; Hedgeweek and XTB, 15-16 December): cash 3.5%, below the 4% level of BofA's contrarian 'Sell' signal, global equity allocation one standard deviation above its average, net 51% overweight equities; 35% named an AI bubble the top risk. Neutral for one session."
+       "AAII's survey released on S (week ending 16 December): bulls 39.2%, neutral 20.6%, bears 40.2% - bears above bulls, a bull-bear spread of -1.0 against its 6.5 historical average - after 41.5% / 22.6% / 35.8% the week before (aaii.com, read this run). BofA's December fund manager survey (4-10 December; Hedgeweek and XTB, 15-16 December): cash 3.5%, below the 4% level of BofA's contrarian 'Sell' signal, global equity allocation one standard deviation above its average, net 51% overweight equities; 35% named an AI bubble the top risk. Neutral for one session.",
+       null
       ],
       [
        "neu",
-       "BofA's December fund manager survey (4-10 December, via Bloomberg, Hedgeweek 16 December): equity long/short hedge funds cut net stock exposure to the lowest since February 2009, even as the broader survey sat one standard deviation overweight equities. Isabelnet (via Strategitz, 15 December, carried) had CTA equity allocation at the 32nd percentile as of 10 December. Friday 18 December is the year's last triple-witching expiry. No small-cap-specific positioning figure; triple-witching flows two-sided; neutral."
+       "BofA's December fund manager survey (4-10 December, via Bloomberg, Hedgeweek 16 December): equity long/short hedge funds cut net stock exposure to the lowest since February 2009, even as the broader survey sat one standard deviation overweight equities. Isabelnet (via Strategitz, 15 December, carried) had CTA equity allocation at the 32nd percentile as of 10 December. Friday 18 December is the year's last triple-witching expiry. No small-cap-specific positioning figure; triple-witching flows two-sided; neutral.",
+       null
       ],
       [
        "neu",
-       "Lennar fell 5.49% on S after its report (Swingfolio); CarMax +13.90%; Nike -0.9% after hours (Avalon). No small-cap earnings aggregate dated S; neutral."
+       "Lennar fell 5.49% on S after its report (Swingfolio); CarMax +13.90%; Nike -0.9% after hours (Avalon). No small-cap earnings aggregate dated S; neutral.",
+       null
       ],
       [
        "bear",
-       "Data on S: initial claims 181,000 (195,000 expected; four-week average 187,000, lowest since 1969); Philly Fed 2.3 (about 12 expected, from 6.3); housing starts 1.191M (1.254M expected), single-family 786,000, the lowest since May 2020, permits -8.2%; import prices +0.8% (-0.4% expected) (news log 2026-12-17-2, Swingfolio, Fed Up Report, Avalon, S). The ECB raised its deposit rate 25bp to 2.75% and lifted its 2027 inflation forecast to 3.1%; the Bank of England held at 4.00% on a 5-4 vote with four members wanting a hike (news log 2026-12-17-3). Ahead, from sources dated at or before S: Japan's November CPI overnight and the Bank of Japan decision Friday, expected to be a 25bp hike to 1.50% (Fed Up Report, S); triple witching Friday 18 December. Weak Philly Fed and housing data hit the domestic cyclicals small caps hold; mildly bearish for one session."
+       "Data on S: initial claims 181,000 (195,000 expected; four-week average 187,000, lowest since 1969); Philly Fed 2.3 (about 12 expected, from 6.3); housing starts 1.191M (1.254M expected), single-family 786,000, the lowest since May 2020, permits -8.2%; import prices +0.8% (-0.4% expected) (news log 2026-12-17-2, Swingfolio, Fed Up Report, Avalon, S). The ECB raised its deposit rate 25bp to 2.75% and lifted its 2027 inflation forecast to 3.1%; the Bank of England held at 4.00% on a 5-4 vote with four members wanting a hike (news log 2026-12-17-3). Ahead, from sources dated at or before S: Japan's November CPI overnight and the Bank of Japan decision Friday, expected to be a 25bp hike to 1.50% (Fed Up Report, S); triple witching Friday 18 December. Weak Philly Fed and housing data hit the domestic cyclicals small caps hold; mildly bearish for one session.",
+       false
       ],
       [
        "neu",
-       "No dated small-cap seasonal statistic for a single expiry Friday; neutral."
+       "No dated small-cap seasonal statistic for a single expiry Friday; neutral.",
+       null
       ],
       [
        "bull",
-       "Cross-asset on S: DXY 106.04 (-0.52%; Fed Up Report, Swingfolio 106.05), EUR/USD 1.0731 (+0.57%), USD/JPY 161.53 (-0.41%), GBP/USD 1.2794 (+0.29%). WTI settled $81.51 (+4.05%) and Brent $89.66 (+4.04%); gold $3,724.7 (+2.36% on the Fed Up Report's basis; GC=F +1.22% in the engine), silver $43.785 (+4.83%), copper $5.4935 (+3.79%); bitcoin about $46,060 (+4.7%), ether +9.5% (Fed Up Report, S). Asia led the tech bid: the Nikkei rose about 3% (SoftBank +11%), the Taiex as much as 4.2%, the Kospi 2.3%; the Stoxx 600 was +0.7% in the morning (news log 2026-12-17-4). Weaker dollar and firm copper; mildly bullish for one session."
+       "Cross-asset on S: DXY 106.04 (-0.52%; Fed Up Report, Swingfolio 106.05), EUR/USD 1.0731 (+0.57%), USD/JPY 161.53 (-0.41%), GBP/USD 1.2794 (+0.29%). WTI settled $81.51 (+4.05%) and Brent $89.66 (+4.04%); gold $3,724.7 (+2.36% on the Fed Up Report's basis; GC=F +1.22% in the engine), silver $43.785 (+4.83%), copper $5.4935 (+3.79%); bitcoin about $46,060 (+4.7%), ether +9.5% (Fed Up Report, S). Asia led the tech bid: the Nikkei rose about 3% (SoftBank +11%), the Taiex as much as 4.2%, the Kospi 2.3%; the Stoxx 600 was +0.7% in the morning (news log 2026-12-17-4). Weaker dollar and firm copper; mildly bullish for one session.",
+       false
       ],
       [
        "bull",
-       "1H structure is uptrend - last labeled swings: HH/HL/HL/HH."
+       "1H structure is uptrend - last labeled swings: HH/HL/HL/HH.",
+       false
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 2687.0,
+     "ret": 0.001902,
+     "correct": false,
+     "shadowCorrect": false,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against RTY=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -11099,62 +11174,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HH 26424.2 (2026-12-16 09:00); LL 26062 (2026-12-16 11:00); HL 26902 (2026-12-17 08:00); HH 27724.2 (2026-12-17 16:00). Close 27446 vs 50-day 28036.1 and 200-day 28351.2, RSI 53.08 (engine, dated S). A higher high at 26424.25, a lower low at 26062.0 on 16 December, then a higher low at 26902.0 and a higher high at 27724.25 on S; the engine still classes it choppy; neutral for one session."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HH 26424.2 (2026-12-16 09:00); LL 26062 (2026-12-16 11:00); HL 26902 (2026-12-17 08:00); HH 27724.2 (2026-12-17 16:00). Close 27446 vs 50-day 28036.1 and 200-day 28351.2, RSI 53.08 (engine, dated S). A higher high at 26424.25, a lower low at 26062.0 on 16 December, then a higher low at 26902.0 and a higher high at 27724.25 on S; the engine still classes it choppy; neutral for one session.",
+       null
       ],
       [
        "bull",
-       "Breadth on S was broad: all exchanges 4,035 advancing vs 1,117 declining (3.61 ratio), NYSE 1,488/331 (4.5), Nasdaq 2,368/730 (3.24) (Fed Up Report, InsiderFinance data, S); Swingfolio's large-cap tally 221 up / 28 down; RSP +1.73%. But new 52-week lows still outnumbered highs, 208 to 70, and only 29.1% of stocks sat above their 50-day average and 27.9% above their 200-day (Fed Up Report, S; up from 23.9% above the 50-day on 16 December). Avalon (S) has NYSE 2,098/587 with 156 new lows vs 18 highs and Nasdaq 3,779/1,222 with 215 lows vs 102 highs - a different universe, same picture. Nvidia alone supplied 18.2% of the S&P 500's gain and eight chipmakers 37.1% (Avalon). Nasdaq advancers beat decliners more than 3 to 1; bullish for one session."
+       "Breadth on S was broad: all exchanges 4,035 advancing vs 1,117 declining (3.61 ratio), NYSE 1,488/331 (4.5), Nasdaq 2,368/730 (3.24) (Fed Up Report, InsiderFinance data, S); Swingfolio's large-cap tally 221 up / 28 down; RSP +1.73%. But new 52-week lows still outnumbered highs, 208 to 70, and only 29.1% of stocks sat above their 50-day average and 27.9% above their 200-day (Fed Up Report, S; up from 23.9% above the 50-day on 16 December). Avalon (S) has NYSE 2,098/587 with 156 new lows vs 18 highs and Nasdaq 3,779/1,222 with 215 lows vs 102 highs - a different universe, same picture. Nvidia alone supplied 18.2% of the S&P 500's gain and eight chipmakers 37.1% (Avalon). Nasdaq advancers beat decliners more than 3 to 1; bullish for one session.",
+       false
       ],
       [
        "bull",
-       "NQ=F closed 27446.0 on S, +3.28% from 26573.25 (engine fetch), after an hourly high of 27724.25 at 16:00 - the daily bar carries part of Micron's after-hours drop. The VXN closed 27.11 (engine ^VXN, dated S), down from 30.5; no percentile is named. A volatility index falling 11% on a 4% rally; mildly bullish for one session."
+       "NQ=F closed 27446.0 on S, +3.28% from 26573.25 (engine fetch), after an hourly high of 27724.25 at 16:00 - the daily bar carries part of Micron's after-hours drop. The VXN closed 27.11 (engine ^VXN, dated S), down from 30.5; no percentile is named. A volatility index falling 11% on a 4% rally; mildly bullish for one session.",
+       false
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.89% on 16 December, -2bp from 3.91% but +34bp from 3.55% on 4 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. The Fed Up Report (S) has the BBB spread at 1.29% on 16 December (from 1.28%) and CDX HY at 383bp (+3bp). BofA's December fund manager survey (4-10 December, published 15-16 December) found 34% of respondents naming a credit event involving AI hyperscalers as the biggest tail risk (Hedgeweek, 16 December). Neutral for one session."
+       "ICE BofA US high-yield OAS was 3.89% on 16 December, -2bp from 3.91% but +34bp from 3.55% on 4 December (FRED BAMLH0A0HYM2, read this run); S's own print was not yet published. The Fed Up Report (S) has the BBB spread at 1.29% on 16 December (from 1.28%) and CDX HY at 383bp (+3bp). BofA's December fund manager survey (4-10 December, published 15-16 December) found 34% of respondents naming a credit event involving AI hyperscalers as the biggest tail risk (Hedgeweek, 16 December). Neutral for one session.",
+       null
       ],
       [
        "neu",
-       "Treasuries sold off on S: 5-year 4.805% (+8.0bp), 10-year 4.971% (+7.6bp), 30-year 5.364% (+6.6bp), 3-month bill 4.280% flat (Fed Up Report via Yahoo, S); 2-year 4.81% (+10bp, Avalon, S). ZN=F fell to 106.21875 from 106.671875 (-0.42%, engine fetch). Abroad, the ECB hiked and German 2-year yields rose 6bp to 2.97%, Japan's 10-year rose about 10bp to 2.64% and UK 10-year yields were near 5.0% (news log 2026-12-17-3, 2026-12-17-4). NQ=F's 21-session correlation with the 10-year yield is +0.608 (engine). Neutral for one session."
+       "Treasuries sold off on S: 5-year 4.805% (+8.0bp), 10-year 4.971% (+7.6bp), 30-year 5.364% (+6.6bp), 3-month bill 4.280% flat (Fed Up Report via Yahoo, S); 2-year 4.81% (+10bp, Avalon, S). ZN=F fell to 106.21875 from 106.671875 (-0.42%, engine fetch). Abroad, the ECB hiked and German 2-year yields rose 6bp to 2.97%, Japan's 10-year rose about 10bp to 2.64% and UK 10-year yields were near 5.0% (news log 2026-12-17-3, 2026-12-17-4). NQ=F's 21-session correlation with the 10-year yield is +0.608 (engine). Neutral for one session.",
+       null
       ],
       [
        "bear",
-       "No Fed speaker remarks dated S were found. The Fed Up Report (S) cites Reuters that 'markets expect the Fed to raise rates again in January'; CME FedWatch was at 82.7% for a 25bp January hike on 16 December (Closing Look, carried; no S reading obtained). S's data leaned hawkish on prices and jobs: initial claims 181,000 vs 195,000 expected, matching their lowest since 1969, with the four-week average at 187,000 (news log 2026-12-17-2, Fed Up Report); November import prices +0.8% vs -0.4% expected (Swingfolio, Fed Up Report). The 2-year rose 10bp to 4.81% (Avalon). The Fed hiked to 4.00-4.25% on 9 December (news log 2026-12-10-3); BofA's survey has 59% expecting the hiking cycle to end in Q1 2027 (Hedgeweek, 16 December). Long-duration tech is most exposed to a priced January hike; bearish for one session."
+       "No Fed speaker remarks dated S were found. The Fed Up Report (S) cites Reuters that 'markets expect the Fed to raise rates again in January'; CME FedWatch was at 82.7% for a 25bp January hike on 16 December (Closing Look, carried; no S reading obtained). S's data leaned hawkish on prices and jobs: initial claims 181,000 vs 195,000 expected, matching their lowest since 1969, with the four-week average at 187,000 (news log 2026-12-17-2, Fed Up Report); November import prices +0.8% vs -0.4% expected (Swingfolio, Fed Up Report). The 2-year rose 10bp to 4.81% (Avalon). The Fed hiked to 4.00-4.25% on 9 December (news log 2026-12-10-3); BofA's survey has 59% expecting the hiking cycle to end in Q1 2027 (Hedgeweek, 16 December). Long-duration tech is most exposed to a priced January hike; bearish for one session.",
+       false
       ],
       [
        "neu",
-       "AAII's survey released on S (week ending 16 December): bulls 39.2%, neutral 20.6%, bears 40.2% - bears above bulls, a bull-bear spread of -1.0 against its 6.5 historical average - after 41.5% / 22.6% / 35.8% the week before (aaii.com, read this run). BofA's December fund manager survey (4-10 December; Hedgeweek and XTB, 15-16 December): cash 3.5%, below the 4% level of BofA's contrarian 'Sell' signal, global equity allocation one standard deviation above its average, net 51% overweight equities; 35% named an AI bubble the top risk. Neutral for one session."
+       "AAII's survey released on S (week ending 16 December): bulls 39.2%, neutral 20.6%, bears 40.2% - bears above bulls, a bull-bear spread of -1.0 against its 6.5 historical average - after 41.5% / 22.6% / 35.8% the week before (aaii.com, read this run). BofA's December fund manager survey (4-10 December; Hedgeweek and XTB, 15-16 December): cash 3.5%, below the 4% level of BofA's contrarian 'Sell' signal, global equity allocation one standard deviation above its average, net 51% overweight equities; 35% named an AI bubble the top risk. Neutral for one session.",
+       null
       ],
       [
        "neu",
-       "BofA's December fund manager survey (4-10 December, via Bloomberg, Hedgeweek 16 December): equity long/short hedge funds cut net stock exposure to the lowest since February 2009, even as the broader survey sat one standard deviation overweight equities. Isabelnet (via Strategitz, 15 December, carried) had CTA equity allocation at the 32nd percentile as of 10 December. Friday 18 December is the year's last triple-witching expiry. Triple-witching flows are two-sided; neutral for one session."
+       "BofA's December fund manager survey (4-10 December, via Bloomberg, Hedgeweek 16 December): equity long/short hedge funds cut net stock exposure to the lowest since February 2009, even as the broader survey sat one standard deviation overweight equities. Isabelnet (via Strategitz, 15 December, carried) had CTA equity allocation at the 32nd percentile as of 10 December. Friday 18 December is the year's last triple-witching expiry. Triple-witching flows are two-sided; neutral for one session.",
+       null
       ],
       [
        "bear",
-       "After S's close: Micron reported fiscal Q1 revenue $63.61B vs about $62.1-62.3B expected and adjusted EPS $39.93 vs about $38.3-38.5, guided Q2 revenue to about $68.0B (+/-$1.5B) vs $67.64B expected and added $36B to its buyback, yet fell about 5% in extended trading ($814-818 vs its $859.81 close) (Swingfolio, Avalon, Fed Up Report, S). Nike's fiscal Q2 revenue fell 11% to $11.0B (about $11.11B expected) with EPS $0.37 vs $0.38-0.39; shares -0.9% after hours (Avalon). Accenture fell 3.13% on S after guiding Q2 revenue to $17.85-18.50B vs $18.67B consensus (Swingfolio). Pre-market on S: Samsung announced up to $133B of US chipmaking and Apple and Micron signed an $8.5B memory deal (news log 2026-12-17-1). The index's leadership group meets Friday with Micron down about 5% after hours despite a beat; bearish for one session."
+       "After S's close: Micron reported fiscal Q1 revenue $63.61B vs about $62.1-62.3B expected and adjusted EPS $39.93 vs about $38.3-38.5, guided Q2 revenue to about $68.0B (+/-$1.5B) vs $67.64B expected and added $36B to its buyback, yet fell about 5% in extended trading ($814-818 vs its $859.81 close) (Swingfolio, Avalon, Fed Up Report, S). Nike's fiscal Q2 revenue fell 11% to $11.0B (about $11.11B expected) with EPS $0.37 vs $0.38-0.39; shares -0.9% after hours (Avalon). Accenture fell 3.13% on S after guiding Q2 revenue to $17.85-18.50B vs $18.67B consensus (Swingfolio). Pre-market on S: Samsung announced up to $133B of US chipmaking and Apple and Micron signed an $8.5B memory deal (news log 2026-12-17-1). The index's leadership group meets Friday with Micron down about 5% after hours despite a beat; bearish for one session.",
+       false
       ],
       [
        "neu",
-       "Data on S: initial claims 181,000 (195,000 expected; four-week average 187,000, lowest since 1969); Philly Fed 2.3 (about 12 expected, from 6.3); housing starts 1.191M (1.254M expected), single-family 786,000, the lowest since May 2020, permits -8.2%; import prices +0.8% (-0.4% expected) (news log 2026-12-17-2, Swingfolio, Fed Up Report, Avalon, S). The ECB raised its deposit rate 25bp to 2.75% and lifted its 2027 inflation forecast to 3.1%; the Bank of England held at 4.00% on a 5-4 vote with four members wanting a hike (news log 2026-12-17-3). Ahead, from sources dated at or before S: Japan's November CPI overnight and the Bank of Japan decision Friday, expected to be a 25bp hike to 1.50% (Fed Up Report, S); triple witching Friday 18 December. Neutral for one session."
+       "Data on S: initial claims 181,000 (195,000 expected; four-week average 187,000, lowest since 1969); Philly Fed 2.3 (about 12 expected, from 6.3); housing starts 1.191M (1.254M expected), single-family 786,000, the lowest since May 2020, permits -8.2%; import prices +0.8% (-0.4% expected) (news log 2026-12-17-2, Swingfolio, Fed Up Report, Avalon, S). The ECB raised its deposit rate 25bp to 2.75% and lifted its 2027 inflation forecast to 3.1%; the Bank of England held at 4.00% on a 5-4 vote with four members wanting a hike (news log 2026-12-17-3). Ahead, from sources dated at or before S: Japan's November CPI overnight and the Bank of Japan decision Friday, expected to be a 25bp hike to 1.50% (Fed Up Report, S); triple witching Friday 18 December. Neutral for one session.",
+       null
       ],
       [
        "neu",
-       "No dated statistic for a single expiry Friday; neutral."
+       "No dated statistic for a single expiry Friday; neutral.",
+       null
       ],
       [
        "bull",
-       "Cross-asset on S: DXY 106.04 (-0.52%; Fed Up Report, Swingfolio 106.05), EUR/USD 1.0731 (+0.57%), USD/JPY 161.53 (-0.41%), GBP/USD 1.2794 (+0.29%). WTI settled $81.51 (+4.05%) and Brent $89.66 (+4.04%); gold $3,724.7 (+2.36% on the Fed Up Report's basis; GC=F +1.22% in the engine), silver $43.785 (+4.83%), copper $5.4935 (+3.79%); bitcoin about $46,060 (+4.7%), ether +9.5% (Fed Up Report, S). Asia led the tech bid: the Nikkei rose about 3% (SoftBank +11%), the Taiex as much as 4.2%, the Kospi 2.3%; the Stoxx 600 was +0.7% in the morning (news log 2026-12-17-4). Asia's tech rally, SoftBank +11% and crypto +4.7% describe a global tech bid; bullish for one session."
+       "Cross-asset on S: DXY 106.04 (-0.52%; Fed Up Report, Swingfolio 106.05), EUR/USD 1.0731 (+0.57%), USD/JPY 161.53 (-0.41%), GBP/USD 1.2794 (+0.29%). WTI settled $81.51 (+4.05%) and Brent $89.66 (+4.04%); gold $3,724.7 (+2.36% on the Fed Up Report's basis; GC=F +1.22% in the engine), silver $43.785 (+4.83%), copper $5.4935 (+3.79%); bitcoin about $46,060 (+4.7%), ether +9.5% (Fed Up Report, S). Asia led the tech bid: the Nikkei rose about 3% (SoftBank +11%), the Taiex as much as 4.2%, the Kospi 2.3%; the Stoxx 600 was +0.7% in the morning (news log 2026-12-17-4). Asia's tech rally, SoftBank +11% and crypto +4.7% describe a global tech bid; bullish for one session.",
+       false
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 27630.0,
+     "ret": 0.006704,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against NQ=F",
+     "provisional": true
     },
     {
      "h": 5,
