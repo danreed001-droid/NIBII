@@ -316,17 +316,17 @@
       [
        "bull",
        "The computed hourly read (structure.hourly): hourly UPTREND - last labeled swings: HL 6948.75 (2026-12-16 11:00); HH 7058.5 (2026-12-16 13:00); HL 7100.5 (2026-12-17 08:00); HH 7276.75 (2026-12-17 16:00). Close 7228.25 vs 50-day 7473.72 and 200-day 7405.75, RSI 48.36 (engine, dated S). A higher low at 7100.5 overnight and a higher high at 7276.75 at the 16:00 bar on S extend the hourly up-sequence; bullish for one session (category 13 carries the same read at weight 3).",
-       false
+       true
       ],
       [
        "bull",
        "Breadth on S was broad: all exchanges 4,035 advancing vs 1,117 declining (3.61 ratio), NYSE 1,488/331 (4.5), Nasdaq 2,368/730 (3.24) (Fed Up Report, InsiderFinance data, S); Swingfolio's large-cap tally 221 up / 28 down; RSP +1.73%. But new 52-week lows still outnumbered highs, 208 to 70, and only 29.1% of stocks sat above their 50-day average and 27.9% above their 200-day (Fed Up Report, S; up from 23.9% above the 50-day on 16 December). Avalon (S) has NYSE 2,098/587 with 156 new lows vs 18 highs and Nasdaq 3,779/1,222 with 215 lows vs 102 highs - a different universe, same picture. A 4.5-to-1 NYSE up day with every sector higher and the equal-weight index up 1.73% is broad participation, not a one-industry move; bullish for one session.",
-       false
+       true
       ],
       [
        "bull",
        "The VIX closed 20.38 (engine ^VIX, dated S; Swingfolio and Avalon -14.26%; the Fed Up Report has 20.24, -14.85%), down from 23.77. No source ranks it as a percentile or record, so volRegime stays 0. A 14% one-day collapse in the VIX into Friday's expiry points to hedges being lifted; mildly bullish for one session.",
-       false
+       true
       ],
       [
        "neu",
@@ -371,19 +371,19 @@
       [
        "bull",
        "Cross-asset on S: DXY 106.04 (-0.52%; Fed Up Report, Swingfolio 106.05), EUR/USD 1.0731 (+0.57%), USD/JPY 161.53 (-0.41%), GBP/USD 1.2794 (+0.29%). WTI settled $81.51 (+4.05%) and Brent $89.66 (+4.04%); gold $3,724.7 (+2.36% on the Fed Up Report's basis; GC=F +1.22% in the engine), silver $43.785 (+4.83%), copper $5.4935 (+3.79%); bitcoin about $46,060 (+4.7%), ether +9.5% (Fed Up Report, S). Asia led the tech bid: the Nikkei rose about 3% (SoftBank +11%), the Taiex as much as 4.2%, the Kospi 2.3%; the Stoxx 600 was +0.7% in the morning (news log 2026-12-17-4). A softer dollar, copper +3.8% and bitcoin +4.7% alongside Asia's tech rally is a coherent risk-on tape; bullish for one session.",
-       false
+       true
       ],
       [
        "bull",
        "1H structure is uptrend - last labeled swings: HL/HH/HL/HH.",
-       false
+       true
       ]
      ],
-     "maturityClose": 7272.25,
-     "ret": 0.006087,
-     "correct": false,
-     "shadowCorrect": false,
-     "preReversionCorrect": false,
+     "maturityClose": 7281.75,
+     "ret": 0.007402,
+     "correct": true,
+     "shadowCorrect": true,
+     "preReversionCorrect": true,
      "settlementNote": "graded against ES=F",
      "provisional": true
     },
@@ -2430,8 +2430,8 @@
        false
       ]
      ],
-     "maturityClose": 106.140625,
-     "ret": -0.000736,
+     "maturityClose": 106.125,
+     "ret": -0.000883,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -5052,8 +5052,8 @@
        null
       ]
      ],
-     "maturityClose": 3654.800048828125,
-     "ret": -0.01816,
+     "maturityClose": 3651.39990234375,
+     "ret": -0.019074,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7091,8 +7091,8 @@
        false
       ]
      ],
-     "maturityClose": 106.32499694824219,
-     "ret": 0.003388,
+     "maturityClose": 106.38700103759766,
+     "ret": 0.003973,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -9145,17 +9145,17 @@
       [
        "bull",
        "The computed hourly read (structure.hourly): hourly UPTREND - last labeled swings: HH 2637 (2026-12-16 21:00); HL 2628.6 (2026-12-17 00:00); HL 2636.9 (2026-12-17 08:00); HH 2693.2 (2026-12-17 16:00). Close 2681.9 vs 50-day 2756.4 and 200-day 2826.98, RSI 46.32 (engine, dated S). Higher lows at 2628.6 and 2636.9 and a higher high at 2693.2 at the 16:00 bar on S; bullish for one session (category 13 carries the same read at weight 3).",
-       false
+       true
       ],
       [
        "bull",
        "Breadth on S was broad: all exchanges 4,035 advancing vs 1,117 declining (3.61 ratio), NYSE 1,488/331 (4.5), Nasdaq 2,368/730 (3.24) (Fed Up Report, InsiderFinance data, S); Swingfolio's large-cap tally 221 up / 28 down; RSP +1.73%. But new 52-week lows still outnumbered highs, 208 to 70, and only 29.1% of stocks sat above their 50-day average and 27.9% above their 200-day (Fed Up Report, S; up from 23.9% above the 50-day on 16 December). Avalon (S) has NYSE 2,098/587 with 156 new lows vs 18 highs and Nasdaq 3,779/1,222 with 215 lows vs 102 highs - a different universe, same picture. Broad advance-decline participation helps small caps most; bullish for one session.",
-       false
+       true
       ],
       [
        "bull",
        "RTY=F closed 2681.9 on S, +2.08% from 2627.2 (engine fetch); the Russell 2000 rose 2.34% to 2,667.86, lagging the S&P 500's 3.19% and the Nasdaq's 4.14%. RVX closed 24.23 on 16 December (FRED RVXCLS, read this run), down from 25.87; S's print was not yet published. The VIX closed 20.38 (engine ^VIX, dated S; Swingfolio and Avalon -14.26%; the Fed Up Report has 20.24, -14.85%), down from 23.77. No source ranks it as a percentile or record, so volRegime stays 0. Falling implied volatility; mildly bullish for one session.",
-       false
+       true
       ],
       [
        "neu",
@@ -9200,19 +9200,19 @@
       [
        "bull",
        "Cross-asset on S: DXY 106.04 (-0.52%; Fed Up Report, Swingfolio 106.05), EUR/USD 1.0731 (+0.57%), USD/JPY 161.53 (-0.41%), GBP/USD 1.2794 (+0.29%). WTI settled $81.51 (+4.05%) and Brent $89.66 (+4.04%); gold $3,724.7 (+2.36% on the Fed Up Report's basis; GC=F +1.22% in the engine), silver $43.785 (+4.83%), copper $5.4935 (+3.79%); bitcoin about $46,060 (+4.7%), ether +9.5% (Fed Up Report, S). Asia led the tech bid: the Nikkei rose about 3% (SoftBank +11%), the Taiex as much as 4.2%, the Kospi 2.3%; the Stoxx 600 was +0.7% in the morning (news log 2026-12-17-4). Weaker dollar and firm copper; mildly bullish for one session.",
-       false
+       true
       ],
       [
        "bull",
        "1H structure is uptrend - last labeled swings: HH/HL/HL/HH.",
-       false
+       true
       ]
      ],
-     "maturityClose": 2687.0,
-     "ret": 0.001902,
-     "correct": false,
-     "shadowCorrect": false,
-     "preReversionCorrect": false,
+     "maturityClose": 2702.60009765625,
+     "ret": 0.007718,
+     "correct": true,
+     "shadowCorrect": true,
+     "preReversionCorrect": true,
      "settlementNote": "graded against RTY=F",
      "provisional": true
     },
@@ -11180,12 +11180,12 @@
       [
        "bull",
        "Breadth on S was broad: all exchanges 4,035 advancing vs 1,117 declining (3.61 ratio), NYSE 1,488/331 (4.5), Nasdaq 2,368/730 (3.24) (Fed Up Report, InsiderFinance data, S); Swingfolio's large-cap tally 221 up / 28 down; RSP +1.73%. But new 52-week lows still outnumbered highs, 208 to 70, and only 29.1% of stocks sat above their 50-day average and 27.9% above their 200-day (Fed Up Report, S; up from 23.9% above the 50-day on 16 December). Avalon (S) has NYSE 2,098/587 with 156 new lows vs 18 highs and Nasdaq 3,779/1,222 with 215 lows vs 102 highs - a different universe, same picture. Nvidia alone supplied 18.2% of the S&P 500's gain and eight chipmakers 37.1% (Avalon). Nasdaq advancers beat decliners more than 3 to 1; bullish for one session.",
-       false
+       true
       ],
       [
        "bull",
        "NQ=F closed 27446.0 on S, +3.28% from 26573.25 (engine fetch), after an hourly high of 27724.25 at 16:00 - the daily bar carries part of Micron's after-hours drop. The VXN closed 27.11 (engine ^VXN, dated S), down from 30.5; no percentile is named. A volatility index falling 11% on a 4% rally; mildly bullish for one session.",
-       false
+       true
       ],
       [
        "neu",
@@ -11230,7 +11230,7 @@
       [
        "bull",
        "Cross-asset on S: DXY 106.04 (-0.52%; Fed Up Report, Swingfolio 106.05), EUR/USD 1.0731 (+0.57%), USD/JPY 161.53 (-0.41%), GBP/USD 1.2794 (+0.29%). WTI settled $81.51 (+4.05%) and Brent $89.66 (+4.04%); gold $3,724.7 (+2.36% on the Fed Up Report's basis; GC=F +1.22% in the engine), silver $43.785 (+4.83%), copper $5.4935 (+3.79%); bitcoin about $46,060 (+4.7%), ether +9.5% (Fed Up Report, S). Asia led the tech bid: the Nikkei rose about 3% (SoftBank +11%), the Taiex as much as 4.2%, the Kospi 2.3%; the Stoxx 600 was +0.7% in the morning (news log 2026-12-17-4). Asia's tech rally, SoftBank +11% and crypto +4.7% describe a global tech bid; bullish for one session.",
-       false
+       true
       ],
       [
        "neu",
@@ -11238,8 +11238,8 @@
        null
       ]
      ],
-     "maturityClose": 27630.0,
-     "ret": 0.006704,
+     "maturityClose": 27704.75,
+     "ret": 0.009428,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
