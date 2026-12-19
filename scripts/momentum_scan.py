@@ -1672,6 +1672,15 @@ def main():
     if dom_short:
         data_issues.append('The dominoes data (' + ', '.join(dom_short) + ") could not be downloaded in full, so the stretched-and-warned "
                            'exit could not be checked tonight: the plan follows its other rules. Check the dominoes and SPY by hand before trading.')
+    try:   # FRED turned a download down but a saved copy or the Yahoo stand-in filled in: the checks still ran
+        from scripts.event_patterns import FRED_USED
+        alt_ = {k: v for k, v in FRED_USED.items() if v != 'fred'}
+        if alt_:
+            data_issues.append('FRED turned down ' + ', '.join(sorted(alt_)) + ' tonight, so the scan used '
+                               + ' and '.join(sorted(set(('the saved copy' if v == 'saved copy' else 'a Yahoo stand-in') for v in alt_.values())))
+                               + ' instead (the checks still ran).')
+    except ImportError:
+        pass
     vw_c = (auto['boostx'].get('vw') or {}).get('card') or {}
     ej_c = (auto['boostx'].get('vw') or {}).get('earnCard') or {}
     if ej_c.get('verdict') == 'review: remove':
