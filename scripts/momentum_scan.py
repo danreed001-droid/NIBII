@@ -1677,7 +1677,8 @@ def main():
         alt_ = {k: v for k, v in FRED_USED.items() if v != 'fred'}
         if alt_:
             data_issues.append('FRED turned down ' + ', '.join(sorted(alt_)) + ' tonight, so the scan used '
-                               + ' and '.join(sorted(set(('the saved copy' if v == 'saved copy' else 'a Yahoo stand-in') for v in alt_.values())))
+                               + ' and '.join(sorted(set({'saved copy': 'the saved copy', 'backup': "the agencies' own figures",
+                                                          'yahoo': 'a Yahoo stand-in'}[v] for v in alt_.values())))
                                + ' instead (the checks still ran).')
     except ImportError:
         pass
