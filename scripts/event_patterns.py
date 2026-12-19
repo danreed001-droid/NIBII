@@ -74,7 +74,7 @@ FRED_CACHE = os.path.join(ROOT, 'data', 'fred_cache')   # the last good copy of 
 FRED_TRIES = (0, 4, 15, 30)           # seconds to wait before each try: FRED refuses some downloads now and then
 FRED_FRESH_DAYS = {'daily': 10, 'monthly': 100}   # how old a saved copy's last reading may be and still stand in
 FRED_YAHOO = {'T10Y3M': ('^TNX', '^IRX'), 'DCOILWTICO': ('CL=F',)}   # stand-ins when FRED and the copy both fail
-FRED_USED = {}                       # {series: 'fred' | 'saved copy' | 'yahoo'}: where tonight's reading came from
+FRED_USED = {}                       # {series: 'fred' | 'saved copy' | 'backup' | 'yahoo'}: where tonight's reading came from
 
 
 def _fred_csv(sid, timeout):
@@ -133,12 +133,147 @@ def yahoo_standin(sid, start='1990-01-01'):
     return {d.strftime('%Y-%m-%d'): round(float(v), 4) for d, v in ser.items()}
 
 
-def fred(sid, timeout=30, tries=FRED_TRIES, wait=None, folder=None, standin=yahoo_standin, today=None):
+def _http(url, data=None, timeout=30):
+    import urllib.request
+    req = urllib.request.Request(url, data=data, headers={'Content-Type': 'application/json'} if data else {})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read().decode('utf-8', 'replace')
+
+
+def _days_after(since, until):
+    """Every calendar day after `since` through `until` (FRED's Fed funds series has a reading for every day)."""
+    from datetime import timedelta
+    d, end, out = datetime.strptime(since, '%Y-%m-%d') + timedelta(days=1), datetime.strptime(until, '%Y-%m-%d'), []
+    while d <= end:
+        out.append(d.strftime('%Y-%m-%d'))
+        d += timedelta(days=1)
+    return out
+
+
+def backup_effr(since, saved=None, get=_http):
+    """The Fed funds rate from the New York Fed, which publishes it (FRED's DFF copies it, carried over weekends)."""
+    today = datetime.now(timezone.utc).strftime('%Y-%m-%d')
+    rows = json.loads(get('https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json'
+                          f'?startDate={since}&endDate={today}'))['refRates']
+    got = {r['effectiveDate']: float(r['percentRate']) for r in rows if r.get('percentRate') is not None}
+    if not got:
+        return {}
+    out, last = {}, (saved or {}).get(since)
+    for d in _days_after(since, max(got)):
+        last = got.get(d, last)
+        if last is not None:
+            out[d] = last
+    return out
+
+
+def backup_treasury_curve(since, saved=None, get=_http):
+    """10-year less 3-month yield from the Treasury's daily yield curve, which is what FRED's T10Y3M is."""
+    import csv
+    import io
+    out = {}
+    for y in range(int(since[:4]), datetime.now(timezone.utc).year + 1):
+        text = get('https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/'
+                   f'{y}/all?type=daily_treasury_yield_curve&field_tdr_date_value={y}&page&_format=csv')
+        for row in csv.DictReader(io.StringIO(text)):
+            try:
+                m, d, yy = row['Date'].split('/')
+                out[f'{yy}-{m}-{d}'] = round(float(row['10 Yr']) - float(row['3 Mo']), 2)
+            except (KeyError, ValueError, TypeError):
+                continue
+    return {d: v for d, v in out.items() if d > since}
+
+
+def backup_eia_wti(since, saved=None, get=_http):
+    """WTI crude (Cushing) from the EIA's daily table, the source of FRED's DCOILWTICO."""
+    import re
+    from datetime import timedelta
+    html = get('https://www.eia.gov/dnav/pet/hist/RWTCD.htm')
+    mon = {m: i for i, m in enumerate(('Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'), 1)}
+    out = {}
+    for row in re.findall(r"<td class='B6'>(?:&nbsp;)*(\d{4}) (\w{3})-\s*(\d+) to [^<]*</td>((?:\s*<td class='B3'>[^<]*</td>){5})", html):
+        y, m, d, cells = row
+        start = datetime(int(y), mon[m], int(d))
+        for i, v in enumerate(re.findall(r"<td class='B3'>([^<]*)</td>", cells)):
+            v = v.strip().replace(',', '')
+            if v:
+                out[(start + timedelta(days=i)).strftime('%Y-%m-%d')] = float(v)
+    return {d: v for d, v in out.items() if d > since}
+
+
+BLS_IDS = {'CPIAUCSL': 'CUSR0000SA0', 'UNRATE': 'LNS14000000'}   # inflation (seasonally adjusted) and joblessness
+_BLS = {}
+
+
+def _bls_all(get=_http):
+    """Both BLS series in one request (its free tier allows a few dozen a day), once per run."""
+    if 'error' in _BLS:
+        raise _BLS['error']
+    if 'got' not in _BLS:
+        try:
+            _BLS['got'] = _bls_request(get)
+        except Exception as e:   # noqa: BLE001 - remembered so one run asks only once
+            _BLS['error'] = e
+            raise
+    return _BLS['got']
+
+
+def _bls_request(get):
+    y = datetime.now(timezone.utc).year
+    body = json.dumps({'seriesid': list(BLS_IDS.values()), 'startyear': str(y - 2), 'endyear': str(y)}).encode()
+    res = json.loads(get('https://api.bls.gov/publicAPI/v1/timeseries/data/', data=body))
+    if res.get('status') != 'REQUEST_SUCCEEDED':
+        raise RuntimeError('BLS: ' + ' '.join(res.get('message') or ['request not processed']))
+    return {s['seriesID']: {f"{r['year']}-{r['period'][1:]}-01": float(r['value'])
+                            for r in s.get('data', []) if r['period'].startswith('M') and r['period'] != 'M13'
+                            and r['value'] not in ('-', '')}
+            for s in res['Results']['series']}
+
+
+def backup_bls(sid):
+    def get_(since, saved=None, get=_http):
+        return {d: v for d, v in _bls_all(get).get(BLS_IDS[sid], {}).items() if d > since}
+    return get_
+
+
+def backup_sahm(since, saved=None, get=_http, unrate=None):
+    """The Sahm recession gauge rebuilt from the jobless rate: its 3-month average less the lowest 3-month average of
+    the 12 months before (FRED's real-time version uses first-reported figures; the two differ by a few hundredths)."""
+    u = dict(unrate if unrate is not None else load_fred_cache('UNRATE'))
+    if unrate is None:
+        try:
+            u.update(backup_bls('UNRATE')(max(u) if u else '1900-01-01', get=get))
+        except Exception as e:   # noqa: BLE001 - the saved jobless rate may still be newer than the saved gauge
+            print(f"  BLS jobless rate failed: {e}", file=sys.stderr)
+    ds = sorted(u)
+    ma = [sum(u[x] for x in ds[i - 2:i + 1]) / 3 if i >= 2 else None for i in range(len(ds))]
+    return {ds[i]: round(ma[i] - min(ma[i - 12:i]), 2) for i in range(14, len(ds)) if ds[i] > since}
+
+
+FRED_BACKUPS = {'DFF': backup_effr, 'T10Y3M': backup_treasury_curve, 'DCOILWTICO': backup_eia_wti,
+                'CPIAUCSL': backup_bls('CPIAUCSL'), 'UNRATE': backup_bls('UNRATE'), 'SAHMREALTIME': backup_sahm}
+
+
+def top_up(sid, saved, backups=None):
+    """The saved copy plus any newer readings from the agency FRED copies them from ({} new when that fails too)."""
+    fn = (backups if backups is not None else FRED_BACKUPS).get(sid)
+    if not fn:
+        return saved, 0
+    since = max(saved) if saved else (datetime.now(timezone.utc).replace(year=datetime.now(timezone.utc).year - 2)).strftime('%Y-%m-%d')
+    try:
+        new = {d: v for d, v in fn(since, saved).items() if d > since}
+    except Exception as e:   # noqa: BLE001 - the saved copy still stands
+        print(f"  {sid} backup source failed: {e}", file=sys.stderr)
+        new = {}
+    return {**saved, **new}, len(new)
+
+
+def fred(sid, timeout=30, tries=FRED_TRIES, wait=None, folder=None, standin=yahoo_standin, today=None, backups=None):
     """{date: value} for a FRED series (its public CSV); blanks dropped.
 
     FRED turns down some downloads now and then, so it tries a few times, keeps the last good copy in
-    data/fred_cache/, and falls back to that copy (while its last reading is recent) and then, for the yield curve
-    and oil, to Yahoo. Raises only when all of those fail."""
+    data/fred_cache/, and falls back to that copy topped up with newer readings from the agency FRED copies them from
+    (Treasury, New York Fed, EIA, BLS) while its last reading is recent, and then, for the yield curve and oil, to
+    Yahoo. Raises only when all of those fail."""
     import time
     wait = wait or time.sleep
     err = None
@@ -158,10 +293,11 @@ def fred(sid, timeout=30, tries=FRED_TRIES, wait=None, folder=None, standin=yaho
         except Exception as e:   # noqa: BLE001 - tried again below
             err = e
         print(f"  FRED {sid} try failed: {err}", file=sys.stderr)
-    saved = load_fred_cache(sid, folder)
+    saved, added = top_up(sid, load_fred_cache(sid, folder), backups)
     if fresh_enough(saved, today):
-        print(f"  FRED {sid}: using the saved copy (last reading {max(saved)})", file=sys.stderr)
-        FRED_USED[sid] = 'saved copy'
+        print(f"  FRED {sid}: using the saved copy (last reading {max(saved)}, {added} newer from the backup source)",
+              file=sys.stderr)
+        FRED_USED[sid] = 'backup' if added else 'saved copy'
         return saved
     try:
         alt = standin(sid) if standin else {}
