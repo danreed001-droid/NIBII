@@ -70,14 +70,109 @@ def fetch(start='1999-06-01'):
     return out
 
 
-def fred(sid, timeout=60):
-    """{date: value} for a FRED series (its public CSV); blanks dropped."""
+FRED_CACHE = os.path.join(ROOT, 'data', 'fred_cache')   # the last good copy of each series, one CSV per series
+FRED_TRIES = (0, 4, 15, 30)           # seconds to wait before each try: FRED refuses some downloads now and then
+FRED_FRESH_DAYS = {'daily': 10, 'monthly': 100}   # how old a saved copy's last reading may be and still stand in
+FRED_YAHOO = {'T10Y3M': ('^TNX', '^IRX'), 'DCOILWTICO': ('CL=F',)}   # stand-ins when FRED and the copy both fail
+FRED_USED = {}                       # {series: 'fred' | 'saved copy' | 'yahoo'}: where tonight's reading came from
+
+
+def _fred_csv(sid, timeout):
     import csv
     import io
     import urllib.request
     with urllib.request.urlopen(FRED_URL.format(sid), timeout=timeout) as r:
         rows = list(csv.reader(io.StringIO(r.read().decode())))[1:]
     return {row[0]: float(row[1]) for row in rows if len(row) > 1 and row[1] not in ('', '.')}
+
+
+def _cache_path(sid, folder=None):
+    return os.path.join(folder or FRED_CACHE, f'{sid}.csv')
+
+
+def save_fred_cache(sid, ser, folder=None):
+    """Keep the last good copy of a series (one line per reading, so each night's change is a few new lines)."""
+    path = _cache_path(sid, folder)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, 'w') as f:
+        f.write('date,value\n' + ''.join(f'{d},{v:g}\n' for d, v in sorted(ser.items())))
+
+
+def load_fred_cache(sid, folder=None):
+    try:
+        with open(_cache_path(sid, folder)) as f:
+            rows = [ln.strip().split(',') for ln in f.readlines()[1:]]
+        return {d: float(v) for d, v in rows if d and v}
+    except (OSError, ValueError):
+        return {}
+
+
+def fresh_enough(ser, today=None):
+    """True when the series' last reading is recent for how often it comes out (daily or monthly)."""
+    if len(ser) < 24:
+        return False
+    ds = sorted(ser)[-24:]
+    d0, d1 = (datetime.strptime(x, '%Y-%m-%d') for x in (ds[0], ds[-1]))
+    kind = 'monthly' if (d1 - d0).days / 23 > 20 else 'daily'
+    today = today or datetime.now(timezone.utc).replace(tzinfo=None)
+    return (today - d1).days <= FRED_FRESH_DAYS[kind]
+
+
+def yahoo_standin(sid, start='1990-01-01'):
+    """The yield curve (10-year less 3-month) or crude oil from Yahoo, for when FRED and the saved copy both fail."""
+    tickers = FRED_YAHOO.get(sid)
+    if not tickers:
+        return {}
+    import yfinance as yf
+    df = yf.download(list(tickers), start=start, auto_adjust=False, progress=False, threads=False)['Close']
+    if hasattr(df, 'columns'):
+        df = df[list(tickers)].dropna()
+        ser = df[tickers[0]] - df[tickers[1]] if len(tickers) == 2 else df[tickers[0]]
+    else:
+        ser = df.dropna()
+    return {d.strftime('%Y-%m-%d'): round(float(v), 4) for d, v in ser.items()}
+
+
+def fred(sid, timeout=30, tries=FRED_TRIES, wait=None, folder=None, standin=yahoo_standin, today=None):
+    """{date: value} for a FRED series (its public CSV); blanks dropped.
+
+    FRED turns down some downloads now and then, so it tries a few times, keeps the last good copy in
+    data/fred_cache/, and falls back to that copy (while its last reading is recent) and then, for the yield curve
+    and oil, to Yahoo. Raises only when all of those fail."""
+    import time
+    wait = wait or time.sleep
+    err = None
+    for pause in tries:
+        if pause:
+            wait(pause)
+        try:
+            ser = _fred_csv(sid, timeout)
+            if len(ser) >= 24:
+                FRED_USED[sid] = 'fred'
+                try:
+                    save_fred_cache(sid, ser, folder)
+                except OSError as e:
+                    print(f"  FRED {sid}: could not save a copy: {e}", file=sys.stderr)
+                return ser
+            err = ValueError(f'only {len(ser)} readings')
+        except Exception as e:   # noqa: BLE001 - tried again below
+            err = e
+        print(f"  FRED {sid} try failed: {err}", file=sys.stderr)
+    saved = load_fred_cache(sid, folder)
+    if fresh_enough(saved, today):
+        print(f"  FRED {sid}: using the saved copy (last reading {max(saved)})", file=sys.stderr)
+        FRED_USED[sid] = 'saved copy'
+        return saved
+    try:
+        alt = standin(sid) if standin else {}
+    except Exception as e:   # noqa: BLE001
+        print(f"  {sid} stand-in failed: {e}", file=sys.stderr)
+        alt = {}
+    if len(alt) >= 24:
+        print(f"  FRED {sid}: using the Yahoo stand-in", file=sys.stderr)
+        FRED_USED[sid] = 'yahoo'
+        return alt
+    raise err or RuntimeError(f'FRED {sid} unavailable')
 
 
 def fetch_fred(ids=tuple(MACRO_FRED.values()), get=fred):
