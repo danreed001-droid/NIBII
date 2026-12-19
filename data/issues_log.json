@@ -2,12 +2,6 @@
  "about": "Issues found by the scanner and its workflows (mtl/health.py); the page shows the last 14 days.",
  "entries": [
   {
-   "d": "2026-10-19",
-   "src": "scan",
-   "text": "Prices stop on 2026-10-19, but 2026-10-20's close should be in: a data delay (the next run usually catches up), or a market closure the calendar doesn't know (add it to EXTRA_CLOSURES in mtl/calendar_nyse.py). Tonight's decision is from 2026-10-19's close.",
-   "at": "2026-10-21T00:40:01+00:00"
-  },
-  {
    "d": "2026-10-20",
    "src": "scan",
    "text": "Prices stop on 2026-10-20, but 2026-10-21's close should be in: a data delay (the next run usually catches up), or a market closure the calendar doesn't know (add it to EXTRA_CLOSURES in mtl/calendar_nyse.py). Tonight's decision is from 2026-10-20's close.",
@@ -94,6 +88,12 @@
    "src": "dominoes",
    "text": "No full history for oil tonight, so the dominoes card shows the last good reading (the card never affects the plan; the scan reads the dominoes for its rule itself).",
    "at": "2026-12-18T23:32:44+00:00"
+  },
+  {
+   "d": "2026-12-18",
+   "src": "scan",
+   "text": "FRED turned down T10Y3M tonight, so the scan used the saved copy instead (the checks still ran).",
+   "at": "2026-12-19T00:30:27+00:00"
   }
  ]
 }
