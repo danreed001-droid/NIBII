@@ -361,8 +361,8 @@
        true
       ]
      ],
-     "maturityClose": 7406.75,
-     "ret": 0.026568,
+     "maturityClose": 7417.75,
+     "ret": 0.028093,
      "correct": true,
      "shadowCorrect": true,
      "preReversionCorrect": true,
@@ -2336,7 +2336,7 @@
       [
        "bear",
        "Fed path: fed funds futures price an 84% chance of a 25bp hike at the 26-27 January FOMC; Polymarket 83%, Kalshi 82% (Closing Look, S); Kitco (S) cites CME FedWatch at about 85%. New York Fed President Williams told CNBC on S that 'current outlook does imply higher rates', calling AI-related investment 'a significant and more persistent demand shock' and saying policy needs to be tighter (Newsquawk, 18 December 13:54 UTC). The Fed hiked to 4.00-4.25% on 9 December with two more hikes in the 2027 median projection. Williams, a voter, said on S that the outlook implies higher rates; with January at ~84%, the remaining move in pricing is toward more hikes, not fewer; bearish for one session.",
-       false
+       true
       ],
       [
        "neu",
@@ -2366,7 +2366,7 @@
       [
        "bear",
        "Overseas on S: the Bank of Japan hiked 25bp to 1.50%, a 31-year high, on a 7-2 vote, as expected (news log 2026-12-18-2); Japan core CPI 2.6%; UK November retail sales +0.3% m/m vs -0.2% expected. Stoxx 600 +1.13%, DAX +1.15%, Nikkei +1.20%, Hang Seng +0.61% (Closing Look, S). The VIX closed 17.39 (engine ^VIX, dated S; -14.67% per Closing Look and Avalon, -25.2% on the week per Closing Print), VVIX 87.58 (-5.82%), MOVE 87.04 (-0.91%) (Closing Look, S). No source ranks any of them as a percentile or record. A broad risk-on day with the VIX down 15% and the BoJ lifting rates to a 31-year high leans against Treasuries for one session; bearish.",
-       false
+       true
       ],
       [
        "neu",
@@ -2374,8 +2374,8 @@
        null
       ]
      ],
-     "maturityClose": 105.96875,
-     "ret": -0.00338,
+     "maturityClose": 105.953125,
+     "ret": -0.003527,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -4975,8 +4975,8 @@
        null
       ]
      ],
-     "maturityClose": 3645.300048828125,
-     "ret": -0.008864,
+     "maturityClose": 3634.60009765625,
+     "ret": -0.011773,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -6966,8 +6966,8 @@
        null
       ]
      ],
-     "maturityClose": 106.1259994506836,
-     "ret": -0.001543,
+     "maturityClose": 106.19100189208984,
+     "ret": -0.000931,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -9029,8 +9029,8 @@
        null
       ]
      ],
-     "maturityClose": 2714.300048828125,
-     "ret": 0.023828,
+     "maturityClose": 2718.89990234375,
+     "ret": 0.025563,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11049,8 +11049,8 @@
        true
       ]
      ],
-     "maturityClose": 28145.0,
-     "ret": 0.02829,
+     "maturityClose": 28177.5,
+     "ret": 0.029478,
      "correct": true,
      "shadowCorrect": true,
      "preReversionCorrect": true,

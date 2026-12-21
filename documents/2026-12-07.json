@@ -534,7 +534,7 @@
       [
        "bull",
        "A Goldman Sachs positioning briefing dated 1 December (four sessions before S) put prime-brokerage net leverage at the 2nd percentile of the past year and beta-adjusted fundamental long/short gross leverage at the 1st percentile, with CTAs about $14bn net short the S&P 500; no fresher positioning percentile was found. Light positioning is the main support over two weeks.",
-       false
+       true
       ],
       [
        "neu",
@@ -562,8 +562,8 @@
        null
       ]
      ],
-     "maturityClose": 7406.75,
-     "ret": 0.023032,
+     "maturityClose": 7417.75,
+     "ret": 0.024551,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -2653,8 +2653,8 @@
        null
       ]
      ],
-     "maturityClose": 105.96875,
-     "ret": -0.001325,
+     "maturityClose": 105.953125,
+     "ret": -0.001473,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5297,8 +5297,8 @@
        true
       ]
      ],
-     "maturityClose": 3645.300048828125,
-     "ret": -0.040711,
+     "maturityClose": 3634.60009765625,
+     "ret": -0.043526,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7410,8 +7410,8 @@
        true
       ]
      ],
-     "maturityClose": 106.1259994506836,
-     "ret": 0.013494,
+     "maturityClose": 106.19100189208984,
+     "ret": 0.014115,
      "correct": false,
      "shadowCorrect": true,
      "preReversionCorrect": false,
@@ -9543,8 +9543,8 @@
        null
       ]
      ],
-     "maturityClose": 2714.300048828125,
-     "ret": -0.005204,
+     "maturityClose": 2718.89990234375,
+     "ret": -0.003518,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11551,8 +11551,8 @@
        null
       ]
      ],
-     "maturityClose": 28145.0,
-     "ret": 0.056623,
+     "maturityClose": 28177.5,
+     "ret": 0.057843,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
