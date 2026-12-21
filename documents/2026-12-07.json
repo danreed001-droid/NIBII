@@ -534,7 +534,7 @@
       [
        "bull",
        "A Goldman Sachs positioning briefing dated 1 December (four sessions before S) put prime-brokerage net leverage at the 2nd percentile of the past year and beta-adjusted fundamental long/short gross leverage at the 1st percentile, with CTAs about $14bn net short the S&P 500; no fresher positioning percentile was found. Light positioning is the main support over two weeks.",
-       false
+       true
       ],
       [
        "neu",
@@ -562,8 +562,8 @@
        null
       ]
      ],
-     "maturityClose": 7380.5,
-     "ret": 0.019406,
+     "maturityClose": 7410.0,
+     "ret": 0.023481,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -2653,8 +2653,8 @@
        null
       ]
      ],
-     "maturityClose": 106.1875,
-     "ret": 0.000736,
+     "maturityClose": 106.0,
+     "ret": -0.001031,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5297,8 +5297,8 @@
        true
       ]
      ],
-     "maturityClose": 3682.60009765625,
-     "ret": -0.030895,
+     "maturityClose": 3642.60009765625,
+     "ret": -0.041421,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7410,8 +7410,8 @@
        true
       ]
      ],
-     "maturityClose": 106.33699798583984,
-     "ret": 0.015509,
+     "maturityClose": 106.08599853515625,
+     "ret": 0.013112,
      "correct": false,
      "shadowCorrect": true,
      "preReversionCorrect": false,
@@ -9543,8 +9543,8 @@
        null
       ]
      ],
-     "maturityClose": 2708.300048828125,
-     "ret": -0.007403,
+     "maturityClose": 2715.199951171875,
+     "ret": -0.004874,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11551,8 +11551,8 @@
        null
       ]
      ],
-     "maturityClose": 28249.5,
-     "ret": 0.060546,
+     "maturityClose": 28235.0,
+     "ret": 0.060002,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
