@@ -7797,5 +7797,65 @@
       "time": "Pre-market",
       "vsExp": "Miss"
     }
+  },
+  {
+    "id": "2026-12-21-1-futures-extend-rally-chips-lead-asia-jumps",
+    "data": {
+      "addedAt": "2026-12-21",
+      "category": "Market",
+      "date": "2026-12-21",
+      "day": "Mon",
+      "direction": "Bullish",
+      "event": "Stock futures rose at the start of the holiday-shortened Christmas week, extending last week's three-day rally. Tech led, with chipmakers and cybersecurity stocks out front. Asia rallied on tech too. The Senate unanimously passed AI chip export control bills, which now go to the House.",
+      "impact": "High",
+      "numbers": "ES +0.46%, NQ +0.66%, YM +0.21%; last week S&P +3.3%, Nasdaq Comp +5.5%, Dow +1.2%; Kospi +2.72%, Taiex +2.82%, Nikkei +1.58%; TSMC +3.3%; Stoxx 600 +0.6%",
+      "order": 1,
+      "reaction": "Risk-on open expected; the Nasdaq is still about 10% below its 52-week high",
+      "region": "US",
+      "source": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+      "tickers": "SPY, S&P, QQQ, Nasdaq, SMH, Kospi, Nikkei",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-21-2-yields-near-5pct-pce-wed-hike-odds-83pct",
+    "data": {
+      "addedAt": "2026-12-21",
+      "category": "Rates",
+      "date": "2026-12-21",
+      "day": "Mon",
+      "direction": "Mixed",
+      "event": "The US 10Y yield is holding near 5% ahead of Wednesday's November PCE inflation report. Markets price about an 83% chance of a quarter-point Fed hike in January, and at least two hikes over six months. Oil rose on Iran-linked attacks on Mideast shipping and ports. The dollar slipped against all G10 peers, and gold fell.",
+      "impact": "Medium",
+      "numbers": "US 10Y ~4.99-5.00% (+<1-3bp), 2Y 4.81%, 30Y 5.39%; Jan hike odds ~83% (FedWatch); PCE est ~0.0% m/m, 3.7% y/y; WTI +0.9% $81.45; Brent ~$90; gold -0.5% $3,639; Bloomberg dollar -0.3%; EUR $1.0703; USDJPY 161.69",
+      "order": 2,
+      "reaction": "Yields are flat to slightly higher; the dollar gives back part of its eight-week run",
+      "region": "Global",
+      "source": "https://www.swissinfo.ch/eng/asian-stocks-gain-after-us-rally,-oil-advances:-markets-wrap/92575480",
+      "tickers": "TLT, 10Y, yield, Treasury, DXY, USD, dollar, GLD, gold, USO, WTI, Brent",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-21-3-anthropic-joins-nasdaq-100-today",
+    "data": {
+      "addedAt": "2026-12-21",
+      "category": "Market",
+      "date": "2026-12-21",
+      "day": "Mon",
+      "direction": "Neutral",
+      "event": "Anthropic (ANT) joins the Nasdaq-100 before today's open under Nasdaq's Fast Entry rule, as part of the December reconstitution. Passive index funds are estimated to buy about $6B of shares.",
+      "impact": "Low",
+      "numbers": "Est. passive buying ~$6B; IPO price $83; premarket move n/a",
+      "order": 3,
+      "reaction": "Index-flow event; inclusion does not guarantee gains (SpaceX fell ~7% on its July entry day)",
+      "region": "US",
+      "source": "https://www.businesstoday.com.my/2026/12/04/anthropic-to-join-nasdaq-100-on-dec-21-after-volatile-ipo-debut/",
+      "tickers": "ANT, QQQ, Nasdaq",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
   }
 ]
