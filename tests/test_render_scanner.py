@@ -544,3 +544,13 @@ def test_you2_log_shows_only_the_latest_list_and_move():
     docs/my_calls.json, so the card doesn't grow over the years)."""
     page = render_scanner.PAGE
     assert "'Your latest move: '" in page and 'y2-all' not in page
+
+
+def test_followed_the_plan_button_and_saves_keep_the_whole_file():
+    """Dec 21, 2026: one button fills Your actual moves with what the plan holds; with a token Save move writes
+    docs/my_calls.json straight away. Every save from the page keeps the rest of the file (moves and plans included)."""
+    page = render_scanner.PAGE
+    assert 'id="y2-mv-plan"' in page and 'I followed the plan' in page and 'var planNow = function' in page
+    assert "doc.moves = doc.moves || {}; doc.moves[d] = e;" in page
+    assert "Object.assign({}, g.doc || {}, { app: 'nibii-calls', v: 1, calls: calls })" in page
+    assert "g.you2 ? { you2: g.you2 } : {}), null, 1)" not in page        # the old save dropped moves and plans
