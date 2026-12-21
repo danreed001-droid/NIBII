@@ -2042,6 +2042,93 @@
     "Fri Dec 25: market closed (Christmas)"
    ],
    "by": "script"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "Stocks edge up 0.6%; 4th gain in a row",
+   "tape": [
+    {
+     "t": "SPY",
+     "n": "S&P 500",
+     "pct": 0.0056,
+     "close": 731.48
+    },
+    {
+     "t": "QQQ",
+     "n": "Nasdaq-100",
+     "pct": 0.0001
+    },
+    {
+     "t": "RSP",
+     "n": "Equal-weight S&P",
+     "pct": -0.0012
+    }
+   ],
+   "facts": [
+    "SPY is 5.8% under its 1-year high (Tue Oct 6, 2026).",
+    "305 of 503 S&P 500 stocks rose."
+   ],
+   "up": [
+    {
+     "t": "CSGP",
+     "n": "CoStar Group",
+     "pct": 0.0877
+    },
+    {
+     "t": "GM",
+     "n": "General Motors",
+     "pct": 0.0744
+    },
+    {
+     "t": "VST",
+     "n": "Vistra Corp.",
+     "pct": 0.0646
+    }
+   ],
+   "down": [
+    {
+     "t": "HAS",
+     "n": "Hasbro",
+     "pct": -0.065
+    },
+    {
+     "t": "CHTR",
+     "n": "Charter Communications",
+     "pct": -0.0489
+    },
+    {
+     "t": "TGT",
+     "n": "Target Corporation",
+     "pct": -0.0458
+    }
+   ],
+   "headlines": [
+    {
+     "src": "WSJ",
+     "t": "U.S. Stocks Extend Winning Streak, but AI Jitters Persist",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTBiZ3hwUTQzaE1uYW03NkVpc2hZT19zNzdKOVRBdGJTQ0xPVUl1NVNWWk4ydWxhSy03cE4xMkFuZ3A1eWVWcWlVOU1SM2phMHZFWWdaRk4xVGptd3JXQ2p1dml5VmFxQjVNM2pOS0gweVNKWTIwdTRMY18yWmtLX2x0WDJMTEphWUp2WWFLSjVnUWdRWk5qck9mRFlJeDJiSkZZ?oc=5"
+    },
+    {
+     "src": "AP News",
+     "t": "US stocks tick higher as Wall Street heads for a 4th straight gain",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1UzVUJpU1RXdUlna2hyb2lxdUcxNGFLRzhPUV9WcEZ0Qzk4LWNaZ1M4UndXNzc3MjFydXRSczhYdlNEb3NMS0RWaV9xZWphbTVwUkVEYkgtNDJUclBMdDhjNWZFUG82dGp6T1gtYlpWcW4xdG1fck1qWHBqLUxLSXYxeHRLbXJ0cG9wb1NPMDkwb1Fu?oc=5"
+    },
+    {
+     "src": "Reuters",
+     "t": "Wall Street and oil gain as investors eye AI, inflation risks",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5"
+    },
+    {
+     "src": "CNBC",
+     "t": "How wealthy investors use stock market volatility to save on taxes",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON2JscGNlZWtBNjIxejRpWG9STGxNOXlRSVJ5QjhxdWQzRkFoS09rMEdmQnNETjNDdkZkbU9VVWNZTEl2SzRRRTh5d2NBR3ZUV2s1U1MtY3ZTbldyYUhpY1hpTGRmb3BRcWs0RXNPM29LZ0otM3VlQWEzV0NsRUtxREpfSjVRVWlrb1BUbklvbjZoX1lFWVhUMkR3NWpiZ1ViNUVrNzNn0gGrAUFVX3lxTE9PNXNhelNpVmdWVENoeUYwVUlXd1lKZEd0VzZIbGdCd242Rmh0WDNCYS0xY2ZLa1FRRXJuc1RWVnkyOUJTNnAzWTkxMlNWdmFLWVNpc2VKQU9GaC1KMnM0cWJnM0l3VDRhUnUxV1NSUURLV3dhM2NXTHd6NFFnNFBjd1ppcGlsbXpOX2JrWkVZbjltaVYxdFNlbmVrLXozUFB6ckxjR2VWYjhyTQ?oc=5"
+    }
+   ],
+   "coming": [
+    "Thu Dec 24: half day (closes 1pm ET)",
+    "Fri Dec 25: market closed (Christmas)"
+   ],
+   "by": "script"
   }
  ],
  "about": "Today's story on the scanner page (docs/scanner.html), built each weekday evening by scripts/story_build.py from the scanner's prices (docs/ohlc.json), the saved news headlines (data/headlines_log.json) and the exchange and Fed calendars - no AI writing. Oldest first, the last 60 sessions. Information only: never part of the plan."

@@ -1,9 +1,9 @@
 {
  "about": "Market headlines saved nightly from free news feeds (mtl/news_feeds.py), last 90 days.",
  "feeds": {
-  "MarketWatch": "2026-12-18",
-  "Google News": "2026-12-18",
-  "Fed": "2026-12-18"
+  "MarketWatch": "2026-12-21",
+  "Google News": "2026-12-21",
+  "Fed": "2026-12-21"
  },
  "items": [
   {
@@ -59571,6 +59571,734 @@
   },
   {
    "d": "2026-12-18",
+   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "src": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "feed": "MarketWatch"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "$500 a Month in Tesla Stock Starting in January: Here's What It Could Grow to in 10 Years",
+   "src": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTHpVeVhxWkl5OVRqRHZWZllGNHBoa2ZBWWk2dkJqQ0didlc2QnV4Z19fX2Z3dW5ZdWJXWXlnTkVMMnBick00TTlzYWdVa29sNjcwOU9iZk5pRnlWc0hPVXdJNE1VaW16SDMydmRTTXpqeTRGVUg0dTFZdGo4NklkeDVtQWNMWE1vcHJIZmdyZERhRW9GUEYxY09mWWU5OV9Da0pHQ184OA?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "2027 Market Outlook: Why Stocks Could Keep Climbing",
+   "src": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcWNkOEVJV1NvVU03bWRmckYzUG1GVzJLTGE1c05kRjdUeWQ0TWxfZGxFX0R0N0RFZGx1RkprYl9FMjhmS3U4Zm5GWWMtMG1JSWN1ck82TExfRHN3ZkN1SzlkM3VtcTZrLWQ0bl9BUVFqWndVbGswODVOZnNmZkFTN2xvcUhUTnYtR21ldVlkcHNNMGV6WEpnbEJZRQ?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "3 Market Risks That Could Define 2027, and an ETF for Each",
+   "src": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQXNHcFdjUHh4UUFMYnd3eldaN0w5NGxNSDJJQnM4Y3lrTzc0dWlxa1NHVlc1ZzNTbG5WVDh0Q2UyNndBZml0Mk9sU2RtbXI3MVZwTW14Um1zUFZBdTVfd3kyNHpybmZVY2pkeXh6N3BRRXRNSEItc0JsaGVreWstV2ZpNkFiYWJZQUtZU25lZXVqYzZROWo2Q1owQjFKME83VGthRGdEMA?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "3 stock market predictions for 2027",
+   "src": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTnE3VVRSTVJWaXZoaWZPNkFyOXV2bjJuSkNfYVVLdDA1LVVtanZGN1NVRTdtc25LX2xtSjRzN0h3SzZtb2xhTDRvS3pFWl96QmNkcm9KYU9Wd3RlY2Jxckc1Wml1YmY5bjlHMXV1MzNYTW9sT2IyNm50TDdFS0ZtSnFtNFUwY3c?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Amgen Inc. stock underperforms Monday when compared to competitors",
+   "src": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNS3VQQURDWWt1bEN6YWROWnhfeTVxZ05IRGdEbTNxeWxxNmhsdGZJVnhjOXdRc1FMTWFaX3luU3hibV9VMEY2dzZWNDhJUE0wV2dZQU1PZk91YXJUZmMwcl82VE1YcW10RnJGUzgxWjJMRVNYY3F1Q0JFM1NSTUtRazE3dWFyWGhCckZqZ0ZHRUFIenpWcHg4eURRMDlTVEdfVFROMWd5dkl5WDJNTFUtNndCb3hBcVJFRTlmcUJ5Yl9VdGRBN05rRnc5OURzMFFnc3VOeXRjQTBwVGc?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Anthropic Erases $147 Billion in Nasdaq 100 Debut, 10-Year Yield Tops 5%: Stock Market Today",
+   "src": "Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdE9QNTBiWEFQT3Y2RkYxM1ktWFQ4NThEQWx1dm9RQzdwWWJ1VzA4QmJ6bkF1MUJxak1YaXgxbnRwaHJoUDFFZGlrY3VkUlZkaWI3eUZyUGQ5UnZWVWpYTGh6VXZQZkFvMjZMRDRhLUdHMnRiM0s5TnpLMmpIcURPdVJ1NHQ5M2JlOURNWFB4TWtUcFpqb09CMkxrLXFMUkdLZG1BenZST3RUeW82dUhtSEdHWUg4bDNIUkZxUWU2a3h3b3NScUF6Wk5hTHVDdw?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
+   "src": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObGhZdk10M1FvRGF6aHpmcHVqdTZLajZyN09SZjJtZk54dFZDV1puX0JMNk5ZWHNPR0hRdm9IU2g3Wmh3SEU2bkhJbXVyeWtQUFBuUjJrVEFrYmhjTFFfU1gyUnRyNWNCRF9LZzMyYmFPaTVNRnlTTUh2bTVWdWdpbGlEODJRWF9BeW8zVmJ6YUJEYnVpS25yVW4wR25VZExSY2Q5WEV4VXJUejczUEtJdC02dkR1NUtRODdrblhqSVVEUFEtWnIzeVA2NU1Ga0xINWZn?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Anthropic shares plunge 11% after stock joins Nasdaq 100 index",
+   "src": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZlVPSm1TU3laOVhrb1VOMDVtTmRpYUVqV3JhUERoWjA2QjBuMnB3MmhoR1pTM281eTBWZENZWGZUaTZqWWhvUEUyRzRNVUpzbHYzeW80ZDNlRTkxMW1NVEVENE8tU0VER1BmbDNYQTJLTTdjWFYwUU9Rb0d3UVp1UjNHempka0ZhSG9aQnBhSE9MUlJQeGdxU2djLVdfUQ?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
+   "src": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObEUzZlVNdDNwNU9DM0owRUdtZERKYkJ2WmhMMW5aR05EZk1HVHpGYmI1ZVd0YmtVMnRydHNxcHg5WS1WWG9abVMteERYM0JjM0tsemUyd0MwVk55Rjl6N1l3eWxiWGxVcHV6bEd3cThJcXlLaGd6alZCZ0VmbG1YeXVZd1AzMkhsOGRfcHVjaE9NNDNhcTNSV3k0cnIwdi1hQUNETkl2OXFxSVd5MUNqQkQ1X0dySk5uZGc?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Anthropic's Addition to the NASDAQ-100 Marred by a Stunning Fall From Grace. What Gives?",
+   "src": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc0JBSG1Tc1pUem5MdzNjRThBNUpyRVN2R0NpMDViWUlBTncwVEFmMWdpUEVteXJYZ2RFNVFPZFdjMnJ0cGR1RlZER1lDYXBBRnlrNFJ5TUpsdzdYWC1wUkVsd0lFcnFTR0liZ3BUakhkOGxIN0o2RkdaWEZEQmNUN2p2a0Y2T2RhdTAyR0I0dU1mdVkweWQ5S0hZWi1rTTQzSkE?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Applied Digital: The Market Is Punishing The Financing, But The Stock Is Back At 4-Year Support",
+   "src": "Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSnBjcjd0LXozemhPdlVVZHI2YWdFZmlwYWJTUGFmcHdrOThRbm80UnNHNkUzQlNScnRZdmFibi1UUVlySGpfVFJaNWlZQWlXcGw2ZERKY2dwUUZJd1BxdklQV1NTeTdqbGJ5UFZ1ZFJuMWd5bzVFRDZldzQzemNaYmxUVmtDZ1U5bzJrS25rN3ZmNm01WFJFb2trbHBpcHdSd09wUFJzcWdSdTU1SGc4ak93SFRqcEdfbEpRLWFOSWs?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap",
+   "src": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTY0WnI4dFZFcmNnUW9UaS1EeGlsZnNJMWF6Vi1nbktQSWpiRUlKMmwwdnh1R0VzSldLMTlrT0pfYWV0Rzg3RXlnR0txQVA3WGRTUEVVMnI4cW1ORnRLNHM3X040OUtRQThaU0VyallDMlpCSjdRdTdMdEJCQnNRWFlyZzFYU1lEUDE2dERqa3pYWjA?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Australian Stock Market Today: ASX Futures Edge Up On Hawkish Fed Rate Expectations",
+   "src": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORk9DMjZFZlNlbDhBbzl3bVVSTGl1Nm9abDU5WlhCdlJXQmpGSkRRVHhHNXpabW1wS0Zqdlc2cjd5MnV5VmRSQWxEQ2JzdkVPVFVwX3VlcE1VTDJudllPZkJZelR5MEhySzkyVEpaYWNONU14UzJ6WGVUVXozdXVNWVI5Skk5YnYyOFlUMFJPZVV4MnBNNElidGNSWVBfdTQ?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "BofA Anaylst Says He Sees Buying Opportunity After Global Stock Market Rout",
+   "src": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOUw5bjFDTHp1cVF6TTFfNjVxY2RBNkpGZFB1YkdNXzJyNnN1aGFjai1PZGkycTZuQW9lOXJNN0ZpRU1fTnJHaERkb01DZVBCejV0SlpybGMtZGZsQXh2ckZQcGQzQ2s5SFUwOWFWanBFVm5IdDRUTDVITjBTX0Z1RmRnSFNTeUNqUGc4SXVFeFNHQjAtbE91bGZB?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Can computer science really predict the stock market?",
+   "src": "FOX 5 Atlanta",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ibTdlVjRFV1A1M2p2OVk2Q3NWNnhqZ2N6Xy1nMllYcU13Rk5mT21LZE0zcElaZWVnb0J6aEgtWWZKcEZrUncwSkJBVDhhdmRGcDlGN2NXTHFfMVhFck9EeXJmMkXSAWpBVV95cUxNZVpURjZhNm9sUUNWRU5jWUg5NTgzTDhvTnFoLUkyTFZJLWN6UHcxQXVwNVVyOHJSakUxWE83Z2hNWFYwTWlUYW11TlhiWEJkelJha3pvb09IVkJudEpHODJDdE9zemVzbm5R?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Can the 'January Barometer' predict the stock market in 2027?",
+   "src": "Euronews.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVFRnR1ZMdWZQdGVJdE5NMEVfWlRtNlh2dmo1NEx1b0ptMGV5TEs2WmVidk80b3NfOGNldm1oclZMNURHcmlXR3owdXFqTzZDZXZnSzlzbVdhUVZQV1g1RXBUSk5SWG9yam96VzRzVjhfM3VDRVZTWXV2d0xodjctN0Z1bklScFlmU0NRRkgwLW1Jenl1V0thWmRmZlNTSnhUaUdLOXBXU2hFUFZFb3c?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Centene Corp. stock outperforms competitors on strong trading day",
+   "src": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQUhJdDNhMk1jQmUxRFd3T0JDMXRreUpWbTAwYV8xcmxYYVJMTVpubTVQMzZiQWw1VnRuTHEwZGpUMWN6WHBHTW1UYXBTUGwyQ05kUzZyRVZOd1M2TDQ4bXMzb3IxcG9fd2pIOEwtWEZzdFZ3dUNEUGhTX1RhcWVtNkwxZ19UZl9sbU82QkNvT0d0Q05jSG8xYTE3MUhQV2FOS2RlUFB1MzdNdG1wS0JUTnZraUJ0WFJESHhDWE54cnZzWUhWWkZ4VmxidGlTdF9sYlA3RWJyQlhGUQ?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Coinbase Just Launched Stock Perpetual Futures for US Customers. Here's What Investors Need to Know.",
+   "src": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT1JhNXg1cHlBMWQzM0N6ZDY3UXRsSnhQeGFjTjNqWDM4bzN3cHlzSl9tNWJRVkF6b1R4Vl9HclZvRDEzczcxR2g2UkZyRVhyRXdNcGZqMDIzeGpUMkRsaFNta3VPZmwzbjQ1YXRmQVhwWXJ5Vm5ISW5CYVZfQk5QZnNtdjZDZ2RkdVkzTU5kM0dSRHJxdjdXSzNJX3VEMndvNWljb0RHWE04T1BEZkNQU1pvcjh1N3dpNkpJalVnRzYyV1l5WG1Eck1aTVM0bkZnS2ZKWXI4WTBCcGZyRUNmZQ?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Congo approves stock market regulator ahead of planned 2027 launch",
+   "src": "Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYjYzenNvWV83X3p3V21Bcmh4d3VUaDYxZTBuRWhSMVhDU3JmbG9KbEV4OW5QRllzaEtSc3FhV1hFN0FHUlJEa09lUUdTMHktbmhuSEtnU2lhNDRKWFBKQ1RiTnRjWDJVTUp4T1JEZjkwV1dYMU1DN1ZGSTVnSkoxc1ZGd1lYY2U2alcxX2llX2FiT3UwN3pHSDFn?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Could a Santa rally herald a strong 2027 for the stock market?",
+   "src": "The Times",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMkVzN0h4bzBwVHVNbmNVMnVKRzZIUFJTdkMtdmhVY2dRWEtnempacDQwT2ViMjA4NGVOVTFvTThCakVqTkZ0ZUs4UWh6d19BMDMwdWRnQnlwY0R4a3NUazRvUUZxTFcwaUFPcGVwYXV1aEVyWmd2TWZVaXpNQUx2ZVo4ZVFvNlprRmVITS1sZER2Q0NmejFYYlc3d0ZkaWlLa3UyVDY1NmlQUVpJNkJaUENuSzQ0ZjkySmYyWF9INDBMeTRLOWxVQlNaeVE?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Dear Santa, here are my 3 stock market wishes for 2027, from a broader rally to smaller IPOs",
+   "src": "Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSzdWbG1naHFUd1dTV3VEUWtmaDM4TTJIMXl1eWY1eV8tejFpcUthRUtydnc3UHhkeGp5WFpBTUV6dThfc09vU0p4TEdFS0piVmQ2dzV6akVoQjEwWFNtdmlnSmdBV3hlblNNT0VpVnJILWNVR0ZEX1VOb1JsRVdZcmZRc1lucW9MUnQxODQwZTZGR1k1di1Ec1pJUmhGUmZDcGc?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Dow Inc. stock outperforms competitors on strong trading day",
+   "src": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNF9UdzlSV29QWGpEektJUzdDQ3JGQktiNWozcnFBNzRJd3M2cHNlaGtEZXRRaG1YY3gxSVBpQlJkVzFlS2hUWEVfOFd2bFM2WmJCVzRqODRLS0xPcFZQTl9LbnptNlB3OGQxZTBRT0lZbEo2V2t3WXVCV2FUQXp1dDhIejNDSUVlbmwwX2phakRpVlRnb3IyU1c3RG9ZMzl0dmZQclpIdWRHNlRBdU5vUzFLYmpDajFWbWR1aHpBZ0xmWUc1QUxNTGEwRzhEaWFIdmJz?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Dow Jones Futures Rise, Add To Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+   "src": "Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaF9nRldGbHFMa0lpZldjUXRIeWhwNGViQnpUMG90UlU0cFJTWGFTOXBURXB5QXM2RS12WWhxVktKQTgtR1dXdDNvWnRyOTB1VFJxZXh5eklIWGJqaUkybTdxU251UTBfUmpCNU9GOFpubVdwNk9SUFhtRWlMc2RBcllrMzJhc3JjYU9yVVZGZEtYLTN2Qjl4eTFJeGVJUHpNTVowb0ppLUxkUldCM0VRMXV0ZzNsdw?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Dow Jones Futures: Stocks Extend Winning Streaks As Elon Musk-Led SpaceX, Tesla, Rubrik Eye Latest Buy Points",
+   "src": "Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcV9aZF9Pb0kzNFlOemI2aWtobUZnWWRMQ2FxdGdaaVVLSThGMUNqcWVvNDJYaVMxdXR6WDhsRTd2NWExRk5zLUhnS0Zka0k5UnNUNGphMG1yZlZNd2ZpU25pZU5OWVJQX19ydUFrS3BFN3JCQVp0T2dQS3U2S3Q1VnluWEdYMG04MTNrNDdpUlJ2ZXVHYXVDV0tjY0xnN1NyNjR5TVQxa190djFJWUtPbFhDSDFxdDdaclE?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "European shares rise buoyed by defence, auto firms",
+   "src": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQVV5SkRXakRYSzExbnNxQlZzalpxWlVCeGZMYzM2LXpISTdwZTFIemx5NjN6UUt1UmFTTVF1SVpfejdDdktGelM1dXNveXQ0UzZEX0pQcnF0SC11MkxtNDk2YXd1clIyRVZnV2pRNFd1WFpjWWJYRll5bFY5UUZYZzFMcmFhX3Z2Sk1QaVFhTTNHWnlqWjhwYU1yOUI?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Fair Isaac Corp. stock underperforms Monday when compared to competitors",
+   "src": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObkZGWUpIalpGRmwtVVBVd1prZzFSNFVQaVJhQkY1NjJBUThfd2VWd0N1Tl9MeTFEYktQSTVfUWVXbi1OVVdYU3d5RWFDaVdIQVp6QmNNaktvSWNvWlJwTGNBaVA0eFlKenlsazZsZW5ycFZ0dFYxT2cyeDBUbU1GX1V1VTJKY1NZckM1cndJSEs0QXhHVmxZX0VNUXRuU24tNDdtN1dNVmZUaUpJYWZLSlIwY1A3S1lQUEhVbWFOeU14N1lPUm1RcFlfUTN4bGpYUDliNDVab2JLT243WUk0V2VxZw?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Forget Predicting the Stock Market in 2027: I’d Buy These 2 Businesses Instead",
+   "src": "Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUzRPVFhBbHl6d0NQMEhndEt6S29ObDAtM21tbzR3U3VxbEN3MGVzdzdmalpEUV9xcDUydkJjUXRHSVRNSFp2NDNyUVd4MHE3eEc4LWRIYXQxSDJmRHdjOFRDTUZ2WGlFNXNkc1dXelNFNE45cmM0eFdfamZJZ1JieTFKalg2d3JERU1LSQ?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Hartford Insurance Group Inc. stock underperforms Monday when compared to competitors despite daily gains",
+   "src": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNSXFTVTVPVC0tUVVEek9lRTR5SUtHMWdyalNDT1IxSmRkcmpaWnFMWjhJOGExVmhUMld4akxDaDZLckJtZHNsdkkyQnFHaUF3dEswRWtxX2NMVnk0SllKWW5xX0JMYnNFNGN3YUFQYnhuVzdFdURxckJJMWVPZVE1b1hqQUFYTEFYWVMtUHlzanFYQnB0M2ZCVl95QXBTUUJJX25DVW5YbUU3emxvWjI0aWtmMFhiWmtZMkdVNE5qdE1ZRktzcWoxcmZhUm5GS2R0dDdXYkVPNzVIemNMYVRPOEFncjMzZlBDNUdrMkZPT0l5SGlfd0lfbFRIQVJZUVpXOGN3NlhIWlRvY3daZUNV?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Home Depot Inc. stock underperforms Monday when compared to competitors",
+   "src": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOLXliZ2VXS185ZjRVbFdLN3dnNDlkTEFZTUM0MHJpTzBZM2pzTnIwRmkzcmZvdWJFaFVKREdIS2dqcGVTeVNFamJkTkdGblZsU29uUGRaZWtvT2s1WU40ckVUWk5jX29rU21PQ1Zka0lPN1dDR3JDX3VUUHR3VVRLWU1uWWEyVnlNbjlrSEhGNlk4NmZQWWZwTnhhY3FjLVBLTXJrUlFqUHpDOVJrSUt0bFVLUlJodkhVSF9DXzFuVC15M0NkLUV5a2tId05PNGVTdll4ZU05ZnVKbVZiOG5CMzlR?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "How Nvidia Powers AI Growth and Stock Market Gains",
+   "src": "Manufacturing.net",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2NQSzFZLVpKVi14OGU2bGJLNmFyUUNVUTRMYXY0cmQ5YmI3aUNnaXpxR053VjRia1lXZy1JYjBIOFpocUl1bVhTQWNneVlCQ0NpTmcxTTNqYWNTMm0tLTBxZHlPb0RtcGJhMWhZODFRcEVPUnczeVRVUjFnbWUzM2ttSmZ1Q3I5a0N4T0V1b1l5YXRscUpnVjdnNUQ0WEhVdzZHU3Q1ZDNKbzFxck5jcklwVS1GTEo1TkE?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "How To Invest In 2027: 3 Rules To Stay Profitable And Protected In The Stock Market",
+   "src": "Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcUlUaTlzbkFkd1lWV3NvS0M0TFFZWm1vVVRjeUpwUEh1YVVrYUI0YjhQaEgyS2hYVnRnQVNkOGJERnBCZmVOTmx5QXVua3p1ZDhlMnNqQTdUdERBbHQycHdrTkQwT1BaMDBpUEFQTmlfTFZvRU5VdENQeXBkYlF0SEhHTjk4T3Jxd1h0bHlyVXBTU1Bz?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "How the SEC's Rule 611 repeal could spur competition between Wall Street and crypto markets",
+   "src": "CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLThGUjZJNklMblZpc3NOU2JuQUhtZzFZOEFQNkhhMGFkUTZtRldNcXBXbTlSTkZfbXFOVEktMjE2WDc1VzExZW85V0NOZDNDLXFNSXZMS0lHOTI3Vm9lNFJST0RsaTE5emFrTS1ETEFoLVRTdE0zM1dxdllESWUxV1pBaFVZTDFyT0dEajJMSlVlaXBNNDhEOVNYUzJvdmhfNkdTTHNJSjc5NXotWE42WEd3NU4xd3ptamw0c1o3a2lFMDVaeXJwWW5pdFNxUQ?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "How wealthy investors use stock market volatility to save on taxes",
+   "src": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON2JscGNlZWtBNjIxejRpWG9STGxNOXlRSVJ5QjhxdWQzRkFoS09rMEdmQnNETjNDdkZkbU9VVWNZTEl2SzRRRTh5d2NBR3ZUV2s1U1MtY3ZTbldyYUhpY1hpTGRmb3BRcWs0RXNPM29LZ0otM3VlQWEzV0NsRUtxREpfSjVRVWlrb1BUbklvbjZoX1lFWVhUMkR3NWpiZ1ViNUVrNzNn0gGrAUFVX3lxTE9PNXNhelNpVmdWVENoeUYwVUlXd1lKZEd0VzZIbGdCd242Rmh0WDNCYS0xY2ZLa1FRRXJuc1RWVnkyOUJTNnAzWTkxMlNWdmFLWVNpc2VKQU9GaC1KMnM0cWJnM0l3VDRhUnUxV1NSUURLV3dhM2NXTHd6NFFnNFBjd1ppcGlsbXpOX2JrWkVZbjltaVYxdFNlbmVrLXozUFB6ckxjR2VWYjhyTQ?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "How will the stock market spiral affect your retirement account, investment portfolio?",
+   "src": "News4JAX",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbXNCY0Jmb2Z5U1JrN3JpUDFxZ2NEZWRLTHM1YlhKVEZaR0FTMFVPRG5jbW9vcVJVMkp5N2JRWGdjcVptNzJzZ0RoakMtTjAzU0tQNGRLZVJxaUNoaDFMUk52blljTmgzRHlYcFh2OWpnbXctRUthMjhrWFp5ZWU0TV9DQmp2WTExeFJkY0lHaHBRbk1zc0k4Q3hOVjNHaHVIMEdmeHNBRkl4VDliWmxEV2dpUjlsbWcxbFhJeW42cjVGTUJCZ3c?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "IQVIA Holdings Inc. stock outperforms competitors on strong trading day",
+   "src": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZzNKSC1oczZIbXhFZ0RueThWbDAtUHNIOVlfOGFGVjAyTGJKSVVBcHRUUS1WcDVFR1hFYWl3ZHVYb3VibjlTVDM1a3U2S2dWYWNIYjlvUXBWTWdiU0F1RXk0TWVBN3BicVVjTUtPZUdwZ3VsMkpIMkR1SlhUYU51Y0JnLUFkbEtSOV8tUUdCTEc0MUFjZ1BiTTFIOEhIaEktSkc0VU14NUtVQnJCVmZVWWtwaDUzSlFpYlJGR1lmT0pwSHRHbG1UTm9wYzA5c2NYTmdwS1I2SHVrbU5CbTZtTjhR?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "If a Stock Market Crash Is Coming, Warren Buffett Said This Is the No. 1 Move Investors Should Make",
+   "src": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSldHOFJ2N05CWHhDYk53cHh1dmdaRUMwZ2RVUGp5Z3VZVUlCY1RCckxpMXh3RW1aTzRLWk1YbGU5UTlSTklLSzkyM204RnQ1M1dkZ2FGTGpaTm9lUXFOR3k5cWhmZkVENnU3dWlHWjZMQlRYTEIwdTVGdkJqelpGcVdId0M1OTc0UlRmaWVKSzhCZGZDYTdQcE5HNmFrV1E2c24zU2dYWUFKbGZDVW1JNVR3?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Indian share benchmarks end at one-month low; public sector banks, pharma stocks drag",
+   "src": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGdPV2xLeU9ZdzZ5Y25NNndheDViMzQ3dVRPU1NXRXZCdVJwWkhzbmJXRDBDWWs3Ri1BOGc3em81TjgxYXV6RXBTRl9HMlZQenJUZng0WEE0NGJIdkhELUY2bXJJbWFwOG95b3dpMEVCMGh5SlVaMmVITzR4WV9kdGduTnVsOEw1Q3o5bmF6RXBtWlBjVEs5d1ZuaTVOZVZkZmtZWWg1ZzYzdmZGR2tHRHlSTzU?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Is the Options Market Predicting a Spike in HCA Healthcare Stock?",
+   "src": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdDU0eWRRdzRnMHRFamJZLVVJTndSSG15MUo1cXRXaUR6elZsRzBpNW5pdGdaZGxMOFdzTFhENS14YUpfMW5heEpJWFp5bnpRN2JWc09YVWdyTFFyRWZmQTlSVVNjM2RpeWlUUTZqTHUxcDRIU0VFa0hfQkVOWWdRSURwUEpLTW82REtjQWFaSHl0WmxhNEpKdmZVUldtRGVRTG9J?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Is the stock market open on Christmas Eve, Christmas, and New Year's?",
+   "src": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLXdaVDItd3lKNGJac1A5d2tIZGc5ZFY2RVhobkhjbzQ4OXNIeHJfMVlOWHJ3Q0g0RUZWRUJoSklsQ0ZBdXJYMHFETGkyWkVwZE0tbXRGLUxnSWIwQmxtemhsTUpHVWVXM2VfUkQ3RjNrSV82a0JMbDUyQVpqSE50SUVKWEZOVy1hUVRia3RfRU85TVQ2M0h3bElsWWgtR1VQb3dGbmt2NDlReXp0M0YtZ0lvb1RXeDJ5dXowU2EzZWtWb1FWanR4cEtmbE1EbUc5ck5GMUdxNnU?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Jim Cramer's top 10 things to watch in the stock market Monday",
+   "src": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcGJ4ZjhucEZBaEN6WU5HWDEzc2lWaXVsd09iM0NrZXlrNjVsZ2VraUx2VWVPM3NyWUl1QklnVldJa1dCTGtXYkZ0RHAxOHlwV3BXR1FHZTA3dC0yZ2dTMDhzSGlDWUs4LWszeW16bVFFRW80c1RBZGlqSzZTeWtoLWhPY2ZzaG15bFRCVFo3RDZDS2tiWF9laG50SFZEa1RkOHE1bExuS0hGMDA3a1FUdkNn?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Lennar Stock Just Had Its Worst Week Since April 2020. Is Berkshire Early or Wrong?",
+   "src": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdXdiRnZ3TUNHSHBOb0FITDRoREpnaGN2TE4zSDdFZUstdTRpOTB1aldvRUU5R2ZlRko1WjFuZnFMS05LY0lSanM1YUNQOHBTeFBZY3RDTWdUNTdqVXI1RndZeW14QzItQkhiQUpRMVFZSGxCWjgtaEkzYlBCQmVELXZNelpYeTlyaTRZTUk0aUhtTUlGU0ow?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Local experts advise patience with extended stock market hours",
+   "src": "Springfield Business Journal",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdXhrUHdRUGdJZWY2MTQ5ZmdDb2xqd2oxLTZKeUt3MlpzcEllTXEta3hUclU4ejFaTTJfc3lUaXoxSXFrMGFIQm1YMHA0eFRKMjVVMGxJNFZOdEhRUWZBa0h3eXpTc2M1dW5hREY5anREOUNwNU96Y2szRmN6azRqOTA3a2VINkFqSTJfRGhObmVaUnJZN3hn?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Micron Just Demolished Earnings, but the Stock Is Still Plunging. The Reason Is Obvious.",
+   "src": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWHY5QjNyTWhod0N6ZUJTN2tZZ3VGb2p5TTVjZy12eFpIenphTjlqQk1HNEdWcjNldktLcW5pZURTNFUxNjNJckhHMzlqdkg0RzkyWlFtVW1ZcjJ0SE9aamxYY3kzcUNmVnAtXzBsZ0dwNzFBeC1VTDRMaDFPenlCVmp6cDFleER3RmNfcUIyTFQ1T2xoRm5vamctZFNoVkNkREhsXzE5MHVqNFFoQ1hTYmZnY1diMGhZVl9hYjFDOHhkRUY5N1Aw?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "NextNRG Common Stock Moves to OTCID Market",
+   "src": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVUtOdmxOdDdDb1pMZU5aVjZsYXVkZVV1eUtNNmJMQ1VVM2t2ajZJTndiX2xmVXlZVFBja0FRUDBrSFF1T04tT2NmQVBuaVdrclVWZGJ5MlE4Rm1XblRkUnR3a0hsRHJJcVRzMFVPSVJNbXhFNVc3WUdIZnFQZ1dPdEN2NGZLSFRzbG5Ca09kMXdKa3c?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "No. 1 Stock Market in 2026 Gets Surprise Lift From Euro Adoption",
+   "src": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1k2R1JnQ3RsT19lNF8xd05wZTFuWHZ6UUZHTU55bjlRdnNHOGFFMERGQ3FPZGNwSmwxMWRmZ1Vzc3ZHQ3VGcHhJc19GSGU5V3d4S0U1Nkg0cDdYMkZOYWp2MFVreXVCb3FRYTJEMkMtbEtiMHI2ay1tblp4di1ueGNEdnRyXzVWZmtsVENKQmZjLUhyaGhRZlFjS3lMei1lVVVSbzZONk05QnZuUGNrSGpJLXo?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day",
+   "src": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQ0JWdDhPN0ZzZi03bFRzcE1GdmZrMGNNakJYN0lGWFh5V2dBOGtNUzREVGJnOXpfVVFzeE02QnAxdEZxV2o4aml6a2xrRVN4bTJGakFCdllVUXNMdEZUSDBERFhKWWQ4Z2pKeEkxWGJKLXlaN1NOdDAzajlVTTRQVi13RGhZbVNCVF9VaDQzbF9aY0VEbEU2dHpraU9ZUXZOR2o4am13VzQwNXplYmpBVGU1YV83ck5NdkFvX1F6ckUzWlU2d2pwMno3VEYwTFh1R2xHcTlfendHODFrQzJUS1NKeHhpZ2NCTzVZVC1saXE2VEhZTk1ONTl3?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Otis Worldwide Corp. stock rises Monday, outperforms market",
+   "src": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcktHZmJhNzV4ckVpX2VfbkMyMkQxTVd1SUFPdnBqOF9xNi04VDJpTUNPTmtxZUFPS1h4VXRIREdyOFhuZjJuZFppanY2bmNWc2FQa3YyWnA0M0pnQ1BpOU1JMW1GS0R5cVhVdmVjMF9YQVdzMmQyeHUyQ3UtODY0X1k5ZjltWVl5a3Zzc3NGM243bjd0T0xfQnJBRGF6MWdLUzdhVm9GNFhRV1Q3cWY0RjFpdThqVWF5UzlTYmo2LVBGRjVLell6OUc5RkduTGFk?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Posthaste: What a U.S. stock meltdown could do to Canada’s economy — and it’s not pretty",
+   "src": "Financial Post",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vcW9ocmxZRmJYZC1RTDh1YTBhbTFFUFlocW9IWTdhTWFWT1JCZjM0X3BWbXZPT2JSUUFZR3FoR2lhYjkzNnd5V0EyMExmU29tWXNzNW03ck5wNFAySlhPWUF2aVh6RldLMjJKRnVLU2Z4SnAxTmp3SEVjOEwweWc?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Prediction Market Regulation and a New Securities Class Action Against Kalshi",
+   "src": "The D&O Diary",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNmdKMFlybUcyWnVHUVpKeDdSSlJJZlYtNEZmSHY5clA3dW5CUVo2SHgyY2lrNG1VWjFKS0lvZFNkS2ttcy1XcFlUeWZTUmtmYjZ3VUVfV3YzVk5kSTNLLWJSTFAxbTd1b1gzX091TmNNLU9qUDdXUlBjYnM5Sjl5NVB6dXpXSHBfdWxkYTQzS1FWSmJRcnpzSURJNTRac3lmc2JWSE10eUNDQTJRdWpQbWd0d0xCckVkc2NMMFlXT0NuUzAwOHE3cTBjaUVkc0MwVzh0eEVkR0Q?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "President Donald Trump Is About to Enter the Third Year of His Presidency. History Has Fantastic News for Stock Market Investors",
+   "src": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVlViNm1qOTZnNjJNSVp0cUprNzJHZmpTVjZXbzV3aTcyd3E4THR3VXMyUVJWbmJRMnVZX1B6TEZZNlE4RlYwZEs4anE1MG14SWZlU05uRE11b2R4QXRDNVR2cFE0YWpKQ0tyalB6QUl1V19DanFGWmR2aTRwaEduSWlIbWczdmJRbkVjRWJTaVc2SHRoaUNaOE12WjhaaHhhR1FDT0owY1ZWMlpMSjRoMWFtSWR0VXFYUVA1a0NBUmswdGRJYV9DLTREbmlka3VZUU5ETmZySDBZN3NxQWszenVOUjJ5UDQxVlFZX0Fta2lfZDVZZnBka3RjX1hlVFk?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "RTX Corp. stock underperforms Monday when compared to competitors despite daily gains",
+   "src": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUC1teEF1cnBCY1dZT0VkWmJSTGQ3bFpwR1ZEbFBVX3dLOFU1OEkzSTZPT2JKQ3VuTExrZThYbG83VTU0d29uMk1iZlhaUllaaW9vc0lzOGV3M3FhNVB5VjFnRW5hM1pEU1ZNbzVQU2ZTcUYxdGV5anB3V3l6V3FVMFd1cU42M1lvb2Ffdl9DWEYzdHZ2amthd0h1RUlTRHN5SmpPbnhIa1hWc1BNNlQwT0kydExsREJnLVFjeWFNbGptcHp4dEhDOWdVdV9BQVU3WUtLMUxXME1uTE5teVRydXBhdVZwM0JwSVBDYUpWYTRpRGMz?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Rocket Cos. Inc. stock outperforms competitors on strong trading day",
+   "src": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaTBlbmh6bTFsQnZmb3dUQUtvOGtSOG4zV3p2ZTR0UGV1aFRVa241MlhaNEtfUHdxNkh2VjJrWDJCSGpJeVpvVmQxRkJiVTh3M0hoR21PS2xtWWVfLWZUU2luQllpQUpCWm1yYlJ2R2ZPelFsSE50VW9wQ1BFQ2RTMnBoZEdkMEtkY2tlVktHZUpoTklXVGxLbkZzcGFsS2lIcFJZcm1VUDlIaGhfcEZCVUozRXhEazRfTnZrdFhac2RGQmFIR3gtakUzbWIyYzYzT0lsRVRjLWFabDM5?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Ross Stores Inc. stock underperforms Monday when compared to competitors",
+   "src": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTDlFVjFwN1VGWVJaOVpPaFVUcmlyNEw1N1NqcmhjRjJERUc0N3JaV3lzblRWaVFiTG5ORVNZRTBpWnNmT2VBN2pHSURUbXpxMWx5X3AyNVRMQV9URERGcGhVdDlyYTBCNEZwOVZzRkVGbjRKemtfTXVFb1NpYWQ2TFVHWjJwV1JaU1g4d290LUNrS0VVd0p3R0VHbXVrRUVrclh1VTBERnpEQmdfc1lnN0YwOHRkbmdGYUIwNFJrTTJWOHJuejVoWDM5YzBodW56QzZ2RExEUnpkemRENFJZc3Nxcw?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Securities firms’ profits plunge in November on market volatility",
+   "src": "Taipei Times",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43Q29XVGs2N1oxZU05UldnbG9VLS02UzFIM3prSms5WmVuczk3WURWb2VhZFlsTW9oY09RNkx6N29uWWZoa19UdGgxWjZReWZqQTFMQjNOVFk5Sk8yYUR2YngtcUZCYTJSa0JYTEtQMFBwOTg2Zmc?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Snap Inc. stock outperforms competitors on strong trading day",
+   "src": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWXpzMW11MjVFS3NlbjZSZFdSRURwa2Y0d3FmU3BzeklXQzY5NkpwUExBYUYxNF95M3U0VFk1b0hVcGwwQlNTNmsyaHZDUjk5OTlzUzE4X1Rwa3YxMUtjOFlIYUsza2lfTG94UUpQTXFKSFc2VTloY1FTOENaMW5nS3ZqX2xEYzZtYUd6N3h6cEplOHp2bHdLQXlqZTNUX1hWaFVrYmJnakJmZnZLRzhSX1ZTTG9rbW5QVUxPN1pOV2xqTGhReUFhQmJTWWc4VFdOYzZjSQ?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "South Korean stock stabilisation fund is in operation, market watchdog chief says",
+   "src": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNc2xLN09zZFppeE11b2h6eHdORjI2VkQtTkVPejdfbDh6eE4wb2VPTnlWNFJRSExNNTRkQzhCY1VUYU9aNE9GLWNtalBvRU1iZlJHMlVxS0lraS1zc3Noa3ZWTWtwOE9SRlZJUHRLME0wbzBVRml5Rzh1b2NKTHdJVFZEUmVham9YbVpsSGtzRGQ4OGZvdTFFNlJvZy1QQkVfMGxvUDdBMUtaTHV1NEdYei1ybkRHWWo5OW9WTW02eVl3ZHRhWVpvNzQxdkhlS2tlYUFXa3BQZmgwSDM1bV9lOHpsMi00Tmgt?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Stellantis N.V. Comments on Market Rumors",
+   "src": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpUVZqRlZSTDRITTg0T0xING56QWtyTml3X19RVXVvX3NGVVJvU0pBVWFZUDlqZWFMbW5SUm1jVFBDMG52MU9jVnFyZzE1TmdhQlUxTVZXdXYtb3M0eTRobVpNNGpSdmlKckhobVh2SXBYWVNmdDdB?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Stock Market Midday, Dec. 21: Markets Edge Higher, Google's Gemini Helium Lifts Alphabet",
+   "src": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObGZpMm0teU5vajIyMlhuZGRmSVZWeEw5UGppbEpZXzlpTEtiU3BHSTAtbWw2dEFvSkktYkg2QjZLbjlGY2Jwc3A0eHBtWHRPRUxYYUsycGNUdFhMN3YxY2FDZWlrWGpjU0h3RExyQ1JfdndKUnR3b2ZfWWRyVEx2QXZzNmxpZ3ZLbWU0a21hbVRtRzFpSXc?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Stock Market Today, Dec. 21: AST SpaceMobile Jumps on Carrier Joint Venture Naming It Direct-to-Device Partner",
+   "src": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNXBXMXNER0hQYjVWWUc1b3lRZ1I0eThwS3g3MktFaXhzRHRmaFlNYS1HNGNZSTJmOXl5RWJRMEhBTHdaYWwyR1AyekhPLThzNmVHVk9FNllMSkZYSVRadWtkQnNuOHJKdkItWERVV0hDaWFZOTZfcndXT001bW5lTDkxOWp3Tl95ZkRKM1M3U3pCNElPVFBJV3hISE1WZWxXZzlfR1lNcjlhZ053dHlMcXlhN1hFNnRRNGlNUEY5VV9YeENKNGJUYTJLMjNuWVhiVHpXOG5oa2llWVRIRmk5ZjRMd2pTNW5vZG5zRVZ2X3NmYTZhUFdCTExxM0E?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
+   "src": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTjJBYlUyV3JQZjBXS1A5WVNpRzkwd1NkVVBYRS1KSGJjaTF0cU5DbFFGaWVIVW1CNWpOVHhseXNfTDFkaEF0WFBLYU5fVF9OZTJJakV6a3RzVWtwYWlXSzN5UElCajR2YXh4cmlKSnV4Y2t1M1hSRXQ3WFVQbzNNSllsV3V1UU1TZkFXSmRCRUlaRFRtNmlUbldXWEtUbk8yQkNvdWlmYklZMkZQTThCN2c2X0YtUFpvcEVDaHh4N01rSm1Wd2RRUEJJUTAwVlRFb2pQaHpCRkpUb3I3SVUxYTZVRWM5b28?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Stock Market Today, Dec. 21: Rivian Jumps Amid Autonomy and Santa Claus Rally Optimism",
+   "src": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRzdYQW9qSzBiVnk2N0ltdDExaWxHWFktS2s2RnE0MEhaTEp4QlpFR1p4VE9wMzJjN3c0S0RQTk5oMVFWOGpqMW5STllCODlrQ3VhVUhvMl96dk56eFlYUkFmR1pGS1pNdzdRNnZMOW5uRHRjdG1LYmh2LTBCVU04TmcycDhlX3JZOHMwZ2tHTGlHZHg4V281QmRGWFJhaEhGbmZtMFZFQWhuYnc1UldwTi1xTFdmQVBsWXdCei1kUG9uakhtc0JfR2p1Y3hiMlFaOGRhcFNPb25wN2Yy?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Stock Market Today, Dec. 21: Stellantis Rises as It Focuses on Core Business and May Raise U.S. Prices",
+   "src": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMDJHTmp3YS1NX3ZIT0dQQWVCb25uNml5LTU3UjNSazJ1NEVjRldNbE9VaWYzcEJLN2xvR2FQQS0xd2JsY3FtYmdvNVZFdkJqSFRtVXUzTm9za1Q5SEdkUmpZcXpUQUNxbHdMVkNDYmVkS2NUVFlzY3l5ZmhGdzZLOW95elRkSWdHZnVISTBUREpTbHJYTVVLcDZBUUpIbE5ZNnhqMWFuelplcWJ6ZXphdHV6UFhBTFVncXJ6SVN2VnVKTXVUWmJGR0NwRERYQ3JvejZEb1FWMHNHV0luMjhrWk5OWXdwWHRoNUUwV1Y0a20?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Stock Market Today: Dow Jones, S&P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut — NVDA, AN",
+   "src": "Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMXlKcDduVXBDT21wOXN1TjRHWGtyVy1OeHRyRUpOaDBiT0FmOXFOM1k1MmxiMTB4NElObE5WMWdhTHdFMGNTdlFGR014X2hvR3VZNlBSaXR2MmE0RTAyTWo5eVdpbVlXa1E5NmdaTXBuV2RYcnhaUjlXZUpCY0RfbHRPUGNfVXkxY0xid2NqeEl4RWRzUWs3V3IxWHRURFFZYTRQaHd1NkFaS3ZQZm8zMVdzQTFwdE0zUEJyeEtxRVJiS09hR2hIV3l2T1h0bHhGQVlLRHJpSUxYVDM0MTJWMy1hcW9WN3g2QnRObjBYWlZTb2lJNlkxcnFwRjE1N0xk?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Stock Market Today: Futures Rise After 3 Days of Big Gains for Major Indexes",
+   "src": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQXoxYVBJZmQxUTRUT2xjSUZHRW1vOUdtYWQxSjRIME5tb24zVHdwY19mQWliTGtmUGxEd01DNS1TZTNkVWUzMmZlbjlzY2pYV3E0Y2N1MmFlNUFaNW5jY21LUWxhTVRjcG5JV1hkeGo3c19WRFI3SUxaOVJTRF85Y0JLdjJLdWhnSWg1a2FDcjNGcWo0dzRPZUMyUHU?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood",
+   "src": "24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS3dKSFVFMEFUVFNfVmFLM2RmcHZEbkl6TUZtUEtPTFJQWmxhbEtkRjN1VFoweDA0QVJCbFZwZHY4aTlfQ1ZxOGloRndicG1QLUkwM2UxTXUtLWJrWDd2VFpoVG9DVVdRWHZ2US13MWFDeVkzSVZGdFhxRVFZbklyYVVPUzVyZjg3bDRCemo3NDkwbGk0azIyX0xvOGF4UmNVQ3lTUHVwUkN4U3hHUE44eg?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Stock market today: Dow, S&P 500, Nasdaq edge higher to kick off shortened Christmas trading week",
+   "src": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNnlGWGt4RlFXellfZkNFcDJsTTRaMXFwaEJDaHhzU01vb29laWRGZDBicHprMnBVb2RGS1FZVWZxajZsbXpmMXByTllteXY3VmxhN1M1RXVpVHMyeUVseG5qM0RveDVqUS1PVFpGRHdTU1lOamYyaTRxbklmSnlTajBKQkpVRkEzYUpjbWlfUEl0OUVVaHd5Vy1fT0pMcmJVMVVCbXp4a1hBYjNUTTk4T210VURWNVRpNUQ4WEYzb2FnRV9JYVZRTmtleEh0U0JKRjNKek5wcTQwUHJZYThGalBNWVI?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Stock markets firmer on AI recovery",
+   "src": "AFP.com",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fMUxXZ0VkRUl6R3NpNDdJWm5TZkw0LTJ0OXhnTWZyZmVKcFNOYmV5LWQweVc1TThDeDkweXdOZmhVZWlIbjQ0MWd4bw?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Stock markets rise on AI recovery",
+   "src": "AFP.com",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MZTR1andrR0VqTzRFVEdxZ2JmMEVOUDlHQVV5ckYxTmlmQVE3dk5VUUlxMmJuMHdMX215WS1IYWdES2ppMGRVY010Zw?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Stocks Rise on Solid Fundamentals and Seasonal Hope: Stock Market Today",
+   "src": "Kiplinger",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQmdGUVkzTHNXRE53dHZtMlhKOERxemFwdG43OFJpeDFtZVF4emdFckdkUWJidUhvTXl4elNpZ3JtY0dqWUM2QVJGT3Y0OXdjUHdmb1lnaGUxbFJjcW5NZVUwRDVlRV9EeFhRUTd0ang5S1RmM2FOcTZlczBaMmN5OWpjU0ZJRTZpSXQtQ3BmUy1vdkstNmFaRnRjU3Q4dXlrSHZzbUFQZk5qT184bkVqc2hobw?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Target Corp. stock underperforms Monday when compared to competitors",
+   "src": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUW1oLU1Gd3hmREIwYURlNHk5UDIzZU5kRS1tQndSMzA4UVk3UlhDaVlZa2VzNEh1a0hfbkZCSmYtWU5FLUJxeENCZ2RWa25QX1JURU01MURFY3htcHdGamRZSS1LRWdVYUpXLVB4ekdTeWtVOTZ6MURUY19rcXBXSGVlS0xMeWd5OWFqdjVTaVRYWHBsdVRyRkhicXJkVzdlbHI4cTNTdzY4VkhFWFZsR2owNHhqMFUyeUsxSTdRN1N6SjJjbmc?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Tech Stocks Rebound For the Fourth Straight Session. Markets Rose Again.",
+   "src": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSm9wZnpMQll2RWRlM2xDWkEtbDI3enk3enhJUlZvQ1lxZU1NZ2F4WEhBYWFDbTFNcWJ3OUlnMjVGUk1LMVJ1bjRJV3NLdWxYdlM0eWF1TFBiMVRIYmxsMjhRazFBMXR3eVk2dV9GQXpkTHhvTF9RWGZZSFJudVE5U093a0YzRjVYTWdLTzFueUoyWWgyc29kZFVRNGZGWFRtYmc?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Tech stocks lift S&P/TSX composite higher, U.S. stock markets also rise",
+   "src": "Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM3Q2amJSV09kWEhMSGVORW9uMUJZaVBneDllRGJrbkJCZlltRWFEeS1vTG03RFY3VWZxN1g5OGFibzd1ZGZwcjhhZm5GaVI3ZUthVHU0WXdXTnNyZTRHamtnWDVXNXpkUDNiYTFNOXhqOE1ydVhUUjlUcXVDWVVfWE5IVUpxUQ?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Teledyne Technologies Inc. stock outperforms competitors on strong trading day",
+   "src": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQ3pKSFBEUjRVV0RHaXQtY1hQTWV0Y19xa3R0aktIT2E2QWVJaFQwRHdqYzlzVjRTaVFkbUVDU2VFaVJKS1ZqeV9CWi1SUHpPZ0FzRWI1MlY1R3NkZ3pvejhKZVN1Y0pqZm1HWHV2azBHdVdkcjFWb252bDBON3RtZ2RMa1p1eFE4eWwta1lObVNlbUJBMURqUWs3aDhWM3AySzhaUFlla0hvcVQ2SEVuQmM2OFhJWmRuMndWalVJNjhwX1doMVBGTktKVEx0TW1xQUZyV0F1aGFOM2xFeGtobUl3c0p5ZFhubTE0?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Teleflex Inc. stock underperforms Monday when compared to competitors",
+   "src": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVkdaVndDV3VlSDdFOS1qX1NLMG44VGZva2NqaXB0RDVZV19QR1kxcUFPTkdHcjMwdGZZNEJxN1ZTTThRamR2NmxkMGFwZ1MtVko2WURhckxqT2JiM21FOXdvVXpZZlQzaE9BT0FFM2JzOHRXUXZ2WVZZRjBRM213aFkyZXNvdFdUdkdzTzlVUHJIVzRxMmk5QUVMd0l2WXpFMjNKS3pJSm1QZm9NSVRCRkRaY2pob3AyU1FKZThGODN3UE5hUjF4SVlFa3JHSnpidzF2RWhEeFB6WEgyZDZr?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Textron Inc. stock outperforms competitors on strong trading day",
+   "src": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZ2J5NnBxSElfZTR5SW1sNDVIOVBqUTFiX3dEeFpxVFhIQ1FXcXFuQmt1Z1dMUThraE9QRGFhTHdDRG9UNGVJREpRSmx5S0pGd2J3ZUVUMXlCUFloRXhOOWxvb2RtTXpoUEJiWWx5YnZDMXlyTlhGWDlSc0N5NmJQUXpJanl0aVFNZU1sQ1lxUkItWi1pUTN0aGpZN0hNZFo4QzBmYTNhclVTTHRDaDVCSjBib1hOWWY3RGVfcVNoUkhzd0I2MTk1SFFzMjdDTGIxRHIzMWMxMkw?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "The S&P 500 Just Entered Correction Territory for the Second Time Since Oct. 6. Here Are 3 Reasons Why I'm Not Worried.",
+   "src": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd2FTSkNwY2hxR1RTSGNfRkFRYWVDeld1Y2lOSFVHbm8weXZfZlpKcExRb0lJY1pIS0l5Z1AtWU9kNm95bjYtTnJxZmM0aDc2aVdJdGFSVXNJZEZvdElSc3FIbXdDSk9qVDUwQnhaWnRNRjJwRzhUWXdxQUVwVmliMDRRcjZ1ajhQWlZUWHV5NDJMSExVTElMMDEyS3dfOGFhOWRGZmRETDNNR0hsT29Sdll0Mi01eGlGZW1Obg?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "The Stock Market Is Doing Something Right Now That Hasn't Been Witnessed in 85 Years, and History Says a Big Move Is Imminent",
+   "src": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcHByQVZXUDZlc1JSLW1sXzRmOWd1MWcyWW0wUlFxZHFkTnJHcUZBR3VSbGh5MUdweVo0SnEwMHBENUF4eV8wSy02eGdoQ1VaSXZuNDQtblVFdFNKZTk3QlJyTFJiNkVFblN2YTNzVFJRajJhNXFDQUFHQlBRMWlTNzhEZnd4SVRoal9RaWZuV3U4UFFDT0thUWZTaElQYkhzWWtUcEdKU1c0OWFwQVpVNE9TbDVYTUZabjZaWnFR?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "TherapeuticsMD Inc. stock outperforms competitors on strong trading day",
+   "src": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMkZETmZWTTMxWUQ4cHBpSDUxV2JwaU11eTVzSmQ0U2NpOUVsRWZtaElCSWNOVWhnaURma1lSMFdqVXlBOERuVWhOdTI0YndWcUxmT2RVVnJ0dmpKa1ZZZHZET05JUnp5TTRiR1ZzMU5tZHFOOGhBTFBSUWx4c1hZNmxycFQ2aXpFQ2VDcm9EdHVhT2VHb21iOFFFTUZqbk9Qak52ZnEtR0JHd3RRQ1hhS1ZVLW9DdWlBdTFacWlRcEd1RVpmNUh0ZHhUdGNlbU9MLS14LVUxUzVLWjlFN3huYWZR?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Thermo Fisher Scientific Inc. stock rises Monday, outperforms market",
+   "src": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc0xhaHU2QlMydm9BQWlzTXd5LURzcUo5b0lQTmJGTmN0ZXlPT2c3YlowT0NMWGJKUzZkNGFmdHp2N0xGbTczSVFrdDVRbFQtN2JwOUc1ZHJ2NVhKQnBZQk5wazNWVWZZQWplXzdoTzRFYVQ5MlN4elhhTkR2Nl94eUNrLUNzSVN3bGx5bThjOWNQc3NlcUhiX3dLdk81QzlFTzh0ZEpXTlpMZnVQX19xOWtjZThSSkN3VXJBUU9HZ05rMDczYTlmNVBxNGxxd2FhVmt0eV9nd1E4YUF1?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Thomson Reuters Corp. stock falls Monday, underperforms market",
+   "src": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS0JTazc1Z1hWRUVKNGZ5RHc1MHEzR0o2eDVUVkFpZlFSZjZEZ3JINjVDWGNZaDVfVklOTzFtUjlNdllzS2NIQkluSkJrd3R5NmV5WS05ZFE4Qk1HLTFmS2k4OVV1M2NpUEpLWFp2azdPUm82bWFmV25ZX09POVpiMWdzclpabVhFeE5taUpMS2RhNVBsWGsxanQxM05iQnlCeUUzbGMyaXR2amdMVnN0OVpKdWdVdW5yU3J3cXF0MGpZNEctM01XR09VcW94RHBqc2RsVA?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Toronto Stock Exchange, Black Diamond Group, The View from the C-Suite",
+   "src": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQy0yMnFqT0wxbGFnRGo2N1Z0dnlQZXN1cTBRUm1mOEJzNi04RzhveWs0bmtIbEVOWGpMNkkwdVBmMk1tS0Y4NS1yelEzRmdnUll4b3ZZUDdySlhvOWhSSi1RRktHeWVPdjNSR1huTzlqeVVKcnRWd1JTZnZNMkVPby02ZldKTkVUem9uOWZjaTBCcENQVHFoWXdpNGtpcE03TGpz?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+   "src": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVW8tZDliY3YwdzcwX2JRdmJXVi0tTzRmcWhPSzFmbDhaY0w0eGlSQXY2aFJ3Z1V5dTlLSWxlTjRYY29vNmFUUXhXenYwdXRyWF9GVy13WF9YTlpFa0ttRnlfWGhaNm4zcXg1ck1WOS1VMjVrZVI3UWJvbW16dm9wbVB4eFVjbmJsZDVvbUZZRHUzM0NiWFVab2Z5aUpUTElxTnFsMzV1ONIBrAFBVV95cUxPbkJCTHhDbzhQaEFHTUR6VUJVSDhxaEVwcWxvTUxKc1JTcWhLeDVvVENHQTVMc1RQUGw0eGJmZmVxWEJkNGJZVFBTQWQwYXlPT0NuQlNGc0RiM1NLUkplTFF3M1ZzdGFCU1drZnk4cXhEUGo3ME83SVRJSmcwM0Naa0x3b01WMTFJNFZWTWliaU1tTTN5VjRTMFdscFBlc01FcVI2Wm9zY3B5MkpS?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "U S stocks move mostly higher, extending recent upward trend",
+   "src": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbklWNURGRWRGMEg1eUpsc3QyQmVoVVdxMHprYmtfWWk0ejlVQ3pQVk04bXZZZU5iYzlBdEw0TFoyZ3RVQTFLclFqZURKSXRlTmdkdVZXNkZlcTgyR0JkelV3U0ZyRmMzTV9nOGdSenNlSG1NcFlUV3hJMHBRWUNMNTVVV2pTTG8weDJBV0dxdjRYemJaeWNN?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "U.S. Stocks Extend Winning Streak, but AI Jitters Persist",
+   "src": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTBiZ3hwUTQzaE1uYW03NkVpc2hZT19zNzdKOVRBdGJTQ0xPVUl1NVNWWk4ydWxhSy03cE4xMkFuZ3A1eWVWcWlVOU1SM2phMHZFWWdaRk4xVGptd3JXQ2p1dml5VmFxQjVNM2pOS0gweVNKWTIwdTRMY18yWmtLX2x0WDJMTEphWUp2WWFLSjVnUWdRWk5qck9mRFlJeDJiSkZZ?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "US Stock Market Today: S&P 500 Futures Climb On Fed Hike Odds And Inflation Test",
+   "src": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTNMaTZENkdJUXcxTDlZRnFwQk1YRng1bFpZM18wc21JUGVLaDhTNEFuRHRFZnNzR05JblNSODR3el82UGFWSTVZZTJxM0s1eHVQdEFJX0dYZlBPOUVTSjlFdjlWU1FCMk0wdzh3SWRFLTZidUZXNFdHVDYwX1FXLVhuWTI0MXZNblgtNHZHeXBhZw?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "US stocks tick higher as Wall Street heads for a 4th straight gain",
+   "src": "AP News",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1UzVUJpU1RXdUlna2hyb2lxdUcxNGFLRzhPUV9WcEZ0Qzk4LWNaZ1M4UndXNzc3MjFydXRSczhYdlNEb3NMS0RWaV9xZWphbTVwUkVEYkgtNDJUclBMdDhjNWZFUG82dGp6T1gtYlpWcW4xdG1fck1qWHBqLUxLSXYxeHRLbXJ0cG9wb1NPMDkwb1Fu?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Wall Street Analysts Say This AI Stock Could Double by the End of 2027",
+   "src": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLTdESkNLcEgxTGEyLXoweGJiemdyOHRHTng0NzF3ZExfcGNiYVBzdG9FVUZqdGlaQU83X0NMSDZlTTk1VXEtMFNCOVM1ekNleC13bmdhTXF6aFdSNFVPS3FVU0wyUnhtR1VMUERuczVVaWpCNldqVGU5TVA0SDhOZlRrVWRqQ2tDall5MXpqdFQ?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Wall Street and oil gain as investors eye AI, inflation risks",
+   "src": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Warren Buffett Wrote That Investors Unwilling to Own a Stock for 10 Years Shouldn't Own It for 10 Minutes. The Stock Market's History Says He Was Right.",
+   "src": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPWi1oSUhVQV9pRENteGhTTjRiNnhoUVZheHd2OGx0cVJHMTN6M09LMlFEaGo5cmF4d3lRUkZxOWJDYjBpVXBxaWtSTWxvbXpZM0xNQkJLeFRMdk91YnVQY1lLYUIxOVVOMTBHQjhvdDEtT0g3SEY5Ym1DWllnZEdPY1lPVVBhZ0JXZ2RsTXBfcVlVRkw0UGRLS3dwOERPb2lBdFJrNGVIaWxoak1pYlA2aE93ZklfOElaZE1GTVE2amF3SHlwTC0xbTNFT0pldU9JaEM0emxrbEgyWTVpenBxNzQzbXdDdFJOSERzREQzX1RCRVVtazVNMzZRZ0tQeDlpUGZWSVloYzAwQ0FfLWRNYXhPYng1aVdQUFZKVDVR?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "What Next For Ondas Stock After The Jump?",
+   "src": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNem01QnZPOEpYVWhqN0RmemhHLU04dUJMSXJmaEVoeFptekV1MU5sTGR4TWxWY2hEX3M4T0ViTzFkaGY5Vjh6ek1IT1JBRzFzT09RZTFPRWxyU0l1dzRKekE5T3cyUkFla3Q1WGhJMXZ0ZEhQTnJ6RE51Ykg0bnp0TmQzeGhHc19NODBMZlRIZw?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "When Does The 23-Hour Stock Market Close For Christmas? Here Are Wall Street's Holiday Hours.",
+   "src": "Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcXB6eFU5Q18wbXlJa19mZlhnQ0VEZWVEd09QMm5QX0JTVDFMUXBQMWh1Q2dvQlhiUE50a3FfOVB4RzFkY1VrQnNnN0xBcWR2NGxLMDU0WU5qVlB0SDlpa2RuWE9FVm56bUR1b1pZR2RTaDh0Q0pVSjd1bEg0SmlWX1pGek4wbVV6TGlUMmtkdGxZWkpEZjlreFFIMk43dw?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Who Owns the Market? The Marginal Buyer in 2027",
+   "src": "Citadel Securities",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObmtUUFhoQkR2U1VaVC0xd0g1UXF4T1VIazJ6ZnE1TTdFQTE3VFF5clcwNVUyaHhxeGhxUm1hYzVhSWMxUDN4d1ExVUFEd0ktM3ZZT0NPeEtHTTlNem5wakRXdzRxTGM4eXVlZkNyMm9EYU1VVTFWOGdPaEI4Q1c5R0ZzVFdabDJ1SllfM3pJeERCVHRldno0OS1iYU5TUEZjcVZoQzQxMkQ1NHlTTFJYNEhseVhrbTZWWnZ4dnhVRjZKOXc?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Why Sandisk Stock Is Still Going Down",
+   "src": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YcEM5YXNyT2d4MDNOemJQM2xBSUFEWUktNGtCMVFXbjVfZjRVRUpaVW40a21PX1JoeDNsbU50ZXpaaUM3bllEblNLN0pNZjJhQW0tTHlCWXF5cEdnUGFSemVfTEtZTlFaOVVkaXhCc2dnSFlX?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Yum! Brands Inc. stock underperforms Monday when compared to competitors",
+   "src": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRWcydkNOaXlJNjNIdi1xVW9URlZXMlo0R1V3b1hGOXFhY0hydUd4djZYUUhIZDRMbkg1cTNiUV9zTS1kdlFmQkFPR1JxUHJHSzJJZ0xSbDhReXhpb0RVZ2lhUE92WVl1TW5jUUdObE5feGIwVG9xenNuOUF1NVlQSHZjVmJ4a1NBVUxWYTFiQ3dqMU9CLWZNQmZZU0pNQXRpenh4NGp6QVlaZXo3QWJiME9qSWRJZDd2SmNHM0FJaDZGdGF0cHpuLU1CWlBrMmNHVXhaQnNuYlpJWXpxMGVIMFZB?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Zoetis Inc. stock outperforms competitors on strong trading day",
+   "src": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT1dRV1hzb1M3UlMxa0tqdnZwaEF5VTdJYnVlR1dQN1hJQkdZaWVVSlg2blVkb2daMHJVWTd1R3NkM25KVm1IbXF5Yjk4a3dPRDBUSHBxQ0RUSVhfeExsTHNnM0d6Ym5NSUtEVkhfTlFrX0k0QnF5VGNTV214SFQtLUVpY2FadWJacmZoZE9IaTAzcGY1LXFLQXlHUmZjVm5RTmJuOXNHTUQ3Tk84M0tKVlllbVBreGtVSmVYX3BxaEVHZk1pQk1USE5iakliWHhTTDBlUGJyWQ?oc=5",
+   "feed": "Google News"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+   "src": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+   "feed": "MarketWatch"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+   "src": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+   "feed": "MarketWatch"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
+   "src": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+   "feed": "MarketWatch"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "src": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "feed": "MarketWatch"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+   "src": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+   "feed": "MarketWatch"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+   "src": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+   "feed": "MarketWatch"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "src": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "feed": "MarketWatch"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+   "src": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+   "feed": "MarketWatch"
+  },
+  {
+   "d": "2026-12-21",
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "src": "MarketWatch",
    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",

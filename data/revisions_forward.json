@@ -1,7 +1,7 @@
 {
  "about": "Analyst-revisions forward test: do the ranked stocks with the biggest rises in estimates beat the rest over the next 4 weeks? (mtl/revisions_forward.py). Information only.",
- "updated": "2026-12-19T00:41:53+00:00",
- "asOf": "2026-12-18",
+ "updated": "2026-12-21T23:00:44+00:00",
+ "asOf": "2026-12-21",
  "started": "2026-10-31",
  "minN": 20,
  "h": 20,
@@ -222,18 +222,34 @@
    "d": "2026-11-20",
    "calls": {
     "top25": {
-     "waiting": true,
      "n_a": 13,
-     "n_b": 14
+     "n_b": 13,
+     "a": 0.13154,
+     "b": 0.06592,
+     "edge": 0.06562,
+     "hit": true
     },
     "top10": {
-     "waiting": true,
      "n_a": 5,
-     "n_b": 5
+     "n_b": 5,
+     "a": 0.10249,
+     "b": 0.09845,
+     "edge": 0.00405,
+     "hit": true
     },
     "cut": {
-     "waiting": true,
-     "n_a": 5
+     "n_a": 4,
+     "a": 0.01862,
+     "b": 0.06387,
+     "edge": 0.04524,
+     "hit": true,
+     "names": [
+      "IQV",
+      "NOW",
+      "A",
+      "TECH",
+      "FDS"
+     ]
     }
    }
   },
@@ -321,33 +337,33 @@
     "id": "top25",
     "text": "Of the top 25 ranked stocks, the half with the bigger rise in analysts' estimates beats the other half over the next 4 weeks",
     "calls": 11,
-    "n": 6,
-    "hits": 0,
-    "rate": 0.0,
-    "p": 0.0312,
-    "avg": -0.06998,
+    "n": 7,
+    "hits": 1,
+    "rate": 0.143,
+    "p": 0.125,
+    "avg": -0.05061,
     "verdict": "too few"
    },
    {
     "id": "top10",
     "text": "Of the top 10 ranked, the 5 with the bigger rise in estimates beat the other 5 over the next 4 weeks",
     "calls": 11,
-    "n": 6,
-    "hits": 0,
-    "rate": 0.0,
-    "p": 0.0312,
-    "avg": -0.15834,
+    "n": 7,
+    "hits": 1,
+    "rate": 0.143,
+    "p": 0.125,
+    "avg": -0.13515,
     "verdict": "too few"
    },
    {
     "id": "cut",
     "text": "Ranked stocks whose estimates were cut trail the S&P 500 over the next 4 weeks",
     "calls": 11,
-    "n": 6,
-    "hits": 3,
-    "rate": 0.5,
+    "n": 7,
+    "hits": 4,
+    "rate": 0.571,
     "p": 1.0,
-    "avg": 0.04399,
+    "avg": 0.04417,
     "verdict": "too few"
    }
   ]
