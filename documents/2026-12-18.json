@@ -297,62 +297,77 @@
      "votes": [
       [
        "bull",
-       "The computed hourly read (structure.hourly): hourly UPTREND - last labeled swings: HH 7276.75 (2026-12-17 16:00); HL 7218.5 (2026-12-17 21:00); HL 7236 (2026-12-18 08:00); HH 7383.75 (2026-12-18 12:00). Close 7215.06 vs 50-day 7461.06 and 200-day 7407.49, RSI 47.88 (engine, dated S). The hourly up-sequence continued through S with a higher high at 7383.75 at noon (March contract after the roll); bullish for one session (category 13 carries the same read at weight 3). The engine close sits below both averages, but that close is the December settlement (see dataNotes)."
+       "The computed hourly read (structure.hourly): hourly UPTREND - last labeled swings: HH 7276.75 (2026-12-17 16:00); HL 7218.5 (2026-12-17 21:00); HL 7236 (2026-12-18 08:00); HH 7383.75 (2026-12-18 12:00). Close 7215.06 vs 50-day 7461.06 and 200-day 7407.49, RSI 47.88 (engine, dated S). The hourly up-sequence continued through S with a higher high at 7383.75 at noon (March contract after the roll); bullish for one session (category 13 carries the same read at weight 3). The engine close sits below both averages, but that close is the December settlement (see dataNotes).",
+       true
       ],
       [
        "bull",
-       "405 S&P 500 stocks rose and 97 fell (Closing Print, S); 80% of S&P 500 members advanced and RSP +1.16% vs the cap-weighted +1.46% (Closing Look, S). An 80%-of-members up day with every sector higher and the equal-weight index up 1.16% is broad participation, not a narrow megacap lift; bullish for one session."
+       "405 S&P 500 stocks rose and 97 fell (Closing Print, S); 80% of S&P 500 members advanced and RSP +1.16% vs the cap-weighted +1.46% (Closing Look, S). An 80%-of-members up day with every sector higher and the equal-weight index up 1.16% is broad participation, not a narrow megacap lift; bullish for one session.",
+       true
       ],
       [
        "bull",
-       "The VIX closed 17.39 (engine ^VIX, dated S; -14.67% per Closing Look and Avalon, -25.2% on the week per Closing Print), VVIX 87.58 (-5.82%), MOVE 87.04 (-0.91%) (Closing Look, S). No source ranks any of them as a percentile or record. A second 14% one-day VIX drop, taking it to 17.39 on expiry day, removes hedges into a holiday week; bullish for one session."
+       "The VIX closed 17.39 (engine ^VIX, dated S; -14.67% per Closing Look and Avalon, -25.2% on the week per Closing Print), VVIX 87.58 (-5.82%), MOVE 87.04 (-0.91%) (Closing Look, S). No source ranks any of them as a percentile or record. A second 14% one-day VIX drop, taking it to 17.39 on expiry day, removes hedges into a holiday week; bullish for one session.",
+       true
       ],
       [
        "bull",
-       "ICE BofA US high-yield OAS tightened 18bp to 3.71% on 17 December from 3.89% on 16 December; US investment-grade spread 0.99% (-4bp) (Closing Look, S). That is still 16bp wider than 3.55% on 4 December (FRED BAMLH0A0HYM2, carried from the 17 December board); S's own print is not yet published. An 18bp one-day tightening in high-yield spreads confirms the equity rebound; bullish for one session."
+       "ICE BofA US high-yield OAS tightened 18bp to 3.71% on 17 December from 3.89% on 16 December; US investment-grade spread 0.99% (-4bp) (Closing Look, S). That is still 16bp wider than 3.55% on 4 December (FRED BAMLH0A0HYM2, carried from the 17 December board); S's own print is not yet published. An 18bp one-day tightening in high-yield spreads confirms the equity rebound; bullish for one session.",
+       true
       ],
       [
        "neu",
-       "Treasuries were little changed on S: 10-year 4.98% (-1bp per Closing Look/Avalon, +1bp per Closing Print), 2-year 4.81% (unchanged), 30-year 5.37% (-1bp), 2s10s 17bp (Closing Look, S); on the week the 10-year rose 10bp from 4.88% and the 2-year 7bp from 4.74% (Closing Print). ZN=F closed 106.328125, +0.10% from 106.21875 (engine fetch). Yields were flat on S after a 10bp weekly rise to just under 5%; the 21-session driver regime shows S&P returns positively correlated with 10-year yield changes (corr10Y 0.599), so flat yields give no one-session push; neutral."
+       "Treasuries were little changed on S: 10-year 4.98% (-1bp per Closing Look/Avalon, +1bp per Closing Print), 2-year 4.81% (unchanged), 30-year 5.37% (-1bp), 2s10s 17bp (Closing Look, S); on the week the 10-year rose 10bp from 4.88% and the 2-year 7bp from 4.74% (Closing Print). ZN=F closed 106.328125, +0.10% from 106.21875 (engine fetch). Yields were flat on S after a 10bp weekly rise to just under 5%; the 21-session driver regime shows S&P returns positively correlated with 10-year yield changes (corr10Y 0.599), so flat yields give no one-session push; neutral.",
+       null
       ],
       [
        "neu",
-       "Fed path: fed funds futures price an 84% chance of a 25bp hike at the 26-27 January FOMC; Polymarket 83%, Kalshi 82% (Closing Look, S); Kitco (S) cites CME FedWatch at about 85%. New York Fed President Williams told CNBC on S that 'current outlook does imply higher rates', calling AI-related investment 'a significant and more persistent demand shock' and saying policy needs to be tighter (Newsquawk, 18 December 13:54 UTC). The Fed hiked to 4.00-4.25% on 9 December with two more hikes in the 2027 median projection. Williams' hawkish remarks came mid-morning on S and the S&P still rose 1.46%; with a January hike already ~84% priced, nothing new for one session; neutral."
+       "Fed path: fed funds futures price an 84% chance of a 25bp hike at the 26-27 January FOMC; Polymarket 83%, Kalshi 82% (Closing Look, S); Kitco (S) cites CME FedWatch at about 85%. New York Fed President Williams told CNBC on S that 'current outlook does imply higher rates', calling AI-related investment 'a significant and more persistent demand shock' and saying policy needs to be tighter (Newsquawk, 18 December 13:54 UTC). The Fed hiked to 4.00-4.25% on 9 December with two more hikes in the 2027 median projection. Williams' hawkish remarks came mid-morning on S and the S&P still rose 1.46%; with a January hike already ~84% priced, nothing new for one session; neutral.",
+       null
       ],
       [
        "neu",
-       "UMich sentiment rose to 56.4 from 51.5 (Closing Print, S) but is still a low absolute level; BofA's Bull & Bear Indicator is 5.6, neutral (Flow Show, 17 December). No contrarian extreme for one session; neutral."
+       "UMich sentiment rose to 56.4 from 51.5 (Closing Print, S) but is still a low absolute level; BofA's Bull & Bear Indicator is 5.6, neutral (Flow Show, 17 December). No contrarian extreme for one session; neutral.",
+       null
       ],
       [
        "neu",
-       "Flows, week to 16 December: LSEG Lipper has US equity funds -$8.1B (from -$20.37B), technology funds +$8.39B, ending three weeks of outflows, and global equity funds +$12.54B led by Europe (+$13.59B) (Reuters via Investing.com/Yahoo, 18 December). EPFR via BofA's Flow Show (17 December) has US equity funds +$50.8B and money-market funds -$97.4B, and puts equity fund flows and fund-manager positioning at the 97th percentile, bond fund flows at the 22nd; its Bull & Bear Indicator fell to 5.6, neutral. EPFR cautions that December ex-dividend timing swings weekly flows. The two providers disagree in sign on US equities. Monday's index changes and Friday's record expiry leave flows two-sided for one session; neutral."
+       "Flows, week to 16 December: LSEG Lipper has US equity funds -$8.1B (from -$20.37B), technology funds +$8.39B, ending three weeks of outflows, and global equity funds +$12.54B led by Europe (+$13.59B) (Reuters via Investing.com/Yahoo, 18 December). EPFR via BofA's Flow Show (17 December) has US equity funds +$50.8B and money-market funds -$97.4B, and puts equity fund flows and fund-manager positioning at the 97th percentile, bond fund flows at the 22nd; its Bull & Bear Indicator fell to 5.6, neutral. EPFR cautions that December ex-dividend timing swings weekly flows. The two providers disagree in sign on US equities. Monday's index changes and Friday's record expiry leave flows two-sided for one session; neutral.",
+       null
       ],
       [
        "neu",
-       "All 11 sector ETFs rose: XLC +2.58%, XLE +2.32%, XLY +2.00%, XLK +1.69%, XLV +0.13% (Closing Print, S). Chips lagged: SMH +0.50%, SOX +0.14%; Micron -6.22% to $806.37 despite record revenue and FQ2 guidance of $68.0B +/- $1.5B, Sandisk -4.38%, Nike -6.65% to $31.75, a 52-week low, after an 11% revenue drop and Greater China -29% (Avalon, S; news log 2026-12-18-1, -3). Apple supplied 14.6% of the S&P 500's gain; Apple, Nvidia, Microsoft, Tesla and Amazon together 45.1% (Avalon, S). Micron's and Nike's post-earnings drops were absorbed on S with the index up 1.46%, and no S&P 500 heavyweight reports on Monday 21 December; neutral."
+       "All 11 sector ETFs rose: XLC +2.58%, XLE +2.32%, XLY +2.00%, XLK +1.69%, XLV +0.13% (Closing Print, S). Chips lagged: SMH +0.50%, SOX +0.14%; Micron -6.22% to $806.37 despite record revenue and FQ2 guidance of $68.0B +/- $1.5B, Sandisk -4.38%, Nike -6.65% to $31.75, a 52-week low, after an 11% revenue drop and Greater China -29% (Avalon, S; news log 2026-12-18-1, -3). Apple supplied 14.6% of the S&P 500's gain; Apple, Nvidia, Microsoft, Tesla and Amazon together 45.1% (Avalon, S). Micron's and Nike's post-earnings drops were absorbed on S with the index up 1.46%, and no S&P 500 heavyweight reports on Monday 21 December; neutral.",
+       null
       ],
       [
        "neu",
-       "Data on S: University of Michigan final December sentiment 56.4 (55.7 preliminary, 55.8 consensus, 51.5 in November), year-ahead inflation expectations 3.5% (from 3.7%), long-run 3.2% (from 3.3%); Q3 current-account deficit $361.4B (from $260.0B); Conference Board LEI -0.5% to 98.8, a second straight decline (Closing Print, S). Monday 21 December brings only the Chicago Fed National Activity Index and bill auctions (Closing Look, S); neutral for one session."
+       "Data on S: University of Michigan final December sentiment 56.4 (55.7 preliminary, 55.8 consensus, 51.5 in November), year-ahead inflation expectations 3.5% (from 3.7%), long-run 3.2% (from 3.3%); Q3 current-account deficit $361.4B (from $260.0B); Conference Board LEI -0.5% to 98.8, a second straight decline (Closing Print, S). Monday 21 December brings only the Chicago Fed National Activity Index and bill auctions (Closing Look, S); neutral for one session.",
+       null
       ],
       [
        "neu",
-       "No dated seasonal statistic for the Monday before Christmas was obtained; the Santa Claus Rally window does not start until 24 December. Neutral for one session."
+       "No dated seasonal statistic for the Monday before Christmas was obtained; the Santa Claus Rally window does not start until 24 December. Neutral for one session.",
+       null
       ],
       [
        "bull",
-       "Overseas on S: the Bank of Japan hiked 25bp to 1.50%, a 31-year high, on a 7-2 vote, as expected (news log 2026-12-18-2); Japan core CPI 2.6%; UK November retail sales +0.3% m/m vs -0.2% expected. Stoxx 600 +1.13%, DAX +1.15%, Nikkei +1.20%, Hang Seng +0.61% (Closing Look, S). Global equities rose together on S and copper gained 1.02% while the dollar's 0.4% gain did not dent stocks (Closing Look, S); risk-on cross-asset tone, bullish for one session."
+       "Overseas on S: the Bank of Japan hiked 25bp to 1.50%, a 31-year high, on a 7-2 vote, as expected (news log 2026-12-18-2); Japan core CPI 2.6%; UK November retail sales +0.3% m/m vs -0.2% expected. Stoxx 600 +1.13%, DAX +1.15%, Nikkei +1.20%, Hang Seng +0.61% (Closing Look, S). Global equities rose together on S and copper gained 1.02% while the dollar's 0.4% gain did not dent stocks (Closing Look, S); risk-on cross-asset tone, bullish for one session.",
+       true
       ],
       [
        "bull",
-       "1H structure is uptrend - last labeled swings: HH/HL/HL/HH."
+       "1H structure is uptrend - last labeled swings: HH/HL/HL/HH.",
+       true
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 7416.0,
+     "ret": 0.02785,
+     "correct": true,
+     "shadowCorrect": true,
+     "preReversionCorrect": true,
+     "settlementNote": "graded against ES=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -2295,62 +2310,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HL 106.141 (2026-12-17 22:00); HH 106.281 (2026-12-18 03:00); LH 106.25 (2026-12-18 08:00); LL 106.094 (2026-12-18 09:00). Close 106.328 vs 50-day 106.124 and 200-day 108.407, RSI 49.06 (engine, dated S). The hourly read is choppy - a lower high at 106.25 and lower low at 106.094 on S's morning, then a bounce back to 106.25 by noon - so no one-session trend; neutral (category 13 neutral)."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HL 106.141 (2026-12-17 22:00); HH 106.281 (2026-12-18 03:00); LH 106.25 (2026-12-18 08:00); LL 106.094 (2026-12-18 09:00). Close 106.328 vs 50-day 106.124 and 200-day 108.407, RSI 49.06 (engine, dated S). The hourly read is choppy - a lower high at 106.25 and lower low at 106.094 on S's morning, then a bounce back to 106.25 by noon - so no one-session trend; neutral (category 13 neutral).",
+       null
       ],
       [
        "neu",
-       "No Treasury-specific breadth measure dated S was obtained; the 2s10s curve was 17bp, -1bp (Closing Look, S). Neutral."
+       "No Treasury-specific breadth measure dated S was obtained; the 2s10s curve was 17bp, -1bp (Closing Look, S). Neutral.",
+       null
       ],
       [
        "neu",
-       "MOVE 87.04 (-0.91%) (Closing Look, S); TLT 30-day implied volatility 10.91% with an IV rank of 28 (OptionCharts, data dated S). Neither is a documented extreme; neutral."
+       "MOVE 87.04 (-0.91%) (Closing Look, S); TLT 30-day implied volatility 10.91% with an IV rank of 28 (OptionCharts, data dated S). Neither is a documented extreme; neutral.",
+       null
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS tightened 18bp to 3.71% on 17 December from 3.89% on 16 December; US investment-grade spread 0.99% (-4bp) (Closing Look, S). That is still 16bp wider than 3.55% on 4 December (FRED BAMLH0A0HYM2, carried from the 17 December board); S's own print is not yet published. Tighter credit is risk-on but did not move Treasury yields on S; neutral for one session."
+       "ICE BofA US high-yield OAS tightened 18bp to 3.71% on 17 December from 3.89% on 16 December; US investment-grade spread 0.99% (-4bp) (Closing Look, S). That is still 16bp wider than 3.55% on 4 December (FRED BAMLH0A0HYM2, carried from the 17 December board); S's own print is not yet published. Tighter credit is risk-on but did not move Treasury yields on S; neutral for one session.",
+       null
       ],
       [
        "neu",
-       "Treasuries were little changed on S: 10-year 4.98% (-1bp per Closing Look/Avalon, +1bp per Closing Print), 2-year 4.81% (unchanged), 30-year 5.37% (-1bp), 2s10s 17bp (Closing Look, S); on the week the 10-year rose 10bp from 4.88% and the 2-year 7bp from 4.74% (Closing Print). ZN=F closed 106.328125, +0.10% from 106.21875 (engine fetch). The 10-year held 2bp under 5% on S after a 10bp weekly rise; no one-session push either way; neutral."
+       "Treasuries were little changed on S: 10-year 4.98% (-1bp per Closing Look/Avalon, +1bp per Closing Print), 2-year 4.81% (unchanged), 30-year 5.37% (-1bp), 2s10s 17bp (Closing Look, S); on the week the 10-year rose 10bp from 4.88% and the 2-year 7bp from 4.74% (Closing Print). ZN=F closed 106.328125, +0.10% from 106.21875 (engine fetch). The 10-year held 2bp under 5% on S after a 10bp weekly rise; no one-session push either way; neutral.",
+       null
       ],
       [
        "bear",
-       "Fed path: fed funds futures price an 84% chance of a 25bp hike at the 26-27 January FOMC; Polymarket 83%, Kalshi 82% (Closing Look, S); Kitco (S) cites CME FedWatch at about 85%. New York Fed President Williams told CNBC on S that 'current outlook does imply higher rates', calling AI-related investment 'a significant and more persistent demand shock' and saying policy needs to be tighter (Newsquawk, 18 December 13:54 UTC). The Fed hiked to 4.00-4.25% on 9 December with two more hikes in the 2027 median projection. Williams, a voter, said on S that the outlook implies higher rates; with January at ~84%, the remaining move in pricing is toward more hikes, not fewer; bearish for one session."
+       "Fed path: fed funds futures price an 84% chance of a 25bp hike at the 26-27 January FOMC; Polymarket 83%, Kalshi 82% (Closing Look, S); Kitco (S) cites CME FedWatch at about 85%. New York Fed President Williams told CNBC on S that 'current outlook does imply higher rates', calling AI-related investment 'a significant and more persistent demand shock' and saying policy needs to be tighter (Newsquawk, 18 December 13:54 UTC). The Fed hiked to 4.00-4.25% on 9 December with two more hikes in the 2027 median projection. Williams, a voter, said on S that the outlook implies higher rates; with January at ~84%, the remaining move in pricing is toward more hikes, not fewer; bearish for one session.",
+       true
       ],
       [
        "neu",
-       "No dated Treasury sentiment survey for S was obtained; neutral."
+       "No dated Treasury sentiment survey for S was obtained; neutral.",
+       null
       ],
       [
        "neu",
-       "BofA puts bond fund flows at the 22nd percentile (Flow Show, 17 December, week to 16 December); low but not a documented extreme; neutral for one session."
+       "BofA puts bond fund flows at the 22nd percentile (Flow Show, 17 December, week to 16 December); low but not a documented extreme; neutral for one session.",
+       null
       ],
       [
        "neu",
-       "No earnings input for Treasuries; neutral."
+       "No earnings input for Treasuries; neutral.",
+       null
       ],
       [
        "bull",
-       "Data on S: University of Michigan final December sentiment 56.4 (55.7 preliminary, 55.8 consensus, 51.5 in November), year-ahead inflation expectations 3.5% (from 3.7%), long-run 3.2% (from 3.3%); Q3 current-account deficit $361.4B (from $260.0B); Conference Board LEI -0.5% to 98.8, a second straight decline (Closing Print, S). Falling consumer inflation expectations (year-ahead 3.5%, long-run 3.2%) and a second straight LEI decline lean toward lower yields; mildly bullish for one session."
+       "Data on S: University of Michigan final December sentiment 56.4 (55.7 preliminary, 55.8 consensus, 51.5 in November), year-ahead inflation expectations 3.5% (from 3.7%), long-run 3.2% (from 3.3%); Q3 current-account deficit $361.4B (from $260.0B); Conference Board LEI -0.5% to 98.8, a second straight decline (Closing Print, S). Falling consumer inflation expectations (year-ahead 3.5%, long-run 3.2%) and a second straight LEI decline lean toward lower yields; mildly bullish for one session.",
+       false
       ],
       [
        "neu",
-       "No dated Treasury seasonal statistic was obtained; neutral."
+       "No dated Treasury seasonal statistic was obtained; neutral.",
+       null
       ],
       [
        "bear",
-       "Overseas on S: the Bank of Japan hiked 25bp to 1.50%, a 31-year high, on a 7-2 vote, as expected (news log 2026-12-18-2); Japan core CPI 2.6%; UK November retail sales +0.3% m/m vs -0.2% expected. Stoxx 600 +1.13%, DAX +1.15%, Nikkei +1.20%, Hang Seng +0.61% (Closing Look, S). The VIX closed 17.39 (engine ^VIX, dated S; -14.67% per Closing Look and Avalon, -25.2% on the week per Closing Print), VVIX 87.58 (-5.82%), MOVE 87.04 (-0.91%) (Closing Look, S). No source ranks any of them as a percentile or record. A broad risk-on day with the VIX down 15% and the BoJ lifting rates to a 31-year high leans against Treasuries for one session; bearish."
+       "Overseas on S: the Bank of Japan hiked 25bp to 1.50%, a 31-year high, on a 7-2 vote, as expected (news log 2026-12-18-2); Japan core CPI 2.6%; UK November retail sales +0.3% m/m vs -0.2% expected. Stoxx 600 +1.13%, DAX +1.15%, Nikkei +1.20%, Hang Seng +0.61% (Closing Look, S). The VIX closed 17.39 (engine ^VIX, dated S; -14.67% per Closing Look and Avalon, -25.2% on the week per Closing Print), VVIX 87.58 (-5.82%), MOVE 87.04 (-0.91%) (Closing Look, S). No source ranks any of them as a percentile or record. A broad risk-on day with the VIX down 15% and the BoJ lifting rates to a 31-year high leans against Treasuries for one session; bearish.",
+       true
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 105.921875,
+     "ret": -0.003821,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against ZN=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -4881,62 +4911,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HH 3739.1 (2026-12-17 13:00); LH 3731.8 (2026-12-17 20:00); LL 3644.2 (2026-12-18 10:00); LH 3680.9 (2026-12-18 13:00). Close 3677.9 vs 50-day 3893.51 and 200-day 4311.54, RSI 43.42 (engine, dated S). The hourly read is choppy: a lower low at 3644.2 at 10:00 and a lower high at 3680.9 at 13:00 on S lean down but follow a higher high on 17 December; no clean one-session trend; neutral (category 13 neutral)."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HH 3739.1 (2026-12-17 13:00); LH 3731.8 (2026-12-17 20:00); LL 3644.2 (2026-12-18 10:00); LH 3680.9 (2026-12-18 13:00). Close 3677.9 vs 50-day 3893.51 and 200-day 4311.54, RSI 43.42 (engine, dated S). The hourly read is choppy: a lower low at 3644.2 at 10:00 and a lower high at 3680.9 at 13:00 on S lean down but follow a higher high on 17 December; no clean one-session trend; neutral (category 13 neutral).",
+       null
       ],
       [
        "bear",
-       "Gold on S: GC=F 3677.9, -1.20% from 3722.4 (engine fetch); spot traded $3,642.50 (-1.38%) early in US hours as 'expectations for further Federal Reserve interest rate increases continue to weigh on precious metals' (Kitco, S); Closing Look has $3,675.10 (-1.59%), Closing Print gold futures $3,676 (-1.28%, -2.04% on the week, a second weekly loss). GVZ 27.12 (engine ^GVZ, S), down from 27.65. Silver fell 0.50% (Closing Look) and as much as 2.54% intraday (Kitco) with gold, so the precious-metals complex fell together; bearish for one session."
+       "Gold on S: GC=F 3677.9, -1.20% from 3722.4 (engine fetch); spot traded $3,642.50 (-1.38%) early in US hours as 'expectations for further Federal Reserve interest rate increases continue to weigh on precious metals' (Kitco, S); Closing Look has $3,675.10 (-1.59%), Closing Print gold futures $3,676 (-1.28%, -2.04% on the week, a second weekly loss). GVZ 27.12 (engine ^GVZ, S), down from 27.65. Silver fell 0.50% (Closing Look) and as much as 2.54% intraday (Kitco) with gold, so the precious-metals complex fell together; bearish for one session.",
+       true
       ],
       [
        "neu",
-       "GVZ 27.12 (engine, S), slightly lower; not ranked by any source; neutral."
+       "GVZ 27.12 (engine, S), slightly lower; not ranked by any source; neutral.",
+       null
       ],
       [
        "neu",
-       "Credit spreads have no direct one-session read-through to gold; neutral."
+       "Credit spreads have no direct one-session read-through to gold; neutral.",
+       null
       ],
       [
        "neu",
-       "Treasuries were little changed on S: 10-year 4.98% (-1bp per Closing Look/Avalon, +1bp per Closing Print), 2-year 4.81% (unchanged), 30-year 5.37% (-1bp), 2s10s 17bp (Closing Look, S); on the week the 10-year rose 10bp from 4.88% and the 2-year 7bp from 4.74% (Closing Print). ZN=F closed 106.328125, +0.10% from 106.21875 (engine fetch). Yields were flat on S; gold's 21-session dominant driver is oil (corr -0.401), not yields (corr10Y 0.388); neutral."
+       "Treasuries were little changed on S: 10-year 4.98% (-1bp per Closing Look/Avalon, +1bp per Closing Print), 2-year 4.81% (unchanged), 30-year 5.37% (-1bp), 2s10s 17bp (Closing Look, S); on the week the 10-year rose 10bp from 4.88% and the 2-year 7bp from 4.74% (Closing Print). ZN=F closed 106.328125, +0.10% from 106.21875 (engine fetch). Yields were flat on S; gold's 21-session dominant driver is oil (corr -0.401), not yields (corr10Y 0.388); neutral.",
+       null
       ],
       [
        "bear",
-       "Fed path: fed funds futures price an 84% chance of a 25bp hike at the 26-27 January FOMC; Polymarket 83%, Kalshi 82% (Closing Look, S); Kitco (S) cites CME FedWatch at about 85%. New York Fed President Williams told CNBC on S that 'current outlook does imply higher rates', calling AI-related investment 'a significant and more persistent demand shock' and saying policy needs to be tighter (Newsquawk, 18 December 13:54 UTC). The Fed hiked to 4.00-4.25% on 9 December with two more hikes in the 2027 median projection. Kitco (S) ties gold's drop directly to the ~85% January-hike pricing; Williams' remarks on S add to it; bearish for one session."
+       "Fed path: fed funds futures price an 84% chance of a 25bp hike at the 26-27 January FOMC; Polymarket 83%, Kalshi 82% (Closing Look, S); Kitco (S) cites CME FedWatch at about 85%. New York Fed President Williams told CNBC on S that 'current outlook does imply higher rates', calling AI-related investment 'a significant and more persistent demand shock' and saying policy needs to be tighter (Newsquawk, 18 December 13:54 UTC). The Fed hiked to 4.00-4.25% on 9 December with two more hikes in the 2027 median projection. Kitco (S) ties gold's drop directly to the ~85% January-hike pricing; Williams' remarks on S add to it; bearish for one session.",
+       true
       ],
       [
        "neu",
-       "No dated gold sentiment reading for S; BofA's record net 33% 'undervalued' (16 December) is a slower-moving input; neutral for one session."
+       "No dated gold sentiment reading for S; BofA's record net 33% 'undervalued' (16 December) is a slower-moving input; neutral for one session.",
+       null
       ],
       [
        "neu",
-       "BofA's Flow Show has precious-metals funds -$60M in the week to 16 December - negligible; Heraeus cites 'stable gold ETF holdings' (Kitco, S); neutral."
+       "BofA's Flow Show has precious-metals funds -$60M in the week to 16 December - negligible; Heraeus cites 'stable gold ETF holdings' (Kitco, S); neutral.",
+       null
       ],
       [
        "neu",
-       "No earnings input for gold; neutral."
+       "No earnings input for gold; neutral.",
+       null
       ],
       [
        "neu",
-       "Data on S: University of Michigan final December sentiment 56.4 (55.7 preliminary, 55.8 consensus, 51.5 in November), year-ahead inflation expectations 3.5% (from 3.7%), long-run 3.2% (from 3.3%); Q3 current-account deficit $361.4B (from $260.0B); Conference Board LEI -0.5% to 98.8, a second straight decline (Closing Print, S). Monday's calendar is light; neutral."
+       "Data on S: University of Michigan final December sentiment 56.4 (55.7 preliminary, 55.8 consensus, 51.5 in November), year-ahead inflation expectations 3.5% (from 3.7%), long-run 3.2% (from 3.3%); Q3 current-account deficit $361.4B (from $260.0B); Conference Board LEI -0.5% to 98.8, a second straight decline (Closing Print, S). Monday's calendar is light; neutral.",
+       null
       ],
       [
        "neu",
-       "No dated gold seasonal statistic was obtained; neutral."
+       "No dated gold seasonal statistic was obtained; neutral.",
+       null
       ],
       [
        "bear",
-       "Cross-asset on S: DXY 106.45 (+0.38%; Closing Look) / 106.44 (+0.40%, +0.90% on the week; Closing Print), engine DX-Y.NYB 106.29 (+0.31%). USD/JPY dipped to 160.77 after the BoJ decision and was back near 161.1 by 17:00 JST; reports flagged a recent high of 162.25 and intervention risk (FinScans, ANC, 18 December). EUR/USD was ranging up off a fresh 1.0663 year low (Continuum Economics, 18 December). Gold $3,675.10 (-1.59%) on Closing Look's basis, GC=F 3677.9 (-1.20%) in the engine; silver $43.11 (-0.50%); copper $5.47 (+1.02%); WTI $81.05 (-0.56%) / $81.04 (+0.58%) depending on source, Brent $88.23; bitcoin about $45,510. The dollar rose 0.4% on S and the BoJ hike failed to lift the yen, keeping the dollar firm against a metal priced in it; bearish for one session. Iran's strikes on at least eight tankers on 17 December (Kitco citing Reuters, S) did not offset it."
+       "Cross-asset on S: DXY 106.45 (+0.38%; Closing Look) / 106.44 (+0.40%, +0.90% on the week; Closing Print), engine DX-Y.NYB 106.29 (+0.31%). USD/JPY dipped to 160.77 after the BoJ decision and was back near 161.1 by 17:00 JST; reports flagged a recent high of 162.25 and intervention risk (FinScans, ANC, 18 December). EUR/USD was ranging up off a fresh 1.0663 year low (Continuum Economics, 18 December). Gold $3,675.10 (-1.59%) on Closing Look's basis, GC=F 3677.9 (-1.20%) in the engine; silver $43.11 (-0.50%); copper $5.47 (+1.02%); WTI $81.05 (-0.56%) / $81.04 (+0.58%) depending on source, Brent $88.23; bitcoin about $45,510. The dollar rose 0.4% on S and the BoJ hike failed to lift the yen, keeping the dollar firm against a metal priced in it; bearish for one session. Iran's strikes on at least eight tankers on 17 December (Kitco citing Reuters, S) did not offset it.",
+       true
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 3642.0,
+     "ret": -0.009761,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against GC=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -6857,62 +6902,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LH 106.432 (2026-12-17 09:00); LL 106.008 (2026-12-17 15:00); LL 105.812 (2026-12-18 01:00); HH 106.446 (2026-12-18 10:00). Close 106.29 vs 50-day 103.383 and 200-day 100.703, RSI 68.33 (engine, dated S). The hourly state is choppy, though its latest break was upward - a higher high at 106.446 at 10:00 on S after a lower low at 105.812 overnight; mixed for one session; neutral (category 13 neutral)."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: LH 106.432 (2026-12-17 09:00); LL 106.008 (2026-12-17 15:00); LL 105.812 (2026-12-18 01:00); HH 106.446 (2026-12-18 10:00). Close 106.29 vs 50-day 103.383 and 200-day 100.703, RSI 68.33 (engine, dated S). The hourly state is choppy, though its latest break was upward - a higher high at 106.446 at 10:00 on S after a lower low at 105.812 overnight; mixed for one session; neutral (category 13 neutral).",
+       null
       ],
       [
        "bull",
-       "DX-Y.NYB closed 106.29 on S, +0.31% from 105.966 (engine fetch); cash DXY 106.45 (+0.38%, Closing Look) / 106.44 (+0.40%, +0.90% on the week, Closing Print), back toward Wednesday's 21-month high. Cross-asset on S: DXY 106.45 (+0.38%; Closing Look) / 106.44 (+0.40%, +0.90% on the week; Closing Print), engine DX-Y.NYB 106.29 (+0.31%). USD/JPY dipped to 160.77 after the BoJ decision and was back near 161.1 by 17:00 JST; reports flagged a recent high of 162.25 and intervention risk (FinScans, ANC, 18 December). EUR/USD was ranging up off a fresh 1.0663 year low (Continuum Economics, 18 December). Gold $3,675.10 (-1.59%) on Closing Look's basis, GC=F 3677.9 (-1.20%) in the engine; silver $43.11 (-0.50%); copper $5.47 (+1.02%); WTI $81.05 (-0.56%) / $81.04 (+0.58%) depending on source, Brent $88.23; bitcoin about $45,510. The dollar gained against the yen even after the BoJ hiked, and EUR/USD sits near its 1.0663 year low; a broad-based gain; bullish for one session."
+       "DX-Y.NYB closed 106.29 on S, +0.31% from 105.966 (engine fetch); cash DXY 106.45 (+0.38%, Closing Look) / 106.44 (+0.40%, +0.90% on the week, Closing Print), back toward Wednesday's 21-month high. Cross-asset on S: DXY 106.45 (+0.38%; Closing Look) / 106.44 (+0.40%, +0.90% on the week; Closing Print), engine DX-Y.NYB 106.29 (+0.31%). USD/JPY dipped to 160.77 after the BoJ decision and was back near 161.1 by 17:00 JST; reports flagged a recent high of 162.25 and intervention risk (FinScans, ANC, 18 December). EUR/USD was ranging up off a fresh 1.0663 year low (Continuum Economics, 18 December). Gold $3,675.10 (-1.59%) on Closing Look's basis, GC=F 3677.9 (-1.20%) in the engine; silver $43.11 (-0.50%); copper $5.47 (+1.02%); WTI $81.05 (-0.56%) / $81.04 (+0.58%) depending on source, Brent $88.23; bitcoin about $45,510. The dollar gained against the yen even after the BoJ hiked, and EUR/USD sits near its 1.0663 year low; a broad-based gain; bullish for one session.",
+       false
       ],
       [
        "neu",
-       "No FX implied-volatility figure dated S was obtained; neutral."
+       "No FX implied-volatility figure dated S was obtained; neutral.",
+       null
       ],
       [
        "neu",
-       "No credit read-through for the dollar; neutral."
+       "No credit read-through for the dollar; neutral.",
+       null
       ],
       [
        "neu",
-       "Treasuries were little changed on S: 10-year 4.98% (-1bp per Closing Look/Avalon, +1bp per Closing Print), 2-year 4.81% (unchanged), 30-year 5.37% (-1bp), 2s10s 17bp (Closing Look, S); on the week the 10-year rose 10bp from 4.88% and the 2-year 7bp from 4.74% (Closing Print). ZN=F closed 106.328125, +0.10% from 106.21875 (engine fetch). US yields were flat on S; the 2-year at 4.81% vs a German 2-year near 2.97% (17 December) keeps a wide gap but nothing new for one session; neutral."
+       "Treasuries were little changed on S: 10-year 4.98% (-1bp per Closing Look/Avalon, +1bp per Closing Print), 2-year 4.81% (unchanged), 30-year 5.37% (-1bp), 2s10s 17bp (Closing Look, S); on the week the 10-year rose 10bp from 4.88% and the 2-year 7bp from 4.74% (Closing Print). ZN=F closed 106.328125, +0.10% from 106.21875 (engine fetch). US yields were flat on S; the 2-year at 4.81% vs a German 2-year near 2.97% (17 December) keeps a wide gap but nothing new for one session; neutral.",
+       null
       ],
       [
        "bull",
-       "Fed path: fed funds futures price an 84% chance of a 25bp hike at the 26-27 January FOMC; Polymarket 83%, Kalshi 82% (Closing Look, S); Kitco (S) cites CME FedWatch at about 85%. New York Fed President Williams told CNBC on S that 'current outlook does imply higher rates', calling AI-related investment 'a significant and more persistent demand shock' and saying policy needs to be tighter (Newsquawk, 18 December 13:54 UTC). The Fed hiked to 4.00-4.25% on 9 December with two more hikes in the 2027 median projection. Williams' 'higher rates' remark on S came as the dollar rose; it reinforces the rate-differential support for one session; bullish."
+       "Fed path: fed funds futures price an 84% chance of a 25bp hike at the 26-27 January FOMC; Polymarket 83%, Kalshi 82% (Closing Look, S); Kitco (S) cites CME FedWatch at about 85%. New York Fed President Williams told CNBC on S that 'current outlook does imply higher rates', calling AI-related investment 'a significant and more persistent demand shock' and saying policy needs to be tighter (Newsquawk, 18 December 13:54 UTC). The Fed hiked to 4.00-4.25% on 9 December with two more hikes in the 2027 median projection. Williams' 'higher rates' remark on S came as the dollar rose; it reinforces the rate-differential support for one session; bullish.",
+       false
       ],
       [
        "neu",
-       "BofA's December survey names long US dollar the most crowded trade (15-16 December), but that is a slow-moving contrarian input; neutral for one session."
+       "BofA's December survey names long US dollar the most crowded trade (15-16 December), but that is a slow-moving contrarian input; neutral for one session.",
+       null
       ],
       [
        "neu",
-       "No dated CFTC dollar positioning newer than 1 December was obtained; neutral."
+       "No dated CFTC dollar positioning newer than 1 December was obtained; neutral.",
+       null
       ],
       [
        "neu",
-       "No earnings input for the dollar; neutral."
+       "No earnings input for the dollar; neutral.",
+       null
       ],
       [
        "neu",
-       "Data on S: University of Michigan final December sentiment 56.4 (55.7 preliminary, 55.8 consensus, 51.5 in November), year-ahead inflation expectations 3.5% (from 3.7%), long-run 3.2% (from 3.3%); Q3 current-account deficit $361.4B (from $260.0B); Conference Board LEI -0.5% to 98.8, a second straight decline (Closing Print, S). The wider current-account deficit and the UMich beat offset; neutral for one session."
+       "Data on S: University of Michigan final December sentiment 56.4 (55.7 preliminary, 55.8 consensus, 51.5 in November), year-ahead inflation expectations 3.5% (from 3.7%), long-run 3.2% (from 3.3%); Q3 current-account deficit $361.4B (from $260.0B); Conference Board LEI -0.5% to 98.8, a second straight decline (Closing Print, S). The wider current-account deficit and the UMich beat offset; neutral for one session.",
+       null
       ],
       [
        "neu",
-       "No dated dollar seasonal statistic was obtained; neutral."
+       "No dated dollar seasonal statistic was obtained; neutral.",
+       null
       ],
       [
        "neu",
-       "Overseas on S: the Bank of Japan hiked 25bp to 1.50%, a 31-year high, on a 7-2 vote, as expected (news log 2026-12-18-2); Japan core CPI 2.6%; UK November retail sales +0.3% m/m vs -0.2% expected. Stoxx 600 +1.13%, DAX +1.15%, Nikkei +1.20%, Hang Seng +0.61% (Closing Look, S). A risk-on equity day usually weighs on the dollar, but it rose anyway; mixed; neutral for one session."
+       "Overseas on S: the Bank of Japan hiked 25bp to 1.50%, a 31-year high, on a 7-2 vote, as expected (news log 2026-12-18-2); Japan core CPI 2.6%; UK November retail sales +0.3% m/m vs -0.2% expected. Stoxx 600 +1.13%, DAX +1.15%, Nikkei +1.20%, Hang Seng +0.61% (Closing Look, S). A risk-on equity day usually weighs on the dollar, but it rose anyway; mixed; neutral for one session.",
+       null
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 106.1510009765625,
+     "ret": -0.001308,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against DX-Y.NYB",
+     "provisional": true
     },
     {
      "h": 5,
@@ -8905,62 +8965,77 @@
      "votes": [
       [
        "neu",
-       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HL 2679.4 (2026-12-17 20:00); HL 2680.7 (2026-12-18 01:00); LL 2677.8 (2026-12-18 09:00); HH 2723.2 (2026-12-18 12:00). Close 2651.13 vs 50-day 2753 and 200-day 2827.25, RSI 42.91 (engine, dated S). The hourly state is choppy: a lower low at 2677.8 at 09:00 on S, then a higher high at 2723.2 at noon; mixed; neutral for one session (category 13 neutral)."
+       "The computed hourly read (structure.hourly): hourly CHOPPY - last labeled swings: HL 2679.4 (2026-12-17 20:00); HL 2680.7 (2026-12-18 01:00); LL 2677.8 (2026-12-18 09:00); HH 2723.2 (2026-12-18 12:00). Close 2651.13 vs 50-day 2753 and 200-day 2827.25, RSI 42.91 (engine, dated S). The hourly state is choppy: a lower low at 2677.8 at 09:00 on S, then a higher high at 2723.2 at noon; mixed; neutral for one session (category 13 neutral).",
+       null
       ],
       [
        "neu",
-       "RTY=F 2651.13 in the engine (-1.15% from 2681.9), but that is the December contract's opening settlement (see dataNotes); the cash Russell 2000 rose 0.72% to 2,687.17, lagging the S&P 500 (+1.46%) and equal-weight RSP (+1.16%) (Closing Look, S). RVX closed 21.41 on 17 December, from 24.23 (FRED RVXCLS, read this run); S's print was not yet published. 405 S&P 500 stocks rose and 97 fell (Closing Print, S); 80% of S&P 500 members advanced and RSP +1.16% vs the cap-weighted +1.46% (Closing Look, S). Broad participation, but small caps lagged both large-cap gauges by 0.4-0.7 points; neutral for one session."
+       "RTY=F 2651.13 in the engine (-1.15% from 2681.9), but that is the December contract's opening settlement (see dataNotes); the cash Russell 2000 rose 0.72% to 2,687.17, lagging the S&P 500 (+1.46%) and equal-weight RSP (+1.16%) (Closing Look, S). RVX closed 21.41 on 17 December, from 24.23 (FRED RVXCLS, read this run); S's print was not yet published. 405 S&P 500 stocks rose and 97 fell (Closing Print, S); 80% of S&P 500 members advanced and RSP +1.16% vs the cap-weighted +1.46% (Closing Look, S). Broad participation, but small caps lagged both large-cap gauges by 0.4-0.7 points; neutral for one session.",
+       null
       ],
       [
        "bull",
-       "RTY=F 2651.13 in the engine (-1.15% from 2681.9), but that is the December contract's opening settlement (see dataNotes); the cash Russell 2000 rose 0.72% to 2,687.17, lagging the S&P 500 (+1.46%) and equal-weight RSP (+1.16%) (Closing Look, S). RVX closed 21.41 on 17 December, from 24.23 (FRED RVXCLS, read this run); S's print was not yet published. The VIX closed 17.39 (engine ^VIX, dated S; -14.67% per Closing Look and Avalon, -25.2% on the week per Closing Print), VVIX 87.58 (-5.82%), MOVE 87.04 (-0.91%) (Closing Look, S). No source ranks any of them as a percentile or record. RVX fell 2.8 points on 17 December and the VIX fell another 15% on S; bullish for one session."
+       "RTY=F 2651.13 in the engine (-1.15% from 2681.9), but that is the December contract's opening settlement (see dataNotes); the cash Russell 2000 rose 0.72% to 2,687.17, lagging the S&P 500 (+1.46%) and equal-weight RSP (+1.16%) (Closing Look, S). RVX closed 21.41 on 17 December, from 24.23 (FRED RVXCLS, read this run); S's print was not yet published. The VIX closed 17.39 (engine ^VIX, dated S; -14.67% per Closing Look and Avalon, -25.2% on the week per Closing Print), VVIX 87.58 (-5.82%), MOVE 87.04 (-0.91%) (Closing Look, S). No source ranks any of them as a percentile or record. RVX fell 2.8 points on 17 December and the VIX fell another 15% on S; bullish for one session.",
+       true
       ],
       [
        "bull",
-       "ICE BofA US high-yield OAS tightened 18bp to 3.71% on 17 December from 3.89% on 16 December; US investment-grade spread 0.99% (-4bp) (Closing Look, S). That is still 16bp wider than 3.55% on 4 December (FRED BAMLH0A0HYM2, carried from the 17 December board); S's own print is not yet published. Small caps are the most credit-sensitive of the equity gauges; an 18bp HY tightening supports them; bullish for one session."
+       "ICE BofA US high-yield OAS tightened 18bp to 3.71% on 17 December from 3.89% on 16 December; US investment-grade spread 0.99% (-4bp) (Closing Look, S). That is still 16bp wider than 3.55% on 4 December (FRED BAMLH0A0HYM2, carried from the 17 December board); S's own print is not yet published. Small caps are the most credit-sensitive of the equity gauges; an 18bp HY tightening supports them; bullish for one session.",
+       true
       ],
       [
        "neu",
-       "Treasuries were little changed on S: 10-year 4.98% (-1bp per Closing Look/Avalon, +1bp per Closing Print), 2-year 4.81% (unchanged), 30-year 5.37% (-1bp), 2s10s 17bp (Closing Look, S); on the week the 10-year rose 10bp from 4.88% and the 2-year 7bp from 4.74% (Closing Print). ZN=F closed 106.328125, +0.10% from 106.21875 (engine fetch). Flat yields give no one-session push; the Russell's 21-session returns are positively correlated with 10-year yield changes (corr10Y 0.514), so the sign is ambiguous; neutral."
+       "Treasuries were little changed on S: 10-year 4.98% (-1bp per Closing Look/Avalon, +1bp per Closing Print), 2-year 4.81% (unchanged), 30-year 5.37% (-1bp), 2s10s 17bp (Closing Look, S); on the week the 10-year rose 10bp from 4.88% and the 2-year 7bp from 4.74% (Closing Print). ZN=F closed 106.328125, +0.10% from 106.21875 (engine fetch). Flat yields give no one-session push; the Russell's 21-session returns are positively correlated with 10-year yield changes (corr10Y 0.514), so the sign is ambiguous; neutral.",
+       null
       ],
       [
        "neu",
-       "Fed path: fed funds futures price an 84% chance of a 25bp hike at the 26-27 January FOMC; Polymarket 83%, Kalshi 82% (Closing Look, S); Kitco (S) cites CME FedWatch at about 85%. New York Fed President Williams told CNBC on S that 'current outlook does imply higher rates', calling AI-related investment 'a significant and more persistent demand shock' and saying policy needs to be tighter (Newsquawk, 18 December 13:54 UTC). The Fed hiked to 4.00-4.25% on 9 December with two more hikes in the 2027 median projection. Already ~84% priced, and the Russell still rose on S; neutral for one session."
+       "Fed path: fed funds futures price an 84% chance of a 25bp hike at the 26-27 January FOMC; Polymarket 83%, Kalshi 82% (Closing Look, S); Kitco (S) cites CME FedWatch at about 85%. New York Fed President Williams told CNBC on S that 'current outlook does imply higher rates', calling AI-related investment 'a significant and more persistent demand shock' and saying policy needs to be tighter (Newsquawk, 18 December 13:54 UTC). The Fed hiked to 4.00-4.25% on 9 December with two more hikes in the 2027 median projection. Already ~84% priced, and the Russell still rose on S; neutral for one session.",
+       null
       ],
       [
        "neu",
-       "UMich sentiment 56.4 (from 51.5) is a low level that improved (Closing Print, S); no contrarian extreme; neutral."
+       "UMich sentiment 56.4 (from 51.5) is a low level that improved (Closing Print, S); no contrarian extreme; neutral.",
+       null
       ],
       [
        "neu",
-       "Flows, week to 16 December: LSEG Lipper has US equity funds -$8.1B (from -$20.37B), technology funds +$8.39B, ending three weeks of outflows, and global equity funds +$12.54B led by Europe (+$13.59B) (Reuters via Investing.com/Yahoo, 18 December). EPFR via BofA's Flow Show (17 December) has US equity funds +$50.8B and money-market funds -$97.4B, and puts equity fund flows and fund-manager positioning at the 97th percentile, bond fund flows at the 22nd; its Bull & Bear Indicator fell to 5.6, neutral. EPFR cautions that December ex-dividend timing swings weekly flows. The two providers disagree in sign on US equities. No small-cap-specific flow figure was found; neutral."
+       "Flows, week to 16 December: LSEG Lipper has US equity funds -$8.1B (from -$20.37B), technology funds +$8.39B, ending three weeks of outflows, and global equity funds +$12.54B led by Europe (+$13.59B) (Reuters via Investing.com/Yahoo, 18 December). EPFR via BofA's Flow Show (17 December) has US equity funds +$50.8B and money-market funds -$97.4B, and puts equity fund flows and fund-manager positioning at the 97th percentile, bond fund flows at the 22nd; its Bull & Bear Indicator fell to 5.6, neutral. EPFR cautions that December ex-dividend timing swings weekly flows. The two providers disagree in sign on US equities. No small-cap-specific flow figure was found; neutral.",
+       null
       ],
       [
        "neu",
-       "No Russell-relevant earnings on Monday 21 December; KB Home reports on 22 December (Closing Print, S); neutral."
+       "No Russell-relevant earnings on Monday 21 December; KB Home reports on 22 December (Closing Print, S); neutral.",
+       null
       ],
       [
        "neu",
-       "Data on S: University of Michigan final December sentiment 56.4 (55.7 preliminary, 55.8 consensus, 51.5 in November), year-ahead inflation expectations 3.5% (from 3.7%), long-run 3.2% (from 3.3%); Q3 current-account deficit $361.4B (from $260.0B); Conference Board LEI -0.5% to 98.8, a second straight decline (Closing Print, S). Monday's calendar is light; neutral."
+       "Data on S: University of Michigan final December sentiment 56.4 (55.7 preliminary, 55.8 consensus, 51.5 in November), year-ahead inflation expectations 3.5% (from 3.7%), long-run 3.2% (from 3.3%); Q3 current-account deficit $361.4B (from $260.0B); Conference Board LEI -0.5% to 98.8, a second straight decline (Closing Print, S). Monday's calendar is light; neutral.",
+       null
       ],
       [
        "neu",
-       "No dated small-cap seasonal statistic for the Monday before Christmas; neutral."
+       "No dated small-cap seasonal statistic for the Monday before Christmas; neutral.",
+       null
       ],
       [
        "neu",
-       "Overseas on S: the Bank of Japan hiked 25bp to 1.50%, a 31-year high, on a 7-2 vote, as expected (news log 2026-12-18-2); Japan core CPI 2.6%; UK November retail sales +0.3% m/m vs -0.2% expected. Stoxx 600 +1.13%, DAX +1.15%, Nikkei +1.20%, Hang Seng +0.61% (Closing Look, S). A risk-on global session, but a firm dollar and small-cap underperformance on S offset; neutral."
+       "Overseas on S: the Bank of Japan hiked 25bp to 1.50%, a 31-year high, on a 7-2 vote, as expected (news log 2026-12-18-2); Japan core CPI 2.6%; UK November retail sales +0.3% m/m vs -0.2% expected. Stoxx 600 +1.13%, DAX +1.15%, Nikkei +1.20%, Hang Seng +0.61% (Closing Look, S). A risk-on global session, but a firm dollar and small-cap underperformance on S offset; neutral.",
+       null
       ],
       [
        "neu",
-       "1H structure is choppy - no consistent run of higher or lower swings."
+       "1H structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 2714.10009765625,
+     "ret": 0.023752,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against RTY=F",
+     "provisional": true
     },
     {
      "h": 5,
@@ -10910,62 +10985,77 @@
      "votes": [
       [
        "bull",
-       "The computed hourly read (structure.hourly): hourly UPTREND - last labeled swings: HL 26902 (2026-12-17 08:00); HH 27724.2 (2026-12-17 16:00); HL 27371 (2026-12-17 21:00); HL 27477 (2026-12-18 08:00). Close 27370.7 vs 50-day 27962.9 and 200-day 28362.5, RSI 52.55 (engine, dated S). Higher lows at 27371 and 27477 after a higher high at 27724.25 keep the hourly up-sequence intact; bullish for one session (category 13 carries the same read at weight 3)."
+       "The computed hourly read (structure.hourly): hourly UPTREND - last labeled swings: HL 26902 (2026-12-17 08:00); HH 27724.2 (2026-12-17 16:00); HL 27371 (2026-12-17 21:00); HL 27477 (2026-12-18 08:00). Close 27370.7 vs 50-day 27962.9 and 200-day 28362.5, RSI 52.55 (engine, dated S). Higher lows at 27371 and 27477 after a higher high at 27724.25 keep the hourly up-sequence intact; bullish for one session (category 13 carries the same read at weight 3).",
+       true
       ],
       [
        "neu",
-       "NQ=F 27370.68 in the engine (-0.27% from 27446.0), but that is the December contract's opening settlement (see dataNotes); the cash Nasdaq-100 rose 1.53% to 27,826.76 (Closing Look, S). VXN closed 23.53 (engine ^VXN, S), down from 27.11. All 11 sector ETFs rose: XLC +2.58%, XLE +2.32%, XLY +2.00%, XLK +1.69%, XLV +0.13% (Closing Print, S). Chips lagged: SMH +0.50%, SOX +0.14%; Micron -6.22% to $806.37 despite record revenue and FQ2 guidance of $68.0B +/- $1.5B, Sandisk -4.38%, Nike -6.65% to $31.75, a 52-week low, after an 11% revenue drop and Greater China -29% (Avalon, S; news log 2026-12-18-1, -3). Apple supplied 14.6% of the S&P 500's gain; Apple, Nvidia, Microsoft, Tesla and Amazon together 45.1% (Avalon, S). Communication services and discretionary led, but semiconductors barely rose (SOX +0.14%) after Thursday's 8.65% surge; mixed leadership inside the index; neutral."
+       "NQ=F 27370.68 in the engine (-0.27% from 27446.0), but that is the December contract's opening settlement (see dataNotes); the cash Nasdaq-100 rose 1.53% to 27,826.76 (Closing Look, S). VXN closed 23.53 (engine ^VXN, S), down from 27.11. All 11 sector ETFs rose: XLC +2.58%, XLE +2.32%, XLY +2.00%, XLK +1.69%, XLV +0.13% (Closing Print, S). Chips lagged: SMH +0.50%, SOX +0.14%; Micron -6.22% to $806.37 despite record revenue and FQ2 guidance of $68.0B +/- $1.5B, Sandisk -4.38%, Nike -6.65% to $31.75, a 52-week low, after an 11% revenue drop and Greater China -29% (Avalon, S; news log 2026-12-18-1, -3). Apple supplied 14.6% of the S&P 500's gain; Apple, Nvidia, Microsoft, Tesla and Amazon together 45.1% (Avalon, S). Communication services and discretionary led, but semiconductors barely rose (SOX +0.14%) after Thursday's 8.65% surge; mixed leadership inside the index; neutral.",
+       null
       ],
       [
        "bull",
-       "NQ=F 27370.68 in the engine (-0.27% from 27446.0), but that is the December contract's opening settlement (see dataNotes); the cash Nasdaq-100 rose 1.53% to 27,826.76 (Closing Look, S). VXN closed 23.53 (engine ^VXN, S), down from 27.11. The VXN fell 13% to 23.53 on S; bullish for one session."
+       "NQ=F 27370.68 in the engine (-0.27% from 27446.0), but that is the December contract's opening settlement (see dataNotes); the cash Nasdaq-100 rose 1.53% to 27,826.76 (Closing Look, S). VXN closed 23.53 (engine ^VXN, S), down from 27.11. The VXN fell 13% to 23.53 on S; bullish for one session.",
+       true
       ],
       [
        "bull",
-       "ICE BofA US high-yield OAS tightened 18bp to 3.71% on 17 December from 3.89% on 16 December; US investment-grade spread 0.99% (-4bp) (Closing Look, S). That is still 16bp wider than 3.55% on 4 December (FRED BAMLH0A0HYM2, carried from the 17 December board); S's own print is not yet published. Tighter credit eases the AI-hyperscaler funding worry BofA's survey flagged (34% naming it the top tail risk, 16 December); bullish for one session."
+       "ICE BofA US high-yield OAS tightened 18bp to 3.71% on 17 December from 3.89% on 16 December; US investment-grade spread 0.99% (-4bp) (Closing Look, S). That is still 16bp wider than 3.55% on 4 December (FRED BAMLH0A0HYM2, carried from the 17 December board); S's own print is not yet published. Tighter credit eases the AI-hyperscaler funding worry BofA's survey flagged (34% naming it the top tail risk, 16 December); bullish for one session.",
+       true
       ],
       [
        "neu",
-       "Treasuries were little changed on S: 10-year 4.98% (-1bp per Closing Look/Avalon, +1bp per Closing Print), 2-year 4.81% (unchanged), 30-year 5.37% (-1bp), 2s10s 17bp (Closing Look, S); on the week the 10-year rose 10bp from 4.88% and the 2-year 7bp from 4.74% (Closing Print). ZN=F closed 106.328125, +0.10% from 106.21875 (engine fetch). Flat yields; the Nasdaq-100's 21-session returns correlate positively with 10-year changes (corr10Y 0.613); neutral."
+       "Treasuries were little changed on S: 10-year 4.98% (-1bp per Closing Look/Avalon, +1bp per Closing Print), 2-year 4.81% (unchanged), 30-year 5.37% (-1bp), 2s10s 17bp (Closing Look, S); on the week the 10-year rose 10bp from 4.88% and the 2-year 7bp from 4.74% (Closing Print). ZN=F closed 106.328125, +0.10% from 106.21875 (engine fetch). Flat yields; the Nasdaq-100's 21-session returns correlate positively with 10-year changes (corr10Y 0.613); neutral.",
+       null
       ],
       [
        "neu",
-       "Fed path: fed funds futures price an 84% chance of a 25bp hike at the 26-27 January FOMC; Polymarket 83%, Kalshi 82% (Closing Look, S); Kitco (S) cites CME FedWatch at about 85%. New York Fed President Williams told CNBC on S that 'current outlook does imply higher rates', calling AI-related investment 'a significant and more persistent demand shock' and saying policy needs to be tighter (Newsquawk, 18 December 13:54 UTC). The Fed hiked to 4.00-4.25% on 9 December with two more hikes in the 2027 median projection. Williams singled out AI investment as a persistent demand shock (S), a pointed remark for this index, but the Nasdaq-100 still rose 1.53%; neutral for one session."
+       "Fed path: fed funds futures price an 84% chance of a 25bp hike at the 26-27 January FOMC; Polymarket 83%, Kalshi 82% (Closing Look, S); Kitco (S) cites CME FedWatch at about 85%. New York Fed President Williams told CNBC on S that 'current outlook does imply higher rates', calling AI-related investment 'a significant and more persistent demand shock' and saying policy needs to be tighter (Newsquawk, 18 December 13:54 UTC). The Fed hiked to 4.00-4.25% on 9 December with two more hikes in the 2027 median projection. Williams singled out AI investment as a persistent demand shock (S), a pointed remark for this index, but the Nasdaq-100 still rose 1.53%; neutral for one session.",
+       null
       ],
       [
        "neu",
-       "No dated Nasdaq-specific sentiment extreme; neutral."
+       "No dated Nasdaq-specific sentiment extreme; neutral.",
+       null
       ],
       [
        "neu",
-       "Anthropic rose 12.78% to $155.07 as the most active stock ahead of joining the Nasdaq-100 on 21 December (Closing Print, S); index-addition buying is matched by selling elsewhere in the index; neutral for one session."
+       "Anthropic rose 12.78% to $155.07 as the most active stock ahead of joining the Nasdaq-100 on 21 December (Closing Print, S); index-addition buying is matched by selling elsewhere in the index; neutral for one session.",
+       null
       ],
       [
        "bear",
-       "All 11 sector ETFs rose: XLC +2.58%, XLE +2.32%, XLY +2.00%, XLK +1.69%, XLV +0.13% (Closing Print, S). Chips lagged: SMH +0.50%, SOX +0.14%; Micron -6.22% to $806.37 despite record revenue and FQ2 guidance of $68.0B +/- $1.5B, Sandisk -4.38%, Nike -6.65% to $31.75, a 52-week low, after an 11% revenue drop and Greater China -29% (Avalon, S; news log 2026-12-18-1, -3). Apple supplied 14.6% of the S&P 500's gain; Apple, Nvidia, Microsoft, Tesla and Amazon together 45.1% (Avalon, S). Micron sold off 6.22% despite a record quarter and a $68B guide - 'sell the news' on the AI-memory leader - and Sandisk fell 4.38%; a negative read for the chip complex into Monday; mildly bearish."
+       "All 11 sector ETFs rose: XLC +2.58%, XLE +2.32%, XLY +2.00%, XLK +1.69%, XLV +0.13% (Closing Print, S). Chips lagged: SMH +0.50%, SOX +0.14%; Micron -6.22% to $806.37 despite record revenue and FQ2 guidance of $68.0B +/- $1.5B, Sandisk -4.38%, Nike -6.65% to $31.75, a 52-week low, after an 11% revenue drop and Greater China -29% (Avalon, S; news log 2026-12-18-1, -3). Apple supplied 14.6% of the S&P 500's gain; Apple, Nvidia, Microsoft, Tesla and Amazon together 45.1% (Avalon, S). Micron sold off 6.22% despite a record quarter and a $68B guide - 'sell the news' on the AI-memory leader - and Sandisk fell 4.38%; a negative read for the chip complex into Monday; mildly bearish.",
+       false
       ],
       [
        "neu",
-       "Data on S: University of Michigan final December sentiment 56.4 (55.7 preliminary, 55.8 consensus, 51.5 in November), year-ahead inflation expectations 3.5% (from 3.7%), long-run 3.2% (from 3.3%); Q3 current-account deficit $361.4B (from $260.0B); Conference Board LEI -0.5% to 98.8, a second straight decline (Closing Print, S). Monday's calendar is light; neutral."
+       "Data on S: University of Michigan final December sentiment 56.4 (55.7 preliminary, 55.8 consensus, 51.5 in November), year-ahead inflation expectations 3.5% (from 3.7%), long-run 3.2% (from 3.3%); Q3 current-account deficit $361.4B (from $260.0B); Conference Board LEI -0.5% to 98.8, a second straight decline (Closing Print, S). Monday's calendar is light; neutral.",
+       null
       ],
       [
        "neu",
-       "No dated seasonal statistic for the Monday before Christmas; neutral."
+       "No dated seasonal statistic for the Monday before Christmas; neutral.",
+       null
       ],
       [
        "bull",
-       "Overseas on S: the Bank of Japan hiked 25bp to 1.50%, a 31-year high, on a 7-2 vote, as expected (news log 2026-12-18-2); Japan core CPI 2.6%; UK November retail sales +0.3% m/m vs -0.2% expected. Stoxx 600 +1.13%, DAX +1.15%, Nikkei +1.20%, Hang Seng +0.61% (Closing Look, S). Global equities rose together; bullish for one session."
+       "Overseas on S: the Bank of Japan hiked 25bp to 1.50%, a 31-year high, on a 7-2 vote, as expected (news log 2026-12-18-2); Japan core CPI 2.6%; UK November retail sales +0.3% m/m vs -0.2% expected. Stoxx 600 +1.13%, DAX +1.15%, Nikkei +1.20%, Hang Seng +0.61% (Closing Look, S). Global equities rose together; bullish for one session.",
+       true
       ],
       [
        "bull",
-       "1H structure is uptrend - last labeled swings: HL/HH/HL/HL."
+       "1H structure is uptrend - last labeled swings: HL/HH/HL/HL.",
+       true
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 28225.25,
+     "ret": 0.031222,
+     "correct": true,
+     "shadowCorrect": true,
+     "preReversionCorrect": true,
+     "settlementNote": "graded against NQ=F",
+     "provisional": true
     },
     {
      "h": 5,
