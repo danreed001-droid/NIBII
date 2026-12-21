@@ -131,6 +131,18 @@
     "TLT": 81.895
    },
    "soldAt": "2026-12-14T15:00:00.000Z"
+  },
+  "2026-12-21": {
+   "to": "mix",
+   "mix": {
+    "MRNA": 0.3333,
+    "JBL": 0.3333,
+    "OKTA": 0.1667,
+    "CRL": 0.0833,
+    "MPWR": 0.0833
+   },
+   "note": "followed the plan at the Dec 21 close (signal Dec 18): sold MU, bought JBL, and set the plan's weights: MRNA 33.3%, JBL 33.3%, OKTA 16.7%, CRL 8.3%, MPWR 8.3%",
+   "at": "2026-12-21T19:11:00.000Z"
   }
  }
 }

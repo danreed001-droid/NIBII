@@ -672,6 +672,7 @@ __EVENTS__
       <div class="call-actions"><a class="btn" id="y2-submit" target="_blank" rel="noopener">Save to repo ↗</a><span id="y2-status" role="status"></span></div>
       <p class="note">Saving opens a filled-in GitHub issue: tap <b>Create</b> and the repo records the list within a minute. The list is bought in equal weights at the next close after the day you save it. From then on You-2 follows the default plan: in your stocks while the plan holds the Boost list, in gold, bonds or cash (or half in one) whenever the plan is, and back in your stocks when the plan is (the rebound rule included). Switches happen at the same closes as the plan’s.</p>
       <p class="chart-title y2-mv-t">Your actual moves</p>
+      <div class="call-actions y2-mv-quick"><button type="button" class="btn" id="y2-mv-plan" hidden>I followed the plan</button><span class="note" id="y2-mv-plan-what"></span></div>
       <div class="y2-mv-row"><label>On <input type="date" id="y2-mv-date"></label><label>I moved to <select id="y2-mv-to">
         <option value="cash">cash</option><option value="stocks">my stocks</option><option value="GLD">gold (GLD)</option><option value="TLT">bonds (TLT)</option>
         <option value="DBMF">managed futures (DBMF)</option><option value="mix">a mix: stocks, bonds, gold… (type it below)</option><option value="plan">back to the plan’s timing</option></select></label></div>
@@ -2125,6 +2126,64 @@ __ISSUES__
       };
       [md_, mt, mn, mx].forEach(function (x) { x.addEventListener('input', mvUpdate); x.addEventListener('change', mvUpdate); });
       mvUpdate();
+      // "I followed the plan": fills the move with what the default plan holds after its latest decision
+      var planNow = function () {   // [[ticker, share]]
+        var A = D.plan && D.plan.auto, RT = A && A.rotation, X = A && A.boostx, W = RT && RT.whip;
+        var stocks = function (k) {
+          var h = (X && X.holdings) || [], st = ((X && X.vw && X.vw.stocks) || []).filter(function (s) { return h.indexOf(s.t) >= 0 && +s.w > 0; });
+          var w = st.length ? st.map(function (s) { return [s.t, +s.w]; }) : h.map(function (t) { return [t, 1 / h.length]; });
+          return w.map(function (x) { return [x[0], x[1] * k]; });
+        };
+        if (RT && RT.mode && RT.mode !== 'boost') return [[RT.mode, 1]];
+        var hv = W ? (W.trade ? W.half : W.held) : null;
+        if (hv) { var p = W.part == null ? 0.5 : W.part; return [[hv, p]].concat(p < 1 ? stocks(1 - p) : []); }
+        return stocks(1);
+      };
+      var P = planNow(), pb = $('y2-mv-plan'), pr = function (x) { return Math.round(x * 1000) / 10; };
+      if (pb && P.length) {
+        pb.hidden = false;
+        $('y2-mv-plan-what').textContent = 'Fills in today’s close: ' + P.map(function (x) { return x[0] === 'CASH' || x[0] === 'BIL' ? 'cash' : x[0] + ' ' + pr(x[1]) + '%'; }).join(', ');
+        pb.addEventListener('click', function () {
+          md_.value = today();
+          var one = P.length === 1 ? P[0][0] : null;
+          if (one === 'CASH' || one === 'BIL') mt.value = 'cash';
+          else if (one === 'GLD' || one === 'TLT' || one === 'DBMF') mt.value = one;
+          else { mt.value = 'mix'; mx.value = P.map(function (x) { return x[0] + ' ' + pr(x[1]); }).join(', '); }
+          if (!(mn.value || '').trim()) mn.value = 'followed the plan at the ' + fmtDate(today(), { month: 'short', day: 'numeric' }) + ' close';
+          mvUpdate();
+          $('y2-mv-status').textContent += ' · now tap Save move';
+        });
+      }
+      // with the GitHub token saved in this browser, Save move writes docs/my_calls.json straight away; else it opens the issue
+      ms.addEventListener('click', function (ev) {
+        var tk = ''; try { tk = localStorage.getItem('nibii-gh-token') || ''; } catch (e) {}
+        if (!tk || ms.style.pointerEvents === 'none') return;
+        ev.preventDefault();
+        var d = md_.value, to = mt.value, w = to === 'mix' ? mixOf() : null, tot = 0, k;
+        var e = { to: to, note: (mn.value || '').trim().slice(0, 300), at: new Date().toISOString() };
+        if (w) { for (k in w) tot += w[k]; e.mix = {}; for (k in w) e.mix[k] = Math.round(w[k] / tot * 10000) / 10000; }
+        var API = 'https://api.github.com/repos/danreed001-droid/NIBII/contents/docs/my_calls.json', H = { Authorization: 'Bearer ' + tk, Accept: 'application/vnd.github+json' };
+        var st = $('y2-mv-status'), link = ms.href;
+        var fail = function (why) { st.innerHTML = esc(why) + ' <a href="' + esc(link) + '" target="_blank" rel="noopener">Save it on GitHub instead ↗</a>'; };
+        var b64e = function (t) { return btoa(unescape(encodeURIComponent(t))); }, b64d = function (t) { return decodeURIComponent(escape(atob(String(t).replace(/\s/g, '')))); };
+        var save = function (tries) {
+          return fetch(API + '?ref=main&t=' + Date.now(), { headers: H, cache: 'no-store' }).then(function (r) {
+            if (!r.ok) throw new Error(r.status === 401 || r.status === 403 || r.status === 404 ? 'GitHub refused the token (it needs Contents: Read and write on NIBII).' : 'GitHub error ' + r.status + '.');
+            return r.json();
+          }).then(function (j) {
+            var doc = JSON.parse(b64d(j.content));
+            doc.moves = doc.moves || {}; doc.moves[d] = e;   // everything else in the file is kept as it is
+            return fetch(API, { method: 'PUT', headers: { Authorization: H.Authorization, Accept: H.Accept, 'Content-Type': 'application/json' },
+              body: JSON.stringify({ message: 'My move: ' + d + ' ' + (w ? mixText(w) : to), branch: 'main', sha: j.sha, content: b64e(JSON.stringify(doc, null, 1) + '\n') }) });
+          }).then(function (r) {
+            if ((r.status === 409 || r.status === 422) && tries < 2) return save(tries + 1);
+            if (!r.ok) throw new Error('GitHub refused the save (' + r.status + ').');
+            st.textContent = 'Saved to the repo: ' + fmtDate(d, { month: 'short', day: 'numeric', year: 'numeric' }) + ', ' + (w ? mixText(w) : mt.options[mt.selectedIndex].text) + '. The You (actual) line picks it up at the next scan.';
+          });
+        };
+        st.textContent = 'Saving…';
+        save(0).catch(function (x) { fail(x && x.message || 'Couldn’t reach GitHub.'); });
+      });
     }
   })();
   });
@@ -2705,7 +2764,7 @@ __ISSUES__
         .then(function (r) {
           if (r.status === 404) return { sha: null, calls: {} };
           if (!r.ok) throw new Error(r.status === 401 || r.status === 403 ? 'token' : 'http ' + r.status);
-          return r.json().then(function (j) { var d = {}; try { d = JSON.parse(b64d(j.content)); } catch (x) {} return { sha: j.sha, calls: (d && d.calls) || {}, warn: (d && d.warn) || null, you2: (d && d.you2) || null }; });
+          return r.json().then(function (j) { var d = {}; try { d = JSON.parse(b64d(j.content)); } catch (x) {} return { sha: j.sha, doc: d || {}, calls: (d && d.calls) || {}, warn: (d && d.warn) || null, you2: (d && d.you2) || null }; });
         });
     }
     var syncNote = '', remote = null;   // remote: the repo copy, once loaded
@@ -2750,7 +2809,7 @@ __ISSUES__
       return ghGet().then(function (g) {
         merge(g.calls); saveCalls();
         var body = { message: 'My calls: ' + what, branch: GH.branch,
-                     content: b64e(JSON.stringify(Object.assign({ app: 'nibii-calls', v: 1, calls: calls }, g.warn ? { warn: g.warn } : {}, g.you2 ? { you2: g.you2 } : {}), null, 1) + '\n') };   // keeps the warning calls and You-2
+                     content: b64e(JSON.stringify(Object.assign({}, g.doc || {}, { app: 'nibii-calls', v: 1, calls: calls }), null, 1) + '\n') };   // keeps everything else in the file (warning calls, You-2, your moves, your plans)
         if (g.sha) body.sha = g.sha;
         return fetch(API, { method: 'PUT', headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
       }).then(function (r) {
