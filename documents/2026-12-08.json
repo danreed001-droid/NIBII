@@ -518,7 +518,7 @@
       [
        "bull",
        "Goldman Sachs Prime Brokerage, published 8 December for the window 27 November-3 December (Tickmill 'Institutional Insights'): overall net leverage 71.4%, 8th percentile of the past year; US fundamental long/short gross leverage 203.0%, 3rd percentile; global beta-adjusted gross 3rd percentile; US TMT net buying +1.4 SD while four-week selling of US financials ranks in the 99th percentile over ten years (fastest since May 2018). Light leverage leaves room for re-grossing over the window.",
-       true
+       false
       ],
       [
        "neu",
@@ -546,8 +546,8 @@
        null
       ]
      ],
-     "maturityClose": 7392.25,
-     "ret": 0.02177,
+     "maturityClose": 7380.5,
+     "ret": 0.020146,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -2616,8 +2616,8 @@
        null
       ]
      ],
-     "maturityClose": 105.953125,
-     "ret": 0.000295,
+     "maturityClose": 105.90625,
+     "ret": -0.000148,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5233,8 +5233,8 @@
        true
       ]
      ],
-     "maturityClose": 3606.199951171875,
-     "ret": -0.044563,
+     "maturityClose": 3602.699951171875,
+     "ret": -0.045491,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7318,8 +7318,8 @@
        true
       ]
      ],
-     "maturityClose": 106.17400360107422,
-     "ret": 0.013565,
+     "maturityClose": 106.16000366210938,
+     "ret": 0.013432,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -9423,8 +9423,8 @@
        null
       ]
      ],
-     "maturityClose": 2711.39990234375,
-     "ret": -0.000442,
+     "maturityClose": 2706.89990234375,
+     "ret": -0.002101,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11424,8 +11424,8 @@
        null
       ]
      ],
-     "maturityClose": 27876.25,
-     "ret": 0.048965,
+     "maturityClose": 27817.25,
+     "ret": 0.046745,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
