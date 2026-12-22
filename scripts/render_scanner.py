@@ -479,7 +479,7 @@ tbody tr:last-child td { border-bottom: 0; }
 #call-status { font-size: 0.8rem; color: var(--ink-2); }
 #trk-card { margin-top: 28px; }
 #trk-card .btn { text-decoration: none; display: inline-block; }
-#y2-in, #y2-mv-mix { width: 100%; font: 0.9rem ui-monospace, monospace; border: 1px solid var(--hairline); border-radius: 8px; background: var(--surface-2); color: var(--ink); padding: 8px 10px; margin: 4px 0 8px; box-sizing: border-box; }
+#y2-mv-mix { width: 100%; font: 0.9rem ui-monospace, monospace; border: 1px solid var(--hairline); border-radius: 8px; background: var(--surface-2); color: var(--ink); padding: 8px 10px; margin: 4px 0 8px; box-sizing: border-box; }
 #y2-chart svg, #pp-chart svg { width: 100%; height: auto; display: block; }
 #y2-log { font-size: 0.82rem; color: var(--ink-2); margin-top: 6px; }
 .y2-mv-t { margin-top: 14px; } .y2-mv-row { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 0.84rem; color: var(--ink-2); margin: 4px 0 6px; }
@@ -660,30 +660,23 @@ __EVENTS__
     </div>
   </div>
 
-  <p class="section-label">You-2 <span class="hint">your stocks, the default plan’s timing · since Oct 14, 2026</span></p>
+  <p class="section-label">Your record <span class="hint">what you actually did · since Oct 14, 2026</span></p>
   <div class="plan">
     <div class="card" id="you2">
-      <p class="chart-title">You-2: your stocks</p>
-      <p class="chart-sub" id="y2-sub">Starts Oct 14, 2026 with the default plan’s five</p>
+      <p class="chart-title">Your actual moves</p>
       <div id="y2-now"></div>
-      <label class="note" for="y2-in">Your stocks (up to 10 tickers, commas or spaces)</label>
-      <input id="y2-in" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="DELL, MRNA, MU, AMD, HPE">
-      <textarea id="y2-note" class="why-note" maxlength="300" placeholder="Why? (optional, e.g. tech is breaking out, earnings beat, I trust these more than the plan's picks)"></textarea>
-      <div class="call-actions"><a class="btn" id="y2-submit" target="_blank" rel="noopener">Save to repo ↗</a><span id="y2-status" role="status"></span></div>
-      <p class="note">Saving opens a filled-in GitHub issue: tap <b>Create</b> and the repo records the list within a minute. The list is bought in equal weights at the next close after the day you save it. From then on You-2 follows the default plan: in your stocks while the plan holds the Boost list, in gold, bonds or cash (or half in one) whenever the plan is, and back in your stocks when the plan is (the rebound rule included). Switches happen at the same closes as the plan’s.</p>
-      <p class="chart-title y2-mv-t">Your actual moves</p>
       <div class="call-actions y2-mv-quick"><button type="button" class="btn" id="y2-mv-plan" hidden>I followed the plan</button><span class="note" id="y2-mv-plan-what"></span></div>
       <div class="y2-mv-row"><label>On <input type="date" id="y2-mv-date"></label><label>I moved to <select id="y2-mv-to">
-        <option value="cash">cash</option><option value="stocks">my stocks</option><option value="GLD">gold (GLD)</option><option value="TLT">bonds (TLT)</option>
-        <option value="DBMF">managed futures (DBMF)</option><option value="mix">a mix: stocks, bonds, gold… (type it below)</option><option value="plan">back to the plan’s timing</option></select></label></div>
+        <option value="cash">cash</option><option value="GLD">gold (GLD)</option><option value="TLT">bonds (TLT)</option>
+        <option value="DBMF">managed futures (DBMF)</option><option value="mix">a mix: stocks, bonds, gold… (type it below)</option></select></label></div>
       <input id="y2-mv-mix" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" hidden placeholder="e.g. MRNA 40, TLT 30, GLD 20, MU 10" aria-label="Your mix: tickers and the share of the account in each">
       <textarea id="y2-mv-note" class="why-note" maxlength="300" placeholder="Why? (optional, e.g. sold everything Friday before the weekend)"></textarea>
       <div class="call-actions"><a class="btn" id="y2-mv-submit" target="_blank" rel="noopener">Save move ↗</a><span id="y2-mv-status" role="status"></span></div>
-      <p class="note">Log what you actually did. A move counts from the close of the day you give: you trade on the day itself, unlike the plan, which trades at the next close. For a split, pick <b>a mix</b> and type each ticker with its share, e.g. <i>TLT 50, MRNA 50</i> (bought at that close and left to drift). The <b>You (actual)</b> line follows You-2 until your first move, then holds what you moved into; “back to the plan’s timing” hands it back to You-2.</p>
+      <p class="note">Log what you actually did. A move counts from the close of the day you give: you trade on the day itself, unlike the plan, which trades at the next close. For a split, pick <b>a mix</b> and type each ticker with its share, e.g. <i>TLT 50, MRNA 50</i> (bought at that close and left to drift). Your record holds what you moved into from each move on.</p>
     </div>
     <div class="card">
-      <p class="chart-title">You-2 record</p>
-      <p class="chart-sub" id="y2-csub">$100 from Oct 14, 2026: You-2 vs the default plan, SPY and QQQ (Nasdaq-100)</p>
+      <p class="chart-title">Your record</p>
+      <p class="chart-sub" id="y2-csub">$100 from Oct 14, 2026: you vs the default plan, SPY and QQQ (Nasdaq-100)</p>
       <div class="y2-ctl" id="y2-ctl" hidden>
         <div class="y2-rng" role="group" aria-label="Date range"><button type="button" data-r="7">1W</button><button type="button" data-r="30">1M</button><button type="button" data-r="91">3M</button><button type="button" data-r="all">All</button>
           <label>From <input type="date" id="y2-from"></label><label>To <input type="date" id="y2-to"></label></div>
@@ -705,7 +698,7 @@ __EVENTS__
       <input id="mp-in" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="NVDA, AVGO, MU">
       <textarea id="mp-note" class="why-note" maxlength="300" placeholder="Why? (e.g. semis held their lows while the plan sold them; I expect a rebound into earnings)"></textarea>
       <div class="call-actions"><a class="btn" id="mp-submit" target="_blank" rel="noopener">Save to repo ↗</a><span id="mp-status" role="status"></span></div>
-      <p class="note">Each plan works like You-2: its stocks in equal weights from the next close after you save, in gold, bonds or cash whenever the default plan is, and back in its stocks when the plan is. Save a new list for a plan whenever you change your mind; each list keeps your reason. Up to 10 plans.</p>
+      <p class="note">Each plan holds its stocks in equal weights from the next close after you save, in gold, bonds or cash whenever the default plan is, and back in its stocks when the plan is. Save a new list for a plan whenever you change your mind; each list keeps your reason. Up to 10 plans.</p>
     </div>
     <div class="card">
       <p class="chart-title">My plans record</p>
@@ -1636,7 +1629,7 @@ __ISSUES__
       'In a study of the plan’s 1,384 buys since 2000, quiet picks trailed SPY by 10%+ about twice as often as the rest; skipping them for the next-ranked stock did not help (37.6% vs 37.8% a year), leaving the slot in cash did. ' +
       'The whipsaw switch reads the same list with the filter off: a skipped stock counts as if it had been bought and later sold, and an empty slot is never a sale, so the filter changes which stocks are bought, never when the switch steps out (counting the empty slot as a sale that did not lose had kept the switch off through most of the 2020 crash in a backtest started that January: −40% instead of −27%). ' +
       'On the real S&amp;P 500 member lists (Nov 9, 2026, against the current plan) the plan made 60.4% a year from 2000 vs 58.5% without it, 61.9% vs 59.3% from 2010, 82.0% vs 78.9% from 2016 and 122.5% vs 122.4% from 2020, the same worst drop (t-stat 0.8 on monthly returns from 2000). ' +
-      'It did better in 7 of 10 separate test periods (worse in 2010–2013) and with every volume threshold from 60% to 100%, but did nothing in Japan, the UK, Germany, India and Hong Kong, and month by month the gain is not proven once the ~55 versions tried that day are counted, so treat it as on probation. You-2 applies it to your stocks too.</span>';
+      'It did better in 7 of 10 separate test periods (worse in 2010–2013) and with every volume threshold from 60% to 100%, but did nothing in Japan, the UK, Germany, India and Hong Kong, and month by month the gain is not proven once the ~55 versions tried that day are counted, so treat it as on probation.</span>';
   }
   function bxNote(A) {   // the blow-off exit line under Boost 100% / Boost + cushion
     var X = A && A.boostx, m = X ? X.mult : 2;
@@ -1977,7 +1970,7 @@ __ISSUES__
   }
   });
 
-  // a small line chart for the You-2 and paper records: every line ends in a label (a colour swatch, its name and its value in $)
+  // a small line chart for your record and the paper record: every line ends in a label (a colour swatch, its name and its value in $)
   // and the labels are pushed apart so none overprint, with room on the right for the longest; a dashed line marks the $100 start
   function miniLines(ser, label) {
     var all = []; ser.forEach(function (x) { x[1].forEach(function (p) { all.push(p[1]); }); });
@@ -1988,7 +1981,7 @@ __ISSUES__
     if (lo <= 1 && hi >= 1) svg += '<line x1="4" x2="' + (W - R - 4) + '" y1="' + ys(1).toFixed(1) + '" y2="' + ys(1).toFixed(1) + '" style="stroke:var(--muted);stroke-width:1;stroke-dasharray:3 4;opacity:.6"/>' +
       '<text x="4" y="' + (ys(1) - 4).toFixed(1) + '" font-size="11" style="fill:var(--muted)">$100</text>';
     // drawn back to front: the first line (yours) sits on top as a thin line, the others are wider and fainter underneath so a line that
-    // matches yours exactly (You-2 and the default plan hold the same stocks) still shows
+    // matches yours exactly (you and the default plan hold the same stocks) still shows
     ser.slice().reverse().forEach(function (x, ri) {
       if (!x[1].length) return;
       var top = ri === ser.length - 1;
@@ -2007,41 +2000,23 @@ __ISSUES__
     return svg + '</svg>';
   }
 
-  // You-2: your stocks, the default plan's timing (mtl/you2.py; docs/my_calls.json "you2")
+  // Your record: what you actually did (mtl/you2.mine_curve; docs/my_calls.json "moves")
   __g("L775 (function () { if (!$(you2)) return; var Y = D.plan && D.p", function () { (function () {
     if (!$('you2')) return;
-    var Y = D.plan && D.plan.you2, inp = $('y2-in'), sub = $('y2-submit');
+    var Y = D.plan && D.plan.you2;
     var hn = { stocks: 'your stocks', cash: 'cash', CASH: 'cash', DBMF: 'DBMF (managed futures)', TLT: 'TLT (Treasuries)', GLD: 'GLD (gold)', BIL: 'T-bills' };
     function hname(h) { if (!h) return '–'; if (h.indexOf('stocks+') === 0) return 'half your stocks, half ' + (hn[h.slice(7)] || h.slice(7)); return hn[h] || h; }
     function today() { try { return new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' }); } catch (e) { return new Date().toISOString().slice(0, 10); } }
-    function tickers() { return (inp.value || '').toUpperCase().split(/[\s,;]+/).filter(function (t) { return /^[A-Z][A-Z0-9.\-]{0,9}$/.test(t); }).filter(function (t, i, a) { return a.indexOf(t) === i; }).slice(0, 10); }
-    function update() {
-      var t = tickers(), day = today();
-      var block = {}; block[day] = { stocks: t, note: ($('y2-note').value || '').trim().slice(0, 300), at: new Date().toISOString() };
-      var body = 'You-2 list from the Top 5 dashboard. Leave the block below as-is: the Calls intake workflow records it in docs/my_calls.json and closes this issue.\n\n```json\n' + JSON.stringify({ you2: block }) + '\n```\n';
-      sub.href = 'https://github.com/danreed001-droid/NIBII/issues/new?title=' + encodeURIComponent('calls you2 ' + day) + '&body=' + encodeURIComponent(body);
-      var same = Y && (Y.stocks || []).join(',') === t.join(',');
-      $('y2-status').textContent = !t.length ? 'Enter at least one ticker' : same ? 'Same as your current list' : t.length + ' stock' + (t.length === 1 ? '' : 's') + ': ' + t.join(', ');
-      sub.style.pointerEvents = t.length && !same ? '' : 'none';
-      sub.style.opacity = t.length && !same ? '' : '0.5';
-    }
     if (Y) {
-      inp.value = (Y.stocks || []).join(', ');
-      var n = (Y.entries || []).length, last = function (c) { return c && c.length ? c[c.length - 1][1] : null; };
-      $('y2-sub').textContent = 'Started ' + fmtDate(Y.start, { month: 'short', day: 'numeric', year: 'numeric' }) + ' · ' + n + ' list' + (n === 1 ? '' : 's') + ' so far';
-      var yv = last(Y.curve), pv = last(Y.plan), sv = last(Y.spy), qv = last(Y.qqq);
-      $('y2-now').innerHTML = '<p>Now holds <b>' + esc(hname(Y.holds)) + '</b>' + (Y.next && Y.next !== Y.holds ? '; after the next close: <b>' + esc(hname(Y.next)) + '</b>' : '') + '. Your list: <b>' + esc((Y.stocks || []).join(', ') || '–') + '</b>.' +
-        (Y.missing && Y.missing.length ? ' <span class="neg">No price for ' + esc(Y.missing.join(', ')) + ': check the ticker.</span>' : '') +
-        (yv != null ? ' Since the start: You-2 ' + pct(yv - 1) + ', the default plan ' + pct(pv != null ? pv - 1 : null) + ', SPY ' + pct(sv != null ? sv - 1 : null) + (qv != null ? ', QQQ ' + pct(qv - 1) : '') + '.' : '') + '</p>' +
-        (Y.mine && Y.mine.length ? (function () {
-          var mv = Y.moves || [], lm = mv.length ? mv[mv.length - 1] : null, mvv = last(Y.mine);
-          return '<p><b>You (actual)</b>: in <b>' + esc(hname(Y.mineHolds)) + '</b>' + (lm && lm[1] !== 'plan' ? ' since ' + fmtDate(lm[0], { month: 'short', day: 'numeric' }) : ' (on the plan’s timing)') +
-            (mvv != null ? '; ' + pct(mvv - 1) + ' since the start' + (yv != null ? ' (' + (mvv >= yv ? '+' : '') + ((mvv - yv) * 100).toFixed(1) + ' points vs You-2)' : '') : '') + '.</p>';
-        })() : '');
-      var C = Y.curve || [];
+      var last = function (c) { return c && c.length ? c[c.length - 1][1] : null; };
+      var pv = last(Y.plan), sv = last(Y.spy), qv = last(Y.qqq), mvv = last(Y.mine);
+      var mv = Y.moves || [], lm = mv.length ? mv[mv.length - 1] : null;
+      $('y2-now').innerHTML = Y.mine && Y.mine.length ? '<p><b>You</b>: in <b>' + esc(hname(Y.mineHolds)) + '</b>' + (lm && lm[1] !== 'plan' ? ' since ' + fmtDate(lm[0], { month: 'short', day: 'numeric' }) : '') +
+        (mvv != null ? '; ' + pct(mvv - 1) + ' since Oct 14, 2026 (the default plan ' + pct(pv != null ? pv - 1 : null) + ', SPY ' + pct(sv != null ? sv - 1 : null) + (qv != null ? ', QQQ ' + pct(qv - 1) : '') + ')' : '') + '.</p>' : '';
+      var C = Y.mine && Y.mine.length ? Y.mine : [];
       if (C.length < 2) $('y2-chart').innerHTML = '<p class="note">The chart starts after the first closes.</p>';
       else (function () {   // a date range (each line restarts at $100 on its first day) and lines to hide, remembered in this browser
-        var SER = [['You-2', C, 'var(--s-ccalls)']].concat(Y.mine && Y.mine.length ? [['You (actual)', Y.mine, 'var(--s-boost)']] : [])
+        var SER = [['You (actual)', C, 'var(--s-boost)']]
           .concat([['Default plan', Y.plan || [], 'var(--s-rot)'], ['SPY', Y.spy || [], 'var(--s-spy)']])
           .concat(Y.qqq && Y.qqq.length ? [['QQQ', Y.qqq, 'var(--s-b100)']] : []);
         var first = C[0][0], lastD = C[C.length - 1][0], VK = 'nibii-y2-view', V = { from: first, to: lastD, off: {}, r: 'all' };
@@ -2067,8 +2042,8 @@ __ISSUES__
           lb.innerHTML = SER.map(function (x) { var on = !V.off[x[0]]; return '<button type="button" class="' + (on ? 'on' : '') + '" aria-pressed="' + on + '" data-n="' + esc(x[0]) + '"><i style="background:' + x[2] + '"></i>' + esc(x[0]) + '</button>'; }).join('');
           var show = SER.filter(function (x) { return !V.off[x[0]]; }).map(function (x) { return [x[0], slice(x[1]), x[2]]; }).filter(function (x) { return x[1].length > 1; });
           var f = function (d) { return fmtDate(d, { month: 'short', day: 'numeric', year: 'numeric' }); };
-          $('y2-csub').textContent = '$100 on ' + f(V.from) + (V.to === lastD ? ' to the latest close (' + f(V.to) + ')' : ' to ' + f(V.to)) + ': You-2 vs the default plan, SPY and QQQ (Nasdaq-100)';
-          $('y2-chart').innerHTML = show.length ? miniLines(show, 'You-2 vs the default plan, SPY and QQQ (Nasdaq-100) from ' + f(V.from) + ' to ' + f(V.to)) : '<p class="note">Every line is hidden: tap a name above to show it.</p>';
+          $('y2-csub').textContent = '$100 on ' + f(V.from) + (V.to === lastD ? ' to the latest close (' + f(V.to) + ')' : ' to ' + f(V.to)) + ': you vs the default plan, SPY and QQQ (Nasdaq-100)';
+          $('y2-chart').innerHTML = show.length ? miniLines(show, 'You vs the default plan, SPY and QQQ (Nasdaq-100) from ' + f(V.from) + ' to ' + f(V.to)) : '<p class="note">Every line is hidden: tap a name above to show it.</p>';
         }
         $('y2-ctl').hidden = false;
         $('y2-ctl').addEventListener('click', function (ev) {
@@ -2081,19 +2056,14 @@ __ISSUES__
         fi.addEventListener('change', pick); ti.addEventListener('change', pick);
         draw();
       })();
-      (function () {   // only the latest list and the latest move (every one stays in docs/my_calls.json)
+      (function () {   // only the latest move (every one stays in docs/my_calls.json)
         var fd = function (d) { return fmtDate(d, { month: 'short', day: 'numeric', year: 'numeric' }); };
-        var li = function (e) { return fd(e[0]) + ': ' + esc(e[1].join(', ')) + (e[2] ? ' <i>(“' + esc(e[2]) + '”)</i>' : ''); };
         var mo = function (e) { return fd(e[0]) + ': ' + esc(e[1] === 'plan' ? 'back to the plan’s timing' : hname(e[1] === 'cash' ? 'CASH' : e[1])) + (e[2] ? ' <i>(“' + esc(e[2]) + '”)</i>' : ''); };
-        var E = Y.entries || [], M = Y.moves || [], h = '';
-        if (E.length) h += 'Your list: ' + li(E[E.length - 1]);
-        if (M.length) h += (h ? '<br>' : '') + 'Your latest move: ' + mo(M[M.length - 1]);
+        var M = Y.moves || [], h = '';
+        if (M.length) h += 'Your latest move: ' + mo(M[M.length - 1]);
         $('y2-log').innerHTML = h;
       })();
     }
-    inp.addEventListener('input', update);
-    $('y2-note').addEventListener('input', update);
-    update();
     // your actual moves: saved like the lists, as docs/my_calls.json "moves" (mtl/you2.mine_curve)
     var md_ = $('y2-mv-date'), mt = $('y2-mv-to'), mn = $('y2-mv-note'), ms = $('y2-mv-submit');
     if (md_ && mt && ms) {
@@ -2235,7 +2205,7 @@ __ISSUES__
   })();
   });
 
-  // Your plans and why: every weekly call, You-2 list and named-plan list with the viewer's reason
+  // Your plans and why: every weekly call and named-plan list with the viewer's reason
   __g("L899 (function () { if (!$(mylog)) return; var md = { month: s", function () { (function () {
     if (!$('mylog')) return;
     var md = { month: 'short', day: 'numeric', year: 'numeric' }, rows = [];
@@ -2247,7 +2217,6 @@ __ISSUES__
         rows.push({ d: e[0], plan: label, what: e[1].join(', '), why: e[2], since: e[3] == null ? 'not traded yet' : pct(e[3]) + ' (default plan ' + pct(e[4]) + ')', good: e[3] != null && e[4] != null ? e[3] >= e[4] : null });
       });
     }
-    lists('You-2', D.plan && D.plan.you2);
     var MP = (D.plan && D.plan.myPlans) || {};
     Object.keys(MP).forEach(function (n) { lists(n, MP[n]); });
     rows.sort(function (a, b) { return a.d < b.d ? 1 : a.d > b.d ? -1 : 0; });
@@ -2809,7 +2778,7 @@ __ISSUES__
       return ghGet().then(function (g) {
         merge(g.calls); saveCalls();
         var body = { message: 'My calls: ' + what, branch: GH.branch,
-                     content: b64e(JSON.stringify(Object.assign({}, g.doc || {}, { app: 'nibii-calls', v: 1, calls: calls }), null, 1) + '\n') };   // keeps everything else in the file (warning calls, You-2, your moves, your plans)
+                     content: b64e(JSON.stringify(Object.assign({}, g.doc || {}, { app: 'nibii-calls', v: 1, calls: calls }), null, 1) + '\n') };   // keeps everything else in the file (warning calls, your saved lists, moves and plans)
         if (g.sha) body.sha = g.sha;
         return fetch(API, { method: 'PUT', headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
       }).then(function (r) {

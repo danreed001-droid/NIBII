@@ -554,3 +554,13 @@ def test_followed_the_plan_button_and_saves_keep_the_whole_file():
     assert "doc.moves = doc.moves || {}; doc.moves[d] = e;" in page
     assert "Object.assign({}, g.doc || {}, { app: 'nibii-calls', v: 1, calls: calls })" in page
     assert "g.you2 ? { you2: g.you2 } : {}), null, 1)" not in page        # the old save dropped moves and plans
+
+
+def test_you2_is_gone_from_the_page():
+    """Dec 22, 2026: You-2 (the stock list on the plan's timing) is off the page: no list input, no You-2 line or
+    label; the record card shows You (actual) against the default plan, SPY and QQQ. The saved lists stay in
+    docs/my_calls.json."""
+    page = render_scanner.PAGE
+    assert 'You-2' not in page and 'id="y2-in"' not in page and 'y2-submit' not in page
+    assert "var SER = [['You (actual)', C, 'var(--s-boost)']]" in page and '<p class="chart-title">Your record</p>' in page
+    assert '<option value="plan">' not in page and 'id="y2-mv-plan"' in page
