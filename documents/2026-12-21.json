@@ -359,13 +359,12 @@
        false
       ]
      ],
-     "maturityClose": 7382.5,
-     "ret": -0.004584,
+     "maturityClose": 7390.75,
+     "ret": -0.003472,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against ES=F",
-     "provisional": true
+     "settlementNote": "graded against ES=F"
     },
     {
      "h": 5,
@@ -2406,13 +2405,12 @@
        null
       ]
      ],
-     "maturityClose": 105.96875,
-     "ret": 0.000295,
+     "maturityClose": 105.9375,
+     "ret": 0.0,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ZN=F",
-     "provisional": true
+     "settlementNote": "graded against ZN=F"
     },
     {
      "h": 5,
@@ -5082,8 +5080,7 @@
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against GC=F",
-     "provisional": true
+     "settlementNote": "graded against GC=F"
     },
     {
      "h": 5,
@@ -7112,13 +7109,12 @@
        null
       ]
      ],
-     "maturityClose": 106.12300109863281,
-     "ret": -0.000207,
+     "maturityClose": 106.125,
+     "ret": -0.000188,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against DX-Y.NYB",
-     "provisional": true
+     "settlementNote": "graded against DX-Y.NYB"
     },
     {
      "h": 5,
@@ -9209,13 +9205,12 @@
        null
       ]
      ],
-     "maturityClose": 2695.89990234375,
-     "ret": -0.008094,
+     "maturityClose": 2700.0,
+     "ret": -0.006586,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against RTY=F",
-     "provisional": true
+     "settlementNote": "graded against RTY=F"
     },
     {
      "h": 5,
@@ -11258,13 +11253,12 @@
        null
       ]
      ],
-     "maturityClose": 27789.25,
-     "ret": -0.013604,
+     "maturityClose": 27882.25,
+     "ret": -0.010303,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against NQ=F",
-     "provisional": true
+     "settlementNote": "graded against NQ=F"
     },
     {
      "h": 5,
