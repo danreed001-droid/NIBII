@@ -63,8 +63,8 @@ class layer here.
 `mtl/fade.py`. The default plan doesn't buy a top-5 stock whose trading volume over the last 21 sessions is under 70%
 of the 105 sessions before **and** whose daily swings over the last 21 sessions are under 55% of its normal (the 189
 sessions before the last 63). Its slot stays in cash (`buy_max_rank` in `mtl/momentum.py`) instead of going to the
-next-ranked stock, until it drops out of the top 5 or stops fading. A stock already held is kept as usual. You-2
-applies the same check to the viewer's stocks.
+next-ranked stock, until it drops out of the top 5 or stops fading. A stock already held is kept as usual. The
+viewer's named plans apply the same check to their stocks.
 
 **Whipsaw shadow count (Oct 16, 2026).** The whipsaw switch reads the same Boost list run with the filter off: a
 stock the filter skipped counts as if it had been bought and later sold, and an empty slot is never a sale. The

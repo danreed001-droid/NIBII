@@ -55,7 +55,8 @@ from mtl.rebound import apply_rebound, rebound_days, rebound_state  # noqa: E402
 from mtl.reentry import apply_reentry, reentry_days, reentry_state  # noqa: E402
 from mtl import candle, candlepat, fedday, fedday_check, reentry_note, resistline, story, stretchwarn  # noqa: E402
 from mtl import crashrank, earnjump, earnsell, fallgroup, hotcomm, jobwarn, marketclock, nearhigh, runup, sector_rsi, volbreak, volsell, volweight, volweight_check  # noqa: E402
-from mtl.you2 import YOU2_START, block as you2_block, entries_of as you2_entries, plans_block, tickers_of as you2_tickers  # noqa: E402
+from mtl.myplans import plans_block, tickers_of as plan_tickers  # noqa: E402
+from mtl.myrecord import record_block, tickers_of as record_tickers  # noqa: E402
 from mtl import backup_prices, health, paper as paper_rec  # noqa: E402
 from mtl.phase import market_phase  # noqa: E402
 from mtl.fade import SWING_TH as FADE_SWING, VOL_TH as FADE_VOL, buy_ok as fade_buy_ok, fading as fade_check, ratios as fade_ratios  # noqa: E402
@@ -1594,29 +1595,28 @@ def main():
         if scored:
             mine = dict(sig=signature(my_calls), curve=scored['curve'], base=base['curve'], weeks=scored['weeks'][-60:])
 
-    # You-2: the viewer's own stocks, timed by the default plan (mtl/you2.py; docs/my_calls.json "you2")
+    # the viewer's record (mtl/myrecord.py) and named plans (mtl/myplans.py), from docs/my_calls.json
     try:
         with open(CALLS_PATH) as fh:
-            you2_doc = json.load(fh) or {}
+            calls_doc = json.load(fh) or {}
     except (OSError, ValueError):
-        you2_doc = {}
-    you2_px, you2_t = dict(prices), you2_tickers(you2_doc)   # You-2's and the named plans' tickers
-    if you2_t - set(prices):
+        calls_doc = {}
+    mine_px, mine_t = dict(prices), plan_tickers(calls_doc) | record_tickers(calls_doc)   # the plans' and the moves' tickers
+    if mine_t - set(prices):
         try:
-            for t, bs in fetch(sorted(you2_t - set(prices)), start=(date.fromisoformat(as_of) - timedelta(days=400)).isoformat(), volumes=volumes).items():   # a year back: the fading check
+            for t, bs in fetch(sorted(mine_t - set(prices)), start=(date.fromisoformat(as_of) - timedelta(days=400)).isoformat(), volumes=volumes).items():   # a year back: the fading check
                 if bs:
-                    you2_px[t] = {b[0]: b[4] for b in bs}
+                    mine_px[t] = {b[0]: b[4] for b in bs}
         except Exception as e:   # noqa: BLE001
-            print(f"  You-2 price fetch failed: {e}", file=sys.stderr)
-    you2_fade = fade_check(you2_px, volumes, calendar)
-    you2 = you2_block(you2_doc, you2_px, whip_px, calendar, rot_modes, whip_half, plans['rotation'], prices['SPY'], K,
-                      skip=you2_fade, why=lambda t_, k_: fade_ratios(you2_px, volumes, calendar, t_, k_),
-                      qqq_px={b[0]: b[4] for b in bench.get('QQQ') or [] if b[4]})   # the Nasdaq-100 line on the You-2 chart
-    # the viewer's own named plans (docs/my_calls.json "plans"): each a stock list timed like You-2, with the viewer's notes
-    my_plans = plans_block(you2_doc, you2_px, whip_px, calendar, rot_modes, whip_half, plans['rotation'], prices['SPY'], K,
-                           skip=you2_fade, why=lambda t_, k_: fade_ratios(you2_px, volumes, calendar, t_, k_))
+            print(f"  My plans / record price fetch failed: {e}", file=sys.stderr)
+    record = record_block(calls_doc, whip_px, calendar, plans['rotation'], prices['SPY'], K, prices=mine_px,
+                          qqq_px={b[0]: b[4] for b in bench.get('QQQ') or [] if b[4]})   # You (actual) vs the plan, SPY, QQQ
+    mine_fade = fade_check(mine_px, volumes, calendar)
+    # the viewer's own named plans (docs/my_calls.json "plans"): each a stock list on the default plan's timing, with notes
+    my_plans = plans_block(calls_doc, mine_px, whip_px, calendar, rot_modes, whip_half, plans['rotation'], prices['SPY'], K,
+                           skip=mine_fade, why=lambda t_, k_: fade_ratios(mine_px, volumes, calendar, t_, k_))
     # the viewer's weekly calls with their notes, for the page's "Your plans and why" log
-    my_calls = [[d_, c_.get('m'), str(c_.get('note') or '')] for d_, c_ in sorted((you2_doc.get('calls') or {}).items())
+    my_calls = [[d_, c_.get('m'), str(c_.get('note') or '')] for d_, c_ in sorted((calls_doc.get('calls') or {}).items())
                 if isinstance(c_, dict) and c_.get('m') and c_.get('m') != 'del']
 
     # Paper record (mtl/paper.py): log tonight's decision for the next close - only in the scheduled scanner
@@ -1766,7 +1766,7 @@ def main():
         human=dict(days=human_days, weeks=human_weeks, mine=mine),
         monthly=monthly,
         option=option_check(held_rows, bars, as_of, calendar, signal_day),
-        plan=dict(splits=['rotation', 'boost100', 'cushion', 'boost', 'auto', 'guard', 'steps', 'mine'] + [split_key(x) for x in PLAN_SPLITS], default='rotation', stats=plan_stats, auto=auto, you2=you2, myPlans=my_plans, myCalls=my_calls, paper=paper),
+        plan=dict(splits=['rotation', 'boost100', 'cushion', 'boost', 'auto', 'guard', 'steps', 'mine'] + [split_key(x) for x in PLAN_SPLITS], default='rotation', stats=plan_stats, auto=auto, record=record, myPlans=my_plans, myCalls=my_calls, paper=paper),
         dataIssues=data_issues)
     try:   # the odds of a 10% SPY drop (information only, mtl/dropodds.py; owner's ask, Dec 6, 2026)
         payload['dropOdds'] = dropodds.reading(prices['SPY'], vix_px, calendar, K)

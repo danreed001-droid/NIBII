@@ -529,8 +529,8 @@ def test_update_button_starts_the_scan_from_the_page():
     assert "localStorage.getItem('nibii-gh-token')" in page and 'if (!tk) return;   // no token: the link opens GitHub' in page
 
 
-def test_you2_record_has_a_date_range_and_lines_to_hide():
-    """Dec 15, 2026: the You-2 record chart takes 1W / 1M / 3M / All or a custom From / To range (every line restarts at
+def test_record_has_a_date_range_and_lines_to_hide():
+    """Dec 15, 2026: the record chart takes 1W / 1M / 3M / All or a custom From / To range (every line restarts at
     $100 on the range's first close) and buttons to hide lines; the choice is remembered in this browser."""
     page = render_scanner.PAGE
     assert 'id="y2-ctl"' in page and 'id="y2-from"' in page and 'id="y2-to"' in page and 'id="y2-lines"' in page
@@ -539,9 +539,9 @@ def test_you2_record_has_a_date_range_and_lines_to_hide():
     assert "VK = 'nibii-y2-view'" in page and 'function slice(pts)' in page and 'Every line is hidden' in page
 
 
-def test_you2_log_shows_only_the_latest_list_and_move():
-    """Dec 16, 2026: the You-2 card shows only your latest list and latest move (the full history stays in
-    docs/my_calls.json, so the card doesn't grow over the years)."""
+def test_record_log_shows_only_the_latest_move():
+    """Dec 16, 2026: the record card shows only your latest move (the full history stays in docs/my_calls.json,
+    so the card doesn't grow over the years)."""
     page = render_scanner.PAGE
     assert "'Your latest move: '" in page and 'y2-all' not in page
 
@@ -553,14 +553,14 @@ def test_followed_the_plan_button_and_saves_keep_the_whole_file():
     assert 'id="y2-mv-plan"' in page and 'I followed the plan' in page and 'var planNow = function' in page
     assert "doc.moves = doc.moves || {}; doc.moves[d] = e;" in page
     assert "Object.assign({}, g.doc || {}, { app: 'nibii-calls', v: 1, calls: calls })" in page
-    assert "g.you2 ? { you2: g.you2 } : {}), null, 1)" not in page        # the old save dropped moves and plans
 
 
-def test_you2_is_gone_from_the_page():
-    """Dec 22, 2026: You-2 (the stock list on the plan's timing) is off the page: no list input, no You-2 line or
-    label; the record card shows You (actual) against the default plan, SPY and QQQ. The saved lists stay in
-    docs/my_calls.json."""
+def test_the_stock_list_line_is_gone_and_the_record_reads_its_own_block():
+    """Dec 22, 2026: the stock list on the plan's timing is gone (page, code and saved lists): no list input or
+    line; the record card reads the scan's record block (mtl/myrecord.py) and shows You (actual) against the default
+    plan, SPY and QQQ."""
     page = render_scanner.PAGE
-    assert 'You-2' not in page and 'id="y2-in"' not in page and 'y2-submit' not in page
+    assert 'You-2' not in page and 'you2' not in page and 'id="y2-in"' not in page
+    assert "var Y = D.plan && D.plan.record;" in page and 'id="myrecord"' in page
     assert "var SER = [['You (actual)', C, 'var(--s-boost)']]" in page and '<p class="chart-title">Your record</p>' in page
     assert '<option value="plan">' not in page and 'id="y2-mv-plan"' in page

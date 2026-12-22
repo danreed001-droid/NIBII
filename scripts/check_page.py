@@ -23,7 +23,7 @@ import tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGE = os.path.join(ROOT, 'docs', 'scanner.html')
 IGNORE = re.compile(r'Failed to load resource|Fetch API cannot load|net::ERR_|file://', re.I)
-SECTIONS = ('plan-holdings', 'holdings', 'trades', 'heat', 'dheat', 'story', 'you2')
+SECTIONS = ('plan-holdings', 'holdings', 'trades', 'heat', 'dheat', 'story', 'myrecord')
 
 
 def scan_data(html):
