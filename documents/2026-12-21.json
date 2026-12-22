@@ -359,8 +359,8 @@
        false
       ]
      ],
-     "maturityClose": 7369.25,
-     "ret": -0.006371,
+     "maturityClose": 7382.5,
+     "ret": -0.004584,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -5014,12 +5014,12 @@
       [
        "bear",
        "The computed hourly read (structure.hourly) is CHOPPY - last labeled swings: HL 3661.60 (2026-12-20 22:00); LL 3657.50 (2026-12-21 03:00); LL 3629.40 (2026-12-21 09:00); LL 3628.80 (2026-12-21 15:00). Close 3640.80 vs 50-day 3882.00 and 200-day 4303.95, RSI 41.25 (engine, S). The state is choppy, so category 13 is neutral, but the last three labeled swings are all lower lows and spot hit its lowest since 2 December; mildly bearish for one session.",
-       true
+       false
       ],
       [
        "bear",
        "Gold on S: GC=F 3640.8, -1.01% from 3677.9 (engine fetch); spot touched $3,612.89, its lowest since 2 December, and is about 35% below January's record (CNBC, S); silver $42.29 (-1.98%) (Closing Look). GVZ 27.72 (engine), up from 27.12. Platinum (-0.4%) and palladium (-0.7%) fell too (CNBC, S), so the whole complex weakened; bearish for one session.",
-       true
+       false
       ],
       [
        "neu",
@@ -5034,12 +5034,12 @@
       [
        "bear",
        "Yields rose on S: 10-year 5.02% (+4bp), its first close above 5% since 8 December, 2-year 4.86% (+5bp), 30-year 5.41% (+4bp), 2s10s 16bp (Closing Look; CEO Economy; CNBC). Analyst Jim Wyckoff called higher yields a negative outside factor for metals (CNBC, S). On the five days of the last 21 when the 2-year moved 5bp or more, gold's correlation with it was -0.617, and S was such a day; bearish for one session.",
-       true
+       false
       ],
       [
        "bear",
        "Fed path: CME FedWatch put a 25bp January hike at 83-85% (Swingfolio, Kitco, CNBC, S), Polymarket and Kalshi at 85% (Closing Look, S), and another quarter point in March at 60% (CNBC, S). The Fed range is 4.00-4.25% after December's hike, with at least two more signaled for the new year (CNBC, S); New York Fed President Williams said on 18 December that AI spending could add to inflation over the next couple of years. CNBC (S) ties gold's drop to rate-hike bets; bearish for one session.",
-       true
+       false
       ],
       [
        "neu",
@@ -5077,8 +5077,8 @@
        null
       ]
      ],
-     "maturityClose": 3605.699951171875,
-     "ret": -0.009641,
+     "maturityClose": 3615.800048828125,
+     "ret": -0.006867,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7112,8 +7112,8 @@
        null
       ]
      ],
-     "maturityClose": 106.11699676513672,
-     "ret": -0.000264,
+     "maturityClose": 106.12300109863281,
+     "ret": -0.000207,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -9209,8 +9209,8 @@
        null
       ]
      ],
-     "maturityClose": 2694.699951171875,
-     "ret": -0.008536,
+     "maturityClose": 2695.89990234375,
+     "ret": -0.008094,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11258,8 +11258,8 @@
        null
       ]
      ],
-     "maturityClose": 27709.5,
-     "ret": -0.016434,
+     "maturityClose": 27789.25,
+     "ret": -0.013604,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
