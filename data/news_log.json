@@ -7857,5 +7857,65 @@
       "time": "Pre-market",
       "vsExp": "n/a"
     }
+  },
+  {
+    "id": "2026-12-22-1-house-passes-chip-curbs-nvda-slides",
+    "data": {
+      "addedAt": "2026-12-22",
+      "category": "Policy",
+      "date": "2026-12-22",
+      "day": "Tue",
+      "direction": "Bearish",
+      "event": "Chip stocks sold off before the open after the House voted 331-0 on Monday night to pass the AI chip export control package, which includes the MATCH Act. The Senate had already passed it, so it now goes to President Trump; the White House has not said whether he will sign it. ASML warned the bill could worsen chip shortages. The Nasdaq is set to open lower, while Dow futures are about flat.",
+      "impact": "High",
+      "numbers": "NQ -1.4%, ES -0.5%, Dow +35pts (~8:37 ET); NVDA -5.3%, AMD -5.5%, MU ~-6%, LRCX -6.3%, AVGO -4%, SMH -5%; ASML -3.1%; Kospi -2.21%, SK Hynix -5.2%, TSMC -2.28%, Nikkei -0.69%; Mon close S&P +0.7%, Nasdaq Comp +0.5%, Dow +0.5%",
+      "order": 1,
+      "reaction": "Chips lead the Nasdaq lower after a four-day S&P rally; Europe's Stoxx 600 is higher despite weak tech",
+      "region": "US",
+      "source": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+      "tickers": "NVDA, AMD, MU, LRCX, AVGO, ASML, TSM, SMH, QQQ, Nasdaq, SPY, S&P",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-22-2-10y-above-5pct-confidence-20y-auction",
+    "data": {
+      "addedAt": "2026-12-22",
+      "category": "Rates",
+      "date": "2026-12-22",
+      "day": "Tue",
+      "direction": "Neutral",
+      "event": "The US 10Y yield is holding just above 5%, little changed, ahead of Wednesday's PCE inflation report. Today brings December consumer confidence and Richmond Fed manufacturing at 10:00 ET, then a $13B 20-year bond auction at 1:00 ET. A quarter-point Fed hike in January is widely expected.",
+      "impact": "Medium",
+      "numbers": "US 10Y 5.018% (+0.9bp), 2Y 4.856% (+0.4bp), 30Y 5.406% (+0.6bp); consumer confidence est ~102.0 (prior 103.3); Richmond Fed prior 3; dollar index ~106, flat; EUR ~$1.07; USDJPY ~161.50",
+      "order": 2,
+      "reaction": "Yields up less than 1bp; the dollar is little changed",
+      "region": "US",
+      "source": "https://investinglive.com/technical-analysis/morning-kickstart-nasdaq-futures-tumble-as-congress-passes-tighter-chip-export-controls/",
+      "tickers": "TLT, 10Y, yield, Treasury, DXY, USD, dollar",
+      "time": "Pre-market",
+      "vsExp": "n/a (data due 10:00 ET)"
+    }
+  },
+  {
+    "id": "2026-12-22-3-brent-tops-91-gold-slips-below-3600",
+    "data": {
+      "addedAt": "2026-12-22",
+      "category": "Energy",
+      "date": "2026-12-22",
+      "day": "Tue",
+      "direction": "Mixed",
+      "event": "Oil rose, with Brent near a two-week high, as attacks on Gulf shipping kept the risk premium elevated, though there was no fresh catalyst. Gold slipped below $3,600 an ounce and silver also fell.",
+      "impact": "Medium",
+      "numbers": "Brent ~+1% to ~$91.6-92; WTI high $82.61; spot gold <$3,600; silver ~-2.3%; LME copper <$12,000/t",
+      "order": 3,
+      "reaction": "Crude higher, precious metals lower",
+      "region": "Global",
+      "source": "https://www.zerohedge.com/markets/futures-slide-congress-slams-door-china-chips-nvidia-tumbles-and-oil-jumps",
+      "tickers": "USO, WTI, Brent, XLE, GLD, gold, SLV",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
   }
 ]
