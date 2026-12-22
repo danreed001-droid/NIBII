@@ -662,7 +662,7 @@ __EVENTS__
 
   <p class="section-label">Your record <span class="hint">what you actually did · since Oct 14, 2026</span></p>
   <div class="plan">
-    <div class="card" id="you2">
+    <div class="card" id="myrecord">
       <p class="chart-title">Your actual moves</p>
       <div id="y2-now"></div>
       <div class="call-actions y2-mv-quick"><button type="button" class="btn" id="y2-mv-plan" hidden>I followed the plan</button><span class="note" id="y2-mv-plan-what"></span></div>
@@ -2000,10 +2000,10 @@ __ISSUES__
     return svg + '</svg>';
   }
 
-  // Your record: what you actually did (mtl/you2.mine_curve; docs/my_calls.json "moves")
-  __g("L775 (function () { if (!$(you2)) return; var Y = D.plan && D.p", function () { (function () {
-    if (!$('you2')) return;
-    var Y = D.plan && D.plan.you2;
+  // Your record: what you actually did (mtl/myrecord.py; docs/my_calls.json "moves")
+  __g("L775 (function () { if (!$(myrecord)) return; var Y = D.plan && D.p", function () { (function () {
+    if (!$('myrecord')) return;
+    var Y = D.plan && D.plan.record;
     var hn = { stocks: 'your stocks', cash: 'cash', CASH: 'cash', DBMF: 'DBMF (managed futures)', TLT: 'TLT (Treasuries)', GLD: 'GLD (gold)', BIL: 'T-bills' };
     function hname(h) { if (!h) return '–'; if (h.indexOf('stocks+') === 0) return 'half your stocks, half ' + (hn[h.slice(7)] || h.slice(7)); return hn[h] || h; }
     function today() { try { return new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' }); } catch (e) { return new Date().toISOString().slice(0, 10); } }
@@ -2064,7 +2064,7 @@ __ISSUES__
         $('y2-log').innerHTML = h;
       })();
     }
-    // your actual moves: saved like the lists, as docs/my_calls.json "moves" (mtl/you2.mine_curve)
+    // your actual moves: saved as docs/my_calls.json "moves" (mtl/myrecord.py)
     var md_ = $('y2-mv-date'), mt = $('y2-mv-to'), mn = $('y2-mv-note'), ms = $('y2-mv-submit');
     if (md_ && mt && ms) {
       md_.max = today(); md_.min = (Y && Y.start) || '2026-10-14'; md_.value = today();
@@ -2158,7 +2158,7 @@ __ISSUES__
   })();
   });
 
-  // My plans: the viewer's named stock lists (mtl/you2.plans_block; docs/my_calls.json "plans")
+  // My plans: the viewer's named stock lists (mtl/myplans.py; docs/my_calls.json "plans")
   __g("L853 (function () { if (!$(myplans)) return; var MP = (D.plan &", function () { (function () {
     if (!$('myplans')) return;
     var MP = (D.plan && D.plan.myPlans) || {}, names = Object.keys(MP);
@@ -2733,7 +2733,7 @@ __ISSUES__
         .then(function (r) {
           if (r.status === 404) return { sha: null, calls: {} };
           if (!r.ok) throw new Error(r.status === 401 || r.status === 403 ? 'token' : 'http ' + r.status);
-          return r.json().then(function (j) { var d = {}; try { d = JSON.parse(b64d(j.content)); } catch (x) {} return { sha: j.sha, doc: d || {}, calls: (d && d.calls) || {}, warn: (d && d.warn) || null, you2: (d && d.you2) || null }; });
+          return r.json().then(function (j) { var d = {}; try { d = JSON.parse(b64d(j.content)); } catch (x) {} return { sha: j.sha, doc: d || {}, calls: (d && d.calls) || {}, warn: (d && d.warn) || null }; });
         });
     }
     var syncNote = '', remote = null;   // remote: the repo copy, once loaded
@@ -2778,7 +2778,7 @@ __ISSUES__
       return ghGet().then(function (g) {
         merge(g.calls); saveCalls();
         var body = { message: 'My calls: ' + what, branch: GH.branch,
-                     content: b64e(JSON.stringify(Object.assign({}, g.doc || {}, { app: 'nibii-calls', v: 1, calls: calls }), null, 1) + '\n') };   // keeps everything else in the file (warning calls, your saved lists, moves and plans)
+                     content: b64e(JSON.stringify(Object.assign({}, g.doc || {}, { app: 'nibii-calls', v: 1, calls: calls }), null, 1) + '\n') };   // keeps everything else in the file (warning calls, your moves, plans and record start)
         if (g.sha) body.sha = g.sha;
         return fetch(API, { method: 'PUT', headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
       }).then(function (r) {

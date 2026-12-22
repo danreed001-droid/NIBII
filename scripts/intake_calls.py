@@ -8,11 +8,10 @@ every field is validated - dates, modes, percentages, tickers. The newest
 edit per week wins ('at'); a removed call is kept as {m: 'del'}. The same block can carry
 "warn": {date: {c: 'out' | 'stay', at, note}} - the viewer's call on a downtrend-warning
 day (stay in stocks, or out into bonds and gold), scored 3 months later by the daily scan. And
-"you2": {date: {stocks: [tickers], note, at}} - the viewer's own stock list for You-2 (the default plan's
-timing on the viewer's stocks, mtl/you2.py), from that date's close on; {m: 'del'} removes one. And
-"plans": {name: {date: {stocks, note, at}}} - the viewer's own named plans, each like You-2 (up to 10 plans; a name
-is 1-30 letters, digits, spaces or - _ & '). And "moves": {date: {to, note, at}} - the viewer's actual moves (to
-cash, their stocks, GLD, TLT, DBMF or back to the plan's timing), for You-2's "You (actual)" line.
+"plans": {name: {date: {stocks, note, at}}} - the viewer's own named plans, each a stock list on the default plan's
+timing (mtl/myplans.py; up to 10 plans; a name is 1-30 letters, digits, spaces or - _ & '); {m: 'del'} removes a
+list. And "moves": {date: {to, note, at}} - the viewer's actual moves (to cash, GLD, TLT, DBMF or a mix of tickers
+with their shares), for the "You (actual)" record (mtl/myrecord.py). Every other key in the file is kept as it is.
 
 Usage:
     ISSUE_BODY="..." python scripts/intake_calls.py      # prints how many calls changed
@@ -73,26 +72,7 @@ def parse_warn(body):
     return out
 
 
-def parse_you2(body):
-    """You-2 stock lists {date: {stocks, note, at}} (or {m: 'del'}) from the issue body (or {})."""
-    y = block(body).get('you2')
-    out = {}
-    for k, c in (y.items() if isinstance(y, dict) else []):
-        if not (isinstance(k, str) and DATE.match(k) and isinstance(c, dict)):
-            continue
-        at = str(c.get('at') or '')
-        at = at if STAMP.match(at) else ''
-        if c.get('m') == 'del':
-            out[k] = {'m': 'del', 'at': at}
-            continue
-        st = list(dict.fromkeys(t.strip().upper() for t in (c.get('stocks') or []) if isinstance(t, str)))
-        st = [t for t in st if TICKER.match(t)][:10]
-        if st:
-            out[k] = {'stocks': st, 'note': str(c.get('note') or '')[:300], 'at': at}
-    return out
-
-
-MOVE_TO = ('cash', 'stocks', 'GLD', 'TLT', 'DBMF', 'plan', 'mix')
+MOVE_TO = ('cash', 'GLD', 'TLT', 'DBMF', 'mix')
 MIX_MAX = 10
 
 
@@ -128,6 +108,24 @@ PLAN_NAME = re.compile(r"^[A-Za-z0-9][A-Za-z0-9 _&'\-]{0,29}$")
 MAX_PLANS = 10
 
 
+def _lists(y):
+    """Stock lists {date: {stocks, note, at}} (or {m: 'del'}) from one plan's entries (or {})."""
+    out = {}
+    for k, c in (y.items() if isinstance(y, dict) else []):
+        if not (isinstance(k, str) and DATE.match(k) and isinstance(c, dict)):
+            continue
+        at = str(c.get('at') or '')
+        at = at if STAMP.match(at) else ''
+        if c.get('m') == 'del':
+            out[k] = {'m': 'del', 'at': at}
+            continue
+        st = list(dict.fromkeys(t.strip().upper() for t in (c.get('stocks') or []) if isinstance(t, str)))
+        st = [t for t in st if TICKER.match(t)][:10]
+        if st:
+            out[k] = {'stocks': st, 'note': str(c.get('note') or '')[:300], 'at': at}
+    return out
+
+
 def parse_plans(body):
     """Named plans {name: {date: {stocks, note, at}}} (or {m: 'del'} entries) from the issue body (or {})."""
     p = block(body).get('plans')
@@ -135,7 +133,7 @@ def parse_plans(body):
     for nm, ent in (p.items() if isinstance(p, dict) else []):
         if not (isinstance(nm, str) and PLAN_NAME.match(nm.strip())):
             continue
-        got = parse_you2('```json\n' + json.dumps({'you2': ent}) + '\n```')
+        got = _lists(ent)
         if got:
             out[nm.strip()] = got
     return dict(list(out.items())[:MAX_PLANS])
@@ -177,9 +175,6 @@ def main():
     w_in = parse_warn(os.environ.get('ISSUE_BODY', ''))
     w_cur = {k: c for k, c in (doc.get('warn') or {}).items() if isinstance(c, dict) and c.get('c') in ('out', 'stay', 'del')}
     w_merged, w_changed = merge(w_cur, w_in)
-    y_in = parse_you2(os.environ.get('ISSUE_BODY', ''))
-    y_cur = {k: c for k, c in (doc.get('you2') or {}).items() if isinstance(c, dict) and (c.get('stocks') or c.get('m') == 'del')}
-    y_merged, y_changed = merge(y_cur, y_in)
     p_in = parse_plans(os.environ.get('ISSUE_BODY', ''))
     p_cur = {nm: {k: c for k, c in ent.items() if isinstance(c, dict) and (c.get('stocks') or c.get('m') == 'del')}
              for nm, ent in (doc.get('plans') or {}).items() if isinstance(ent, dict)}
@@ -193,12 +188,10 @@ def main():
     m_in = parse_moves(os.environ.get('ISSUE_BODY', ''))
     m_cur = {k: c for k, c in (doc.get('moves') or {}).items() if isinstance(c, dict) and (c.get('to') in MOVE_TO or c.get('m') == 'del')}
     m_merged, m_changed = merge(m_cur, m_in)
-    if changed or w_changed or y_changed or p_changed or m_changed:
-        out = {'app': 'nibii-calls', 'v': 1, 'calls': merged}
+    if changed or w_changed or p_changed or m_changed:
+        out = dict(doc, app='nibii-calls', v=1, calls=merged)   # keeps every other key (e.g. record_start)
         if w_merged:
             out['warn'] = w_merged
-        if y_merged:
-            out['you2'] = y_merged
         if p_merged:
             out['plans'] = p_merged
         if m_merged:
@@ -206,10 +199,9 @@ def main():
         with open(PATH, 'w') as f:
             json.dump(out, f, indent=1)
             f.write('\n')
-    print(len(changed) + len(w_changed) + len(y_changed) + len(p_changed) + len(m_changed))
+    print(len(changed) + len(w_changed) + len(p_changed) + len(m_changed))
     print(f"calls received {len(incoming)}, changed {len(changed)}: {', '.join(changed) or '-'}; "
           f"warning calls received {len(w_in)}, changed {len(w_changed)}: {', '.join(w_changed) or '-'}; "
-          f"You-2 lists received {len(y_in)}, changed {len(y_changed)}: {', '.join(y_changed) or '-'}; "
           f"plan lists changed {len(p_changed)}: {', '.join(p_changed) or '-'}; "
           f"moves received {len(m_in)}, changed {len(m_changed)}: {', '.join(m_changed) or '-'}", file=sys.stderr)
 
