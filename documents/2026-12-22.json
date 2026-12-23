@@ -309,7 +309,7 @@
       [
        "bull",
        "ICE BofA US high-yield OAS was 3.57% on 21 December, from 3.65% on 18 December and 3.91% on 15 December; investment-grade 0.96% (FRED BAMLH0A0HYM2 and BAMLC0A0CM, both updated on S). S's own print is not yet published. Spreads have tightened 34bp in four sessions and did not confirm equity stress before S; bullish for one session.",
-       false
+       true
       ],
       [
        "neu",
@@ -357,13 +357,12 @@
        null
       ]
      ],
-     "maturityClose": 7429.0,
-     "ret": 0.005379,
+     "maturityClose": 7453.25,
+     "ret": 0.008661,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ES=F",
-     "provisional": true
+     "settlementNote": "graded against ES=F"
     },
     {
      "h": 5,
@@ -2395,13 +2394,12 @@
        null
       ]
      ],
-     "maturityClose": 105.9375,
-     "ret": 0.000295,
+     "maturityClose": 105.984375,
+     "ret": 0.000738,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against ZN=F",
-     "provisional": true
+     "settlementNote": "graded against ZN=F"
     },
     {
      "h": 5,
@@ -5092,13 +5090,12 @@
        false
       ]
      ],
-     "maturityClose": 3631.0,
-     "ret": 0.003371,
+     "maturityClose": 3641.39990234375,
+     "ret": 0.006245,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against GC=F",
-     "provisional": true
+     "settlementNote": "graded against GC=F"
     },
     {
      "h": 5,
@@ -7114,13 +7111,12 @@
        null
       ]
      ],
-     "maturityClose": 106.33499908447266,
-     "ret": 0.001648,
+     "maturityClose": 106.34200286865234,
+     "ret": 0.001714,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against DX-Y.NYB",
-     "provisional": true
+     "settlementNote": "graded against DX-Y.NYB"
     },
     {
      "h": 5,
@@ -9177,13 +9173,12 @@
        false
       ]
      ],
-     "maturityClose": 2706.10009765625,
-     "ret": 0.002296,
+     "maturityClose": 2714.800048828125,
+     "ret": 0.005519,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
-     "settlementNote": "graded against RTY=F",
-     "provisional": true
+     "settlementNote": "graded against RTY=F"
     },
     {
      "h": 5,
@@ -11248,13 +11243,12 @@
        false
       ]
      ],
-     "maturityClose": 28072.75,
-     "ret": 0.008052,
+     "maturityClose": 28198.5,
+     "ret": 0.012568,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
-     "settlementNote": "graded against NQ=F",
-     "provisional": true
+     "settlementNote": "graded against NQ=F"
     },
     {
      "h": 5,
