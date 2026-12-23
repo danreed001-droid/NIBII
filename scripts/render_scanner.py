@@ -584,6 +584,7 @@ __DROPODDS__
 __WATCHRULE__
 
 __SECRSI__
+__CROSSWATCH__
   <i class="tabmark" data-tab="market"></i>
 __RECENT__
 __NEWSFWD__
@@ -3926,7 +3927,7 @@ __ISSUES__
   var btn = document.getElementById('jump-btn'), panel = document.getElementById('jump-panel'), wrap = document.querySelector('.wrap');
   if (!btn || !wrap) return;
   var NAMES = { 'banner': 'This week’s trade', 'story': 'Today’s market', 'plan-holdings': 'What the plan holds', 'holdings': 'The top 5 stocks', 'optcheck': 'Option check',
-    'watchrule': 'Watch rule and lessons', 'events-recent': 'Recent events', 'news-forward': 'News forward test', 'dominoes': 'Dominoes and past times like now',
+    'watchrule': 'Watch rule and lessons', 'crosswatch': 'Weekly cross watch', 'events-recent': 'Recent events', 'news-forward': 'News forward test', 'dominoes': 'Dominoes and past times like now',
     'crowding': 'Crowded markets', 'flowbox': 'Money flow', 'events-find': 'Market events search', 'monthly-wrap': 'Monthly boost', 'mylog': 'Your plans and why',
     'stats': 'Track record', 'planwhere': 'Where the plan was', 'wallst': 'Wall Street tests', 'world': 'World markets', 'heat-ov': 'Top 15, week by week',
     'pv': 'Top 10 price and volume', 'growthRank': 'Growth ranking', 'widenet': 'Wide net', 'watch': 'Flags and stops', 'lab': 'Strategy lab',
@@ -5206,6 +5207,171 @@ def _wr_date(d):
     return x.strftime('%b ') + str(x.day) + x.strftime(', %Y')
 
 
+CROSSWATCH_PATH = os.path.join(ROOT, 'data', 'cross_watch.json')
+CROSSWATCH_CSS = '''<style>
+.cw { padding: 14px 16px; } .cw .cw-head { margin: 0 0 6px; line-height: 1.5; }
+.cw .cw-item { border-top: 1px solid var(--hairline); padding: 12px 0 4px; margin-top: 10px; }
+.cw .cw-item h4 { margin: 0 0 6px; font-size: .95rem; } .cw .cw-item h4 small { color: var(--muted); font-weight: 500; }
+.cw .cw-tag { display: inline-block; font-size: .72rem; font-weight: 600; padding: 2px 9px; border-radius: 999px; margin-left: 6px; vertical-align: 1px; }
+.cw .cw-tag.wait { background: rgba(37, 125, 224, .14); color: var(--accent); } .cw .cw-tag.buy { background: rgba(63, 191, 95, .16); color: var(--pos); }
+.cw .cw-item ul { margin: 6px 0 8px 18px; padding: 0; font-size: .85rem; } .cw .cw-item li { margin: 3px 0; line-height: 1.45; }
+.cw .cw-chart { overflow-x: auto; direction: rtl; } .cw svg { direction: ltr; display: block; width: 100%; min-width: 520px; height: auto; max-width: 720px; } .cw svg text { font-size: 11px; fill: var(--muted); }
+.cw .cw-key { color: var(--muted); font-size: .74rem; margin: 2px 0 0; }
+.cw details { margin-top: 10px; font-size: .82rem; } .cw summary { cursor: pointer; font-weight: 600; color: var(--accent); padding: 6px 0; }
+.cw table { width: 100%; border-collapse: collapse; font-size: .8rem; } .cw th { text-align: left; color: var(--muted); font-weight: 600; font-size: .72rem; border-bottom: 1px solid var(--hairline); padding: 4px; }
+.cw td { border-bottom: 1px solid var(--hairline); padding: 5px 4px; vertical-align: top; } .cw td small { display: block; color: var(--muted); font-size: .72rem; }
+.cw td, .cw th { text-align: left; white-space: normal; text-transform: none; letter-spacing: 0; }
+@media (max-width: 560px) {
+  .cw table, .cw tbody { display: block; } .cw thead { display: none; }
+  .cw tr { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px 10px; padding: 8px 0; border-bottom: 1px solid var(--hairline); }
+  .cw td { border: 0; padding: 0; } .cw td:first-child, .cw td:nth-child(3) { grid-column: 1 / -1; }
+  .cw td[data-l]::before { content: attr(data-l); display: block; color: var(--muted); font-size: .68rem; }
+}
+.cw .cw-note { color: var(--muted); font-size: .78rem; line-height: 1.45; margin: 10px 0 0; }
+</style>'''
+
+
+def _cw_money(x):
+    return '–' if x is None else f'${x:,.2f}'
+
+
+def _cw_pct(x, d=1):
+    return '–' if x is None else ('+' if x >= 0 else '−') + f'{abs(x) * 100:.{d}f}%'
+
+
+def _cw_day(d):
+    from datetime import date as _d
+    x = _d.fromisoformat(d)
+    return x.strftime('%a %b ') + str(x.day) + (x.strftime(', %Y') if x.year != _d.today().year else '')
+
+
+def _cw_chart(C, stop=None):
+    """One setup's weekly candles with its support line, channel top, weekly line and stop as an inline SVG ('' without
+    chart data). C: mtl/crossline.chart()."""
+    import math
+    if not C or not C.get('w'):
+        return ''
+    W_, H_, L_, R_, T_, B_ = 720, 250, 6, 64, 8, 18
+    n = max(C['w'][-1][1], C['line'][2]) + 1
+    vals = [v for w in C['w'] for v in (w[3], w[4])] + [C['top'][3], C['top'][1], C['line'][1]]
+    lo, hi = math.log(min(vals) * 0.99), math.log(max(vals) * 1.01)
+    X = lambda i: L_ + (i + 0.5) / n * (W_ - L_ - R_)
+    Y = lambda p: T_ + (hi - math.log(p)) / (hi - lo) * (H_ - T_ - B_)
+    buy = C.get('buy')
+    out = [f'<div class="cw-chart"><svg viewBox="0 0 {W_} {H_}" role="img" aria-label="Weekly candles with the support line, the channel top and the stop">']
+    for a, e, o, h, l, c in C['w']:
+        cross = a == C['cross'][0]
+        col = 'var(--ink)' if cross else 'var(--pos)' if c >= o else 'var(--neg)'
+        xm, x0, x1 = (X(a) + X(e)) / 2, X(a) - 1.2, X(e) + 1.2
+        out.append(f'<line x1="{xm:.1f}" x2="{xm:.1f}" y1="{Y(h):.1f}" y2="{Y(l):.1f}" style="stroke:{col}" stroke-width="1"/>'
+                   f'<rect x="{x0:.1f}" y="{min(Y(o), Y(c)):.1f}" width="{max(x1 - x0, 1.5):.1f}" height="{max(abs(Y(o) - Y(c)), 1):.1f}" style="fill:{col}"/>')
+    seg = lambda q, style: (f'<line x1="{X(q[0]):.1f}" y1="{Y(q[1]):.1f}" x2="{X(q[2]):.1f}" y2="{Y(q[3]):.1f}" {style}/>')
+    out.append(seg(C['wline'], 'style="stroke:var(--gold)" stroke-width="1" opacity=".8"'))
+    out.append(seg(C['line'], 'style="stroke:var(--accent)" stroke-width="1.6"'))
+    out.append(seg(C['top'], 'style="stroke:var(--accent)" stroke-width="1.2" stroke-dasharray="5 4"'))
+    for i, p in C.get('pts') or []:
+        out.append(f'<circle cx="{X(i):.1f}" cy="{Y(p):.1f}" r="4.5" fill="none" style="stroke:var(--accent)" stroke-width="1.6"/>')
+    for i, p in C.get('wpts') or []:
+        out.append(f'<circle cx="{X(i):.1f}" cy="{Y(p):.1f}" r="2.2" style="fill:var(--gold)"/>')
+    s = stop or C['lo']
+    out.append(f'<line x1="{X(C["cross"][0]):.1f}" x2="{W_ - R_:.1f}" y1="{Y(s):.1f}" y2="{Y(s):.1f}" style="stroke:var(--neg)" stroke-width="1" stroke-dasharray="2 3"/>')
+    if buy:
+        out.append(f'<path d="M{X(buy[0]):.1f} {Y(buy[1]) + 4:.1f} l-5 9 h10 z" style="fill:var(--ink)"/>')
+    yt, ys = Y(C['top'][3]), Y(s)
+    out.append(f'<text x="{W_ - R_ + 4}" y="{yt + 3:.1f}">top {C["top"][3]:,.2f}</text><text x="{W_ - R_ + 4}" y="{ys + 3:.1f}">stop {s:,.2f}</text>')
+    out.append(f'<text x="{L_}" y="{H_ - 4}">{html.escape(_cw_day(C["d0"]))}</text><text x="{W_ - R_}" y="{H_ - 4}" text-anchor="end">{html.escape(_cw_day(C["d1"]))}</text></svg></div>')
+    return ''.join(out) + ('<p class="cw-key">Weekly candles; the black one is the cross week. Blue line: support through the circled lows, '
+                           'dashed blue: the channel top, gold: the weekly-chart line, red dots: the stop'
+                           + (', black triangle: the paper buy' if buy else '') + '.</p>')
+
+
+def crosswatch_html(path=None):
+    """The weekly-cross watch and its paper record (data/cross_watch.json, mtl/crossline.py): what is waiting for its buy
+    week, the open paper trades and every setup logged so far. On the Today tab while anything is waiting or was bought
+    in the last week, else under Research. '' without the file. Watch only: the plan never trades on it."""
+    try:
+        with open(path or CROSSWATCH_PATH) as fh:
+            D = json.load(fh)
+    except (OSError, ValueError):
+        return ''
+    try:
+        rows = D.get('setups') or []
+        asof = D.get('asOf')
+        if not asof:
+            return ''
+        nm = lambda r: f'{html.escape(r.get("name") or r["t"])} <small>({html.escape(r["t"])})</small>'
+        waiting = [r for r in rows if r['status'] == 'waiting']
+        opened = [r for r in rows if r['status'] == 'open']
+        fresh = [r for r in opened if (date.fromisoformat(asof) - date.fromisoformat(r['buy']['d'])).days <= 7]
+        items = []
+        for r in waiting:
+            can = r.get('maxBuy') is not None and r['maxBuy'] > r['hi']
+            items.append(
+                f'<div class="cw-item"><h4>{nm(r)} <span class="cw-tag wait">waiting for the buy week</span></h4><ul>'
+                f'<li>The cross week ended {_cw_day(r["cross"])}: high {_cw_money(r["hi"])}, low {_cw_money(r["lo"])}.</li>'
+                + (f'<li><b>It becomes a buy only if</b> the week after closes above {_cw_money(r["hi"])} and above its own open, '
+                   f'never trades under {_cw_money(r["lo"])}, and closes at or under about {_cw_money(r["maxBuy"])} '
+                   '(higher than that leaves less room to the channel top than the drop to the stop).</li>' if can else
+                   f'<li><b>It will be skipped:</b> the channel top (about {_cw_money(r["top"])}) is too close, so even a buy just above '
+                   f'{_cw_money(r["hi"])} would leave less room up than the drop to the stop.</li>')
+                + f'<li>Stop: {_cw_money(r["lo"])} (the cross week\'s low). Channel top now: about {_cw_money(r["top"])}. '
+                f'Last close {_cw_money((r.get("last") or {}).get("c"))}.</li></ul>{_cw_chart(r.get("chart"))}</div>')
+        for r in opened:
+            b, la, op = r['buy'], r.get('last') or {}, r.get('opt') or {}
+            C = r.get('chart')
+            opt_txt = (f'{_cw_pct(op.get("ret"), 0)} (ended {_cw_day(op["d"])} at the ' + {"top": "channel top", "stop": "stop", "expiry": "expiry"}.get(op.get("why"), "end") + ')'
+                       if op.get('ret') is not None else f'{_cw_pct(op.get("last"), 0)} so far')
+            items.append(
+                f'<div class="cw-item"><h4>{nm(r)} <span class="cw-tag buy">{"new paper buy" if r in fresh else "paper trade open"}</span></h4><ul>'
+                f'<li>Bought on paper at the close of {_cw_day(b["d"])}: {_cw_money(b["px"])}'
+                + (f' (the next open was {_cw_money(b["nextOpen"])})' if b.get('nextOpen') else '') + '.</li>'
+                f'<li>Stop {_cw_money(r["lo"])} ({_cw_pct(-b["gap"])} from the buy). Channel top now about {_cw_money(la.get("top") or b["top"])}; '
+                f'room to the top was {b["ratio"]:.1f} times the drop to the stop.</li>'
+                f'<li>Shares so far: <b class="{"pos" if (la.get("ret") or 0) >= 0 else "neg"}">{_cw_pct(la.get("ret"))}</b> after {la.get("n", 0)} sessions. '
+                f'Modelled 3-month option: {opt_txt} (a model price, not a real quote).</li></ul>'
+                f'{_cw_chart(C)}</div>')
+        S = D.get('summary') or {}
+        if waiting or opened:
+            parts = ([f'{len(waiting)} waiting for {"its" if len(waiting) == 1 else "their"} buy week'] if waiting else []) + \
+                    ([f'{len(opened)} paper trade{"s" if len(opened) != 1 else ""} open'] if opened else [])
+            head = f'<b>{" and ".join(parts).capitalize()}.</b> Checked {D.get("scanned", "the")} S&amp;P 500 stocks at the close of {_cw_day(asof)}.'
+        else:
+            head = (f'<b>Nothing to watch tonight.</b> No S&amp;P 500 stock has a cross week sitting on a rising support line '
+                    f'(checked {D.get("scanned", "all")} stocks at the close of {_cw_day(asof)}). In the test it showed up less than once a year.')
+        outcome = {'waiting': 'waiting for the buy week', 'failed': 'no buy', 'skipped': 'skipped', 'open': 'paper trade open', 'closed': 'closed'}
+        why = {'top': 'sold at the channel top', 'stop': 'stopped out', 'time': 'sold after a year'}
+        log = []
+        for r in reversed(rows):
+            b, op = r.get('buy') or {}, r.get('opt') or {}
+            det = (why.get((r.get('exit') or {}).get('why'), '') + f' {_cw_day(r["exit"]["d"])}' if r['status'] == 'closed' else r.get('why') or '')
+            sh = r.get('ret') if r['status'] == 'closed' else (r.get('last') or {}).get('ret') if r['status'] == 'open' else None
+            ov = op.get('ret') if op.get('ret') is not None else op.get('last')
+            log.append(f'<tr><td>{nm(r)}</td><td data-l="Cross week">{_cw_day(r["cross"])}</td><td>{outcome[r["status"]]}<small>{html.escape(det)}</small></td>'
+                       f'<td data-l="Paper buy">{_cw_money(b.get("px")) if b else "–"}</td>'
+                       f'<td data-l="Shares" class="{"" if sh is None else "pos" if sh >= 0 else "neg"}">{_cw_pct(sh)}</td>'
+                       f'<td data-l="Option (model)" class="{"" if ov is None else "pos" if ov >= 0 else "neg"}">{_cw_pct(ov, 0)}</td></tr>')
+        tally = (f'{S.get("closed", 0)} closed: {S.get("won", 0)} made money, average {_cw_pct(S.get("avg"))} on shares'
+                 + (f' and {_cw_pct(S.get("optAvg"), 0)} on the modelled option' if S.get('optAvg') is not None else '') + '.') if S.get('closed') else 'No paper trade has closed yet.'
+        record = (f'<details><summary>Paper record: {len(rows)} setup{"s" if len(rows) != 1 else ""} since {_cw_day(D.get("start") or asof)}</summary>'
+                  f'<p class="cw-note" style="margin-top:0">{tally}</p>'
+                  '<div style="overflow-x:auto"><table><thead><tr><th>Stock</th><th>Cross week</th><th>Outcome</th><th>Paper buy</th><th>Shares</th><th>Option (model)</th></tr></thead><tbody>'
+                  + ''.join(log) + '</tbody></table></div></details>') if rows else \
+            f'<p class="cw-note">Paper record: nothing logged yet. Every setup from {_cw_day(D.get("start") or asof)} on is written down before its outcome is known.</p>'
+        note = ('<p class="cw-note">The pattern: after a red week, a small cross week whose low sits on a rising support line through three '
+                'earlier lows, on both the daily and the weekly chart. The buy is the next week closing green above the cross high, the stop is '
+                'the cross low and the sale is at the channel top. In the test (S&amp;P 500 members at each date, 2000 to 2026) that gave 8 trades: '
+                '5 made money, and with 5% of the account in a 3-month option each time the plan made 62.3% a year against 60.2% without. '
+                'Two trades carried most of that, so it is too thin to trade on. Watch only: the plan does not act on it, and paper buys are '
+                'logged at the Friday close.</p>')
+        tab = 'today' if (waiting or fresh) else 'research'
+        return (f'  <i class="tabmark" data-tab="{tab}"></i>\n<section id="crosswatch">{CROSSWATCH_CSS}<p class="section-label">Weekly cross watch '
+                '<span class="hint">a cross week on a rising support line · watch only, not part of the plan</span></p>\n'
+                f'  <div class="card cw"><p class="cw-head">{head}</p>{"".join(items)}{record}{note}</div></section>\n')
+    except Exception as e:   # information only: a bad file must not stop the page
+        print(f'  cross watch card skipped: {e}', file=sys.stderr)
+        return ''
+
+
 def watchrule_html():
     """The watch rule and the lessons from the owner's review picks (mtl/watchrule.py), from data/flow_box.json's daily
     closes and the paper record's latest decision; '' without the data. Information only."""
@@ -6341,6 +6507,7 @@ def render(scan, growth=None):
     page = page.replace('__RESEARCH__', widenet_html(scan) + ignition_html() + lab_html() + research_html(), 1)
     page = page.replace('__ISSUES__', issues_html(scan), 1)
     page = page.replace('__WATCHRULE__', watchrule_html(), 1)
+    page = page.replace('__CROSSWATCH__', crosswatch_html(), 1)   # the weekly-cross watch and its paper record (mtl/crossline.py); '' without its file
     page = page.replace('__SECRSI__', '', 1)   # the Sector & theme RSI card is retired: the clock's trend tile shows the sectors
     page = page.replace('__RECENT__', recent_events_html(scan.get('asOf')), 1)
     page = page.replace('__NEWSFWD__', news_forward_html(), 1)
