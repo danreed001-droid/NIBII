@@ -163,3 +163,78 @@ def test_stopped_series_still_filled_when_yahoo_is_down_or_the_request_is_small(
     out = {t: [('2026-10-22', 1, 1, 1, 1)] for t in tick}       # Yahoo down for days: fill them all
     bp.fill(out, tick, target='2026-10-28')
     assert all(out[t][-1][0] == '2026-10-28' for t in tick) and bp.used()['stale'] == []
+
+
+# --- a trading day Yahoo's daily history skips in the middle of a series (Dec 23, 2026: no Dec 22 row) ---
+
+def holed(*closes, skip='2026-12-22'):
+    days = ['2026-12-17', '2026-12-18', '2026-12-21', '2026-12-22', '2026-12-23']
+    return [(d, c, c + 1, c - 1, c) for d, c in zip(days, closes) if d != skip]
+
+
+def test_session_gaps_finds_skipped_trading_days_only():
+    assert bp.session_gaps(holed(1, 2, 3, 4, 5)) == ['2026-12-22']
+    assert bp.session_gaps(holed(1, 2, 3, 4, 5, skip=None)) == []          # the weekend of Dec 19-20 is no gap
+    assert bp.session_gaps([('2026-12-24', 1, 1, 1, 1), ('2026-12-28', 1, 1, 1, 1)]) == []   # nor Christmas
+    assert bp.session_gaps(holed(1, 2, 3, 4, 5)[-1:]) == [] and bp.session_gaps([]) == []
+    long = [('2026-12-10', 1, 1, 1, 1)] + holed(1, 2, 3, 4, 5)              # Dec 11-16 missing too
+    assert bp.session_gaps(long, look=1) == ['2026-12-22'] and len(bp.session_gaps(long)) == 5
+    assert bp.insert_row(holed(1, 2, 3, 4, 5), ('2026-12-22', 9, 9, 9, 9))[3][0] == '2026-12-22'
+    assert bp.insert_row(holed(1, 2, 3, 4, 5, skip=None), ('2026-12-22', 9, 9, 9, 9))[3][4] == 4   # never over a row that is there
+
+
+def test_saved_copy_restores_a_skipped_day_and_keeps_it(tmp_path, monkeypatch):
+    path = tmp_path / 'px.json.gz'
+    monkeypatch.setenv('PRICE_CACHE', str(path))
+    full = holed(10, 20, 30, 40, 50, skip=None)[:4]                          # last night's run: through Dec 22
+    with gzip.open(path, 'wt') as f:
+        json.dump({'raw': {'AAA': bp.to_text(full, {'2026-12-22': 777})}, 'adj': {'AAA': bp.to_text(full, {})}}, f)
+    out, vols = {'AAA': holed(10, 20, 30, 40, 50)}, {'AAA': {'2026-12-23': 5}}
+    bp.fill(out, ['AAA'], False, volumes=vols, target='2026-12-23')
+    assert [r[0] for r in out['AAA']][-3:] == ['2026-12-21', '2026-12-22', '2026-12-23'] and out['AAA'][-2][4] == 40
+    assert vols['AAA'] == {'2026-12-23': 5, '2026-12-22': 777} and bp.used()['hole'] == ['AAA']
+    adj = {'AAA': [(d, o * 0.8, h * 0.8, l * 0.8, c * 0.8) for d, o, h, l, c in holed(10, 20, 30, 40, 50)]}   # tonight's adjusted history sits lower
+    bp.fill(adj, ['AAA'], True, target='2026-12-23')
+    assert adj['AAA'][-2][0] == '2026-12-22' and adj['AAA'][-2][1:] == pytest.approx((32.0, 32.8, 31.2, 32.0))
+    bp.save()
+    bp.reset()
+    again = {'AAA': holed(10, 20, 30, 40, 50) + [('2026-12-24', 60, 61, 59, 60)]}   # the next night Yahoo still skips it
+    bp.fill(again, ['AAA'], False, target='2026-12-24')
+    assert [r[4] for r in again['AAA']][-3:] == [40, 50, 60]
+    assert bp.problems(bp.used(), '2026-12-24') == []                        # filled with the official prices: no line
+
+
+def test_page_bars_fill_what_the_copy_lacks(tmp_path):
+    page = tmp_path / 'ohlc.json'
+    page.write_text(json.dumps({'dates': ['2026-12-21', '2026-12-22'], 'n': {},
+                                't': {'AAA': [[30, 31, 29, 30, 100], [40, 41, 39, 40, 200]], 'BBB': [[1, 1, 1, 1, 1], None],
+                                      'CCC': [[3, 4, 2, 3, 9], [8, 9, 7, 8, 9]]}}))
+    out = {'AAA': [(d, o * 0.9, h * 0.9, l * 0.9, c * 0.9) for d, o, h, l, c in holed(10, 20, 30, 40, 50)],   # dividend-adjusted
+           'BBB': holed(1, 1, 1, 1, 1), 'CCC': holed(1, 2, 30, 4, 5), 'DDD': holed(1, 2, 3, 4, 5)}
+    vols = {}
+    bp.fill_holes_from_page(out, list(out), vols, str(page))
+    assert out['AAA'][3][0] == '2026-12-22' and out['AAA'][3][1:] == pytest.approx((36.0, 36.9, 35.1, 36.0)) and vols == {'AAA': {'2026-12-22': 200}}
+    assert all(len(out[t]) == 4 for t in ('BBB', 'CCC', 'DDD'))              # no bar, a split in between, not on the page
+    assert bp.used()['hole'] == ['AAA']
+    bp.fill_holes_from_page(out, ['AAA'], None, str(tmp_path / 'none.json'))   # nothing to do, no file: no error
+    assert bp.page_bars(str(tmp_path / 'none.json')) == {}
+
+
+def test_skipped_days_reach_the_page_only_when_many_were_rebuilt_or_stay_missing():
+    for i in range(12):
+        bp.note_hole(f'C{i:02d}', '2026-12-22', 'copy')
+    assert bp.problems(bp.used(), '2026-12-23') == []
+    for i in range(3):
+        bp.note_hole(f'M{i}', '2026-12-22', 'minutes')
+        bp.note_hole(f'X{i}', '2026-12-22', None)
+    assert bp.problems(bp.used(), '2026-12-23') == []                        # a handful is routine
+    for i in range(10):
+        bp.note_hole(f'M{i}', '2026-12-22', 'minutes')
+    p = bp.problems(bp.used(), '2026-12-23')
+    assert len(p) == 1 and 'skipped 2026-12-22 for 22 series' in p[0] and 'Nothing to do' in p[0]
+    for i in range(10):
+        bp.note_hole(f'X{i}', '2026-12-22', None)
+    p = bp.problems(bp.used(), '2026-12-23')
+    assert len(p) == 2 and '10 price series have no prices for 2026-12-22' in p[1]
+    bp.note_hole('X0', '2026-12-22', 'minutes')                              # filled later in the run: no longer missing
+    assert 'X0' not in bp.used()['hole_open'] and 'X0' in bp.used()['hole']
