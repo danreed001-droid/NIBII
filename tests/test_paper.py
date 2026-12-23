@@ -141,3 +141,18 @@ def test_status_checks_every_horizon_reached():
     curve = [[d, 1.0 if i < n - 63 else 1.0 * (0.997 ** (i - (n - 63)))] for i, d in enumerate(cal)]
     flags = ' '.join(paper.status(curve, {})['flags'])
     assert 'last 3 months' in flags and 'last 12 months' in flags
+
+
+def test_the_rule_code_now_is_logged_in_the_paper_record():
+    """Dec 23, 2026: a change to any rule file (even a comment) changes the fingerprint, and the page then shows
+    'The rules changed ... without an update entry'. Catch it before merging: log an update in
+    data/paper_ledger.json "updates" (since, fingerprint, files, what changed) with every rule change."""
+    import json
+    import os
+    from mtl import paper
+    root = os.path.join(os.path.dirname(__file__), '..')
+    led = json.load(open(os.path.join(root, 'data', 'paper_ledger.json')))
+    known = {led['frozen']['fingerprint']} | {u['fingerprint'] for u in led.get('updates') or []}
+    fp, files = paper.fingerprint(root)
+    last = (led.get('updates') or [led['frozen']])[-1]['files']
+    assert fp in known, f'rule files changed without an update entry: {[f for f in files if files[f] != last.get(f)]}'
