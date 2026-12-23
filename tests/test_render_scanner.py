@@ -539,6 +539,23 @@ def test_record_has_a_date_range_and_lines_to_hide():
     assert "VK = 'nibii-y2-view'" in page and 'function slice(pts)' in page and 'Every line is hidden' in page
 
 
+def test_record_chart_has_daily_weekly_monthly_views_and_scrolls():
+    """Dec 23, 2026: the record chart opens on one point a week, with Daily and Monthly next to it; a record too long
+    for the screen scrolls sideways or fits on one screen, so it still reads after 20 years."""
+    page = render_scanner.PAGE
+    for u in ('data-u="d">Daily', 'data-u="w">Weekly', 'data-u="m">Monthly'):
+        assert u in page
+    assert "u: 'w', fit: 0 }" in page and '.rc-scroll { flex: 1 1 0; min-width: 0; overflow-x: auto;' in page
+    assert 'Fit it all on one screen' in page and 'sc.scrollLeft = sc.scrollWidth;' in page and 'id="y2-read"' in page
+
+
+def test_record_prices_reach_back_to_the_start_of_the_record():
+    """A stock you once held may leave the S&P 500 later: its prices are fetched from the record's first day, not only
+    the last 400 days, or its old moves would count as 0%."""
+    src = open(os.path.join(os.path.dirname(__file__), '..', 'scripts', 'momentum_scan.py')).read()
+    assert 'timedelta(days=400)).isoformat(), RECORD_FROM), volumes=volumes)' in src
+
+
 def test_record_log_shows_only_the_latest_move():
     """Dec 16, 2026: the record card shows only your latest move (the full history stays in docs/my_calls.json,
     so the card doesn't grow over the years)."""
