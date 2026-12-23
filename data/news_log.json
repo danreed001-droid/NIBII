@@ -7917,5 +7917,65 @@
       "time": "Pre-market",
       "vsExp": "n/a"
     }
+  },
+  {
+    "id": "2026-12-23-1-pce-headline-tops-est-core-3-4pct",
+    "data": {
+      "addedAt": "2026-12-23",
+      "category": "Macro",
+      "date": "2026-12-23",
+      "day": "Wed",
+      "direction": "Mixed",
+      "event": "November PCE inflation came in slightly hotter than expected on the headline, while the monthly core reading matched forecasts. Annual core PCE rose to its highest since November 2023. The final Q3 GDP reading was unrevised. Markets already saw about an 85% chance of a January Fed hike before the data. New home sales are due at 10:00 ET.",
+      "impact": "High",
+      "numbers": "PCE +0.1% m/m, 3.8% y/y; core PCE +0.2% m/m (prior +0.3%), 3.4% y/y (prior 3.3%); spending +0.4%, income +0.3%; Q3 GDP 4.3%; US 10Y ~5.02% (+1bp); NQ -0.2%, ES flat, Dow +85pts (~9:03 ET); Tue close S&P -0.42%, Nasdaq Comp -1.08%, Dow -0.04%",
+      "order": 1,
+      "reaction": "S&P futures flat and Nasdaq futures slightly lower after the data; the 10Y yield is little changed",
+      "region": "US",
+      "source": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+      "tickers": "SPY, S&P, QQQ, Nasdaq, TLT, 10Y, yield, Treasury",
+      "time": "Pre-market",
+      "vsExp": "Headline 3.8% y/y vs 3.7% est; core +0.2% m/m vs +0.2% est; core 3.4% y/y vs 3.3-3.4% est; GDP 4.3% vs 4.3% est"
+    }
+  },
+  {
+    "id": "2026-12-23-2-trump-resists-chip-bill-rare-earths-jump",
+    "data": {
+      "addedAt": "2026-12-23",
+      "category": "Policy",
+      "date": "2026-12-23",
+      "day": "Wed",
+      "direction": "Mixed",
+      "event": "President Trump told the Wall Street Journal the chip export bill Congress passed would likely cause a \"large-scale trade war, and worse\", but he has not said whether he will sign it. Rare earth miners jumped on a Reuters report that China is weighing export curbs, possibly including a ban. Asian chip stocks fell for a second day.",
+      "impact": "High",
+      "numbers": "NVDA ~-0.3% pre-market after -4.6% Tue; Philly semis -4.6% Tue; MP and USAR up more than 6%, Critical Metals and NioCorp up more than 12% pre-market; Nikkei -1.34%, TSMC -3.7%, Kospi +0.97%; Stoxx 600 ~+0.6%",
+      "order": 2,
+      "reaction": "US chip stocks are slightly weaker, holding Nasdaq futures back; rare earth miners rally; Europe is higher",
+      "region": "US/China",
+      "source": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+      "tickers": "NVDA, AVGO, AMD, TSM, SMH, MP, USAR, QQQ, Nasdaq",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-23-3-oil-drops-trump-no-iran-strike-plan",
+    "data": {
+      "addedAt": "2026-12-23",
+      "category": "Energy",
+      "date": "2026-12-23",
+      "day": "Wed",
+      "direction": "Bearish",
+      "event": "Oil fell about 3%, giving back most of Tuesday's gain, after Trump said there was no immediate plan for new strikes on Iran. Private inventory data also showed a surprise crude build. Airlines and cruise lines rose. Official EIA inventories are due at 10:30 ET.",
+      "impact": "Medium",
+      "numbers": "WTI Feb $81.51 (-3.4%), Brent Mar $90.57 (-3.6%) at 6:12 ET; both rose more than 3% Tue; private data +2.5M bbl crude build; UAL +1.9%, DAL +1.7%; spot gold ~$3,600, little changed",
+      "order": 3,
+      "reaction": "Crude lower, airlines higher; gold is little changed",
+      "region": "Global",
+      "source": "https://www.zerohedge.com/markets/futures-edge-higher-trump-dithers-chip-curbs-oil-slides-ahead-pce",
+      "tickers": "USO, WTI, Brent, XLE, DAL, UAL",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
   }
 ]
