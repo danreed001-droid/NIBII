@@ -309,7 +309,7 @@
       [
        "bull",
        "ICE BofA US high-yield OAS was 3.57% on 21 December, from 3.65% on 18 December and 3.91% on 15 December; investment-grade 0.96% (FRED BAMLH0A0HYM2 and BAMLC0A0CM, both updated on S). S's own print is not yet published. Spreads have tightened 34bp in four sessions and did not confirm equity stress before S; bullish for one session.",
-       true
+       false
       ],
       [
        "neu",
@@ -357,8 +357,8 @@
        null
       ]
      ],
-     "maturityClose": 7430.75,
-     "ret": 0.005616,
+     "maturityClose": 7429.0,
+     "ret": 0.005379,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -2395,8 +2395,8 @@
        null
       ]
      ],
-     "maturityClose": 105.90625,
-     "ret": 0.0,
+     "maturityClose": 105.9375,
+     "ret": 0.000295,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5092,8 +5092,8 @@
        false
       ]
      ],
-     "maturityClose": 3631.10009765625,
-     "ret": 0.003399,
+     "maturityClose": 3631.0,
+     "ret": 0.003371,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -7114,8 +7114,8 @@
        null
       ]
      ],
-     "maturityClose": 106.33799743652344,
-     "ret": 0.001677,
+     "maturityClose": 106.33499908447266,
+     "ret": 0.001648,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -9177,8 +9177,8 @@
        false
       ]
      ],
-     "maturityClose": 2705.60009765625,
-     "ret": 0.002111,
+     "maturityClose": 2706.10009765625,
+     "ret": 0.002296,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11248,8 +11248,8 @@
        false
       ]
      ],
-     "maturityClose": 28093.25,
-     "ret": 0.008789,
+     "maturityClose": 28072.75,
+     "ret": 0.008052,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
