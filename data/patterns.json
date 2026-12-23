@@ -1,12 +1,12 @@
 {
  "minSamples": 15,
- "settledHorizons": 1020,
+ "settledHorizons": 1038,
  "byAsset": {
   "equities": {
    "Earnings": {
-    "n": 242,
-    "agree": 94,
-    "rate": 0.388,
+    "n": 247,
+    "agree": 95,
+    "rate": 0.385,
     "reliable": true
    },
    "Rates": {
@@ -16,8 +16,8 @@
     "reliable": true
    },
    "Market": {
-    "n": 1021,
-    "agree": 326,
+    "n": 1032,
+    "agree": 329,
     "rate": 0.319,
     "reliable": true
    },
@@ -40,9 +40,9 @@
     "reliable": true
    },
    "Fed": {
-    "n": 131,
+    "n": 132,
     "agree": 52,
-    "rate": 0.397,
+    "rate": 0.394,
     "reliable": true
    },
    "Energy": {
@@ -52,9 +52,9 @@
     "reliable": true
    },
    "Policy": {
-    "n": 104,
+    "n": 109,
     "agree": 31,
-    "rate": 0.298,
+    "rate": 0.284,
     "reliable": true
    },
    "Corporate": {
@@ -84,13 +84,13 @@
     "reliable": true
    },
    "Market": {
-    "n": 590,
+    "n": 591,
     "agree": 27,
     "rate": 0.046,
     "reliable": true
    },
    "Fed": {
-    "n": 244,
+    "n": 246,
     "agree": 8,
     "rate": 0.033,
     "reliable": true
@@ -122,9 +122,9 @@
   },
   "gold": {
    "Energy": {
-    "n": 56,
+    "n": 57,
     "agree": 8,
-    "rate": 0.143,
+    "rate": 0.14,
     "reliable": true
    },
    "Fed": {
@@ -140,9 +140,9 @@
     "reliable": true
    },
    "Market": {
-    "n": 105,
+    "n": 106,
     "agree": 21,
-    "rate": 0.2,
+    "rate": 0.198,
     "reliable": true
    },
    "Geopolitics": {
@@ -164,7 +164,7 @@
     "reliable": true
    },
    "Earnings": {
-    "n": 12,
+    "n": 14,
     "agree": 2,
     "rate": null,
     "reliable": false
@@ -184,15 +184,15 @@
     "reliable": true
    },
    "Fed": {
-    "n": 205,
+    "n": 207,
     "agree": 24,
-    "rate": 0.117,
+    "rate": 0.116,
     "reliable": true
    },
    "Market": {
-    "n": 106,
-    "agree": 29,
-    "rate": 0.274,
+    "n": 107,
+    "agree": 30,
+    "rate": 0.28,
     "reliable": true
    },
    "Commodities": {
@@ -216,9 +216,9 @@
     "reliable": true
    },
    "Market": {
-    "n": 315,
+    "n": 317,
     "agree": 105,
-    "rate": 0.333,
+    "rate": 0.331,
     "reliable": true
    },
    "Earnings": {
@@ -248,9 +248,9 @@
     "reliable": true
    },
    "Market": {
-    "n": 1040,
-    "agree": 408,
-    "rate": 0.392,
+    "n": 1051,
+    "agree": 416,
+    "rate": 0.396,
     "reliable": true
    },
    "Macro": {
@@ -260,8 +260,8 @@
     "reliable": true
    },
    "Earnings": {
-    "n": 315,
-    "agree": 139,
+    "n": 320,
+    "agree": 141,
     "rate": 0.441,
     "reliable": true
    },
@@ -272,9 +272,9 @@
     "reliable": true
    },
    "Fed": {
-    "n": 54,
+    "n": 55,
     "agree": 34,
-    "rate": 0.63,
+    "rate": 0.618,
     "reliable": true
    },
    "Tech": {
@@ -296,9 +296,9 @@
     "reliable": true
    },
    "Policy": {
-    "n": 104,
-    "agree": 27,
-    "rate": 0.26,
+    "n": 109,
+    "agree": 28,
+    "rate": 0.257,
     "reliable": true
    },
    "Corporate": {
