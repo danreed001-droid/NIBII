@@ -5280,9 +5280,9 @@ def _cw_chart(C, stop=None):
     yt, ys = Y(C['top'][3]), Y(s)
     out.append(f'<text x="{W_ - R_ + 4}" y="{yt + 3:.1f}">top {C["top"][3]:,.2f}</text><text x="{W_ - R_ + 4}" y="{ys + 3:.1f}">stop {s:,.2f}</text>')
     out.append(f'<text x="{L_}" y="{H_ - 4}">{html.escape(_cw_day(C["d0"]))}</text><text x="{W_ - R_}" y="{H_ - 4}" text-anchor="end">{html.escape(_cw_day(C["d1"]))}</text></svg></div>')
-    return ''.join(out) + ('<p class="cw-key">Weekly candles; the black one is the cross week. Blue line: support through the circled lows, '
+    return ''.join(out) + ('<p class="cw-key">Weekly candles; the one that is neither green nor red is the cross week. Blue line: support through the circled lows, '
                            'dashed blue: the channel top, gold: the weekly-chart line, red dots: the stop'
-                           + (', black triangle: the paper buy' if buy else '') + '.</p>')
+                           + (', triangle: the paper buy' if buy else '') + '.</p>')
 
 
 def crosswatch_html(path=None):
