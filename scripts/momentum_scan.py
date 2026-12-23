@@ -158,7 +158,25 @@ def fetch(tickers, start='2008-06-01', chunk=100, adjusted=False, volumes=None):
         if blank:
             fill_from_minutes(out, blank, adjusted)
     backup_prices.fill(out, tickers, adjusted, start, volumes)
+    fill_holes(out, tickers, adjusted, volumes, chunk)
     return out
+
+
+def fill_holes(out, tickers, adjusted=False, volumes=None, chunk=100, download=None, page=None):
+    """Yahoo's daily history can skip a whole trading day that it had the night before (Dec 23, 2026: no Dec 22 row for
+    almost every stock, so every reading across that day was a session short and the holdings card lost its day
+    changes). The saved copy has already restored what it holds (backup_prices.fill); here the page's own bars from
+    the last run fill the rest, then Yahoo's 1-minute bars for the last few sessions. What stays missing is reported."""
+    backup_prices.fill_holes_from_page(out, tickers, volumes, page)
+    holes = {t: g for t in tickers if out.get(t) for g in [backup_prices.session_gaps(out[t], backup_prices.MINUTE_LOOK)] if g}
+    names = sorted(holes)
+    for k in range(0, len(names), chunk):
+        fill_holes_from_minutes(out, {t: holes[t] for t in names[k:k + chunk]}, download)
+    for t in tickers:
+        for d in backup_prices.session_gaps(out.get(t) or []):
+            backup_prices.note_hole(t, d, None)
+    if holes:
+        backup_prices.keep(out, names, adjusted, volumes)
 
 
 def minute_bar(day, rows):
@@ -194,6 +212,54 @@ def fill_from_minutes(out, blank, adjusted=False):
         bar = minute_bar(day, rows)
         if bar and (not out.get(t) or out[t][-1][0] < day):
             out.setdefault(t, []).append(bar)
+
+
+def hole_bars(rows, days, minutes):
+    """The daily bars (date, open, high, low, close) for the trading `days` a series skips, from its 1-minute rows
+    [(New York time, open, high, low, close)]. Scaled to the series by a neighbouring day both have (the
+    dividend-adjusted history sits below the traded prices); a day without minute bars is left out."""
+    close = {r[0]: r[4] for r in rows[-40:]}
+    have = sorted(d for d in {m[0].date().isoformat() for m in minutes} if d in close)
+    got = []
+    for day in days:
+        bar = minute_bar(day, minutes)
+        if not bar:
+            continue
+        ref = max((d for d in have if d < day), default=None) or min((d for d in have if d > day), default=None)
+        rb = minute_bar(ref, minutes) if ref else None
+        k = close[ref] / rb[4] if rb and rb[4] > 0 else 1.0
+        if not 0.5 < k < 2:
+            k = 1.0
+        got.append((day, bar[1] * k, bar[2] * k, bar[3] * k, bar[4] * k))
+    return got
+
+
+def fill_holes_from_minutes(out, holes, download=None):
+    """Rebuild each skipped recent day in `holes` {ticker: [days]} from Yahoo's 1-minute bars. Prices only: the
+    minute bars' volumes don't add up to the day's (SPY on Dec 22, 2026: 2.6 times the official figure)."""
+    from zoneinfo import ZoneInfo
+    try:
+        if download is None:
+            import yfinance as yf
+            download = lambda ts: yf.download(ts, interval='1m', period='5d', group_by='ticker', auto_adjust=False,   # noqa: E731
+                                              prepost=False, threads=True, progress=False)
+        df = download(sorted(holes))
+    except Exception as e:   # noqa: BLE001
+        print(f"  1-minute fill of skipped days failed: {e}", file=sys.stderr)
+        return
+    ny = ZoneInfo('America/New_York')
+    n = 0
+    for t, days in holes.items():
+        try:
+            m = df[t] if len(holes) > 1 or t in df.columns.get_level_values(0) else df
+            minutes = [(ts.astimezone(ny), o, h, l, c) for ts, o, h, l, c in zip(m.index, m['Open'], m['High'], m['Low'], m['Close'])]
+        except (KeyError, AttributeError, TypeError):
+            continue
+        for bar in hole_bars(out.get(t) or [], days, minutes):
+            out[t] = backup_prices.insert_row(out[t], bar)
+            backup_prices.note_hole(t, bar[0], 'minutes')
+            n += 1
+    print(f"  skipped trading days in Yahoo's daily history: {sum(len(v) for v in holes.values())} in {len(holes)} series, {n} rebuilt from 1-minute bars", file=sys.stderr)
 
 
 def blocked_dates(bars):
