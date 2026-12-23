@@ -10,26 +10,26 @@
  ],
  "assets": {
   "equities": {
-   "name": "TODO: fill in before publish",
+   "name": "S&P 500",
    "instrument": "ES=F close",
-   "direction": "TODO: fill in before publish",
+   "direction": "Bullish = index higher",
    "close": 7389.25,
    "sigma": 17.350000381469727,
    "sigmaSource": "^VIX close 17.350000381469727 on 2026-12-22",
-   "driverNote": "TODO: fill in before publish",
+   "driverNote": "ES=F closed 7389.25 in the engine, -0.37% from 7416.50. Cash closes on S (CEO Economy, CNBC, Nasdaq): S&P 500 7,318.07 (-0.42%, ending a four-day rally, 6.41% below its 6 October high), Nasdaq-100 27,528.26 (-1.33%), Nasdaq Composite 24,745.98 (-1.08%), Dow 49,781.23 (-0.04%), Russell 2000 2,676.87 (-0.70%). 309 S&P 500 members rose and 190 fell, nine of 11 sector funds gained, and the equal-weight RSP slipped 0.13% (24/7 Wall St. via Yahoo Finance, S session); NYSE decliners led advancers 1.1 to 1 (TheStreet Pro, S). The PHLX Semiconductor index fell 4.57%, Nvidia 4.60%, AMD 5.80%, Broadcom 2.71% and Micron 3.26% (CEO Economy; 24/7 Wall St.) after Congress sent the AI chip export-control package to the President (news log 2026-12-22-1); S&P Global also cut Nvidia to AA- with a negative outlook (CNBC, S). The VIX closed 17.35 (+2.06%), its first rise after four declines (engine ^VIX; CEO Economy, S). No source ranks it as a percentile or record. ICE BofA US high-yield OAS was 3.57% on 21 December, from 3.65% on 18 December and 3.91% on 15 December; investment-grade 0.96% (FRED BAMLH0A0HYM2 and BAMLC0A0CM, both updated on S). S's own print is not yet published. Yields barely moved on S: 10-year 5.02% (unchanged), 2-year 4.85% (-1bp), 30-year 5.41% (unchanged) (CEO Economy), leaving 2s10s at 17bp. Fed path: CME FedWatch put a 25bp January hike at about 85% (Kitco, S), from 83-85% a day earlier; a further quarter point in March was at 60% on 21 December (CNBC, carried). The Fed range is 4.00-4.25%. The Conference Board's December confidence index fell to 92.2 from a revised 102.4, against forecasts of roughly 102-104, and its Expectations Index fell to 73.8, below the 80 level tied to recession risk (S). CNN Fear & Greed 44, 'Fear', from 43 (Benzinga, S); AAII bulls 39.2%, bears 40.2% (week to 16 December, carried). Flows, carried (week to 16 December): LSEG Lipper US equity funds -$8.1B, technology funds +$8.39B; EPFR via BofA's Flow Show (17 December) US equity funds +$50.8B, with equity flows and fund-manager positioning at the 97th percentile and the Bull & Bear Indicator at 5.6, neutral. BofA's Global Breadth Rule buy signal is one week old: 91% of global equity indices sat below both their 50- and 200-day averages as of 15 December, beyond its 88% threshold (Flow Show, 17 December, carried). Overseas on S: Kospi -2.21% with SK Hynix down about 5%, Nikkei -0.69%, Hang Seng +0.07%, FTSE 100 +0.45% (CNBC; ad-hoc-news). Ahead (sources dated S): Wednesday 23 December November PCE (headline seen at 3.7% y/y, core at 3.3-3.4%), the third Q3 GDP estimate, durable goods and new home sales; Thursday 24 December a 1pm close; Friday 25 December closed; 2- and 5-year auctions 28 December, the 7-year on 29 December, Fed minutes 30 December. Seasonality: the Santa Claus Rally window runs 24 December 2026 to 5 January 2027; since 1950 the S&P 500 rose in 58 of 76 such windows, average +1.25%, but the last three all fell (Investing.com analysis, 2 December 2026).",
    "categories": [
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
+    "Trend structure",
+    "Breadth",
+    "Volatility regime",
+    "Credit",
+    "Rates",
+    "Fed path",
+    "Sentiment, contrarian",
+    "Positioning and flows",
+    "Earnings catalysts",
+    "Macro calendar",
+    "Seasonality",
+    "Cross-asset",
     "Market structure (HH/HL)"
    ],
    "stretchInputs": {
@@ -1766,32 +1766,41 @@
    "ticker": "ES=F",
    "volRegime": 0,
    "crowd": 0,
-   "stretchDrivers": [],
+   "stretchDrivers": [
+    "At a daily sigma of 1.0929%: the close is -0.72% vs the 50-day (z -0.66), extension50 +0; -0.33% vs the 200-day (z -0.30), extension200 +0; RSI 54.86, oscillator +0; 6.16% below the 252-session closing high and 15.67% above the low, range +0.",
+    "crowd is 0: BofA's 97th-percentile equity flow and positioning reading (17 December, carried) is offset in the same report by a breadth buy signal and a neutral 5.6 Bull & Bear Indicator, the treatment earlier boards used.",
+    "volRegime is 0: no source names a percentile, record or multi-year extreme that qualifies for the VIX at 17.35.",
+    "Total score +0, neutral; the overlay's action, if any, is shown on each cell."
+   ],
    "nullInputs": [
-    "TODO: fill in before publish"
+    "Breadth sources differ in scope: 309/190 for S&P 500 members, 1.1-to-1 decliners for the NYSE.",
+    "No VVIX or MOVE close dated S was found.",
+    "ICE BofA high-yield OAS for S itself was not yet published (latest 21 December, 3.57%).",
+    "Published forecasts for consumer confidence differ (101.6 to 103.7); every one was well above the 92.2 result.",
+    "No positioning percentile newer than BofA's 17 December Flow Show was obtained."
    ]
   },
   "bonds": {
-   "name": "TODO: fill in before publish",
+   "name": "10-Year Treasury Note",
    "instrument": "ZN=F close",
-   "direction": "TODO: fill in before publish",
+   "direction": "Bullish = note price up, yields down",
    "close": 105.90625,
-   "sigma": null,
-   "sigmaSource": "TODO: fill in before publish",
-   "driverNote": "TODO: fill in before publish",
+   "sigma": 10.55,
+   "sigmaSource": "TLT 30-day option implied volatility 10.55% from OptionCharts' TLT overview, data as of 22 December 2026 (IV rank 24.05; one-year range 8.56% on 18 June to 16.83% on 30 September). Limits: TLT is the 20+ year ETF while the scored instrument is ZN=F, a shorter-duration note future, so this overstates the note's volatility.",
+   "driverNote": "ZN=F closed 105.90625, -0.03% from 105.9375 (engine). Yields barely moved on S: 10-year 5.02% (unchanged), 2-year 4.85% (-1bp), 30-year 5.41% (unchanged) (CEO Economy), leaving 2s10s at 17bp. The $13B 20-year auction drew a 5.440% high yield, a 0.1bp tail and 2.80x cover against an average of 2.61-2.64x (helious.io; Fed Up Report, S). Fed path: CME FedWatch put a 25bp January hike at about 85% (Kitco, S), from 83-85% a day earlier; a further quarter point in March was at 60% on 21 December (CNBC, carried). The Fed range is 4.00-4.25%. ICE BofA US high-yield OAS was 3.57% on 21 December, from 3.65% on 18 December and 3.91% on 15 December; investment-grade 0.96% (FRED BAMLH0A0HYM2 and BAMLC0A0CM, both updated on S). S's own print is not yet published. The Conference Board's December confidence index fell to 92.2 from a revised 102.4, against forecasts of roughly 102-104, and its Expectations Index fell to 73.8, below the 80 level tied to recession risk (S). Cross-asset on S: WTI settled at $84.34 (+3.3%) on attacks on Gulf shipping and energy sites (Kitco), DXY about 106.1 (flat), EUR/USD 1.0704 (flat), USD/JPY 161.67 (-0.04%) (Finwire), LME copper $11,910 (-1.0%), gold -0.6%, bitcoin about $47,000 (+4-5%). Ahead (sources dated S): Wednesday 23 December November PCE (headline seen at 3.7% y/y, core at 3.3-3.4%), the third Q3 GDP estimate, durable goods and new home sales; Thursday 24 December a 1pm close; Friday 25 December closed; 2- and 5-year auctions 28 December, the 7-year on 29 December, Fed minutes 30 December.",
    "categories": [
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
+    "Trend structure",
+    "Breadth",
+    "Volatility regime",
+    "Credit",
+    "Rates",
+    "Fed path",
+    "Sentiment, contrarian",
+    "Positioning and flows",
+    "Earnings catalysts",
+    "Macro calendar",
+    "Seasonality",
+    "Cross-asset",
     "Market structure (HH/HL)"
    ],
    "stretchInputs": {
@@ -4187,32 +4196,40 @@
    "ticker": "ZN=F",
    "volRegime": 0,
    "crowd": 0,
-   "stretchDrivers": [],
+   "stretchDrivers": [
+    "At a daily sigma of 0.6646%: the close is -0.26% vs the 50-day (z -0.39), extension50 +0; -2.25% vs the 200-day (z -3.38), extension200 +0; RSI 43.42, oscillator +0; 6.99% below the 252-session closing high and 1.63% above the low, range -1.",
+    "crowd is 0: bond flows at the 22nd percentile (17 December) and CTA exposure at the 18th (10 December) are light but not documented extremes.",
+    "volRegime is 0: no source names a percentile, record or multi-year extreme that qualifies for TLT implied volatility (IV rank 24).",
+    "Total score -1, neutral; the overlay's action, if any, is shown on each cell."
+   ],
    "nullInputs": [
-    "TODO: fill in before publish"
+    "TLT implied volatility is a proxy for ZN=F.",
+    "Sources put the 10-year at 5.01-5.02% on S.",
+    "No MOVE close dated S was found.",
+    "No dated CFTC Treasury positioning, Treasury sentiment or seasonal figure was obtained; the bond-flow and CTA percentiles are carried."
    ]
   },
   "gold": {
-   "name": "TODO: fill in before publish",
+   "name": "Gold",
    "instrument": "GC=F close",
-   "direction": "TODO: fill in before publish",
+   "direction": "Bullish = gold higher",
    "close": 3618.800048828125,
    "sigma": 27.719999313354492,
    "sigmaSource": "^GVZ close 27.719999313354492 on 2026-12-21",
-   "driverNote": "TODO: fill in before publish",
+   "driverNote": "Gold on S: GC=F 3618.80, -0.60% from 3640.80 (engine); spot $3,595.50 (-0.61%) and silver $41.35 (-1.48%), a third straight decline for both (Kitco, S). CFTC disaggregated gold data with a 16 December position date (carried): managed money net long 106,910, down 719 from the prior report. Fed path: CME FedWatch put a 25bp January hike at about 85% (Kitco, S), from 83-85% a day earlier; a further quarter point in March was at 60% on 21 December (CNBC, carried). The Fed range is 4.00-4.25%. Yields barely moved on S: 10-year 5.02% (unchanged), 2-year 4.85% (-1bp), 30-year 5.41% (unchanged) (CEO Economy), leaving 2s10s at 17bp. Cross-asset on S: WTI settled at $84.34 (+3.3%) on attacks on Gulf shipping and energy sites (Kitco), DXY about 106.1 (flat), EUR/USD 1.0704 (flat), USD/JPY 161.67 (-0.04%) (Finwire), LME copper $11,910 (-1.0%), gold -0.6%, bitcoin about $47,000 (+4-5%). Ahead (sources dated S): Wednesday 23 December November PCE (headline seen at 3.7% y/y, core at 3.3-3.4%), the third Q3 GDP estimate, durable goods and new home sales; Thursday 24 December a 1pm close; Friday 25 December closed; 2- and 5-year auctions 28 December, the 7-year on 29 December, Fed minutes 30 December.",
    "categories": [
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
+    "Trend structure",
+    "Breadth",
+    "Volatility regime",
+    "Credit",
+    "Rates",
+    "Fed path",
+    "Sentiment, contrarian",
+    "Positioning and flows",
+    "Earnings catalysts",
+    "Macro calendar",
+    "Seasonality",
+    "Cross-asset",
     "Market structure (HH/HL)"
    ],
    "stretchInputs": {
@@ -5929,32 +5946,40 @@
    "ticker": "GC=F",
    "volRegime": 0,
    "crowd": 0,
-   "stretchDrivers": [],
+   "stretchDrivers": [
+    "At a daily sigma of 1.7462%: the close is -6.50% vs the 50-day (z -3.72), extension50 -1; -15.77% vs the 200-day (z -9.03), extension200 -1; RSI 39.99, oscillator +0; 31.96% below the 252-session closing high and 2.94% above the low, range +0.",
+    "crowd is 0: BofA's record 'undervalued' reading is a valuation opinion, not positioning, and the CFTC managed-money figure is not used as a documented extreme.",
+    "volRegime is 0: no source names a percentile, record or multi-year extreme that qualifies for the GVZ at 27.72 (21 December).",
+    "Total score -2, stretched-down; the overlay's action, if any, is shown on each cell."
+   ],
    "nullInputs": [
-    "TODO: fill in before publish"
+    "The engine had no GVZ close for S; its 21 December close, 27.72, is used.",
+    "Gold's level on S differs by source and time (spot $3,595.50 Kitco; GC=F 3618.80 engine); the engine value scores.",
+    "No newer CFTC figure than the 16 December position date was obtained.",
+    "No dated global gold ETF tonnage or gold seasonal statistic was obtained."
    ]
   },
   "dollar": {
-   "name": "TODO: fill in before publish",
+   "name": "US Dollar Index",
    "instrument": "DX-Y.NYB close",
-   "direction": "TODO: fill in before publish",
+   "direction": "Bullish = dollar index higher",
    "close": 106.16000366210938,
-   "sigma": null,
-   "sigmaSource": "TODO: fill in before publish",
-   "driverNote": "TODO: fill in before publish",
+   "sigma": 6.02,
+   "sigmaSource": "EUR/USD one-month at-the-money implied volatility 6.02% from the Saxo Bank FX options table stamped 30 November 2026 12:30 GMT, carried a sixteenth session because no newer quote was found. Limits: stale, and EUR/USD is a proxy for the whole DXY basket; it is the smallest sigma in the document, which makes this asset's z-scores the largest.",
+   "driverNote": "The engine's latest dollar bar is dated 21 December (106.16); outside sources put S's DXY close at 106.11-106.12, about flat. The dollar slipped against the New Zealand, Australian and Canadian dollars, sterling and the franc, and was flat against the euro and yen (Finwire, S). Cross-asset on S: WTI settled at $84.34 (+3.3%) on attacks on Gulf shipping and energy sites (Kitco), DXY about 106.1 (flat), EUR/USD 1.0704 (flat), USD/JPY 161.67 (-0.04%) (Finwire), LME copper $11,910 (-1.0%), gold -0.6%, bitcoin about $47,000 (+4-5%). Fed path: CME FedWatch put a 25bp January hike at about 85% (Kitco, S), from 83-85% a day earlier; a further quarter point in March was at 60% on 21 December (CNBC, carried). The Fed range is 4.00-4.25%. Yields barely moved on S: 10-year 5.02% (unchanged), 2-year 4.85% (-1bp), 30-year 5.41% (unchanged) (CEO Economy), leaving 2s10s at 17bp. BofA's December survey names long dollar the most crowded trade (carried). Ahead (sources dated S): Wednesday 23 December November PCE (headline seen at 3.7% y/y, core at 3.3-3.4%), the third Q3 GDP estimate, durable goods and new home sales; Thursday 24 December a 1pm close; Friday 25 December closed; 2- and 5-year auctions 28 December, the 7-year on 29 December, Fed minutes 30 December.",
    "categories": [
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
+    "Trend structure",
+    "Breadth",
+    "Volatility regime",
+    "Credit",
+    "Rates",
+    "Fed path",
+    "Sentiment, contrarian",
+    "Positioning and flows",
+    "Earnings catalysts",
+    "Macro calendar",
+    "Seasonality",
+    "Cross-asset",
     "Market structure (HH/HL)"
    ],
    "stretchInputs": {
@@ -7720,32 +7745,40 @@
    "ticker": "DX-Y.NYB",
    "volRegime": 0,
    "crowd": 0,
-   "stretchDrivers": [],
+   "stretchDrivers": [
+    "At a daily sigma of 0.3792%: the close is +2.61% vs the 50-day (z +6.88), extension50 +2; +5.38% vs the 200-day (z +14.19), extension200 +1; RSI 66.39, oscillator +0; 0.43% below the 252-session closing high and 10.33% above the low, range +1.",
+    "crowd is 0: BofA's 'most crowded trade' ranking has no percentage or percentile attached, which earlier boards treated as not qualifying.",
+    "volRegime is 0: no source names a percentile, record or multi-year extreme that qualifies for FX volatility, for which no reliable S-dated figure was found.",
+    "Total score +4, extreme-up; the overlay's action, if any, is shown on each cell."
+   ],
    "nullInputs": [
-    "TODO: fill in before publish"
+    "The engine's latest dollar close is dated 21 December (106.16), not S; outside sources put S at 106.11-106.12.",
+    "No reliable FX implied-volatility figure for S was obtained; the 6.02% sigma is carried from 30 November.",
+    "No primary-source CFTC dollar positioning for mid-December was obtained.",
+    "No German or Japanese 2-year yield close dated S was obtained."
    ]
   },
   "iwm": {
-   "name": "TODO: fill in before publish",
+   "name": "Russell 2000",
    "instrument": "RTY=F close",
-   "direction": "TODO: fill in before publish",
+   "direction": "Bullish = index higher",
    "close": 2699.89990234375,
-   "sigma": null,
-   "sigmaSource": "TODO: fill in before publish",
-   "driverNote": "TODO: fill in before publish",
+   "sigma": 18.03,
+   "sigmaSource": "RVX (Cboe Russell 2000 Volatility Index) close 18.03 on 21 December 2026 from FRED's RVXCLS series (updated on S), one session before S; S's own print was not yet published. Limits: one session stale; the VIX rose 2.06% on S.",
+   "driverNote": "RTY=F closed 2699.90 in the engine, -0.66% from 2717.90. Cash closes on S (CEO Economy, CNBC, Nasdaq): S&P 500 7,318.07 (-0.42%, ending a four-day rally, 6.41% below its 6 October high), Nasdaq-100 27,528.26 (-1.33%), Nasdaq Composite 24,745.98 (-1.08%), Dow 49,781.23 (-0.04%), Russell 2000 2,676.87 (-0.70%). 309 S&P 500 members rose and 190 fell, nine of 11 sector funds gained, and the equal-weight RSP slipped 0.13% (24/7 Wall St. via Yahoo Finance, S session); NYSE decliners led advancers 1.1 to 1 (TheStreet Pro, S). RVX closed 18.03 on 21 December, from 18.54 on 18 December and 25.87 on 15 December (FRED RVXCLS, updated on S); S's print is not yet published. ICE BofA US high-yield OAS was 3.57% on 21 December, from 3.65% on 18 December and 3.91% on 15 December; investment-grade 0.96% (FRED BAMLH0A0HYM2 and BAMLC0A0CM, both updated on S). S's own print is not yet published. Yields barely moved on S: 10-year 5.02% (unchanged), 2-year 4.85% (-1bp), 30-year 5.41% (unchanged) (CEO Economy), leaving 2s10s at 17bp. Fed path: CME FedWatch put a 25bp January hike at about 85% (Kitco, S), from 83-85% a day earlier; a further quarter point in March was at 60% on 21 December (CNBC, carried). The Fed range is 4.00-4.25%. The Conference Board's December confidence index fell to 92.2 from a revised 102.4, against forecasts of roughly 102-104, and its Expectations Index fell to 73.8, below the 80 level tied to recession risk (S). KB Home reported after the close on S: EPS $1.07 and revenue $1.54B, down 9%; sources disagree on whether EPS beat or missed forecasts (MarketBeat, Alphastreet). BofA's Global Breadth Rule buy signal is one week old: 91% of global equity indices sat below both their 50- and 200-day averages as of 15 December, beyond its 88% threshold (Flow Show, 17 December, carried). Ahead (sources dated S): Wednesday 23 December November PCE (headline seen at 3.7% y/y, core at 3.3-3.4%), the third Q3 GDP estimate, durable goods and new home sales; Thursday 24 December a 1pm close; Friday 25 December closed; 2- and 5-year auctions 28 December, the 7-year on 29 December, Fed minutes 30 December. Seasonality: the Santa Claus Rally window runs 24 December 2026 to 5 January 2027; since 1950 the S&P 500 rose in 58 of 76 such windows, average +1.25%, but the last three all fell (Investing.com analysis, 2 December 2026).",
    "categories": [
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
+    "Trend structure",
+    "Breadth",
+    "Volatility regime",
+    "Credit",
+    "Rates",
+    "Fed path",
+    "Sentiment, contrarian",
+    "Positioning and flows",
+    "Earnings catalysts",
+    "Macro calendar",
+    "Seasonality",
+    "Cross-asset",
     "Market structure (HH/HL)"
    ],
    "stretchInputs": {
@@ -9511,32 +9544,40 @@
    "ticker": "RTY=F",
    "volRegime": 0,
    "crowd": 0,
-   "stretchDrivers": [],
+   "stretchDrivers": [
+    "At a daily sigma of 1.1358%: the close is -1.77% vs the 50-day (z -1.56), extension50 +0; -4.56% vs the 200-day (z -4.02), extension200 +0; RSI 49.06, oscillator +0; 12.20% below the 252-session closing high and 11.19% above the low, range +0.",
+    "crowd is 0: no small-cap positioning percentile, record or multi-year extreme was found.",
+    "volRegime is 0: no source names a percentile, record or multi-year extreme that qualifies for the RVX at 18.03 (21 December).",
+    "Total score +0, neutral; the overlay's action, if any, is shown on each cell."
+   ],
    "nullInputs": [
-    "TODO: fill in before publish"
+    "RVX for S was not yet published (latest 21 December, 18.03).",
+    "No small-cap-specific breadth, positioning, flow or seasonal figure was obtained; S&P 500 seasonal figures are a proxy.",
+    "Sources disagree on whether KB Home's EPS beat or missed.",
+    "ICE BofA high-yield OAS for S itself was not yet published (latest 21 December, 3.57%)."
    ]
   },
   "qqq": {
-   "name": "TODO: fill in before publish",
+   "name": "Nasdaq-100",
    "instrument": "NQ=F close",
-   "direction": "TODO: fill in before publish",
+   "direction": "Bullish = index higher",
    "close": 27848.5,
    "sigma": 22.700000762939453,
    "sigmaSource": "^VXN close 22.700000762939453 on 2026-12-21",
-   "driverNote": "TODO: fill in before publish",
+   "driverNote": "NQ=F closed 27848.50 in the engine, -1.15% from 28172.50. Cash closes on S (CEO Economy, CNBC, Nasdaq): S&P 500 7,318.07 (-0.42%, ending a four-day rally, 6.41% below its 6 October high), Nasdaq-100 27,528.26 (-1.33%), Nasdaq Composite 24,745.98 (-1.08%), Dow 49,781.23 (-0.04%), Russell 2000 2,676.87 (-0.70%). The PHLX Semiconductor index fell 4.57%, Nvidia 4.60%, AMD 5.80%, Broadcom 2.71% and Micron 3.26% (CEO Economy; 24/7 Wall St.) after Congress sent the AI chip export-control package to the President (news log 2026-12-22-1); S&P Global also cut Nvidia to AA- with a negative outlook (CNBC, S). No VXN close for S was available (engine's latest is 22.70 on 21 December); the VIX rose 2.06% to 17.35 on S. ICE BofA US high-yield OAS was 3.57% on 21 December, from 3.65% on 18 December and 3.91% on 15 December; investment-grade 0.96% (FRED BAMLH0A0HYM2 and BAMLC0A0CM, both updated on S). S's own print is not yet published. Yields barely moved on S: 10-year 5.02% (unchanged), 2-year 4.85% (-1bp), 30-year 5.41% (unchanged) (CEO Economy), leaving 2s10s at 17bp. Fed path: CME FedWatch put a 25bp January hike at about 85% (Kitco, S), from 83-85% a day earlier; a further quarter point in March was at 60% on 21 December (CNBC, carried). The Fed range is 4.00-4.25%. Flows, carried (week to 16 December): LSEG Lipper US equity funds -$8.1B, technology funds +$8.39B; EPFR via BofA's Flow Show (17 December) US equity funds +$50.8B, with equity flows and fund-manager positioning at the 97th percentile and the Bull & Bear Indicator at 5.6, neutral. Ahead (sources dated S): Wednesday 23 December November PCE (headline seen at 3.7% y/y, core at 3.3-3.4%), the third Q3 GDP estimate, durable goods and new home sales; Thursday 24 December a 1pm close; Friday 25 December closed; 2- and 5-year auctions 28 December, the 7-year on 29 December, Fed minutes 30 December. Seasonality: the Santa Claus Rally window runs 24 December 2026 to 5 January 2027; since 1950 the S&P 500 rose in 58 of 76 such windows, average +1.25%, but the last three all fell (Investing.com analysis, 2 December 2026).",
    "categories": [
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
-    "TODO: fill in before publish",
+    "Trend structure",
+    "Breadth",
+    "Volatility regime",
+    "Credit",
+    "Rates",
+    "Fed path",
+    "Sentiment, contrarian",
+    "Positioning and flows",
+    "Earnings catalysts",
+    "Macro calendar",
+    "Seasonality",
+    "Cross-asset",
     "Market structure (HH/HL)"
    ],
    "stretchInputs": {
@@ -11190,9 +11231,17 @@
    "ticker": "NQ=F",
    "volRegime": 0,
    "crowd": 0,
-   "stretchDrivers": [],
+   "stretchDrivers": [
+    "At a daily sigma of 1.4300%: the close is +0.02% vs the 50-day (z +0.01), extension50 +0; -1.92% vs the 200-day (z -1.34), extension200 +0; RSI 55.27, oscillator +0; 11.55% below the 252-session closing high and 20.35% above the low, range +0.",
+    "crowd is 0: the 97th-percentile reading is broad, not Nasdaq-100-specific, and is offset in the same report.",
+    "volRegime is 0: no source names a percentile, record or multi-year extreme that qualifies for the VXN at 22.70 (21 December).",
+    "Total score +0, neutral; the overlay's action, if any, is shown on each cell."
+   ],
    "nullInputs": [
-    "TODO: fill in before publish"
+    "The engine had no VXN close for S; its 21 December close, 22.70, is used.",
+    "No Nasdaq-100 advance/decline figure dated S was obtained.",
+    "Sources disagree on the Nasdaq-100's close; Nasdaq's own 27,528.26 (-1.33%) is used.",
+    "No Nasdaq-100-specific positioning percentile or seasonal statistic was found; S&P 500 seasonal figures are a proxy."
    ]
   }
  },
@@ -11282,7 +11331,67 @@
    }
   },
   "dataNotes": [
-   "TODO: fill in before publish"
+   "S is Tuesday 22 December 2026, a full session. The GitHub Actions fetch job had already settled matured horizons and drafted both contract files when this run started at 14:20 UTC on 23 December; no wait was needed. Closes, RSI, moving averages, 52-week ranges, the VIX/GVZ/VXN sigmas, driver correlations and structure reads come from that fetch. Hand-supplied sigmas: TLT 30-day IV 10.55% (OptionCharts, data as of S), EUR/USD 1M IV 6.02% (Saxo, 30 November, carried a sixteenth session) and RVX 18.03 (FRED, 21 December).",
+   "ENGINE DATES THAT LAG S: the dollar's latest daily bar is 21 December (106.16; the previous board recorded 106.145 for that date), so its close, RSI and averages are one session old. Outside sources put S's close at 106.11-106.12, about 0.04% lower. The GVZ (27.72) and VXN (22.70) sigmas are also 21 December closes. No number was altered; earlier boards handled the same lag this way.",
+   "A chip selloff ended the four-day rally. Cash closes on S (CEO Economy, CNBC, Nasdaq): S&P 500 7,318.07 (-0.42%, ending a four-day rally, 6.41% below its 6 October high), Nasdaq-100 27,528.26 (-1.33%), Nasdaq Composite 24,745.98 (-1.08%), Dow 49,781.23 (-0.04%), Russell 2000 2,676.87 (-0.70%). Most S&P 500 members still rose. Oil jumped more than 3%, consumer confidence fell sharply, the 10-year held at 5.02% and gold fell a third day.",
+   "CONTRACT-ROLL WARNING, carried: the engine's 21 December one-day changes for ES=F, NQ=F and RTY=F included a contract-roll gap. That distortion still sits in the RSI readings and, slightly, in the moving averages used here. S's own one-day changes are March-to-March and carry no such gap.",
+   "Stretch scores: S&P 500 +0 (neutral), 10-Year Treasury Note -1 (neutral), Gold -2 (stretched-down), US Dollar Index +4 (extreme-up), Russell 2000 +0 (neutral), Nasdaq-100 +0 (neutral). volRegime and crowd are 0 everywhere; each asset's stretch drivers say why.",
+   "Structure: hourly is a downtrend for gold, the Russell 2000 and the Nasdaq-100 and choppy for the other three; weekly is an uptrend for the dollar, a downtrend for gold and choppy for the rest. Category 13 follows those reads. The dollar's hourly swings stop at 20 December and do not cover S.",
+   "Horizons: the 1-session cells mature Wednesday 23 December (PCE and GDP day), the 5-session cells Wednesday 30 December and the 10-session cells Thursday 7 January 2027 (closed 25 December and 1 January).",
+   "What this board knows and has deliberately not used: it was written on the morning of 23 December, after the November PCE report, a fall in oil and new remarks by the President on the chip bill, all dated 23 December. None of these was used for any vote, number or stretch component. The PCE figures quoted here are forecasts published on or before S."
+  ],
+  "newsLog": [
+   {
+    "addedAt": "2026-12-22",
+    "category": "Policy",
+    "date": "2026-12-22",
+    "day": "Tue",
+    "direction": "Bearish",
+    "event": "Chip stocks sold off before the open after the House voted 331-0 on Monday night to pass the AI chip export control package, which includes the MATCH Act. The Senate had already passed it, so it now goes to President Trump; the White House has not said whether he will sign it. ASML warned the bill could worsen chip shortages. The Nasdaq is set to open lower, while Dow futures are about flat.",
+    "impact": "High",
+    "numbers": "NQ -1.4%, ES -0.5%, Dow +35pts (~8:37 ET); NVDA -5.3%, AMD -5.5%, MU ~-6%, LRCX -6.3%, AVGO -4%, SMH -5%; ASML -3.1%; Kospi -2.21%, SK Hynix -5.2%, TSMC -2.28%, Nikkei -0.69%; Mon close S&P +0.7%, Nasdaq Comp +0.5%, Dow +0.5%",
+    "order": 1,
+    "reaction": "Chips lead the Nasdaq lower after a four-day S&P rally; Europe's Stoxx 600 is higher despite weak tech",
+    "region": "US",
+    "source": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+    "tickers": "NVDA, AMD, MU, LRCX, AVGO, ASML, TSM, SMH, QQQ, Nasdaq, SPY, S&P",
+    "time": "Pre-market",
+    "vsExp": "n/a"
+   },
+   {
+    "addedAt": "2026-12-22",
+    "category": "Rates",
+    "date": "2026-12-22",
+    "day": "Tue",
+    "direction": "Neutral",
+    "event": "The US 10Y yield is holding just above 5%, little changed, ahead of Wednesday's PCE inflation report. Today brings December consumer confidence and Richmond Fed manufacturing at 10:00 ET, then a $13B 20-year bond auction at 1:00 ET. A quarter-point Fed hike in January is widely expected.",
+    "impact": "Medium",
+    "numbers": "US 10Y 5.018% (+0.9bp), 2Y 4.856% (+0.4bp), 30Y 5.406% (+0.6bp); consumer confidence est ~102.0 (prior 103.3); Richmond Fed prior 3; dollar index ~106, flat; EUR ~$1.07; USDJPY ~161.50",
+    "order": 2,
+    "reaction": "Yields up less than 1bp; the dollar is little changed",
+    "region": "US",
+    "source": "https://investinglive.com/technical-analysis/morning-kickstart-nasdaq-futures-tumble-as-congress-passes-tighter-chip-export-controls/",
+    "tickers": "TLT, 10Y, yield, Treasury, DXY, USD, dollar",
+    "time": "Pre-market",
+    "vsExp": "n/a (data due 10:00 ET)"
+   },
+   {
+    "addedAt": "2026-12-22",
+    "category": "Energy",
+    "date": "2026-12-22",
+    "day": "Tue",
+    "direction": "Mixed",
+    "event": "Oil rose, with Brent near a two-week high, as attacks on Gulf shipping kept the risk premium elevated, though there was no fresh catalyst. Gold slipped below $3,600 an ounce and silver also fell.",
+    "impact": "Medium",
+    "numbers": "Brent ~+1% to ~$91.6-92; WTI high $82.61; spot gold <$3,600; silver ~-2.3%; LME copper <$12,000/t",
+    "order": 3,
+    "reaction": "Crude higher, precious metals lower",
+    "region": "Global",
+    "source": "https://www.zerohedge.com/markets/futures-slide-congress-slams-door-china-chips-nvidia-tumbles-and-oil-jumps",
+    "tickers": "USO, WTI, Brent, XLE, GLD, gold, SLV",
+    "time": "Pre-market",
+    "vsExp": "n/a"
+   }
   ]
  }
 }
