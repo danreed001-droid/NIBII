@@ -480,7 +480,15 @@ tbody tr:last-child td { border-bottom: 0; }
 #trk-card { margin-top: 28px; }
 #trk-card .btn { text-decoration: none; display: inline-block; }
 #y2-mv-mix { width: 100%; font: 0.9rem ui-monospace, monospace; border: 1px solid var(--hairline); border-radius: 8px; background: var(--surface-2); color: var(--ink); padding: 8px 10px; margin: 4px 0 8px; box-sizing: border-box; }
-#y2-chart svg, #pp-chart svg { width: 100%; height: auto; display: block; }
+#pp-chart svg { width: 100%; height: auto; display: block; }
+.rc { display: flex; align-items: flex-start; } .rc svg { display: block; flex: none; }
+.rc-scroll { flex: 1 1 0; min-width: 0; overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; }
+.rc-scroll svg { cursor: crosshair; } .rc-scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.y2-lab { font-size: 0.8rem; color: var(--muted); }
+.y2-read { margin: 8px 0 10px; font-size: 0.82rem; } .y2-read p { margin: 0 0 4px; color: var(--muted); }
+.y2-read table { border-collapse: collapse; } .y2-read td, .y2-read th { padding: 2px 0 2px 10px; text-align: right; white-space: nowrap; font-weight: 400; }
+.y2-read th { color: var(--muted); font-size: 0.72rem; letter-spacing: 0; text-transform: none; } .y2-read td:first-child, .y2-read th:first-child { text-align: left; padding-left: 0; }
+.y2-read i { display: inline-block; width: 10px; height: 4px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
 #y2-log { font-size: 0.82rem; color: var(--ink-2); margin-top: 6px; }
 .y2-mv-t { margin-top: 14px; } .y2-mv-row { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 0.84rem; color: var(--ink-2); margin: 4px 0 6px; }
 .y2-mv-row label { max-width: 100%; } .y2-mv-row select { max-width: 100%; }
@@ -523,8 +531,8 @@ footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--hairli
 footer li { margin-bottom: 6px; }
 .y2-ctl { display: flex; flex-direction: column; gap: 8px; margin: 6px 0 10px; }
 .y2-rng, .y2-lines { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
-.y2-ctl button { font: inherit; font-size: 0.8rem; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--hairline); background: transparent; color: var(--muted); cursor: pointer; }
-.y2-ctl button.on { color: var(--ink); border-color: var(--ink); }
+.y2-ctl button, #y2-fit { font: inherit; font-size: 0.8rem; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--hairline); background: transparent; color: var(--muted); cursor: pointer; }
+.y2-ctl button.on, #y2-fit { color: var(--ink); border-color: var(--ink); }
 .y2-lines button i { display: inline-block; width: 10px; height: 4px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
 .y2-lines button:not(.on) i { opacity: 0.3; }
 .y2-rng label { font-size: 0.8rem; color: var(--muted); display: inline-flex; align-items: center; gap: 4px; max-width: 100%; }
@@ -681,9 +689,11 @@ __EVENTS__
       <div class="y2-ctl" id="y2-ctl" hidden>
         <div class="y2-rng" role="group" aria-label="Date range"><button type="button" data-r="7">1W</button><button type="button" data-r="30">1M</button><button type="button" data-r="91">3M</button><button type="button" data-r="all">All</button>
           <label>From <input type="date" id="y2-from"></label><label>To <input type="date" id="y2-to"></label></div>
+        <div class="y2-rng" role="group" aria-label="One point for each"><span class="y2-lab">View</span><button type="button" data-u="d">Daily</button><button type="button" data-u="w">Weekly</button><button type="button" data-u="m">Monthly</button></div>
         <div class="y2-lines" id="y2-lines" role="group" aria-label="Lines to show"></div>
       </div>
       <div id="y2-chart"></div>
+      <div id="y2-read" class="y2-read" aria-live="polite"></div>
       <div id="y2-log"></div>
     </div>
   </div>
@@ -2020,8 +2030,8 @@ __ISSUES__
         var SER = [['You (actual)', C, 'var(--s-boost)']]
           .concat([['Default plan', Y.plan || [], 'var(--s-rot)'], ['SPY', Y.spy || [], 'var(--s-spy)']])
           .concat(Y.qqq && Y.qqq.length ? [['QQQ', Y.qqq, 'var(--s-b100)']] : []);
-        var first = C[0][0], lastD = C[C.length - 1][0], VK = 'nibii-y2-view', V = { from: first, to: lastD, off: {}, r: 'all' };
-        try { var sv = JSON.parse(localStorage.getItem(VK) || 'null'); if (sv && typeof sv === 'object') { V.off = sv.off || {}; V.r = sv.r || 'all'; if (sv.r === 'custom') { V.from = sv.from || first; V.to = sv.to || lastD; } } } catch (e) {}
+        var first = C[0][0], lastD = C[C.length - 1][0], VK = 'nibii-y2-view', V = { from: first, to: lastD, off: {}, r: 'all', u: 'w', fit: 0 };
+        try { var sv = JSON.parse(localStorage.getItem(VK) || 'null'); if (sv && typeof sv === 'object') { V.off = sv.off || {}; V.r = sv.r || 'all'; V.u = sv.u === 'd' || sv.u === 'm' ? sv.u : 'w'; V.fit = sv.fit ? 1 : 0; if (sv.r === 'custom') { V.from = sv.from || first; V.to = sv.to || lastD; } } } catch (e) {}
         var fi = $('y2-from'), ti = $('y2-to'), lb = $('y2-lines');
         fi.min = ti.min = first; fi.max = ti.max = lastD;
         function back(days) { var d = new Date(lastD + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() - days); var x = d.toISOString().slice(0, 10); return x < first ? first : x; }
@@ -2034,28 +2044,114 @@ __ISSUES__
           if (out[0][0] > V.from || base !== out[0][1]) out.unshift([V.from, base]);
           return out.map(function (p) { return [p[0], p[1] / base]; });
         }
+        var UN = { d: ['day', 4], w: ['week', 6], m: ['month', 8] };   // the view's name and the least room for one point, in pixels
+        function bucket(d) {   // the day, the week (its Monday) or the month a date is in
+          if (V.u === 'd') return d;
+          if (V.u === 'm') return d.slice(0, 7);
+          var x = new Date(d + 'T12:00:00Z'); x.setUTCDate(x.getUTCDate() - (x.getUTCDay() + 6) % 7); return x.toISOString().slice(0, 10);
+        }
+        function axis(pts) {   // the start, then the last close of each day / week / month
+          var out = [pts[0][0]], prev = null;
+          pts.slice(1).forEach(function (p) { var b = bucket(p[0]); if (b === prev) out[out.length - 1] = p[0]; else out.push(p[0]); prev = b; });
+          return out;
+        }
+        function at(pts, A) {   // a line's value at each axis date: its last close by then
+          var j = 0, v = null;
+          return A.map(function (d) { while (j < pts.length && pts[j][0] <= d) v = pts[j++][1]; return v; });
+        }
+        function usd(v) { v *= 100; return '$' + (v >= 1e6 ? (v / 1e6).toFixed(2) + 'M' : v >= 1000 ? Math.round(v).toLocaleString('en-US') : v.toFixed(1)); }
+        var wDrawn = 0;
+        // the chart: lines that scroll sideways once they are too long to fit, next to a fixed column with each line's value at the
+        // right edge of what is on screen. Scrolling redraws the heights to fit the stretch on screen, so an old quiet year isn't flat
+        function chart(A, L, label) {
+          var box = $('y2-chart'), full = box.clientWidth || 340, H = 220, LW = 104, FS = 12, n = A.length, B = 22, TOP = 8;
+          wDrawn = box.clientWidth;
+          var room = Math.max(120, full - LW), need = Math.ceil((n - 1) * UN[V.u][1]) + 14, over = need > room, W = over && !V.fit ? need : room, long = W > room;
+          var u = UN[V.u][0], o = { month: 'short', day: 'numeric', year: 'numeric' }, mark = null, log = false;
+          var xs = function (i) { return 5 + i / Math.max(1, n - 1) * (W - 12); }, idx = function (x) { return Math.max(1, Math.min(n - 1, Math.round((x - 5) / (W - 12) * (n - 1)))); };
+          // dates along the bottom: every month, quarter, half-year, year or few years, whichever fits
+          var months = Math.max(1, (Date.parse(A[n - 1]) - Date.parse(A[0])) / 2629800000), pm = W / months, step = [1, 3, 6, 12, 24, 60, 120].filter(function (k) { return pm * k >= 44; })[0] || 240, ticks = [], g0 = '';
+          A.forEach(function (d, i) { if (i && d.slice(0, 7) !== A[i - 1].slice(0, 7) && (+d.slice(0, 4) * 12 + +d.slice(5, 7) - 1) % step === 0) ticks.push([i, d.slice(5, 7) === '01' ? d.slice(0, 4) : fmtDate(d, { month: 'short' })]); });
+          if (ticks.length < 2) ticks = [[0, fmtDate(A[0], { month: 'short', day: 'numeric' })], [n - 1, fmtDate(A[n - 1], { month: 'short', day: 'numeric' })]];
+          ticks.forEach(function (t) {
+            var x = xs(t[0]), a = x < 24 ? 'start' : x > W - 24 ? 'end' : 'middle';
+            g0 += '<line x1="' + x.toFixed(1) + '" x2="' + x.toFixed(1) + '" y1="6" y2="' + (H - B) + '" style="stroke:var(--hairline)"/><text x="' + (a === 'start' ? 1 : a === 'end' ? W - 1 : x).toFixed(1) + '" y="' + (H - 6) + '" text-anchor="' + a + '" font-size="11" style="fill:var(--muted)">' + esc(t[1]) + '</text>';
+          });
+          box.innerHTML = '<div class="rc"><div class="rc-scroll"' + (long ? ' tabindex="0" role="region" aria-label="Your record chart, scrolls sideways"' : '') + '><svg width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(label) + '">' + g0 + '<g></g></svg></div>' +
+            '<svg width="' + LW + '" height="' + H + '" aria-hidden="true"></svg></div>' + (over ? '<div class="y2-rng"><button type="button" id="y2-fit" aria-pressed="' + !!V.fit + '">' + (V.fit ? 'Zoom in and scroll' : 'Fit it all on one screen') + '</button></div>' : '');
+          var sc = box.querySelector('.rc-scroll'), sv = sc.firstChild, G = sv.querySelector('g'), side = sc.nextSibling, fb = $('y2-fit');
+          if (fb) fb.addEventListener('click', function () { V.fit = V.fit ? 0 : 1; save(); draw(); });
+          sc.scrollLeft = sc.scrollWidth;   // the latest closes first; older ones to the left
+          function paint() {
+            var x0 = sc.scrollLeft, i0 = Math.max(0, idx(x0) - 1), i1 = idx(x0 + room), lo = Infinity, hi = -Infinity;
+            if (x0 + room >= W - 2) i1 = n - 1;
+            L.forEach(function (x) { for (var i = i0; i <= i1; i++) { var v = x.v[i]; if (v > 0) { lo = Math.min(lo, v); hi = Math.max(hi, v); } } });
+            if (!(hi > 0)) return i1;
+            log = hi / lo > 4;   // years of growth: equal steps for equal % moves
+            if (hi - lo < 0.004) { lo -= 0.002; hi += 0.002; }
+            var g = log ? Math.log : function (v) { return v; }, ys = function (v) { return H - B - 8 - (g(v) - g(lo)) / (g(hi) - g(lo)) * (H - B - 8 - TOP); };
+            var h = '', labs = [], pad = Math.ceil(room / Math.max(1, xs(1) - xs(0))), a = Math.max(0, i0 - pad), b = Math.min(n - 1, i1 + pad);
+            if (lo <= 1 && hi >= 1) { h += '<line x1="0" x2="' + W + '" y1="' + ys(1).toFixed(1) + '" y2="' + ys(1).toFixed(1) + '" style="stroke:var(--muted);stroke-dasharray:3 4;opacity:.6"/>'; labs.push({ y: ys(1) + 4, name: '$100 start' }); }
+            L.slice().reverse().forEach(function (x, ri) {   // the first line (yours) on top, thin; the others wider and fainter underneath
+              var top = ri === L.length - 1, pt = [], e = x.v[i1];
+              for (var i = a; i <= b; i++) if (x.v[i] > 0) pt.push(xs(i).toFixed(1) + ',' + ys(x.v[i]).toFixed(1));
+              h += '<polyline style="fill:none;stroke:' + x.c + ';stroke-width:' + (n > room * 1.5 && !long ? 1.5 : top ? 2 : 4) + ';opacity:' + (top ? 1 : 0.6) + ';stroke-linejoin:round" points="' + pt.join(' ') + '"/>';
+              if (!(e > 0)) return;
+              h += '<circle cx="' + xs(i1).toFixed(1) + '" cy="' + ys(e).toFixed(1) + '" r="3.5" style="fill:' + x.c + '"/>';
+              labs.push({ y: ys(e) + 4, name: x.n === 'You (actual)' ? 'You' : x.n === 'Default plan' ? 'Plan' : x.n, v: usd(e), c: x.c });
+            });
+            if (mark != null) h += '<line class="rc-x" x1="' + xs(mark).toFixed(1) + '" x2="' + xs(mark).toFixed(1) + '" y1="6" y2="' + (H - B) + '" style="stroke:var(--ink);opacity:.55"/>';
+            G.innerHTML = h;
+            labs.sort(function (p, q) { return p.y - q.y; });
+            for (var i = 0; i < labs.length; i++) { labs[i].y = Math.max(labs[i].y, FS + 2); if (i && labs[i].y - labs[i - 1].y < FS + 5) labs[i].y = labs[i - 1].y + FS + 5; }
+            for (var j = labs.length - 1; j >= 0; j--) labs[j].y = Math.min(labs[j].y, H - B - (labs.length - 1 - j) * (FS + 5));
+            side.innerHTML = labs.map(function (l) {
+              return (l.c ? '<rect x="4" y="' + (l.y - 6).toFixed(1) + '" width="8" height="4" rx="2" style="fill:' + l.c + '"/>' : '') + '<text x="16" y="' + l.y.toFixed(1) + '" font-size="' + (l.c ? FS : 11) + '" style="fill:var(' + (l.c ? '--ink' : '--muted') + ')">' + esc(l.name) + (l.v ? '<tspan dx="5" font-weight="600">' + l.v + '</tspan>' : '') + '</text>';
+            }).join('');
+            return i1;
+          }
+          function read(i) {
+            $('y2-read').innerHTML = '<p>' + (V.u === 'd' ? fmtDate(A[i], o) : 'The ' + u + ' to ' + fmtDate(A[i], o)) + ' · tap the chart to read any ' + u + (long ? ', scroll sideways for older ones' : '') + '</p>' +
+              '<table><tr><th></th><th>That ' + u + '</th><th>Since ' + fmtDate(A[0], o) + '</th></tr>' + L.map(function (x) {
+                var a = x.v[i - 1], b = x.v[i], ch = a > 0 && b > 0 ? b / a - 1 : null, c = function (q) { return q > 0.00005 ? 'pos' : q < -0.00005 ? 'neg' : ''; };
+                return '<tr><td><i style="background:' + x.c + '"></i>' + esc(x.n) + '</td><td class="' + c(ch) + '">' + pct(ch) + '</td><td class="' + c(b - 1) + '">' + pct(b - 1) + '</td></tr>';
+              }).join('') + '</table>' + (log ? '<p>Long view: equal heights are equal % changes.</p>' : '');
+          }
+          var hit = function (ev) { mark = idx(ev.clientX - sv.getBoundingClientRect().left); paint(); read(mark); }, busy = false, seen = sc.scrollLeft;
+          sv.addEventListener('click', hit);
+          sv.addEventListener('pointermove', function (ev) { if (ev.pointerType === 'mouse') hit(ev); });
+          sc.addEventListener('scroll', function () {
+            if (busy || Math.abs(sc.scrollLeft - seen) < 1) return; busy = true;
+            requestAnimationFrame(function () { busy = false; seen = sc.scrollLeft; mark = null; read(paint()); });
+          }, { passive: true });
+          read(paint());
+        }
         function draw() {
           if (V.r !== 'custom') { V.to = lastD; V.from = V.r === 'all' ? first : back(+V.r); }
           if (V.from < first) V.from = first; if (V.to > lastD) V.to = lastD; if (V.from >= V.to) V.from = first;
           var snap = first; C.forEach(function (q) { if (q[0] <= V.from) snap = q[0]; }); V.from = snap;   // a weekend or holiday: the close before it
           fi.value = V.from; ti.value = V.to;
-          [].forEach.call($('y2-ctl').querySelectorAll('.y2-rng button'), function (b) { b.classList.toggle('on', b.getAttribute('data-r') === V.r); });
+          [].forEach.call($('y2-ctl').querySelectorAll('[data-r]'), function (b) { b.classList.toggle('on', b.getAttribute('data-r') === V.r); });
           lb.innerHTML = SER.map(function (x) { var on = !V.off[x[0]]; return '<button type="button" class="' + (on ? 'on' : '') + '" aria-pressed="' + on + '" data-n="' + esc(x[0]) + '"><i style="background:' + x[2] + '"></i>' + esc(x[0]) + '</button>'; }).join('');
-          var show = SER.filter(function (x) { return !V.off[x[0]]; }).map(function (x) { return [x[0], slice(x[1]), x[2]]; }).filter(function (x) { return x[1].length > 1; });
+          [].forEach.call($('y2-ctl').querySelectorAll('[data-u]'), function (b) { var on = b.getAttribute('data-u') === V.u; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+          var A = axis(slice(C)), show = SER.filter(function (x) { return !V.off[x[0]]; }).map(function (x) { return { n: x[0], v: at(slice(x[1]), A), c: x[2] }; }).filter(function (x) { return x.v[x.v.length - 1] > 0; });
           var f = function (d) { return fmtDate(d, { month: 'short', day: 'numeric', year: 'numeric' }); };
           $('y2-csub').textContent = '$100 on ' + f(V.from) + (V.to === lastD ? ' to the latest close (' + f(V.to) + ')' : ' to ' + f(V.to)) + ': you vs the default plan, SPY and QQQ (Nasdaq-100)';
-          $('y2-chart').innerHTML = show.length ? miniLines(show, 'You vs the default plan, SPY and QQQ (Nasdaq-100) from ' + f(V.from) + ' to ' + f(V.to)) : '<p class="note">Every line is hidden: tap a name above to show it.</p>';
+          if (show.length) chart(A, show, 'You vs the default plan, SPY and QQQ (Nasdaq-100) from ' + f(V.from) + ' to ' + f(V.to) + ', one point a ' + UN[V.u][0]);
+          else { $('y2-chart').innerHTML = '<p class="note">Every line is hidden: tap a name above to show it.</p>'; $('y2-read').innerHTML = ''; }
         }
         $('y2-ctl').hidden = false;
         $('y2-ctl').addEventListener('click', function (ev) {
           var b = ev.target.closest('button'); if (!b) return;
           if (b.hasAttribute('data-r')) V.r = b.getAttribute('data-r');
+          else if (b.hasAttribute('data-u')) V.u = b.getAttribute('data-u');
           else if (b.hasAttribute('data-n')) { var n = b.getAttribute('data-n'); if (V.off[n]) delete V.off[n]; else V.off[n] = 1; }
           save(); draw();
         });
         function pick() { if (fi.value) V.from = fi.value; if (ti.value) V.to = ti.value; V.r = 'custom'; if (V.from > V.to) { var t = V.from; V.from = V.to; V.to = t; } save(); draw(); }
         fi.addEventListener('change', pick); ti.addEventListener('change', pick);
         draw();
+        if (window.ResizeObserver) new ResizeObserver(function () { var w = $('y2-chart').clientWidth; if (w && Math.abs(w - wDrawn) > 1) draw(); }).observe($('y2-chart'));   // drawn to the card's real width: when its tab opens, or the phone turns
       })();
       (function () {   // only the latest move (every one stays in docs/my_calls.json)
         var fd = function (d) { return fmtDate(d, { month: 'short', day: 'numeric', year: 'numeric' }); };

@@ -56,7 +56,7 @@ from mtl.reentry import apply_reentry, reentry_days, reentry_state  # noqa: E402
 from mtl import candle, candlepat, fedday, fedday_check, reentry_note, resistline, story, stretchwarn  # noqa: E402
 from mtl import crashrank, earnjump, earnsell, fallgroup, hotcomm, jobwarn, marketclock, nearhigh, runup, sector_rsi, volbreak, volsell, volweight, volweight_check  # noqa: E402
 from mtl.myplans import plans_block, tickers_of as plan_tickers  # noqa: E402
-from mtl.myrecord import record_block, tickers_of as record_tickers  # noqa: E402
+from mtl.myrecord import RECORD_START as RECORD_FROM, record_block, tickers_of as record_tickers  # noqa: E402
 from mtl import backup_prices, health, paper as paper_rec  # noqa: E402
 from mtl.phase import market_phase  # noqa: E402
 from mtl.fade import SWING_TH as FADE_SWING, VOL_TH as FADE_VOL, buy_ok as fade_buy_ok, fading as fade_check, ratios as fade_ratios  # noqa: E402
@@ -1670,7 +1670,7 @@ def main():
     mine_px, mine_t = dict(prices), plan_tickers(calls_doc) | record_tickers(calls_doc)   # the plans' and the moves' tickers
     if mine_t - set(prices):
         try:
-            for t, bs in fetch(sorted(mine_t - set(prices)), start=(date.fromisoformat(as_of) - timedelta(days=400)).isoformat(), volumes=volumes).items():   # a year back: the fading check
+            for t, bs in fetch(sorted(mine_t - set(prices)), start=min((date.fromisoformat(as_of) - timedelta(days=400)).isoformat(), RECORD_FROM), volumes=volumes).items():   # a year back for the fading check, and the whole record: a stock you once held may have left the S&P 500 since
                 if bs:
                     mine_px[t] = {b[0]: b[4] for b in bs}
         except Exception as e:   # noqa: BLE001
