@@ -472,8 +472,8 @@
        null
       ]
      ],
-     "maturityClose": 7385.25,
-     "ret": 0.048483,
+     "maturityClose": 7383.25,
+     "ret": 0.048199,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -2534,8 +2534,8 @@
        null
       ]
      ],
-     "maturityClose": 105.90625,
-     "ret": -0.007177,
+     "maturityClose": 105.953125,
+     "ret": -0.006738,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5093,7 +5093,7 @@
       [
        "bear",
        "The computed weekly read (structure.weekly): weekly DOWNTREND - last labeled swings: LL 3955.4 (2026-06-29), LH 4755 (2026-08-24), LH 4157.7 (2026-11-09), LL 3425.2 (2026-11-23). Lower highs at 4755 and 4157.7 and a lower low at 3425.2; the weekly downtrend is intact. Bearish.",
-       false
+       true
       ],
       [
        "neu",
@@ -5118,7 +5118,7 @@
       [
        "bear",
        "Fed Governor Bowman said on S that inflation 'remains elevated and more persistent than I expected' and that policy 'is not on a preset course' (Fed Up Report, S). CME FedWatch priced a 25bp January hike at 82.7%, up from 74.1% a week earlier (Closing Look, S); Reuters reported Goldman Sachs moved its call for the cycle's final hike up to January (via Fed Up Report, S). The Fed hiked 25bp to 4.00-4.25% on 9 December (news log 2026-12-10-3); New York Fed President Williams said on 15 December further 2027 tightening is likely. Bearish over five sessions.",
-       false
+       true
       ],
       [
        "neu",
@@ -5153,11 +5153,11 @@
       [
        "bear",
        "Weekly structure is downtrend - last labeled swings: LL/LH/LH/LL.",
-       false
+       true
       ]
      ],
-     "maturityClose": 3602.199951171875,
-     "ret": -0.020529,
+     "maturityClose": 3594.89990234375,
+     "ret": -0.022514,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7192,8 +7192,8 @@
        false
       ]
      ],
-     "maturityClose": 106.41999816894531,
-     "ret": -0.001295,
+     "maturityClose": 106.40799713134766,
+     "ret": -0.001408,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -9313,8 +9313,8 @@
        null
       ]
      ],
-     "maturityClose": 2699.300048828125,
-     "ret": 0.027444,
+     "maturityClose": 2699.5,
+     "ret": 0.02752,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11352,8 +11352,8 @@
        null
       ]
      ],
-     "maturityClose": 27776.0,
-     "ret": 0.045262,
+     "maturityClose": 27774.75,
+     "ret": 0.045215,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
