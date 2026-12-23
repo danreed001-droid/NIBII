@@ -1,15 +1,15 @@
 {
  "about": "The dominoes card (mtl/dominoes.py, scripts/dominoes.py). Information only.",
- "updated": "2026-12-23T00:08:34+00:00",
- "asOf": "2026-12-22",
- "spxOff": -0.0641,
+ "updated": "2026-12-23T22:34:15+00:00",
+ "asOf": "2026-12-23",
+ "spxOff": -0.0563,
  "count": 4,
  "dominoes": [
   {
    "key": "tech",
    "label": "Tech",
-   "on": true,
-   "value": -0.1034,
+   "on": false,
+   "value": -0.0931,
    "line": 0.1,
    "how": "off"
   },
@@ -17,7 +17,7 @@
    "key": "small",
    "label": "Small caps",
    "on": true,
-   "value": -0.1276,
+   "value": -0.1237,
    "line": 0.1,
    "how": "off"
   },
@@ -64,8 +64,8 @@
   {
    "key": "oil",
    "label": "Oil shock",
-   "on": false,
-   "value": 0.3685,
+   "on": true,
+   "value": 0.5254,
    "line": 0.5,
    "how": "oil"
   }
@@ -124,134 +124,133 @@
  "normal10": 0.214,
  "matches": [
   {
-   "d": "2011-12-21",
+   "d": "2011-10-28",
    "on": [
-    "tech",
     "small",
     "banks",
     "transport"
    ],
-   "infl": 0.0345,
-   "spxOff": -0.0879,
+   "infl": 0.0381,
+   "spxOff": -0.0576,
    "then": [
-    "Central-bank dollar swap lines (Nov 2011)",
-    "Greek referendum call (Nov 2011)",
     "Operation Twist (Sep 2011)",
-    "US credit downgrade (Aug 2011)"
+    "US credit downgrade (Aug 2011)",
+    "Credit cracking (Aug 2011)",
+    "Euro debt crisis spreads to Italy/Spain (Aug 2011)"
    ],
    "next": {
-    "fall6": 0.0048,
-    "spx6": 0.0734,
-    "spx12": 0.1471,
-    "bonds6": 0.0622,
-    "bonds12": 0.0538,
-    "gold6": -0.0285,
-    "gold12": 0.029
+    "fall6": -0.0984,
+    "spx6": 0.0939,
+    "spx12": 0.0989,
+    "bonds6": 0.0647,
+    "bonds12": 0.1325,
+    "gold6": -0.0484,
+    "gold12": -0.0164
    }
   },
   {
-   "d": "1990-08-03",
+   "d": "2007-12-31",
+   "on": [
+    "small",
+    "banks",
+    "transport",
+    "curve",
+    "oil"
+   ],
+   "infl": 0.0437,
+   "spxOff": -0.0618,
+   "then": [
+    "Inflation tops 4% (Dec 2007)",
+    "Oil up 50% in a year (Oct 2007)",
+    "Fed's first cut of the crisis, 0.50% (Sep 2007)",
+    "Fed discount-rate cut (Aug 2007)"
+   ],
+   "next": {
+    "fall6": -0.1328,
+    "spx6": -0.1249,
+    "spx12": -0.3934,
+    "bonds6": 0.017,
+    "bonds12": 0.2459,
+    "gold6": 0.1289,
+    "gold12": 0.0412
+   }
+  },
+  {
+   "d": "2000-03-30",
    "on": [
     "tech",
     "small",
     "banks",
     "transport",
-    "curve"
+    "oil"
    ],
-   "infl": 0.0467,
-   "spxOff": -0.0653,
+   "infl": 0.0322,
+   "spxOff": -0.0259,
    "then": [
-    "Dollar down 10% in a year (May 1990)",
-    "Yield curve un-inverts (Jan 1990)",
-    "Oil up 50% in a year (Sep 1989)"
+    "Credit cracking (Aug 1999)",
+    "Oil up 50% in a year (Jun 1999)"
    ],
    "next": {
-    "fall6": -0.1432,
-    "spx6": -0.0052,
-    "spx12": 0.1227,
-    "bonds6": 0.0952,
-    "bonds12": 0.1239,
+    "fall6": -0.0883,
+    "spx6": -0.0199,
+    "spx12": -0.2202,
+    "bonds6": 0.0426,
+    "bonds12": 0.1419,
     "gold6": null,
     "gold12": null
    }
   },
   {
-   "d": "2016-06-27",
+   "d": "2016-03-15",
    "on": [
-    "tech",
     "small",
     "banks",
     "transport"
    ],
-   "infl": 0.0108,
-   "spxOff": -0.06,
+   "infl": 0.0085,
+   "spxOff": -0.0539,
    "then": [
-    "Brexit vote (Jun 2016)",
-    "Credit cracking (Mar 2016)",
     "Oil bottoms near $26; stocks bottom with it (Feb 2016)",
-    "Bank of Japan adopts negative rates (Jan 2016)"
+    "Bank of Japan adopts negative rates (Jan 2016)",
+    "China halts its stock market twice in a week; worst start to a year… (Jan 2016)",
+    "Fed's first hike since 2006 (Dec 2015)"
    ],
    "next": {
-    "fall6": 0.0178,
-    "spx6": 0.1316,
-    "spx12": 0.2094,
-    "bonds6": -0.1346,
-    "bonds12": -0.0636,
-    "gold6": -0.1441,
-    "gold12": -0.0575
+    "fall6": -0.0076,
+    "spx6": 0.0551,
+    "spx12": 0.1832,
+    "bonds6": 0.0592,
+    "bonds12": -0.0478,
+    "gold6": 0.072,
+    "gold12": -0.0246
    }
   },
   {
-   "d": "1991-02-01",
+   "d": "2022-04-07",
    "on": [
     "tech",
     "small",
     "banks",
     "transport",
-    "junk"
+    "junk",
+    "oil"
    ],
-   "infl": 0.0625,
-   "spxOff": -0.0702,
+   "infl": 0.0794,
+   "spxOff": -0.0618,
    "then": [
-    "Oil 40% under its high (Jan 1991)",
-    "Recession signal (Dec 1990)",
-    "Oil up 50% in a year (Oct 1990)",
-    "Dollar down 10% in a year (May 1990)"
+    "Oil up 50% in a year (Mar 2022)",
+    "Fed's first hike since 2018 (Mar 2022)",
+    "Credit cracking (Mar 2022)",
+    "Russia invades Ukraine (Feb 2022)"
    ],
    "next": {
-    "fall6": 0.0154,
-    "spx6": 0.1286,
-    "spx12": 0.1916,
-    "bonds6": 0.0262,
-    "bonds12": 0.1124,
-    "gold6": null,
-    "gold12": null
-   }
-  },
-  {
-   "d": "2019-01-31",
-   "on": [
-    "tech",
-    "small",
-    "banks",
-    "transport"
-   ],
-   "infl": 0.02,
-   "spxOff": -0.0773,
-   "then": [
-    "Powell pivot (\"patient\") (Jan 2019)",
-    "Christmas Eve sell-off amid government shutdown (bottom of the 2018… (Dec 2018)",
-    "Oil 40% under its high (Dec 2018)",
-    "Credit cracking (Nov 2018)"
-   ],
-   "next": {
-    "fall6": 0.0007,
-    "spx6": 0.0923,
-    "spx12": 0.1928,
-    "bonds6": 0.1241,
-    "bonds12": 0.2185,
-    "gold6": 0.0767,
-    "gold12": 0.1994
+    "fall6": -0.2032,
+    "spx6": -0.1912,
+    "spx12": -0.0869,
+    "bonds6": -0.1829,
+    "bonds12": -0.1212,
+    "gold6": -0.1179,
+    "gold12": 0.0419
    }
   }
  ],
@@ -266,108 +265,108 @@
  },
  "expect": {
   "count": 4,
-  "lo": -0.1141,
-  "hi": -0.0141,
+  "lo": -0.1063,
+  "hi": -0.0063,
   "same": {
-   "days": 953,
-   "stretches": 39,
+   "days": 908,
+   "stretches": 42,
    "1": {
-    "med": 0.0177,
-    "p10": -0.0592,
-    "p90": 0.0673,
-    "up": 0.629,
-    "fall5": 0.2674,
-    "fall10": 0.0708,
-    "bonds": 0.0079,
-    "gold": 0.0129
+    "med": 0.0178,
+    "p10": -0.0578,
+    "p90": 0.0671,
+    "up": 0.6319,
+    "fall5": 0.2672,
+    "fall10": 0.0754,
+    "bonds": 0.0081,
+    "gold": 0.0124
    },
    "3": {
-    "med": 0.0599,
-    "p10": -0.0855,
-    "p90": 0.1216,
-    "up": 0.7056,
-    "fall5": 0.4006,
+    "med": 0.0595,
+    "p10": -0.0873,
+    "p90": 0.1165,
+    "up": 0.7148,
+    "fall5": 0.3848,
     "fall10": 0.2327,
-    "bonds": 0.0203,
-    "gold": 0.0127
+    "bonds": 0.0213,
+    "gold": 0.0117
    },
    "6": {
-    "med": 0.069,
-    "p10": -0.1262,
-    "p90": 0.1903,
-    "up": 0.6493,
-    "fall5": 0.509,
-    "fall10": 0.3507,
-    "bonds": 0.0389,
-    "gold": 0.0576
+    "med": 0.0609,
+    "p10": -0.1246,
+    "p90": 0.1896,
+    "up": 0.6465,
+    "fall5": 0.4989,
+    "fall10": 0.349,
+    "bonds": 0.041,
+    "gold": 0.0617
    }
   },
   "all": {
-   "days": 4389,
-   "stretches": 64,
+   "days": 5503,
+   "stretches": 19,
    "1": {
-    "med": 0.016,
-    "p10": -0.0412,
-    "p90": 0.0561,
-    "up": 0.681,
-    "fall5": 0.1547,
-    "fall10": 0.0295,
-    "bonds": 0.0066,
-    "gold": 0.0076
+    "med": 0.0145,
+    "p10": -0.039,
+    "p90": 0.0532,
+    "up": 0.6693,
+    "fall5": 0.1367,
+    "fall10": 0.0264,
+    "bonds": 0.0065,
+    "gold": 0.0071
    },
    "3": {
-    "med": 0.0381,
-    "p10": -0.0507,
-    "p90": 0.1032,
-    "up": 0.7439,
-    "fall5": 0.2711,
-    "fall10": 0.118,
-    "bonds": 0.0178,
-    "gold": 0.0258
+    "med": 0.0352,
+    "p10": -0.0459,
+    "p90": 0.0989,
+    "up": 0.7408,
+    "fall5": 0.2596,
+    "fall10": 0.1038,
+    "bonds": 0.0175,
+    "gold": 0.0249
    },
    "6": {
-    "med": 0.061,
-    "p10": -0.0692,
-    "p90": 0.1744,
-    "up": 0.7883,
-    "fall5": 0.3683,
-    "fall10": 0.1883,
-    "bonds": 0.0418,
-    "gold": 0.0581
+    "med": 0.0592,
+    "p10": -0.0593,
+    "p90": 0.1656,
+    "up": 0.7843,
+    "fall5": 0.3639,
+    "fall10": 0.1773,
+    "bonds": 0.0416,
+    "gold": 0.0571
    }
   },
   "other": {
-   "days": 2896,
-   "stretches": 72,
+   "days": 4018,
+   "stretches": 27,
    "1": {
-    "med": 0.016,
-    "p10": -0.0292,
-    "p90": 0.0538,
-    "up": 0.713,
-    "fall5": 0.101,
-    "fall10": 0.0145,
-    "bonds": 0.0058,
-    "gold": 0.006
+    "med": 0.0139,
+    "p10": -0.03,
+    "p90": 0.0501,
+    "up": 0.6861,
+    "fall5": 0.0939,
+    "fall10": 0.0142,
+    "bonds": 0.0061,
+    "gold": 0.0062
    },
    "3": {
-    "med": 0.0346,
-    "p10": -0.0381,
-    "p90": 0.0986,
-    "up": 0.7596,
-    "fall5": 0.2046,
-    "fall10": 0.0757,
-    "bonds": 0.017,
-    "gold": 0.023
+    "med": 0.0319,
+    "p10": -0.0394,
+    "p90": 0.0943,
+    "up": 0.7493,
+    "fall5": 0.2122,
+    "fall10": 0.0718,
+    "bonds": 0.0161,
+    "gold": 0.0228
    },
    "6": {
-    "med": 0.06,
-    "p10": -0.0284,
-    "p90": 0.1657,
-    "up": 0.8293,
-    "fall5": 0.3014,
-    "fall10": 0.13,
-    "bonds": 0.043,
-    "gold": 0.0562
+    "med": 0.0584,
+    "p10": -0.0348,
+    "p90": 0.1569,
+    "up": 0.8089,
+    "fall5": 0.3162,
+    "fall10": 0.1362,
+    "bonds": 0.0421,
+    "gold": 0.0512
    }
   },
   "otherLabel": "0-2"
