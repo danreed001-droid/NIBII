@@ -309,7 +309,7 @@
       [
        "bull",
        "ICE BofA US high-yield OAS was 3.57% on 21 December, from 3.65% on 18 December and 3.91% on 15 December; investment-grade 0.96% (FRED BAMLH0A0HYM2 and BAMLC0A0CM, both updated on S). S's own print is not yet published. Spreads have tightened 34bp in four sessions and did not confirm equity stress before S; bullish for one session.",
-       false
+       true
       ],
       [
        "neu",
@@ -357,8 +357,8 @@
        null
       ]
      ],
-     "maturityClose": 7425.25,
-     "ret": 0.004872,
+     "maturityClose": 7430.75,
+     "ret": 0.005616,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -2395,8 +2395,8 @@
        null
       ]
      ],
-     "maturityClose": 105.890625,
-     "ret": -0.000148,
+     "maturityClose": 105.90625,
+     "ret": 0.0,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5092,8 +5092,8 @@
        false
       ]
      ],
-     "maturityClose": 3624.0,
-     "ret": 0.001437,
+     "maturityClose": 3631.10009765625,
+     "ret": 0.003399,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -7114,8 +7114,8 @@
        null
       ]
      ],
-     "maturityClose": 106.3759994506836,
-     "ret": 0.002035,
+     "maturityClose": 106.33799743652344,
+     "ret": 0.001677,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -9177,8 +9177,8 @@
        false
       ]
      ],
-     "maturityClose": 2704.60009765625,
-     "ret": 0.001741,
+     "maturityClose": 2705.60009765625,
+     "ret": 0.002111,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11200,7 +11200,7 @@
       [
        "bull",
        "ICE BofA US high-yield OAS was 3.57% on 21 December, from 3.65% on 18 December and 3.91% on 15 December; investment-grade 0.96% (FRED BAMLH0A0HYM2 and BAMLC0A0CM, both updated on S). S's own print is not yet published. Tighter credit eases the AI-funding worry flagged in BofA's December survey (carried); mildly bullish for one session.",
-       false
+       true
       ],
       [
        "neu",
@@ -11248,8 +11248,8 @@
        false
       ]
      ],
-     "maturityClose": 28043.25,
-     "ret": 0.006993,
+     "maturityClose": 28093.25,
+     "ret": 0.008789,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
