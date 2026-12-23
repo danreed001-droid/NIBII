@@ -264,6 +264,20 @@ jobs:
         run: |
           python scripts/log_issue.py flowbox "Tonight's money flow refresh failed, so the money flow animation shows the last week it had (information only; the plan is unaffected)."
 
+      - name: Weekly cross watch (the owner's chart pattern, on paper)
+        # a cross week on a rising support line among the S&P 500: what is waiting for its buy week, and the paper trades
+        # followed to their exit (data/cross_watch.json, mtl/crossline.py; watch only); a failure keeps the last record
+        # and never blocks the dashboard
+        id: crosswatch
+        continue-on-error: true
+        timeout-minutes: 15
+        run: python scripts/cross_watch.py
+
+      - name: Log a failed cross watch
+        if: ${{ steps.crosswatch.outcome == 'failure' }}
+        run: |
+          python scripts/log_issue.py crosswatch "Tonight's weekly-cross watch failed, so its card shows the last record (watch only; the plan is unaffected)."
+
       - name: Render the dashboard
         # after the events step, so a news feed problem it logs shows on tonight's page
         run: python scripts/render_scanner.py
@@ -283,7 +297,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/earnings_dates.json data/story_log.json docs/scanner.html docs/ohlc.json docs/events.html docs/issues.html docs/stress.html docs/forward.html data/dominoes.json data/crowding_history.json data/news_forward.json data/revisions_forward.json data/rates_forward.json data/world_trend.json data/flow_box.json data/market_sizes.json data/major_events.json data/event_patterns.json data/event_forecasts.json data/headlines_log.json data/paper_ledger.json data/issues_log.json data/ignition_scan.json data/listed.csv data/ignition_industries.json data/industries_all.csv data/theme_history.json data/watchlist.json data/revisions_log.json data/sp500.csv data/sp500.asof data/ndx100.csv data/ndx100.asof data/fred_cache
+          git add data/earnings_dates.json data/story_log.json docs/scanner.html docs/ohlc.json docs/events.html docs/issues.html docs/stress.html docs/forward.html data/dominoes.json data/crowding_history.json data/news_forward.json data/revisions_forward.json data/rates_forward.json data/world_trend.json data/flow_box.json data/cross_watch.json data/market_sizes.json data/major_events.json data/event_patterns.json data/event_forecasts.json data/headlines_log.json data/paper_ledger.json data/issues_log.json data/ignition_scan.json data/listed.csv data/ignition_industries.json data/industries_all.csv data/theme_history.json data/watchlist.json data/revisions_log.json data/sp500.csv data/sp500.asof data/ndx100.csv data/ndx100.asof data/fred_cache
           if git diff --cached --quiet; then
             echo "nothing changed"
             exit 0
