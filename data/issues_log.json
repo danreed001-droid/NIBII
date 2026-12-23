@@ -86,6 +86,12 @@
    "src": "scan",
    "text": "The rules changed on 2026-12-22 without an update entry in the paper record.",
    "at": "2026-12-22T23:59:03+00:00"
+  },
+  {
+   "d": "2026-12-23",
+   "src": "scan",
+   "text": "Yahoo's daily price history skipped 2026-12-22 for 584 series tonight (e.g. A, AAPL, ABBV, ABNB, ABT). The day was filled from our saved copies of earlier runs where they had it and rebuilt from Yahoo's minute-by-minute prices for the rest (those closes can be a few cents off the official ones). Nothing to do.",
+   "at": "2026-12-23T23:01:44+00:00"
   }
  ]
 }
