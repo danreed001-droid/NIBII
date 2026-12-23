@@ -88,6 +88,12 @@
    "src": "daily-fetch",
    "text": "The Market Tape Ledger's data fetch failed (it never affects the Top 5 plan); its page may be out of date until a later run works.",
    "at": "2026-12-21T01:06:01+00:00"
+  },
+  {
+   "d": "2026-12-22",
+   "src": "scan",
+   "text": "The rules changed on 2026-12-22 without an update entry in the paper record.",
+   "at": "2026-12-22T23:59:03+00:00"
   }
  ]
 }

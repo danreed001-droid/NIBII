@@ -2129,6 +2129,93 @@
     "Fri Dec 25: market closed (Christmas)"
    ],
    "by": "script"
+  },
+  {
+   "date": "2026-12-22",
+   "headline": "Stocks slip 0.4%; first loss after 4 gains",
+   "tape": [
+    {
+     "t": "SPY",
+     "n": "S&P 500",
+     "pct": -0.0038,
+     "close": 728.7
+    },
+    {
+     "t": "QQQ",
+     "n": "Nasdaq-100",
+     "pct": -0.013
+    },
+    {
+     "t": "RSP",
+     "n": "Equal-weight S&P",
+     "pct": -0.0013
+    }
+   ],
+   "facts": [
+    "SPY is 6.2% under its 1-year high (Tue Oct 6, 2026).",
+    "307 of 502 S&P 500 stocks rose."
+   ],
+   "up": [
+    {
+     "t": "EXE",
+     "n": "Expand Energy",
+     "pct": 0.0496
+    },
+    {
+     "t": "EQT",
+     "n": "EQT Corporation",
+     "pct": 0.0442
+    },
+    {
+     "t": "GILD",
+     "n": "Gilead Sciences",
+     "pct": 0.0376
+    }
+   ],
+   "down": [
+    {
+     "t": "CDNS",
+     "n": "Cadence Design Systems",
+     "pct": -0.1386
+    },
+    {
+     "t": "COHR",
+     "n": "Coherent Corp.",
+     "pct": -0.1262
+    },
+    {
+     "t": "SNPS",
+     "n": "Synopsys",
+     "pct": -0.1068
+    }
+   ],
+   "headlines": [
+    {
+     "src": "Reuters",
+     "t": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5"
+    },
+    {
+     "src": "Bloomberg.com",
+     "t": "AI and Rich Retirees Are Powering Britain’s Stock Market",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcXEtWVpSd191YnZ4ZGRIWnJIc1FYR3RRanBxQjByS2pJMDFuSWJPVnJVVTdiSFk3dHpBQWlJQ0ZudUFIZXlqM2dsejdRZjkwaXh6bzYtNmhMRC14am9RRjg2VENMMlJaajRtYmEtdTdtS2kzQmhyTEFtTUN5LTdhdUwyWHZhcS00VnZlZDJNeVBBYkRqcklwQktCN1JlN05NMkN1MGRmbkg?oc=5"
+    },
+    {
+     "src": "Kiplinger",
+     "t": "Nasdaq Dragged by New US Curbs on AI Chips: Stock Market Today",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMnhHaDE4RlZxekQybHducmE0Z3lMQlR0enRWZjhSU0dLOWxiRWtTQjJ1bzRVRXNDWDdKWEsyOWtMNWR3Rk9iT3JJOEtDZ1pJTW1kMl92akgyT0FBNGlLN01xSzM2bGdlTVliQjdGNU1yNTNsWlZRVmNMckdsNUxLV3dyYkV0ckkwRTEwUHZhNWpKeTlGU004TTFkZlJhaENIa0JfSlUzdw?oc=5"
+    },
+    {
+     "src": "Barron's",
+     "t": "Nvidia, Anthropic, Stock Market | December 22 Barron's Daily",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORW1VZGcydzdNYTlqdzJoSFNtU25EQVNidG1sZTFqanRfT29ib2dZUjU0SEw3SlpyNHd1UEs5VDNJTDItUzBkREctRmR3alpydzJ2YmxBWURCeG5YUFlyMUNnd1YzZE1sekxpWGlqUkFhWk5HT0NWSng2SHRHb3NNMA?oc=5"
+    }
+   ],
+   "coming": [
+    "Thu Dec 24: half day (closes 1pm ET)",
+    "Fri Dec 25: market closed (Christmas)"
+   ],
+   "by": "script"
   }
  ],
  "about": "Today's story on the scanner page (docs/scanner.html), built each weekday evening by scripts/story_build.py from the scanner's prices (docs/ohlc.json), the saved news headlines (data/headlines_log.json) and the exchange and Fed calendars - no AI writing. Oldest first, the last 60 sessions. Information only: never part of the plan."
