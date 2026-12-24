@@ -3910,11 +3910,104 @@ __ISSUES__
     }
     function draw() {
       var S = rows(); stats(S);
+      if (flat) { flat.draw(S); return; }
       if (!loaded) return;
       Plotly.react(plot, traces(S), layout(S), { responsive: true, displaylogo: false, modeBarButtonsToRemove: ['toImage', 'resetCameraLastSave3d'] });
     }
+    // The backup drawing on a plain canvas, for a browser whose 3D graphics (WebGL) are off, or stop midway: Plotly then
+    // shows an empty box (the owner's screenshot, Dec 24, 2026). Same days, poles or wall, views, drag, zoom and hover.
+    var flat = null;
+    function hasGL() {
+      try { var c = document.createElement('canvas'), g = c.getContext('webgl') || c.getContext('experimental-webgl'); if (!g) return false;
+        var x = g.getExtension('WEBGL_lose_context'); if (x) x.loseContext(); return true; } catch (e) { return false; }
+    }
+    function goFlat() {
+      if (flat) return;
+      stopSpin();
+      if (window.Plotly && plot._fullLayout) { try { Plotly.purge(plot); } catch (e) {} }
+      plot.innerHTML = ''; wait.hidden = true; flat = makeFlat(); draw();
+      box.querySelector('.pv-hint').textContent = 'Drag to rotate · scroll or pinch to zoom · hover a point for the day · simple drawing: 3D graphics are off in this browser';
+    }
+    function makeFlat() {
+      var cv = document.createElement('canvas'), tip = document.createElement('div'), S = [], az, el, zoom = 1, pts = [], hot = -1, ptrs = {}, pinch = 0;
+      cv.style.cssText = 'display:block;width:100%;height:100%;touch-action:pan-y;cursor:grab';
+      tip.style.cssText = 'position:absolute;display:none;pointer-events:none;padding:5px 8px;border-radius:6px;font-size:12px;line-height:1.4;white-space:nowrap;background:var(--surface);color:var(--ink);border:1px solid var(--hairline)';
+      plot.appendChild(cv); plot.parentNode.appendChild(tip);
+      function aim(v) { var e = CAMS[v].eye; zoom = 1; az = v === 'top' ? -Math.PI / 2 : Math.atan2(e.y, e.x); el = Math.atan2(e.z, Math.hypot(e.x, e.y)); }
+      function step(span, n) { var s = span / n, m = Math.pow(10, Math.floor(Math.log10(s))), q = s / m; return m * (q > 5 ? 10 : q > 2 ? 5 : q > 1 ? 2 : 1); }
+      function paint() {
+        var W = plot.clientWidth, H = plot.clientHeight, dpr = window.devicePixelRatio || 1; pts = [];
+        if (!W || !H) return;
+        cv.width = W * dpr; cv.height = H * dpr;
+        var g = cv.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
+        if (!S.length) return;
+        var up = tok('--pos'), dn = tok('--neg'), mut = tok('--muted'), ink = tok('--ink-2'), grid = tok('--hairline');
+        var cs = S.map(function (r) { return r.c; }), lo = Math.min.apply(null, cs), hi = Math.max.apply(null, cs), pad = (hi - lo || hi || 1) * 0.05; lo -= pad; hi += pad;
+        var top = Math.max.apply(null, S.map(function (r) { return r.v; })) * 1.05 || 1, N = S.length, A = narrow() ? [1.35, 0.9, 0.8] : [2.1, 1, 0.85];
+        var ca = Math.cos(az), sa = Math.sin(az), ce = Math.cos(el), se = Math.sin(el);
+        function raw(x, y, z) { x *= A[0]; y *= A[1]; z *= A[2]; return [-sa * x + ca * y, ce * z - se * (ca * x + sa * y), ce * (ca * x + sa * y) + se * z]; }   // right, up, nearness; x y z in -0.5..0.5
+        var bx = [1e9, -1e9, 1e9, -1e9];
+        [-0.5, 0.5].forEach(function (x) { [-0.5, 0.5].forEach(function (y) { [-0.5, 0.5].forEach(function (z) { var q = raw(x, y, z);
+          bx = [Math.min(bx[0], q[0]), Math.max(bx[1], q[0]), Math.min(bx[2], q[1]), Math.max(bx[3], q[1])]; }); }); });
+        var k = Math.min((W - (narrow() ? 76 : 110)) / (bx[1] - bx[0]), (H - 100) / (bx[3] - bx[2])) * zoom, ox = W / 2 - k * (bx[0] + bx[1]) / 2, oy = H / 2 - 8 + k * (bx[2] + bx[3]) / 2;
+        function P(x, y, z) { var q = raw(x, y, z); return [ox + k * q[0], oy - k * q[1], q[2]]; }
+        function fx(n) { return (n + 1) / (N + 1) - 0.5; } function fy(c) { return (c - lo) / (hi - lo) - 0.5; } function fz(v) { return v / top - 0.5; }
+        function line(a, b, col, w) { g.strokeStyle = col; g.lineWidth = w; g.beginPath(); g.moveTo(a[0], a[1]); g.lineTo(b[0], b[1]); g.stroke(); }
+        // the floor and the two far walls with their grid, then the labels along the near edges
+        var wx = ca > 0 ? -0.5 : 0.5, wy = sa > 0 ? -0.5 : 0.5, nx = -wx, ny = -wy, mid = P(0, 0, 0);
+        [[[-0.5, -0.5, -0.5], [0.5, -0.5, -0.5], [0.5, 0.5, -0.5], [-0.5, 0.5, -0.5]], [[wx, -0.5, -0.5], [wx, 0.5, -0.5], [wx, 0.5, 0.5], [wx, -0.5, 0.5]],
+          [[-0.5, wy, -0.5], [0.5, wy, -0.5], [0.5, wy, 0.5], [-0.5, wy, 0.5]]].forEach(function (f) {
+          g.beginPath(); f.forEach(function (c, i) { var q = P(c[0], c[1], c[2]); if (i) g.lineTo(q[0], q[1]); else g.moveTo(q[0], q[1]); }); g.closePath();
+          g.fillStyle = tok('--surface'); g.fill(); g.strokeStyle = grid; g.lineWidth = 1; g.stroke(); });
+        g.font = '10px sans-serif'; g.textBaseline = 'middle';
+        function label(q, s, col) { var dx = q[0] - mid[0], dy = q[1] - mid[1], l = Math.hypot(dx, dy) || 1; g.fillStyle = col || mut; g.textAlign = dx / l < -0.35 ? 'right' : dx / l > 0.35 ? 'left' : 'center';
+          g.fillText(s, q[0] + 9 * dx / l, q[1] + 11 * dy / l); }
+        var flatOn = Math.abs(ce) < 0.05, seeX = Math.abs(sa) > 0.08 || !flatOn && se > 0.08, seeY = Math.abs(ca) > 0.08 || se > 0.08;
+        S.forEach(function (r, n) { if (!n || r.d.slice(5, 7) === S[n - 1].d.slice(5, 7)) return; var x = fx(n);
+          line(P(x, -0.5, -0.5), P(x, 0.5, -0.5), grid, 1); line(P(x, wy, -0.5), P(x, wy, 0.5), grid, 1); if (seeX) label(P(x, ny, -0.5), MON[+r.d.slice(5, 7) - 1]); });
+        var st = step(hi - lo, 5), v; for (v = Math.ceil(lo / st) * st; v <= hi; v += st) { var y = fy(v);
+          line(P(-0.5, y, -0.5), P(0.5, y, -0.5), grid, 1); line(P(wx, y, -0.5), P(wx, y, 0.5), grid, 1); if (seeY) label(P(nx, y, -0.5), '$' + +v.toFixed(2)); }
+        st = step(top, 4); if (!flatOn) for (v = 0; v <= top; v += st) { var z = fz(v);
+          line(P(wx, -0.5, z), P(wx, 0.5, z), grid, 1); line(P(-0.5, wy, z), P(0.5, wy, z), grid, 1); if (v) label(ca * sa > 0 ? P(nx, wy, z) : P(wx, ny, z), +v.toFixed(1) + 'M'); }
+        var fl = S.map(function (r, n) { return P(fx(n), fy(r.c), -0.5); }), tp = S.map(function (r, n) { return P(fx(n), fy(r.c), fz(r.v)); });
+        g.lineJoin = g.lineCap = 'round';
+        for (var i = 1; i < N; i++) line(fl[i - 1], fl[i], mut, 2.5);
+        S.map(function (r, n) { return n; }).sort(function (a, b) { return fl[a][2] - fl[b][2]; }).forEach(function (n) {   // far days first
+          var col = S[n].ch >= 0 ? up : dn;
+          if (shape !== 'wall') line(fl[n], tp[n], col, 2);
+          else if (n) { g.globalAlpha = 0.8; g.fillStyle = col; g.beginPath(); g.moveTo(fl[n - 1][0], fl[n - 1][1]); g.lineTo(tp[n - 1][0], tp[n - 1][1]); g.lineTo(tp[n][0], tp[n][1]); g.lineTo(fl[n][0], fl[n][1]); g.closePath(); g.fill(); g.globalAlpha = 1; line(tp[n - 1], tp[n], ink, 1); }
+          g.fillStyle = col; g.beginPath(); g.arc(tp[n][0], tp[n][1], n === hot ? 5 : shape === 'wall' ? 1.6 : 2.6, 0, 7); g.fill(); });
+        pts = tp;
+      }
+      function hover(e) {
+        var b = cv.getBoundingClientRect(), x = e.clientX - b.left, y = e.clientY - b.top, best = 16, h = -1;
+        pts.forEach(function (q, n) { var d = Math.hypot(q[0] - x, q[1] - y); if (d < best) { best = d; h = n; } });
+        if (h !== hot) { hot = h; paint(); }
+        tip.style.display = h < 0 ? 'none' : 'block'; if (h < 0) return;
+        var r = S[h]; tip.innerHTML = fd(r.d) + '<br>close $' + r.c.toFixed(2) + ' (' + pc(r.ch) + ')<br>volume ' + r.v.toFixed(1) + 'M';
+        tip.style.left = Math.max(0, Math.min(b.width - tip.offsetWidth - 4, pts[h][0] + 12)) + 'px'; tip.style.top = Math.max(0, pts[h][1] - tip.offsetHeight - 8) + 'px';
+      }
+      function zoomBy(f) { zoom = Math.max(0.5, Math.min(6, zoom * f)); tip.style.display = 'none'; paint(); }
+      function gap() { var q = Object.keys(ptrs).map(function (i) { return ptrs[i]; }); return q.length === 2 ? Math.hypot(q[0][0] - q[1][0], q[0][1] - q[1][1]) : 0; }
+      cv.addEventListener('pointerdown', function (e) { ptrs[e.pointerId] = [e.clientX, e.clientY]; pinch = gap(); try { cv.setPointerCapture(e.pointerId); } catch (x) {} hover(e); });
+      cv.addEventListener('pointermove', function (e) {
+        var o = ptrs[e.pointerId]; if (!o) { hover(e); return; }
+        ptrs[e.pointerId] = [e.clientX, e.clientY];
+        if (pinch) { var d = gap(); if (d) { zoomBy(d / pinch); pinch = d; } return; }
+        if (e.clientX === o[0] && e.clientY === o[1]) return;
+        tip.style.display = 'none'; hot = -1; az -= (e.clientX - o[0]) * 0.008; el = Math.max(0, Math.min(Math.PI / 2, el + (e.clientY - o[1]) * 0.008)); paint(); });
+      ['pointerup', 'pointercancel'].forEach(function (k) { cv.addEventListener(k, function (e) { delete ptrs[e.pointerId]; pinch = 0; }); });
+      cv.addEventListener('pointerleave', function () { tip.style.display = 'none'; if (hot >= 0) { hot = -1; paint(); } });
+      cv.addEventListener('wheel', function (e) { e.preventDefault(); zoomBy(Math.exp(-e.deltaY * 0.0012)); }, { passive: false });
+      if (window.ResizeObserver) new ResizeObserver(paint).observe(plot); else window.addEventListener('resize', paint);
+      aim(view);
+      return { draw: function (s) { S = s; hot = -1; tip.style.display = 'none'; paint(); }, view: function (v) { aim(v); hot = -1; tip.style.display = 'none'; paint(); }, turn: function (d) { az += d; paint(); } };
+    }
+    // the browser dropped the 3D graphics after the chart was drawn (a driver reset, too many 3D tabs): draw it the plain way
+    plot.addEventListener('webglcontextlost', function (e) { if (loaded && plot.contains(e.target)) setTimeout(function () { if (plot.contains(e.target)) goFlat(); }, 0); }, true);
     function setView(v) {
       view = v; stopSpin(); mark();
+      if (flat) { flat.view(v); return; }
       if (!loaded) return;
       var p0 = plot._fullLayout && plot._fullLayout.scene ? plot._fullLayout.scene.camera.projection.type : 'perspective';
       if (p0 !== CAMS[v].projection.type) { Plotly.purge(plot); draw(); }   // the wall (mesh) needs a fresh scene when the camera type changes
@@ -3923,23 +4016,26 @@ __ISSUES__
     box.querySelectorAll('#pv-views button[data-view]').forEach(function (b) { b.addEventListener('click', function () { setView(b.getAttribute('data-view')); }); });
     box.querySelectorAll('#pv-shape button').forEach(function (b) { b.addEventListener('click', function () {
       shape = b.getAttribute('data-shape'); try { localStorage.setItem('nibii-pv-shape', shape); } catch (e) {} mark();
+      if (flat) { draw(); return; }
       if (loaded) { var c = plot._fullLayout.scene.camera; draw(); Plotly.relayout(plot, { 'scene.camera': c }); } }); });
     var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     function stopSpin() { spinning = false; clearInterval(spinT); $('pv-spin').setAttribute('aria-pressed', 'false'); }
     $('pv-spin').addEventListener('click', function () {
-      if (spinning || !loaded) { stopSpin(); return; }
+      if (spinning || !loaded && !flat) { stopSpin(); return; }
       if (view !== '3d') setView('3d');
       spinning = true; this.setAttribute('aria-pressed', 'true');
+      if (flat) { spinT = setInterval(function () { flat.turn(reduce ? 0.02 : 0.012); }, reduce ? 120 : 40); return; }
       var e = plot._fullLayout.scene.camera.eye, r = Math.sqrt(e.x * e.x + e.y * e.y), a = Math.atan2(e.y, e.x);
       spinT = setInterval(function () { a += reduce ? 0.02 : 0.012; Plotly.relayout(plot, { 'scene.camera.eye': { x: r * Math.cos(a), y: r * Math.sin(a), z: e.z } }); }, reduce ? 120 : 40);
     });
     plot.addEventListener('pointerdown', function () { if (spinning) stopSpin(); });
-    new MutationObserver(function () { if (loaded) { Plotly.purge(plot); draw(); } }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-mtl-theme'] });
+    new MutationObserver(function () { if (flat) draw(); else if (loaded) { Plotly.purge(plot); draw(); } }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-mtl-theme'] });
     mark(); stats(rows());
     function load() {
       if (loaded || load.started) return; load.started = true;
+      if (!hasGL()) { goFlat(); return; }
       var sc = document.createElement('script'); sc.src = 'https://cdn.jsdelivr.net/npm/plotly.js-dist-min@2.35.2/plotly.min.js';
-      sc.onload = function () { loaded = true; wait.hidden = true; draw(); };
+      sc.onload = function () { loaded = true; wait.hidden = true; draw(); if (plot.querySelector('.no-webgl')) goFlat(); };
       sc.onerror = function () { wait.textContent = 'The 3D chart library did not load. Check the connection and reload the page.'; load.started = false; };
       document.head.appendChild(sc);
     }
