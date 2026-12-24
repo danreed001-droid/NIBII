@@ -234,6 +234,22 @@ def test_last3_closes_reads_the_last_three_sessions(tmp_path):
     assert render_scanner.last3_closes(str(tmp_path / 'missing.json')) is None
 
 
+def test_last3_closes_skips_a_day_only_a_few_tickers_have(tmp_path):
+    """Dec 24, 2026: a report update while the market was open brought today's unfinished bar for DBMF alone, and every
+    stock on the holdings card lost its closes (dashes)."""
+    b = lambda c: [c, c, c, c, 1]   # noqa: E731
+    p = tmp_path / 'ohlc.json'
+    p.write_text(json.dumps({'dates': ['2026-12-21', '2026-12-22', '2026-12-23', '2026-12-24'],
+                             't': {'DBMF': [b(32), b(31.98), b(32), b(31.92)], 'MRNA': [b(245), b(249), b(252), None], 'SPY': [b(737), b(729), b(734), None]}}))
+    got = render_scanner.last3_closes(str(p))
+    assert got['d'] == ['2026-12-21', '2026-12-22', '2026-12-23'] and got['c']['MRNA'] == [245, 249, 252] and got['c']['DBMF'] == [32, 31.98, 32]
+
+
+def test_the_chart_file_leaves_out_an_unfinished_day():
+    src = open(os.path.join(os.path.dirname(__file__), '..', 'scripts', 'momentum_scan.py')).read()
+    assert "pc_x = {t_: [b_ for b_ in bs_ if b_[0] <= as_of] for t_, bs_ in pc_x.items()}" in src
+
+
 def test_rotation_explains_the_rebound_rule():
     page = render_scanner.render(SCAN)
     assert 'function reboundNote(RT)' in page and 'reboundNote(RT) + pricebreakNote(RT)' in page and '7. Rebound rule' in page

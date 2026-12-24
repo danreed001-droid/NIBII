@@ -1869,6 +1869,7 @@ def main():
         print(f"  story card data failed: {e}", file=sys.stderr)
     try:   # the "any stock" chart at the bottom of the page: the last ~year of daily bars for every stock fetched (mtl/pickchart.py)
         pc_x = fetch(['DBMF'], start=(date.fromisoformat(as_of) - timedelta(days=400)).isoformat(), adjusted=True, volumes=volumes)   # the plan's managed-futures haven
+        pc_x = {t_: [b_ for b_ in bs_ if b_[0] <= as_of] for t_, bs_ in pc_x.items()}   # a run while the market is open: not today's unfinished bar
         n_pc = pickchart.write(os.path.join(ROOT, 'docs', 'ohlc.json'), dict(bars, **{t_: b_ for t_, b_ in bench.items() if t_ in ('SPY', 'QQQ', 'RSP')},
                                                                               **{t_: b_ for t_, b_ in (asset_bars or {}).items()}, **pc_x), pickchart.load_names(ROOT), volumes=volumes)
         print(f"  wrote docs/ohlc.json: {n_pc} tickers", file=sys.stderr)
