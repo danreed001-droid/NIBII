@@ -228,13 +228,30 @@ def read_main(path):
 
 def futures(doc):
     """The S&P 500 futures move since the last close, as the Daily Market Data Fetch last saved it (documents/live.json,
-    about hourly; scripts/fetch_live.py since_close): {p, base, d, t}, or None. No request of its own."""
+    about hourly; scripts/fetch_live.py since_close): {p, base, d, t}, or None."""
     try:
         e = doc['prices']['equities']['sinceClose']
         out = {'p': float(e['p']), 'base': float(e['base']), 'd': str(e['d']), 't': int(e['t'])}
         return out if out['p'] > 0 and out['base'] > 0 else None
     except (KeyError, TypeError, ValueError):
         return None
+
+
+def fetch_futures():
+    """The same, read now with the hourly fetch's own code (yfinance), so Update now brings the futures too; None on any
+    failure (the stock prices never wait on it)."""
+    try:
+        import fetch_live
+        return futures({'prices': {'equities': {'sinceClose': fetch_live.since_close(fetch_live.fetch_ohlc('ES=F', interval='60m', period='5d'))}}})
+    except Exception as ex:  # noqa: BLE001 - the last saved price stands in
+        print(f'futures: {type(ex).__name__}: {ex}', file=sys.stderr)
+        return None
+
+
+def newest(*futs):
+    """The futures entry with the latest price time, of those there are."""
+    futs = [f for f in futs if f]
+    return max(futs, key=lambda f: f['t']) if futs else None
 
 
 def previous():
@@ -328,10 +345,10 @@ def main():
             print('no source answered (Tiingo and Yahoo): the last prices stay as they are', file=sys.stderr)
             return
         try:
-            fut = futures(json.loads(read_main('documents/live.json') or '{}'))
+            saved = futures(json.loads(read_main('documents/live.json') or '{}'))
         except ValueError:
-            fut = None
-        fut = fut or (prev or {}).get('fut')   # none this time: the last one stays, with its own time
+            saved = None
+        fut = newest(fetch_futures(), saved, futures({'prices': {'equities': {'sinceClose': (prev or {}).get('fut')}}}))   # none new: the last one stays, with its own time
         if fut:
             doc['fut'] = fut
         push(doc)

@@ -52,6 +52,21 @@ def test_futures_come_from_the_saved_hourly_price():
     assert lq.futures({'prices': {'equities': {'price': 1, 'sinceClose': None}}}) is None and lq.futures({}) is None
 
 
+def test_refresh_reads_the_futures_and_falls_back_to_the_saved_price(monkeypatch):
+    """Dec 24, 2026: Update now left the futures at the hourly fetch's price; it now reads them itself."""
+    import fetch_live
+    now = datetime.now(lq.NY)
+    fut = {'p': 7490.0, 'base': 7442.25, 'd': '2026-12-23', 't': 2}
+    monkeypatch.setattr(fetch_live, 'fetch_ohlc', lambda *a, **k: [(now.isoformat(), 1, 1, 1, 1.0)])
+    monkeypatch.setattr(fetch_live, 'since_close', lambda bars: fut)
+    assert lq.fetch_futures() == fut
+    monkeypatch.setattr(fetch_live, 'since_close', lambda bars: None)
+    assert lq.fetch_futures() is None
+    monkeypatch.setattr(fetch_live, 'fetch_ohlc', lambda *a, **k: 1 / 0)
+    assert lq.fetch_futures() is None
+    assert lq.newest(None, dict(fut, t=1), fut) == fut and lq.newest(None, fut, None) == fut and lq.newest(None) is None
+
+
 def test_bad_chart_is_skipped():
     assert lq.entry({'chart': {'result': None}}) is None
 
