@@ -31,6 +31,21 @@ def test_pre_market_trade():
     assert e['day'] == '2026-12-10' and e['closed'] is True and e['ext']['k'] == 'pre' and e['ext']['d'] == '2026-12-11'
 
 
+def test_last_nights_after_hours_trade_stays_after_hours_the_next_morning():
+    """Dec 24, 2026, 7:20 am: Yahoo's period was already Thursday's while its last trades were Wednesday evening's. They
+    were labelled pre-market for Wednesday, which the card can't place, so the extended-hours column vanished."""
+    close = RE - 86400   # Thu Dec 10, 4 pm; the period (RS, RE) is Friday's
+    e = lq.entry(chart(81.78, close, [(close - 60, 81.77), (close + 14340, 81.9)]), now=RS - 7800)
+    assert e['day'] == '2026-12-10' and e['ext'] == {'k': 'post', 'd': '2026-12-10', 'p': 81.9, 't': close + 14340}
+    assert 'ext' not in lq.entry(chart(81.78, close, [(close - 60, 81.77)]), now=RS - 7800)   # no trade after the close
+
+
+def test_tiingos_pre_market_trade_beats_yahoos_from_the_evening_before():
+    ya = {'day': '2026-12-23', 'reg': 1.0, 't': 1, 'closed': True, 'ext': {'k': 'post', 'd': '2026-12-23', 'p': 1.1, 't': 2}}
+    ti = {'day': '2026-12-23', 'reg': 1.0, 't': 1, 'closed': True, 'ext': {'k': 'pre', 'd': '2026-12-24', 'p': 1.2, 't': 3}}
+    assert lq.merge(ti, ya)['ext']['k'] == 'pre'
+
+
 def test_bad_chart_is_skipped():
     assert lq.entry({'chart': {'result': None}}) is None
 
