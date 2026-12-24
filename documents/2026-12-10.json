@@ -568,8 +568,8 @@
        null
       ]
      ],
-     "maturityClose": 7454.75,
-     "ret": 0.06193,
+     "maturityClose": 7463.5,
+     "ret": 0.063177,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -2621,8 +2621,8 @@
        null
       ]
      ],
-     "maturityClose": 105.984375,
-     "ret": -0.007172,
+     "maturityClose": 105.875,
+     "ret": -0.008197,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5231,8 +5231,8 @@
        false
       ]
      ],
-     "maturityClose": 3669.89990234375,
-     "ret": -5.5e-05,
+     "maturityClose": 3652.39990234375,
+     "ret": -0.004823,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7262,7 +7262,7 @@
       [
        "bull",
        "The computed weekly read (structure.weekly): weekly UPTREND - last labeled swings: HL 98.56 (2026-08-17), HL 98.6 (2026-09-08), HH 102.95 (2026-10-12), HL 101.1 (2026-11-02). The sequence points up over this horizon. Close 105.61 is +2.63% vs the 50-day and +5.11% vs the 200-day; RSI 72.71.",
-       true
+       false
       ],
       [
        "neu",
@@ -7287,7 +7287,7 @@
       [
        "bull",
        "The Fed hiked 25bp to 4.00-4.25% on Wednesday 9 December (12-0) with a dot plot showing two more hikes in 2027 (federalreserve.gov; news log 2026-12-10-3). After November CPI on S, futures priced about an 80% chance of another hike in January (Vista); Polymarket's January-hike odds rose to 71% from 67% (Tokenpost). Supportive over two weeks.",
-       true
+       false
       ],
       [
        "neu",
@@ -7322,11 +7322,11 @@
       [
        "bull",
        "Weekly structure is uptrend - last labeled swings: HL/HL/HH/HL.",
-       true
+       false
       ]
      ],
-     "maturityClose": 106.34500122070312,
-     "ret": 0.00696,
+     "maturityClose": 106.14600372314453,
+     "ret": 0.005075,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -9454,8 +9454,8 @@
        null
       ]
      ],
-     "maturityClose": 2715.199951171875,
-     "ret": 0.026968,
+     "maturityClose": 2715.89990234375,
+     "ret": 0.027232,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11469,8 +11469,8 @@
        null
       ]
      ],
-     "maturityClose": 28185.25,
-     "ret": 0.09296,
+     "maturityClose": 28223.5,
+     "ret": 0.094443,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
