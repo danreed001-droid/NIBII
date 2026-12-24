@@ -40,6 +40,15 @@ jobs:
         with:
           ref: main
           fetch-depth: 1
+      # yfinance, for the S&P 500 futures line only (since Dec 24, 2026); without it the hourly fetch's saved price shows
+      - uses: actions/setup-python@v6
+        continue-on-error: true
+        with:
+          python-version: '3.13'
+          cache: pip
+      - run: python3 -m pip install -q -r requirements.txt
+        continue-on-error: true
+        timeout-minutes: 1
       - name: Price what you hold and push live.json
         run: |
           git config user.name "github-actions[bot]"
