@@ -8,7 +8,8 @@
 
 Every top-level step of the page's script runs through a guard (render_scanner.py, since Nov 28, 2026): a step that
 throws is noted at the top of the page and in window.__scannerErrors instead of blanking every section after it. This
-check reads that list and any uncaught page error, and exits 1 when either has anything. Network requests other than
+check reads that list and any uncaught page error, then opens every tab at phone width and looks for a layout wider
+than the screen, cut-off tab names, a squeezed crowding table and a blank 3D chart, and exits 1 when any has anything. Network requests other than
 the page's own files are blocked, so it runs offline; failures to fetch those files don't count.
 
 Needs `pip install playwright` and `python -m playwright install chromium` (the Verify and Top 5 Strongest workflows
@@ -23,6 +24,28 @@ import tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGE = os.path.join(ROOT, 'docs', 'scanner.html')
 IGNORE = re.compile(r'Failed to load resource|Fetch API cannot load|net::ERR_|file://', re.I)
+# Each tab at phone width (since Dec 24, 2026, after two breaks no script error showed: the crowding table squeezed into
+# a strip by another section's styles, and the 3D chart an empty box with the browser's 3D graphics off).
+LAYOUT = """async () => {
+  const out = [], wait = ms => new Promise(r => setTimeout(r, ms)), bar = document.getElementById('tabbar');
+  if (!bar || bar.hidden) return out;
+  for (const b of bar.querySelectorAll('button[data-tab]')) {
+    b.click(); await wait(150);
+    const over = document.documentElement.scrollWidth - innerWidth;
+    if (over > 2) out.push(b.textContent + ' tab is ' + over + 'px wider than the screen');
+    if (b.scrollWidth - b.clientWidth > 1) out.push('tab name cut off: ' + b.textContent);
+    const cr = document.getElementById('crowding'), cb = cr && cr.querySelector('.cw-bar');
+    if (cb && !cr.closest('.tab-off') && cb.offsetWidth < cr.offsetWidth * 0.35) out.push('the crowding table is squeezed');
+    const pv = document.getElementById('pv');
+    if (pv && !pv.hidden && !pv.closest('.tab-off')) {
+      pv.scrollIntoView(); await wait(600);
+      const c = pv.querySelector('#pv-plot canvas'), g = c && c.getContext('2d');
+      const px = g && c.width && c.height ? g.getImageData(0, 0, c.width, c.height).data : [];
+      if (!px.some(v => v)) out.push('the 3D price-volume chart is blank without 3D graphics');
+    }
+  }
+  return out;
+}"""
 SECTIONS = ('plan-holdings', 'holdings', 'trades', 'heat', 'dheat', 'story', 'myrecord')
 
 
@@ -68,7 +91,8 @@ def check(paths):
     out = {}
     with sync_playwright() as pw:
         exe = os.environ.get('CHROMIUM_PATH')   # a browser already on the machine (else Playwright's own)
-        browser = pw.chromium.launch(executable_path=exe) if exe else pw.chromium.launch()
+        args = ['--disable-3d-apis']   # the page must also work in a browser with its 3D graphics off
+        browser = pw.chromium.launch(executable_path=exe, args=args) if exe else pw.chromium.launch(args=args)
         for path in paths:
             page = browser.new_page(viewport={'width': 420, 'height': 900})
             probs = []
@@ -81,6 +105,7 @@ def check(paths):
             probs += ['section: ' + x for x in (page.evaluate('window.__scannerErrors || []') or [])]
             if page.evaluate('window.__scannerErrors === undefined'):
                 probs.append('the page script never started (no error list)')
+            probs += ['layout: ' + x for x in page.evaluate(LAYOUT)]
             out[path] = probs
             page.close()
         browser.close()
