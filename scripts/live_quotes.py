@@ -26,12 +26,13 @@ import subprocess
 import sys
 import time
 import urllib.request
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 from mtl.calendar_nyse import is_trading_day, next_trading_day, previous_trading_day  # noqa: E402
+from mtl.early_close import close_hour  # noqa: E402
 
 NY = ZoneInfo('America/New_York')
 TIINGO = 'https://api.tiingo.com/iex/?tickers={t}&token={key}'
@@ -88,11 +89,12 @@ def tiingo_entries(data, now=None):
                 continue
             at = datetime.fromisoformat(ts.replace('Z', '+00:00')).astimezone(NY)
             mins, d = at.hour * 60 + at.minute, at.date()
-            close_at = datetime(d.year, d.month, d.day, 16, 0, tzinfo=NY).timestamp()
+            shut = close_hour(d) * 60   # 4 pm, or 1 pm on an early-close day
+            close_at = datetime(d.year, d.month, d.day, shut // 60, 0, tzinfo=NY).timestamp()
             if mins < 570:   # before the open: the last regular price is the previous close
                 c, day, closed = q.get('prevClose'), previous_trading_day(d).isoformat(), True
             else:
-                day, closed = d.isoformat(), mins >= 960 or now >= close_at
+                day, closed = d.isoformat(), mins >= shut or now >= close_at
             if not (isinstance(c, (int, float)) and c > 0):
                 continue
             e = {'day': day, 'reg': round(float(c), 4), 't': int(at.timestamp()), 'closed': closed, 'src': 'tiingo'}
@@ -100,7 +102,7 @@ def tiingo_entries(data, now=None):
             if ls and isinstance(lp, (int, float)) and lp > 0:
                 la = datetime.fromisoformat(ls.replace('Z', '+00:00')).astimezone(NY)
                 lm = la.hour * 60 + la.minute
-                if (lm < 570 or lm >= 960) and la.date() == d:
+                if (lm < 570 or lm >= shut) and la.date() == d:
                     e['ext'] = {'k': 'pre' if lm < 570 else 'post', 'd': la.date().isoformat(), 'p': round(float(lp), 4), 't': int(la.timestamp())}
             out[t] = e
         except (KeyError, TypeError, ValueError):
@@ -129,6 +131,8 @@ def merge(ti, ya, night=None):
     if not ti and not ya:
         return None
     e = dict(ti or ya)
+    if ti and ya and ya['closed'] and ya['day'] == ti['day'] and close_hour(date.fromisoformat(ti['day'])) == 13:
+        e = dict(ya)   # an early close: Tiingo's price for the day keeps moving with the after-hours trades until 4 pm
     e.pop('ext', None)
     x, xt = (ya or {}).get('ext'), (ti or {}).get('ext')
     if not x or (xt and xt['d'] > x['d']):   # Yahoo has none, or still shows an earlier session's

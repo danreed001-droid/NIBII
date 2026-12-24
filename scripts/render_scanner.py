@@ -1774,12 +1774,14 @@ __ISSUES__
       var g = Date.parse(d + 'T00:00:00Z') + (mins + 300) * 60000;
       return g - (nyMin(g) - mins) * 60000;
     }
-    function phase() {   // 'pre' 4:00-9:30, 'reg' 9:30-16:00, 'post' 16:00-20:00 New York time on a weekday, 'night' 20:00-4:00 before one, else 'off'
-      var n = Date.now(), m = nyMin(n), w = new Date(nyDate(n) + 'T12:00:00Z').getUTCDay();
-      if (m >= 1200) return w <= 4 ? 'night' : 'off';   // Sunday to Thursday evening
-      if (m < 240) return w >= 1 && w <= 5 ? 'night' : 'off';
-      if (w === 0 || w === 6) return 'off';
-      return m < 570 ? 'pre' : m < 960 ? 'reg' : 'post';
+    var CAL = D.mktCal || {}, OFF = CAL.off || [], EARLY = CAL.early || [];   // weekdays without trading and 1 pm closes (mtl/early_close.py)
+    function tdg(d) { var w = new Date(d + 'T12:00:00Z').getUTCDay(); return w > 0 && w < 6 && OFF.indexOf(d) < 0; }
+    function phase() {   // 'pre' 4:00-9:30, 'reg' 9:30-16:00 (13:00 on an early close), 'post' to 20:00 New York time on a trading day, 'night' 20:00-4:00 before one, else 'off'
+      var n = Date.now(), m = nyMin(n), d = nyDate(n);
+      if (m >= 1200) return tdg(new Date(Date.parse(d + 'T12:00:00Z') + 86400000).toISOString().slice(0, 10)) ? 'night' : 'off';   // the evening before a trading day
+      if (m < 240) return tdg(d) ? 'night' : 'off';
+      if (!tdg(d)) return 'off';
+      return m < 570 ? 'pre' : m < (EARLY.indexOf(d) >= 0 ? 780 : 960) ? 'reg' : 'post';
     }
     function closes(t) {   // {date: regular close} from the nightly data, plus today's (live price or close) from live.json
       var o = {}, c = L3 && L3.c[t];
@@ -1849,7 +1851,7 @@ __ISSUES__
         h += '<div class="mine-tot' + (boxes.length === 3 ? ' three' : boxes.length >= 4 ? ' four' : '') + '">' + boxes.map(function (b) { return '<div><span>' + esc(b[0]) + '</span><b>' + pc(b[1]) + '</b></div>'; }).join('') + '</div>';
         if (dayNote) h += '<p class="mine-key">' + dayNote + '</p>';
         h += fut;
-        if (ph === 'pre' && (!xk || xk.k !== 'pre')) h += '<p class="mine-key"><b>No pre-market prices for this morning yet.</b> ' + (xk && xk.k === 'post' ? '“After” is last night’s move' + (xAt ? ', last trade ' + xAt : '') + '.' : xk ? '“Night” is the overnight move' + (xAt ? ', last trade ' + xAt : '') + '.' : 'These are the last closes.') + '</p>';
+        if (ph === 'pre' && (!xk || xk.k !== 'pre')) h += '<p class="mine-key"><b>No pre-market prices for this morning yet.</b> ' + (xk && xk.k === 'post' ? '“After” is ' + (Date.parse(today) - Date.parse(xk.d) < 129600000 ? 'last night’s' : fmtDate(xk.d, { weekday: 'long' }) + '’s after-hours') + ' move' + (xAt ? ', last trade ' + xAt : '') + '.' : xk ? '“Night” is the overnight move' + (xAt ? ', last trade ' + xAt : '') + '.' : 'These are the last closes.') + '</p>';
         else if (xk && early(xk) && rows.concat(cmp).some(function (r) { return r.old; })) h += '<p class="mine-key">* No trade yet this session: its last price from before.</p>';
         var cols = [['today', cur ? (cur === today ? 'Today' : fmtDate(cur, md)) : 'Today'], ['prior', prev ? fmtDate(prev, md) : 'Before']];
         if (xk) cols.splice(early(xk) ? 0 : 1, 0, ['ext', xk.k === 'night' ? 'Night' : xk.k === 'pre' ? 'Pre' : 'After']);
@@ -6613,6 +6615,10 @@ def render(scan, growth=None):
     scan = with_track_record(scan)
     if 'last3' not in scan:
         scan = dict(scan, last3=last3_closes())
+    if 'mktCal' not in scan and scan.get('asOf'):
+        sys.path.insert(0, ROOT)
+        from mtl.early_close import page_calendar   # holidays and 1 pm closes, for the holdings card's clock
+        scan = dict(scan, mktCal=page_calendar(scan['asOf']))
     # Escape "</" so a company name can never close the <script> block early.
     page = PAGE.replace('__GROWTH__', growth_html() if growth is None else growth).replace('__OVLIB__', overlay_lib(), 1)
     page = page.replace('__PLANCHART__', plan_chart_html(scan), 1)

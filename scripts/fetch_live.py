@@ -21,18 +21,12 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from mtl.calendar_nyse import is_trading_day
+from mtl.early_close import close_hour
 from mtl.fetch import TICKERS, fetch_closes, fetch_ohlc
 from mtl.live_read import latest_read
 
 
 NY = ZoneInfo('America/New_York')
-
-
-def close_hour(d):
-    """The hour (New York time) US stocks close on trading day d: 16, or 13 on the early-close days (Christmas Eve,
-    July 3 and the day after Thanksgiving)."""
-    friday_after = d.month == 11 and d.weekday() == 4 and 23 <= d.day <= 29
-    return 13 if (d.month, d.day) in ((12, 24), (7, 3)) or friday_after else 16
 
 
 def since_close(bars, now=None):
