@@ -91,6 +91,11 @@ def test_page_has_the_3d_price_volume_chart():
     assert 'id="pv"' in page and 'plotly.js-dist-min@2.35.2' in page and 'D.pv3d' in page
 
 
+def test_3d_chart_draws_without_the_browsers_3d_graphics():
+    page = render_scanner.render(SCAN, growth='')
+    assert 'if (!hasGL()) { goFlat(); return; }' in page and "addEventListener('webglcontextlost'" in page
+
+
 def test_rotation_explains_the_whipsaw_switch():
     page = render_scanner.render(SCAN)
     assert 'function whipNote(RT)' in page and 'Whipsaw switch' in page
