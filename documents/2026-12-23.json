@@ -356,8 +356,8 @@
        null
       ]
      ],
-     "maturityClose": 7494.5,
-     "ret": 0.006176,
+     "maturityClose": 7494.25,
+     "ret": 0.006142,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5074,8 +5074,8 @@
        null
       ]
      ],
-     "maturityClose": 3649.300048828125,
-     "ret": 0.005234,
+     "maturityClose": 3646.699951171875,
+     "ret": 0.004518,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7090,8 +7090,8 @@
        null
       ]
      ],
-     "maturityClose": 106.10199737548828,
-     "ret": -0.002351,
+     "maturityClose": 106.06400299072266,
+     "ret": -0.002708,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -9230,8 +9230,8 @@
        null
       ]
      ],
-     "maturityClose": 2724.699951171875,
-     "ret": 0.004313,
+     "maturityClose": 2719.5,
+     "ret": 0.002396,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11227,7 +11227,7 @@
       [
        "bull",
        "The computed hourly read (structure.hourly) is CHOPPY - last labeled swings: LH 27936.25 (2026-12-22 18:00); HL 27585.00 (2026-12-22 21:00); LH 27875.25 (2026-12-23 02:00); HL 27701.00 (2026-12-23 09:00). Close 28155.00 vs 50-day 27789.91 and 200-day 28410.01, RSI 57.31 (engine, S). The state is choppy, so category 13 is neutral, but the last labeled lows are both higher lows and the close sits well above the last lower high and the 50-day; mildly bullish for one session.",
-       true
+       false
       ],
       [
        "neu",
@@ -11237,7 +11237,7 @@
       [
        "bull",
        "The VXN closed 21.07 on S, from 22.70 on 21 December (engine ^VXN); no source ranks it. A fall of more than a point and a half alongside the VIX's 9.6% drop confirms the rebound; mildly bullish for one session.",
-       true
+       false
       ],
       [
        "neu",
@@ -11267,7 +11267,7 @@
       [
        "bull",
        "Chips rebounded on S: Nvidia +4.36%, Broadcom +2.75%, AMD +2.52%, the PHLX Semiconductor index +1.7% after Tuesday's -4.6%, Anthropic +10.92% (Saint James; TheStreet Pro). The chip export bill is still unsigned: the President told the Wall Street Journal it would likely cause a 'large-scale trade war, and worse' (news log 2026-12-23-2), and his sign-or-veto deadline is 1 January (Saint James). At about 3:50pm ET, ten minutes before the close, the Treasury Secretary and the Trade Representative announced a six-month extension of the US-China trade truce, to 10 July 2027 from 10 January (TheStreet Pro; Saint James, S). The index's largest group recovered most of Tuesday's loss, and the truce extension came too late in the session to be fully traded; bullish for one session.",
-       true
+       false
       ],
       [
        "neu",
@@ -11290,8 +11290,8 @@
        null
       ]
      ],
-     "maturityClose": 28377.25,
-     "ret": 0.007894,
+     "maturityClose": 28272.5,
+     "ret": 0.004173,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
