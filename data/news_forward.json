@@ -1,6 +1,6 @@
 {
  "about": "News forward test: fixed guesses about what follows each day's news, written before the next open and scored afterwards (mtl/news_forward.py). Information only.",
- "updated": "2026-12-23T23:08:32+00:00",
+ "updated": "2026-12-24T03:35:50+00:00",
  "version": 1,
  "started": "2026-10-31",
  "minN": 20,
@@ -1922,7 +1922,9 @@
    "asset": "QQQ",
    "h": 2,
    "call": 1,
-   "at": "2026-12-21T23:00:28+00:00"
+   "at": "2026-12-21T23:00:28+00:00",
+   "res": -0.00108,
+   "hit": false
   },
   {
    "d": "2026-12-22",
@@ -1930,7 +1932,9 @@
    "asset": "TLT",
    "h": 1,
    "call": 1,
-   "at": "2026-12-23T00:08:44+00:00"
+   "at": "2026-12-23T00:08:44+00:00",
+   "res": 0.00013,
+   "hit": true
   },
   {
    "d": "2026-12-22",
@@ -1938,7 +1942,9 @@
    "asset": "GLD",
    "h": 1,
    "call": 1,
-   "at": "2026-12-23T00:08:44+00:00"
+   "at": "2026-12-23T00:08:44+00:00",
+   "res": 0.00494,
+   "hit": true
   },
   {
    "d": "2026-12-22",
@@ -1946,7 +1952,9 @@
    "asset": "SPY",
    "h": 1,
    "call": -1,
-   "at": "2026-12-23T00:08:44+00:00"
+   "at": "2026-12-23T00:08:44+00:00",
+   "res": 0.00788,
+   "hit": false
   },
   {
    "d": "2026-12-22",
@@ -2350,11 +2358,11 @@
     "asset": "TLT",
     "h": 1,
     "calls": 34,
-    "n": 32,
-    "hits": 20,
-    "rate": 0.625,
-    "p": 0.2153,
-    "avg": 0.00249,
+    "n": 33,
+    "hits": 21,
+    "rate": 0.636,
+    "p": 0.1628,
+    "avg": 0.00242,
     "verdict": "no edge so far"
    },
    {
@@ -2363,11 +2371,11 @@
     "asset": "GLD",
     "h": 1,
     "calls": 34,
-    "n": 32,
-    "hits": 22,
-    "rate": 0.688,
-    "p": 0.0501,
-    "avg": 0.00478,
+    "n": 33,
+    "hits": 23,
+    "rate": 0.697,
+    "p": 0.0351,
+    "avg": 0.00479,
     "verdict": "no edge so far"
    },
    {
@@ -2376,11 +2384,11 @@
     "asset": "SPY",
     "h": 1,
     "calls": 34,
-    "n": 32,
+    "n": 33,
     "hits": 15,
-    "rate": 0.469,
-    "p": 0.8601,
-    "avg": -0.002,
+    "rate": 0.455,
+    "p": 0.7283,
+    "avg": -0.00218,
     "verdict": "no edge so far"
    },
    {
@@ -2389,11 +2397,11 @@
     "asset": "QQQ",
     "h": 2,
     "calls": 34,
-    "n": 31,
+    "n": 32,
     "hits": 16,
-    "rate": 0.516,
+    "rate": 0.5,
     "p": 1.0,
-    "avg": -0.00293,
+    "avg": -0.00287,
     "verdict": "no edge so far"
    },
    {
