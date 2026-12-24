@@ -47,10 +47,9 @@ def test_tiingos_pre_market_trade_beats_yahoos_from_the_evening_before():
 
 
 def test_futures_come_from_the_saved_hourly_price():
-    doc = {'fetchedAt': '2026-12-24T14:14:01Z', 'prices': {'equities': {'ticker': 'ES=F', 'price': 7460.25, 'asOf': '2026-12-24', 'prev': 7441.5}}}
-    assert lq.futures(doc) == {'p': 7460.25, 'prev': 7441.5, 'd': '2026-12-24', 't': 1798121641}
-    del doc['prices']['equities']['prev']   # a file from before the previous close was saved
-    assert lq.futures(doc) is None and lq.futures({}) is None and lq.futures({'fetchedAt': None, 'prices': {'equities': {'price': None, 'prev': 1}}}) is None
+    fut = {'p': 7443.25, 'base': 7442.25, 'd': '2026-12-23', 't': 1798073190}
+    assert lq.futures({'prices': {'equities': {'price': 1, 'sinceClose': fut}}}) == fut
+    assert lq.futures({'prices': {'equities': {'price': 1, 'sinceClose': None}}}) is None and lq.futures({}) is None
 
 
 def test_bad_chart_is_skipped():

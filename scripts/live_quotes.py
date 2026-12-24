@@ -227,14 +227,13 @@ def read_main(path):
 
 
 def futures(doc):
-    """The S&P 500 futures price the Daily Market Data Fetch last saved (documents/live.json, about hourly):
-    {p, prev: the close before it, d: its session, t: when it was read}, or None. No request of its own."""
+    """The S&P 500 futures move since the last close, as the Daily Market Data Fetch last saved it (documents/live.json,
+    about hourly; scripts/fetch_live.py since_close): {p, base, d, t}, or None. No request of its own."""
     try:
-        e = doc['prices']['equities']
-        p, prev = float(e['price']), float(e['prev'])
-        t = datetime.fromisoformat(doc['fetchedAt'].replace('Z', '+00:00')).timestamp()
-        return {'p': round(p, 2), 'prev': round(prev, 2), 'd': str(e['asOf']), 't': int(t)} if p > 0 and prev > 0 else None
-    except (KeyError, TypeError, ValueError, AttributeError):
+        e = doc['prices']['equities']['sinceClose']
+        out = {'p': float(e['p']), 'base': float(e['base']), 'd': str(e['d']), 't': int(e['t'])}
+        return out if out['p'] > 0 and out['base'] > 0 else None
+    except (KeyError, TypeError, ValueError):
         return None
 
 
