@@ -1826,7 +1826,15 @@ __ISSUES__
       var st = qAt ? '<span class="dot"></span>' + (liveNow ? 'Live as of ' : 'Checked ') + fmtDate(nyDate(qAt * 1000), { weekday: 'short' }) + ' ' + new Date(qAt * 1000).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })
         : cur ? 'Closing prices through ' + fmtDate(cur, wd) : '';
       var h = '<div class="mine-h"><b>Your holdings now: ' + esc(label) + '</b><span class="mine-st">' + st + '</span></div>';
-      if (!rows.length) h += '<p class="mine-key">In cash: nothing moves with the market.</p>';
+      // S&P 500 futures, always (owner's ask, Dec 24, 2026): the last price the hourly fetch saved, measured from the stock market's
+      // last close before it, with its own time; the day is named when it isn't today, and a price over 90 minutes old says so
+      var fut = '';
+      if (FU) {
+        var fd = nyDate(FU.t * 1000), fold = Date.now() / 1000 - FU.t > 5400;
+        fut = '<p class="mine-key mine-fut">S&amp;P 500 futures: <b>' + pc(FU.p / FU.base - 1) + '</b> since ' + (FU.d === today ? 'today’s' : fmtDate(FU.d, { weekday: 'short' }) + '’s') + ' close<br><small>' + (fold ? 'Last price we have: ' : 'As of ') +
+          (fd === today ? '' : fmtDate(fd, wd) + ', ') + new Date(FU.t * 1000).toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' }).toLowerCase() + '</small></p>';
+      } else if (qAt) fut = '<p class="mine-key mine-fut">S&amp;P 500 futures: no price saved yet</p>';
+      if (!rows.length) h += '<p class="mine-key">In cash: nothing moves with the market.</p>' + fut;
       else {
         var boxes = [[curL, tot('today')], [prev ? fmtDate(prev, wd) : 'Day before', tot('prior')]];
         if (xk) boxes.splice(early(xk) ? 0 : 1, 0, [xL, tot('ext')]);
@@ -1840,9 +1848,7 @@ __ISSUES__
         }
         h += '<div class="mine-tot' + (boxes.length === 3 ? ' three' : boxes.length >= 4 ? ' four' : '') + '">' + boxes.map(function (b) { return '<div><span>' + esc(b[0]) + '</span><b>' + pc(b[1]) + '</b></div>'; }).join('') + '</div>';
         if (dayNote) h += '<p class="mine-key">' + dayNote + '</p>';
-        // S&P 500 futures (saved about hourly by the daily fetch): only a price under 90 minutes old, measured from the
-        // last close the card shows
-        if (FU && ph !== 'reg' && FU.d === cur && Date.now() / 1000 - FU.t < 5400) h += '<p class="mine-key">S&amp;P 500 futures: <b>' + pc(FU.p / FU.base - 1) + '</b> since the ' + (FU.d === today ? '' : fmtDate(FU.d, { weekday: 'short' }) + ' ') + 'close, at ' + new Date(FU.t * 1000).toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' }).toLowerCase() + '.</p>';
+        h += fut;
         if (ph === 'pre' && (!xk || xk.k !== 'pre')) h += '<p class="mine-key"><b>No pre-market prices for this morning yet.</b> ' + (xk && xk.k === 'post' ? '“After” is last night’s move' + (xAt ? ', last trade ' + xAt : '') + '.' : xk ? '“Night” is the overnight move' + (xAt ? ', last trade ' + xAt : '') + '.' : 'These are the last closes.') + '</p>';
         else if (xk && early(xk) && rows.concat(cmp).some(function (r) { return r.old; })) h += '<p class="mine-key">* No trade yet this session: its last price from before.</p>';
         var cols = [['today', cur ? (cur === today ? 'Today' : fmtDate(cur, md)) : 'Today'], ['prior', prev ? fmtDate(prev, md) : 'Before']];

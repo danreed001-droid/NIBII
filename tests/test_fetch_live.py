@@ -37,7 +37,13 @@ def test_early_close_and_the_weekend():
     assert [fl.close_hour(d) for d in (date(2026, 11, 27), date(2026, 11, 20), date(2026, 12, 23))] == [13, 16, 16]
 
 
-def test_old_or_missing_bars_give_no_line():
-    assert fl.since_close(WED, at(24, 7, 20)) is None   # Dec 24, 2026: Yahoo had nothing after midnight
+def test_an_old_price_is_kept_with_its_own_time():
+    x = fl.since_close(WED, at(24, 7, 20))   # Dec 24, 2026: Yahoo had nothing after midnight
+    assert x['p'] == 7443.25 and x['t'] == int(at(23, 20, 0).timestamp())
+    y = fl.since_close(WED + [bar(24, 12, 7480.0), bar(24, 13, 7482.0)], at(26, 12, 0))   # the weekend after an early close
+    assert y['p'] == 7482.0 and y['t'] == int(at(24, 13, 15).timestamp())
+
+
+def test_missing_bars_give_no_line():
     assert fl.since_close([bar(23, 14, 1.0), bar(23, 19, 2.0)], at(23, 19, 10)) is None   # no closing bar
     assert fl.since_close([], at(24, 7, 20)) is None and fl.since_close(None) is None
