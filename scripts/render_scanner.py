@@ -1752,7 +1752,7 @@ __ISSUES__
     // live prices: live.json on the `live` branch, written by .github/workflows/live-quotes.yml (Tiingo, Yahoo for the
     // pre-market and after hours). The job runs only when this page asks: on opening and every 5 minutes while it stays
     // open, if the prices are stale, with the GitHub token saved in this browser (the same one the calls sync uses)
-    var L3 = D.last3, P = {}, X = {}, qAt = 0, hold = null, label = '', updating = false, askErr = 0, tokOk = false, BUY = null, SOLD = null, MVD = '', MVT = '', SOLDT = '';   // BUY / SOLD: the move's buy and sale prices; MVD its date
+    var L3 = D.last3, P = {}, X = {}, FU = null, qAt = 0, hold = null, label = '', updating = false, askErr = 0, tokOk = false, BUY = null, SOLD = null, MVD = '', MVT = '', SOLDT = '';   // BUY / SOLD: the move's buy and sale prices; MVD its date
     var LIVE = 'https://raw.githubusercontent.com/danreed001-droid/NIBII/live/live.json', GHA = 'https://api.github.com/repos/danreed001-droid/NIBII/';
     var TK = 'nibii-gh-token', DK = 'nibii-live-asked';
     function tok() { try { return localStorage.getItem(TK) || ''; } catch (e) { return ''; } }
@@ -1840,6 +1840,8 @@ __ISSUES__
         }
         h += '<div class="mine-tot' + (boxes.length === 3 ? ' three' : boxes.length >= 4 ? ' four' : '') + '">' + boxes.map(function (b) { return '<div><span>' + esc(b[0]) + '</span><b>' + pc(b[1]) + '</b></div>'; }).join('') + '</div>';
         if (dayNote) h += '<p class="mine-key">' + dayNote + '</p>';
+        // S&P 500 futures (saved about hourly by the daily fetch): only a price under 90 minutes old from the session after the last close
+        if (FU && ph !== 'reg' && FU.d > cur && Date.now() / 1000 - FU.t < 5400) h += '<p class="mine-key">S&amp;P 500 futures: <b>' + pc(FU.p / FU.prev - 1) + '</b> vs their last close, at ' + new Date(FU.t * 1000).toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' }).toLowerCase() + '.</p>';
         if (ph === 'pre' && (!xk || xk.k !== 'pre')) h += '<p class="mine-key"><b>No pre-market prices for this morning yet.</b> ' + (xk && xk.k === 'post' ? '“After” is last night’s move' + (xAt ? ', last trade ' + xAt : '') + '.' : xk ? '“Night” is the overnight move' + (xAt ? ', last trade ' + xAt : '') + '.' : 'These are the last closes.') + '</p>';
         else if (xk && early(xk) && rows.concat(cmp).some(function (r) { return r.old; })) h += '<p class="mine-key">* No trade yet this session: its last price from before.</p>';
         var cols = [['today', cur ? (cur === today ? 'Today' : fmtDate(cur, md)) : 'Today'], ['prior', prev ? fmtDate(prev, md) : 'Before']];
@@ -1878,6 +1880,7 @@ __ISSUES__
         P[t] = {}; P[t][e.day] = { p: e.reg, live: !e.closed };
         if (e.ext && e.ext.p > 0) X[t] = { k: e.ext.k, d: e.ext.d, p: e.ext.p, t: +e.ext.t || 0 };
       });
+      FU = j.fut && j.fut.p > 0 && j.fut.prev > 0 ? j.fut : null;
       qAt = at;
       return true;
     }

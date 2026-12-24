@@ -226,6 +226,18 @@ def read_main(path):
     return open(p).read() if os.path.exists(p) else ''
 
 
+def futures(doc):
+    """The S&P 500 futures price the Daily Market Data Fetch last saved (documents/live.json, about hourly):
+    {p, prev: the close before it, d: its session, t: when it was read}, or None. No request of its own."""
+    try:
+        e = doc['prices']['equities']
+        p, prev = float(e['price']), float(e['prev'])
+        t = datetime.fromisoformat(doc['fetchedAt'].replace('Z', '+00:00')).timestamp()
+        return {'p': round(p, 2), 'prev': round(prev, 2), 'd': str(e['asOf']), 't': int(t)} if p > 0 and prev > 0 else None
+    except (KeyError, TypeError, ValueError, AttributeError):
+        return None
+
+
 def previous():
     """The live.json the `live` branch holds now, if any (a ticker Yahoo misses this time keeps its last entry)."""
     try:
@@ -315,6 +327,12 @@ def main():
         if not doc['fresh']:
             print('no source answered (Tiingo and Yahoo): the last prices stay as they are', file=sys.stderr)
             return
+        try:
+            fut = futures(json.loads(read_main('documents/live.json') or '{}'))
+        except ValueError:
+            fut = None
+        if fut:
+            doc['fut'] = fut
         push(doc)
         print(f"pushed {len(doc['q'])} tickers", file=sys.stderr)
         return
