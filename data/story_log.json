@@ -2303,6 +2303,93 @@
     "Fri Dec 25: market closed (Christmas)"
    ],
    "by": "script"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "Stocks edge up 0.8%",
+   "tape": [
+    {
+     "t": "SPY",
+     "n": "S&P 500",
+     "pct": 0.0079,
+     "close": 740.23
+    },
+    {
+     "t": "QQQ",
+     "n": "Nasdaq-100",
+     "pct": 0.0053
+    },
+    {
+     "t": "RSP",
+     "n": "Equal-weight S&P",
+     "pct": 0.0083
+    }
+   ],
+   "facts": [
+    "SPY is 4.7% under its 1-year high (Tue Oct 6, 2026).",
+    "443 of 503 S&P 500 stocks rose."
+   ],
+   "up": [
+    {
+     "t": "GNRC",
+     "n": "Generac",
+     "pct": 0.0641
+    },
+    {
+     "t": "TPR",
+     "n": "Tapestry, Inc.",
+     "pct": 0.0579
+    },
+    {
+     "t": "LVS",
+     "n": "Las Vegas Sands",
+     "pct": 0.0398
+    }
+   ],
+   "down": [
+    {
+     "t": "TER",
+     "n": "Teradyne",
+     "pct": -0.0267
+    },
+    {
+     "t": "CIEN",
+     "n": "Ciena",
+     "pct": -0.0256
+    },
+    {
+     "t": "MRVL",
+     "n": "Marvell Technology",
+     "pct": -0.0241
+    }
+   ],
+   "headlines": [
+    {
+     "src": "Reuters",
+     "t": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5"
+    },
+    {
+     "src": "WSJ",
+     "t": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON2NkNDFmVDB3c0Jxa2pQWW0yVWhSYkZhQ1BKUGsxOTJIRG8xanpWOERxSXpocGxlOHpZQTJJOUI0NzhWVmp6d2E5NnJVTHBQMEhfNWoyaF9EZGtyMzh6ZExKMEpiR0owLWhfQ3N2aHF6ODNHMDh3RklnZ2RzRmNna1h3ZVRmZGc1S05ualZ0c05SNU1acFF1WW5wV2x0V3NESldwX3lzWkFtZjhiRUMtS3JZNGdub0tMRnhaSg?oc=5"
+    },
+    {
+     "src": "Bloomberg.com",
+     "t": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0tadHhLQ1Vfd05ibnRLNlVJam0yZFB0MW5qRHpIdHVzbkd6LU84bktWWklTZUN5aFM1VzQ3cnJ0ME0yVXJ1bTF1SHBINFpGVmNlckVJLTFodlcwMFRWMDdHcWZEdzFSMVI4STdoUmY1YUlsWVpFdURpN0ZuMEtlUUl3bW5XMnBkYWczWFRqVGUtRXJIV3hjdDZTeFBQRVJza3NBS21TLWFNRkRyZURTSFl1NzU?oc=5"
+    },
+    {
+     "src": "CNBC",
+     "t": "Our top 10 things to watch in the stock market Thursday",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR2VsUWJaQUltSVJobzJjNktMWGJBSmNqTXlidWt6VkNwZGlRTGpDMk1QVC1nUHlMUzVTY1daN2h2WkQwYzBJNzVUemhIel9pazc5VzZsZjhacUx5TmJyMVhUZkVmM0pseDFVdjg5RElDa3IxdXVzSnFPd0NZTGZOU1pQb0FmN2lOMGJDMUZPSzFWbzR1SS1KdG1CUzhBR1UzM1JkdGs1YkF4QQ?oc=5"
+    }
+   ],
+   "coming": [
+    "Fri Dec 25: market closed (Christmas)",
+    "Fri Jan 1: market closed (New Year's Day)"
+   ],
+   "by": "script"
   }
  ],
  "about": "Today's story on the scanner page (docs/scanner.html), built each weekday evening by scripts/story_build.py from the scanner's prices (docs/ohlc.json), the saved news headlines (data/headlines_log.json) and the exchange and Fed calendars - no AI writing. Oldest first, the last 60 sessions. Information only: never part of the plan."
