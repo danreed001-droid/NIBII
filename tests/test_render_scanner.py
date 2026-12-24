@@ -565,11 +565,11 @@ def test_holdings_card_says_how_old_its_extended_hours_prices_are():
     assert 'No pre-market prices for this morning yet.' in page and '* No trade yet this session' in page
 
 
-def test_holdings_card_shows_futures_only_when_fresh():
-    """Dec 24, 2026: the S&P 500 futures line shows outside market hours, with its time, and only for a price under 90
-    minutes old measured from the last close the card shows, evening and morning alike."""
+def test_holdings_card_always_shows_futures_with_their_time():
+    """Dec 24, 2026 (owner's ask): the S&P 500 futures line always shows, market open or not; an old price says so."""
     page = render_scanner.PAGE
-    assert "FU && ph !== 'reg' && FU.d === cur && Date.now() / 1000 - FU.t < 5400" in page and 'S&amp;P 500 futures: ' in page
+    assert 'S&amp;P 500 futures: ' in page and "fold ? 'Last price we have: ' : 'As of '" in page
+    assert 'S&amp;P 500 futures: no price saved yet' in page and "nothing moves with the market.</p>' + fut;" in page
 
 
 def test_record_log_shows_only_the_latest_move():

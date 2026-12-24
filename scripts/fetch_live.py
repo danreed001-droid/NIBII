@@ -37,11 +37,11 @@ def close_hour(d):
 
 def since_close(bars, now=None):
     """The futures move since the last stock-market close, from hourly bars [(iso start, o, h, l, c)]:
-    {p: latest price, base: its price at that close, d: that day, t: when p was read}, or None when the latest bar is
-    old (Yahoo is late, or the futures aren't trading) or the closing bar is missing."""
+    {p: latest price, base: its price at that close, d: that day, t: the time p is from}, or None when the closing bar
+    is missing. An old price is kept (weekends, holidays, Yahoo running late): the card shows its time."""
     now = now or datetime.now(timezone.utc)
     rows = [(datetime.fromisoformat(b[0]).astimezone(NY), b[4]) for b in bars or []]
-    if not rows or now - rows[-1][0] > timedelta(minutes=100):
+    if not rows:
         return None
     last, p = rows[-1]
     d = last.date()
@@ -50,8 +50,8 @@ def since_close(bars, now=None):
             close = datetime(d.year, d.month, d.day, close_hour(d), tzinfo=NY)
             if close <= last:
                 base = [c for s, c in rows if s == close - timedelta(hours=1)]
-                return dict(p=round(p, 2), base=round(base[-1], 2), d=d.isoformat(),
-                            t=int(min(now, last + timedelta(hours=1)).timestamp())) if base else None
+                end = close + timedelta(minutes=15) if last == close and close.hour == 13 else last + timedelta(hours=1)   # futures stop at 1:15 pm on early closes
+                return dict(p=round(p, 2), base=round(base[-1], 2), d=d.isoformat(), t=int(min(now, end).timestamp())) if base else None
         d -= timedelta(days=1)
     return None
 

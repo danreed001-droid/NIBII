@@ -322,7 +322,8 @@ def main():
         if os.environ.get('EVENT') in ('schedule', 'workflow_run') and not in_hours():
             print('scheduled run outside its hours (5 am - 8 pm on a trading day, 9 pm and 1 am overnight): nothing to do', file=sys.stderr)
             return
-        doc = snapshot(held_tickers(*inputs()), previous())
+        prev = previous()
+        doc = snapshot(held_tickers(*inputs()), prev)
         if not doc['fresh']:
             print('no source answered (Tiingo and Yahoo): the last prices stay as they are', file=sys.stderr)
             return
@@ -330,6 +331,7 @@ def main():
             fut = futures(json.loads(read_main('documents/live.json') or '{}'))
         except ValueError:
             fut = None
+        fut = fut or (prev or {}).get('fut')   # none this time: the last one stays, with its own time
         if fut:
             doc['fut'] = fut
         push(doc)
