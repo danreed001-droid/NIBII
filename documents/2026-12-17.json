@@ -479,8 +479,8 @@
        null
       ]
      ],
-     "maturityClose": 7463.5,
-     "ret": 0.032546,
+     "maturityClose": 7494.5,
+     "ret": 0.036835,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -2539,8 +2539,8 @@
        null
       ]
      ],
-     "maturityClose": 105.875,
-     "ret": -0.003236,
+     "maturityClose": 105.921875,
+     "ret": -0.002795,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5112,7 +5112,7 @@
       [
        "bear",
        "The computed weekly read (structure.weekly): weekly DOWNTREND - last labeled swings: LL 3955.4 (2026-06-29); LH 4755 (2026-08-24); LH 4157.7 (2026-11-09); LL 3425.2 (2026-11-23). Close 3722.4 vs 50-day 3902.85 and 200-day 4318.48, RSI 46.05 (engine, dated S). Lower highs at 4755 and 4157.7 and a lower low at 3425.2 in the week of 23 November; the close is below both long averages; bearish over five sessions (category 13 carries the same read at weight 3).",
-       false
+       true
       ],
       [
        "neu",
@@ -5137,7 +5137,7 @@
       [
        "bear",
        "No Fed speaker remarks dated S were found. The Fed Up Report (S) cites Reuters that 'markets expect the Fed to raise rates again in January'; CME FedWatch was at 82.7% for a 25bp January hike on 16 December (Closing Look, carried; no S reading obtained). S's data leaned hawkish on prices and jobs: initial claims 181,000 vs 195,000 expected, matching their lowest since 1969, with the four-week average at 187,000 (news log 2026-12-17-2, Fed Up Report); November import prices +0.8% vs -0.4% expected (Swingfolio, Fed Up Report). The 2-year rose 10bp to 4.81% (Avalon). The Fed hiked to 4.00-4.25% on 9 December (news log 2026-12-10-3); BofA's survey has 59% expecting the hiking cycle to end in Q1 2027 (Hedgeweek, 16 December). Bearish over five sessions.",
-       false
+       true
       ],
       [
        "bull",
@@ -5172,11 +5172,11 @@
       [
        "bear",
        "Weekly structure is downtrend - last labeled swings: LL/LH/LH/LL.",
-       false
+       true
       ]
      ],
-     "maturityClose": 3652.39990234375,
-     "ret": -0.018805,
+     "maturityClose": 3649.300048828125,
+     "ret": -0.019638,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7228,8 +7228,8 @@
        false
       ]
      ],
-     "maturityClose": 106.14600372314453,
-     "ret": 0.001699,
+     "maturityClose": 106.10199737548828,
+     "ret": 0.001283,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -9359,8 +9359,8 @@
        null
       ]
      ],
-     "maturityClose": 2715.89990234375,
-     "ret": 0.012678,
+     "maturityClose": 2724.699951171875,
+     "ret": 0.015959,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11403,8 +11403,8 @@
        null
       ]
      ],
-     "maturityClose": 28223.5,
-     "ret": 0.028328,
+     "maturityClose": 28377.25,
+     "ret": 0.03393,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
