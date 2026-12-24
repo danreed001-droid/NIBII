@@ -66,7 +66,10 @@ def entry(chart, now=None):
         last = next(((t, c) for t, c in zip(reversed(ts), reversed(cl)) if isinstance(c, (int, float)) and c > 0), None)
         if last and rs and re_:
             t, c = last
-            k = 'pre' if t < rs else 'post' if t >= re_ else None
+            if ny_date(t) < ny_date(rs):   # overnight Yahoo's period is already the next session's while its trades are still the last one's
+                k = 'post' if ny_date(t) == ny_date(rt) and t > rt else None
+            else:
+                k = 'pre' if t < rs else 'post' if t >= re_ else None
             if k:
                 out['ext'] = {'k': k, 'd': ny_date(t), 'p': round(float(c), 4), 't': int(t)}
         return out
@@ -120,13 +123,16 @@ def fetch_tiingo(tickers):
 
 
 def merge(ti, ya, night=None):
-    """Tiingo's day price, else Yahoo's; Yahoo's extended-hours price (every exchange), else Tiingo's IEX one; and
+    """Tiingo's day price, else Yahoo's; Yahoo's extended-hours price (every exchange), else Tiingo's IEX one (also when
+    Yahoo's is still from an earlier session); and
     Nasdaq's overnight trade when it is the latest."""
     if not ti and not ya:
         return None
     e = dict(ti or ya)
     e.pop('ext', None)
-    x = (ya or {}).get('ext') or (ti or {}).get('ext')
+    x, xt = (ya or {}).get('ext'), (ti or {}).get('ext')
+    if not x or (xt and xt['d'] > x['d']):   # Yahoo has none, or still shows an earlier session's
+        x = xt
     if night and (not x or night['t'] > x['t']):
         x = night
     if x:
