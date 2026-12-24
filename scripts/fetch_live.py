@@ -40,7 +40,7 @@ def main():
         rows = fetch_closes(ticker, period="5d")
         if rows:
             as_of, price = rows[-1]
-            prices[key] = dict(ticker=ticker, price=price, asOf=as_of)
+            prices[key] = dict(ticker=ticker, price=price, asOf=as_of, prev=rows[-2][1] if len(rows) > 1 else None)
         else:
             prices[key] = dict(ticker=ticker, price=None, asOf=None)
         reads[key] = fetch_read(ticker)
