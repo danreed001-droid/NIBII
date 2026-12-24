@@ -71,6 +71,7 @@ body { background: var(--bg); color: var(--ink); margin: 0; font: 15px/1.55 "Spa
 .tabbar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 50; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; max-width: 620px;
   padding: 10px 0; margin: 0 0 6px; background: var(--bg); border-bottom: 1px solid var(--hairline); }
 .tabbar button { font: inherit; font-size: .84rem; padding: 8px 2px; border: 1px solid var(--hairline); border-radius: 10px; background: var(--surface); color: var(--ink-2); cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 520px) { .tabbar { gap: 5px; } .tabbar button { font-size: .75rem; padding: 9px 1px; } }
 .tabbar button.on { background: var(--accent); border-color: transparent; color: var(--bg); font-weight: 600; }
 .wrap > .tab-off { height: 0 !important; min-height: 0 !important; margin-top: 0 !important; margin-bottom: 0 !important; padding-top: 0 !important; padding-bottom: 0 !important;
   border-top-width: 0 !important; border-bottom-width: 0 !important; overflow: hidden !important; visibility: hidden !important; pointer-events: none; }
@@ -88,6 +89,7 @@ a { color: var(--accent); }
 .nav a:hover { color: var(--gold); }
 .nav .bt { color: var(--gold); font-weight: 600; }
 .nav-r { display: flex; align-items: center; gap: 14px; }
+@media (max-width: 520px) { .nav-r { gap: 6px 12px; flex-wrap: wrap; font-size: 0.76rem; } .nav-r .bt { white-space: nowrap; } }
 .nav .add { border: 1px solid var(--gold); border-radius: 999px; padding: 1px 9px; }
 .eyebrow { font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); font-weight: 600; margin: 16px 0 6px; }
 .top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
@@ -133,7 +135,7 @@ h1 { font-size: 2.4rem; font-weight: 600; }
 .evr .evr-o { color: var(--ink-2); font-size: 0.82rem; margin: 4px 0 0 calc(3.6em + 8px); line-height: 1.5; }
 .evr .evr-o b { font-weight: 600; color: var(--ink); } .evr .evr-o b.pos { color: var(--pos); } .evr .evr-o b.neg { color: var(--neg); }
 .evr .evr-note { border-top: 1px solid var(--hairline); padding-top: 8px; }
-@media (max-width: 520px) { .evr .evr-o { margin-left: 0; } }
+@media (max-width: 520px) { .evr .evr-o { margin-left: 0; } .evr .evr-h { flex-wrap: wrap; justify-content: space-between; } .evr .evr-h .evr-t { order: 3; flex: 1 0 100%; } }
 __DOMCSS__
 .issues-card ul { margin: 6px 0 0; padding-left: 0; list-style: none; }
 .issues-card li { padding: 7px 0; border-top: 1px solid var(--hairline); font-size: 0.84rem; line-height: 1.45; }
@@ -429,7 +431,9 @@ tbody tr:last-child td { border-bottom: 0; }
 .alloc td:nth-child(2) { width: 86px; } .alloc td:nth-child(3) { width: 72px; }
 .alloc td:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .alloc tr.borrow td:first-child { white-space: normal; }
+@media (max-width: 520px) { .alloc td:first-child { white-space: normal; line-height: 1.7; } }
 .alloc td { padding: 7px 4px; border-bottom: 1px solid var(--hairline); }
+.alloc td.r .muted { display: block; font-size: 0.74rem; }   /* the share under the dollars: side by side they ran into the shares column */
 .alloc td.r { text-align: right; font-family: ui-monospace, monospace; font-variant-numeric: tabular-nums; }
 .alloc tr.sum td { font-weight: 600; border-bottom: 0; }
 .alloc tr.borrow td { color: var(--muted); }
@@ -780,7 +784,7 @@ __WORLD__
 
   <i class="tabmark" data-tab="market"></i>
 __OVLIB__
-  <p class="section-label"><span id="heat-title">Top 15</span>, week by week <span class="hint" id="heat-hint"></span></p>
+  <p class="section-label"><span><span id="heat-title">Top 15</span>, week by week</span> <span class="hint" id="heat-hint"></span></p>
   <div class="heatbar" id="heat-bar">
     <span class="seg" role="group" aria-label="Show in each cell">
       <button type="button" id="heat-rank" data-v="rank" aria-pressed="true">Week rank</button>
@@ -799,7 +803,7 @@ __OVLIB__
   <div class="udtrend" id="heat-trend" aria-label="Share of stocks up over time"></div>
   <p class="heatnote" id="heat-note">Hover or tap a cell for details. On a phone, swipe the table sideways.</p>
 
-  <p class="section-label"><span id="dheat-title">Top 30 + large caps</span>, day by day <span class="hint" id="dheat-hint"></span></p>
+  <p class="section-label"><span><span id="dheat-title">Top 30 + large caps</span>, day by day</span> <span class="hint" id="dheat-hint"></span></p>
   <div class="heatbar" id="dheat-bar">
     <span class="seg" role="group" aria-label="Show in each cell">
       <button type="button" id="dheat-rank" data-v="rank" aria-pressed="true">Day rank</button>
@@ -4231,7 +4235,7 @@ IGNITION_CSS = """<style>
 #watch p { margin: 0 0 8px; }
 #watch .tablebox { margin-bottom: 12px; }
 #watch td .sub { max-width: 240px; }
-#watch td.w, #watch th.w { white-space: normal; text-align: left; }
+#watch td.w, #watch th.w { white-space: normal; text-align: left; min-width: 120px; }
 #watch details { background: var(--surface); border: 1px solid var(--hairline); border-radius: 12px; padding: 0 16px; margin-bottom: 10px; }
 #watch summary { cursor: pointer; padding: 12px 0; font-weight: 600; color: var(--ink); }
 #watch details[open] summary { border-bottom: 1px solid var(--hairline); margin-bottom: 10px; }
@@ -4691,7 +4695,9 @@ def fitness_html(fit=None):
             f'<tr><td class="l w"><b>Good doublers</b><span class="msub">a month on average: doubled over a year and kept at least half the gain over the next 6 months</span></td><td class="num"><b>{r.get("good", "–")}</b></td><td class="l m">{good:g} or more: the full plan; fewer: a simple 12-month pick (thin markets read 0.1–1.7)</td></tr>'
             f'<tr><td class="l w"><b>Spikiness</b><span class="msub">share of a doubler\'s gain made on its 5 biggest days</span></td><td class="num"><b>{p0(r.get("spike"))}</b></td><td class="l m">shown for context; the Russell 2000 reads about 65%</td></tr>'
             f'<tr><td class="l w"><b>Last {fit.get("win", 7)} years</b><span class="msub">a year: the full plan\'s backtest</span></td><td class="num"><b>{pc(r.get("plan"))}</b></td><td class="l m">shown, not used: the simple 12-month pick {pc(r.get("pick"))}, the S&amp;P 500 {pc(r.get("index"))}</td></tr>')
-    return ('<div class="card" style="margin-bottom:14px"><p class="chart-title">Market fitness <span class="hint">yearly review · information only</span></p>'
+    return ('<style>.fit td.w { white-space: normal; } .fit .msub { display: block; font-weight: 400; font-size: 0.74rem; color: var(--muted); margin-top: 3px; } '
+            '@media (max-width: 640px) { .fit tr { display: grid; grid-template-columns: 1fr auto; border-bottom: 1px solid var(--hairline); padding: 8px 0; } .fit tr:last-child { border-bottom: 0; } .fit td { border: 0; padding: 2px 10px; white-space: normal; } .fit td.m { grid-column: 1 / -1; font-size: 0.76rem; } }</style>'
+            '<div class="card fit" style="margin-bottom:14px"><p class="chart-title">Market fitness <span class="hint">yearly review · information only</span></p>'
             f'<p class="chart-sub">Review of {_e(fit.get("review", ""))}, from the {fit.get("win", 7)} years before it, on the real S&amp;P 500 member lists. {status}</p>'
             '<div class="tablebox"><table><tbody>' + rows + '</tbody></table></div>'
             f'<p class="note">The rule, from the doublers alone: if more than {p0(gate)} of the stocks that doubled gave back half their gain within 6 months, the index; '
@@ -4725,7 +4731,7 @@ def wallst_html(ws=None):
     return ('<style>#wallst table td.m { min-width: 260px; max-width: 420px; white-space: normal; font-size: 0.78rem; color: var(--ink-2); }'
             ' #wallst td.w { min-width: 170px; white-space: normal; } #wallst ul { margin: 10px 0 0; padding-left: 20px; font-size: 0.84rem; color: var(--ink-2); }'
             ' #wallst li { margin-bottom: 6px; } #wallst .tablebox { margin-bottom: 12px; } #wallst .msub { display: none; }'
-            ' @media (max-width: 640px) { #wallst .msub { display: block; font-weight: 400; font-size: 0.74rem; color: var(--muted); margin-top: 3px; max-width: 230px; } }</style>'
+            ' @media (max-width: 640px) { #wallst td.w { min-width: 120px; } #wallst td.num { white-space: normal; font-size: 0.76rem; } #wallst th { white-space: normal; } #wallst td, #wallst th { padding-left: 7px; padding-right: 7px; } #wallst .msub { display: block; font-weight: 400; font-size: 0.74rem; color: var(--muted); margin-top: 3px; max-width: 230px; } }</style>'
             '<section id="wallst"><p class="section-label">Wall Street tests <span class="hint">the standard checks a fund manager would run on the '
             f'default plan · {_e(ws.get("period"))} backtest, before tax unless noted · run {_e(ws.get("asOf"))}</span></p>'
             '<div class="tablebox"><table><thead><tr><th class="l">Measure</th><th>Plan</th><th class="hide-sm">Previous plan</th><th>SPY</th>'
@@ -5419,25 +5425,25 @@ def _wr_date(d):
 
 CROSSWATCH_PATH = os.path.join(ROOT, 'data', 'cross_watch.json')
 CROSSWATCH_CSS = '''<style>
-.cw { padding: 14px 16px; } .cw .cw-head { margin: 0 0 6px; line-height: 1.5; }
-.cw .cw-item { border-top: 1px solid var(--hairline); padding: 12px 0 4px; margin-top: 10px; }
-.cw .cw-item h4 { margin: 0 0 6px; font-size: .95rem; } .cw .cw-item h4 small { color: var(--muted); font-weight: 500; }
-.cw .cw-tag { display: inline-block; font-size: .72rem; font-weight: 600; padding: 2px 9px; border-radius: 999px; margin-left: 6px; vertical-align: 1px; }
-.cw .cw-tag.wait { background: rgba(37, 125, 224, .14); color: var(--accent); } .cw .cw-tag.buy { background: rgba(63, 191, 95, .16); color: var(--pos); }
-.cw .cw-item ul { margin: 6px 0 8px 18px; padding: 0; font-size: .85rem; } .cw .cw-item li { margin: 3px 0; line-height: 1.45; }
-.cw .cw-chart { overflow-x: auto; direction: rtl; } .cw svg { direction: ltr; display: block; width: 100%; min-width: 520px; height: auto; max-width: 720px; } .cw svg text { font-size: 11px; fill: var(--muted); }
-.cw .cw-key { color: var(--muted); font-size: .74rem; margin: 2px 0 0; }
-.cw details { margin-top: 10px; font-size: .82rem; } .cw summary { cursor: pointer; font-weight: 600; color: var(--accent); padding: 6px 0; }
-.cw table { width: 100%; border-collapse: collapse; font-size: .8rem; } .cw th { text-align: left; color: var(--muted); font-weight: 600; font-size: .72rem; border-bottom: 1px solid var(--hairline); padding: 4px; }
-.cw td { border-bottom: 1px solid var(--hairline); padding: 5px 4px; vertical-align: top; } .cw td small { display: block; color: var(--muted); font-size: .72rem; }
-.cw td, .cw th { text-align: left; white-space: normal; text-transform: none; letter-spacing: 0; }
+#crosswatch .cw { padding: 14px 16px; } #crosswatch .cw .cw-head { margin: 0 0 6px; line-height: 1.5; }
+#crosswatch .cw .cw-item { border-top: 1px solid var(--hairline); padding: 12px 0 4px; margin-top: 10px; }
+#crosswatch .cw .cw-item h4 { margin: 0 0 6px; font-size: .95rem; } #crosswatch .cw .cw-item h4 small { color: var(--muted); font-weight: 500; }
+#crosswatch .cw .cw-tag { display: inline-block; font-size: .72rem; font-weight: 600; padding: 2px 9px; border-radius: 999px; margin-left: 6px; vertical-align: 1px; }
+#crosswatch .cw .cw-tag.wait { background: rgba(37, 125, 224, .14); color: var(--accent); } #crosswatch .cw .cw-tag.buy { background: rgba(63, 191, 95, .16); color: var(--pos); }
+#crosswatch .cw .cw-item ul { margin: 6px 0 8px 18px; padding: 0; font-size: .85rem; } #crosswatch .cw .cw-item li { margin: 3px 0; line-height: 1.45; }
+#crosswatch .cw .cw-chart { overflow-x: auto; direction: rtl; } #crosswatch .cw svg { direction: ltr; display: block; width: 100%; min-width: 520px; height: auto; max-width: 720px; } #crosswatch .cw svg text { font-size: 11px; fill: var(--muted); }
+#crosswatch .cw .cw-key { color: var(--muted); font-size: .74rem; margin: 2px 0 0; }
+#crosswatch .cw details { margin-top: 10px; font-size: .82rem; } #crosswatch .cw summary { cursor: pointer; font-weight: 600; color: var(--accent); padding: 6px 0; }
+#crosswatch .cw table { width: 100%; border-collapse: collapse; font-size: .8rem; } #crosswatch .cw th { text-align: left; color: var(--muted); font-weight: 600; font-size: .72rem; border-bottom: 1px solid var(--hairline); padding: 4px; }
+#crosswatch .cw td { border-bottom: 1px solid var(--hairline); padding: 5px 4px; vertical-align: top; } #crosswatch .cw td small { display: block; color: var(--muted); font-size: .72rem; }
+#crosswatch .cw td, #crosswatch .cw th { text-align: left; white-space: normal; text-transform: none; letter-spacing: 0; }
 @media (max-width: 560px) {
-  .cw table, .cw tbody { display: block; } .cw thead { display: none; }
-  .cw tr { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px 10px; padding: 8px 0; border-bottom: 1px solid var(--hairline); }
-  .cw td { border: 0; padding: 0; } .cw td:first-child, .cw td:nth-child(3) { grid-column: 1 / -1; }
-  .cw td[data-l]::before { content: attr(data-l); display: block; color: var(--muted); font-size: .68rem; }
+  #crosswatch .cw table, #crosswatch .cw tbody { display: block; } #crosswatch .cw thead { display: none; }
+  #crosswatch .cw tr { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px 10px; padding: 8px 0; border-bottom: 1px solid var(--hairline); }
+  #crosswatch .cw td { border: 0; padding: 0; } #crosswatch .cw td:first-child, #crosswatch .cw td:nth-child(3) { grid-column: 1 / -1; }
+  #crosswatch .cw td[data-l]::before { content: attr(data-l); display: block; color: var(--muted); font-size: .68rem; }
 }
-.cw .cw-note { color: var(--muted); font-size: .78rem; line-height: 1.45; margin: 10px 0 0; }
+#crosswatch .cw .cw-note { color: var(--muted); font-size: .78rem; line-height: 1.45; margin: 10px 0 0; }
 </style>'''
 
 

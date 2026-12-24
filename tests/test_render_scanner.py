@@ -2,6 +2,7 @@
 import importlib.util
 import json
 import os
+import re
 
 spec = importlib.util.spec_from_file_location(
     'render_scanner', os.path.join(os.path.dirname(__file__), '..', 'scripts', 'render_scanner.py'))
@@ -618,3 +619,10 @@ def test_the_stock_list_line_is_gone_and_the_record_reads_its_own_block():
     assert "var Y = D.plan && D.plan.record;" in page and 'id="myrecord"' in page
     assert "var SER = [['You (actual)', C, 'var(--s-boost)']]" in page and '<p class="chart-title">Your record</p>' in page
     assert '<option value="plan">' not in page and 'id="y2-mv-plan"' in page
+
+
+def test_cross_watch_styles_stay_in_their_own_section():
+    """The crowding table is also class "cw": unscoped, these styles squeezed it into a narrow strip on phones."""
+    css = re.sub(r'/\*.*?\*/|</?style>|@media[^{]*\{', '', render_scanner.CROSSWATCH_CSS, flags=re.S)
+    for sel in re.findall(r'([^{}]+)\{', css):
+        assert all(s.strip().startswith('#crosswatch ') for s in sel.split(',')), sel
