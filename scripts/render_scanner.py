@@ -6594,10 +6594,14 @@ def last3_closes(path=None):
     try:
         with open(path) as f:
             j = json.load(f)
-        ds = j['dates'][-3:]
+        ok = lambda b: isinstance(b, list) and len(b) > 3 and isinstance(b[3], (int, float)) and b[3] > 0   # noqa: E731
+        n = len(j['dates'])
+        # a day only a few tickers have (a run while the market is open, a day a source skips) is not a session to compare with
+        days = [i for i in range(max(0, n - 10), n) if 2 * sum(1 for bs in j['t'].values() if i < len(bs) and ok(bs[i])) >= len(j['t'])][-3:]
+        ds = [j['dates'][i] for i in days]
         out = {}
         for t, bars in j['t'].items():
-            cs = [(b[3] if isinstance(b, list) and len(b) > 3 else None) for b in bars[-3:]]
+            cs = [(bars[i][3] if i < len(bars) and ok(bars[i]) else None) for i in days]
             if len(cs) == 3 and all(isinstance(c, (int, float)) and c > 0 for c in cs):
                 out[t] = cs
         return {'d': ds, 'c': out} if len(ds) == 3 and out else None
