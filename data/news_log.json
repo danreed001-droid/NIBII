@@ -7977,5 +7977,65 @@
       "time": "Pre-market",
       "vsExp": "n/a"
     }
+  },
+  {
+    "id": "2026-12-24-1-us-china-truce-extended-six-months",
+    "data": {
+      "addedAt": "2026-12-24",
+      "category": "Policy",
+      "date": "2026-12-24",
+      "day": "Thu",
+      "direction": "Bullish",
+      "event": "The US and China agreed to extend their trade truce by six months, to July 10, 2027 instead of January 10. The Trump administration announced it late Wednesday and China's commerce ministry confirmed it Thursday. China keeps its rare earth export controls paused in exchange for lower US tariffs. The chip export bill is still unsigned; Trump told the Wall Street Journal it \"could drive these stocks down very substantially\". US markets close at 1:00 PM ET today and are shut Friday.",
+      "impact": "High",
+      "numbers": "ES +0.3%, NQ +0.3%, Dow futures +147pts (+0.3%) (~8:50 ET); Russell 2000 futures +0.23% (~6:25 ET); Wed close S&P +0.8% to 7,378.44, Nasdaq Comp +1.1%, Dow above 50,000; pre-market MP -5.4%, USAR -8.9%, NioCorp -4.1%, Critical Metals -3.8%; Taiex +2.1%, Nikkei +0.7%, Kospi +0.44%; Stoxx 600 +0.22%",
+      "order": 1,
+      "reaction": "Futures add to Wednesday's rally; rare earth miners give back Wednesday's jump; Taiwan leads Asia higher",
+      "region": "US/China",
+      "source": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+      "tickers": "SPY, S&P, QQQ, Nasdaq, IWM, Russell, MP, USAR",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-24-2-10y-flat-5-03pct-oil-slips-gold-up",
+    "data": {
+      "addedAt": "2026-12-24",
+      "category": "Market",
+      "date": "2026-12-24",
+      "day": "Thu",
+      "direction": "Neutral",
+      "event": "Treasury yields were little changed in thin holiday trade, with the 10Y holding just above 5% a day after the hotter PCE inflation report. Oil slipped for a second session after Trump said there was no immediate plan for new action against Iran. Gold rose. The only US data today is Freddie Mac's mortgage rate survey at noon ET.",
+      "impact": "Low",
+      "numbers": "US 10Y 5.028% (unchanged), 2Y 4.864%, 30Y 5.424%; WTI Feb $81.13 (-0.32%), Brent Mar $88.33 (-0.23%), gold Feb $3,660.30 (+0.68%) at ~6:25 ET; 30-year mortgage rate prior 7.15%; bitcoin ~$48,385 (+2.6%)",
+      "order": 2,
+      "reaction": "Yields flat, crude slightly lower, gold higher",
+      "region": "Global",
+      "source": "https://thecompanychronicle.com/story/before-the-bell-december-24-2026",
+      "tickers": "TLT, 10Y, yield, Treasury, USO, WTI, Brent, GLD, gold",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-24-3-ares-to-buy-xplr-imperial-backs-40-bid",
+    "data": {
+      "addedAt": "2026-12-24",
+      "category": "Deals",
+      "date": "2026-12-24",
+      "day": "Thu",
+      "direction": "Bullish",
+      "event": "Ares Management agreed to buy XPLR Infrastructure for $11 per unit, and XPLR nearly doubled before the open. In London, Imperial Brands' board signalled it would back a £40-a-share cash proposal from Altria and Japan Tobacco; the deadline for a firm bid moved to January 15.",
+      "impact": "Low",
+      "numbers": "XPLR +94% pre-market, $11/unit; Imperial Brands +5% in London, £40/share proposal; total deal values n/a",
+      "order": 3,
+      "reaction": "XPLR jumps toward the offer price; Imperial Brands rises in London",
+      "region": "US/UK",
+      "source": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+      "tickers": "XPLR, ARES, MO, IMB",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
   }
 ]
