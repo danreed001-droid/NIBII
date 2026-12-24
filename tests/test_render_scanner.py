@@ -567,9 +567,9 @@ def test_holdings_card_says_how_old_its_extended_hours_prices_are():
 
 def test_holdings_card_shows_futures_only_when_fresh():
     """Dec 24, 2026: the S&P 500 futures line shows outside market hours, with its time, and only for a price under 90
-    minutes old from the session after the last close (Yahoo's futures price was a day old that morning)."""
+    minutes old measured from the last close the card shows, evening and morning alike."""
     page = render_scanner.PAGE
-    assert "FU && ph !== 'reg' && FU.d > cur && Date.now() / 1000 - FU.t < 5400" in page and 'S&amp;P 500 futures: ' in page
+    assert "FU && ph !== 'reg' && FU.d === cur && Date.now() / 1000 - FU.t < 5400" in page and 'S&amp;P 500 futures: ' in page
 
 
 def test_record_log_shows_only_the_latest_move():
