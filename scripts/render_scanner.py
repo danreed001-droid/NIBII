@@ -1806,7 +1806,7 @@ __ISSUES__
           if (ref) { r.ext = x.p / ref.p - 1; r.xpx = x.p; }
         } else if (xk && early(xk) && ds.length) {   // no trade yet this session: its latest price (after hours, else the close) vs the last close
           var lc = o[ds[ds.length - 1]], lp = x && x.k === 'post' && x.d === ds[ds.length - 1] ? x.p : lc && lc.p;
-          if (lc && lp) { r.ext = lp / lc.p - 1; r.xpx = lp; }
+          if (lc && lp) { r.ext = lp / lc.p - 1; r.xpx = lp; r.old = 1; }
         }
         var now_ = r.xpx || r.px;   // its latest price: an extended-hours trade, else today's (or the last close)
         r.buy = BUY && BUY[t] > 0 && now_ ? now_ / BUY[t] - 1 : null;
@@ -1819,7 +1819,11 @@ __ISSUES__
       var today = nyDate(Date.now()), ph = phase(), liveNow = cur === today && ph === 'reg' && rows.some(function (r) { var o = closes(r.t)[cur]; return o && o.live; });
       var curL = !cur ? 'Latest close' : cur === today ? (liveNow ? 'Today · live' : 'Today') : fmtDate(cur, wd) + (ph === 'pre' ? ' close' : ' (last close)');
       var xL = xk ? (xk.k === 'night' ? 'Overnight' : (xk.k === 'pre' ? 'Pre-market' : 'After hours') + (xk.d === today ? '' : ' ' + fmtDate(xk.d, { weekday: 'short' }))) : '';
-      var st = qAt ? '<span class="dot"></span>' + (liveNow ? 'Live' : 'Prices') + ' as of ' + fmtDate(nyDate(qAt * 1000), { weekday: 'short' }) + ' ' + new Date(qAt * 1000).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })
+      // the time of the newest extended-hours trade shown: the check can be minutes old and the trade from the evening before
+      var xt = 0; if (xk) ts.forEach(function (t) { var x = X[t]; if (x && x.k === xk.k && x.d === xk.d && x.t > xt) xt = x.t; });
+      var xAt = xt ? new Date(xt * 1000).toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' }).toLowerCase() : '';
+      if (xL && xAt) xL += ', ' + xAt;
+      var st = qAt ? '<span class="dot"></span>' + (liveNow ? 'Live as of ' : 'Checked ') + fmtDate(nyDate(qAt * 1000), { weekday: 'short' }) + ' ' + new Date(qAt * 1000).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })
         : cur ? 'Closing prices through ' + fmtDate(cur, wd) : '';
       var h = '<div class="mine-h"><b>Your holdings now: ' + esc(label) + '</b><span class="mine-st">' + st + '</span></div>';
       if (!rows.length) h += '<p class="mine-key">In cash: nothing moves with the market.</p>';
@@ -1836,12 +1840,14 @@ __ISSUES__
         }
         h += '<div class="mine-tot' + (boxes.length === 3 ? ' three' : boxes.length >= 4 ? ' four' : '') + '">' + boxes.map(function (b) { return '<div><span>' + esc(b[0]) + '</span><b>' + pc(b[1]) + '</b></div>'; }).join('') + '</div>';
         if (dayNote) h += '<p class="mine-key">' + dayNote + '</p>';
+        if (ph === 'pre' && (!xk || xk.k !== 'pre')) h += '<p class="mine-key"><b>No pre-market prices for this morning yet.</b> ' + (xk && xk.k === 'post' ? '“After” is last night’s move' + (xAt ? ', last trade ' + xAt : '') + '.' : xk ? '“Night” is the overnight move' + (xAt ? ', last trade ' + xAt : '') + '.' : 'These are the last closes.') + '</p>';
+        else if (xk && early(xk) && rows.concat(cmp).some(function (r) { return r.old; })) h += '<p class="mine-key">* No trade yet this session: its last price from before.</p>';
         var cols = [['today', cur ? (cur === today ? 'Today' : fmtDate(cur, md)) : 'Today'], ['prior', prev ? fmtDate(prev, md) : 'Before']];
         if (xk) cols.splice(early(xk) ? 0 : 1, 0, ['ext', xk.k === 'night' ? 'Night' : xk.k === 'pre' ? 'Pre' : 'After']);
         if (BUY) cols.push(['buy', 'Since buy']);
         h += '<div class="mine-tw"><table><thead><tr><th>Holding</th><th>Share</th><th class="px">Price</th>' + cols.map(function (c) { return '<th>' + esc(c[1]) + '</th>'; }).join('') + '</tr></thead><tbody>' +
-          rows.map(function (r) { return '<tr><td><b>' + esc(r.t) + '</b>' + (NM[r.t] ? ' <small class="nm">' + NM[r.t] + '</small>' : '') + '</td><td>' + Math.round(r.w / (tw || 1) * 100) + '%</td><td class="px">' + ((r.xpx || r.px) ? (r.xpx || r.px).toFixed(2) : '–') + '</td>' + cols.map(function (c) { return '<td>' + pc(r[c[0]]) + '</td>'; }).join('') + '</tr>'; }).join('') +
-          cmp.map(function (q) { return '<tr><td><small>' + q.t + ' <span class="nm">(compare)</span></small></td><td></td><td class="px"><small>' + ((q.xpx || q.px) ? (q.xpx || q.px).toFixed(2) : '–') + '</small></td>' + cols.map(function (c) { return '<td>' + pc(q[c[0]]) + '</td>'; }).join('') + '</tr>'; }).join('') +
+          rows.map(function (r) { return '<tr><td><b>' + esc(r.t) + '</b>' + (NM[r.t] ? ' <small class="nm">' + NM[r.t] + '</small>' : '') + '</td><td>' + Math.round(r.w / (tw || 1) * 100) + '%</td><td class="px">' + ((r.xpx || r.px) ? (r.xpx || r.px).toFixed(2) : '–') + '</td>' + cols.map(function (c) { return '<td>' + pc(r[c[0]]) + (c[0] === 'ext' && r.old ? '*' : '') + '</td>'; }).join('') + '</tr>'; }).join('') +
+          cmp.map(function (q) { return '<tr><td><small>' + q.t + ' <span class="nm">(compare)</span></small></td><td></td><td class="px"><small>' + ((q.xpx || q.px) ? (q.xpx || q.px).toFixed(2) : '–') + '</small></td>' + cols.map(function (c) { return '<td>' + pc(q[c[0]]) + (c[0] === 'ext' && q.old ? '*' : '') + '</td>'; }).join('') + '</tr>'; }).join('') +
           '</tbody></table></div>';
       }
       var tk = tok();
@@ -1870,7 +1876,7 @@ __ISSUES__
         var e = j.q[t];
         if (!e || !(e.reg > 0) || !e.day) return;
         P[t] = {}; P[t][e.day] = { p: e.reg, live: !e.closed };
-        if (e.ext && e.ext.p > 0) X[t] = { k: e.ext.k, d: e.ext.d, p: e.ext.p };
+        if (e.ext && e.ext.p > 0) X[t] = { k: e.ext.k, d: e.ext.d, p: e.ext.p, t: +e.ext.t || 0 };
       });
       qAt = at;
       return true;

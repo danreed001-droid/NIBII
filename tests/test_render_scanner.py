@@ -556,6 +556,15 @@ def test_record_prices_reach_back_to_the_start_of_the_record():
     assert 'timedelta(days=400)).isoformat(), RECORD_FROM), volumes=volumes)' in src
 
 
+def test_holdings_card_says_how_old_its_extended_hours_prices_are():
+    """Dec 24, 2026: at 7:55 am the card said "as of 7:55" over trades from 7:59 the evening before. The column's box now
+    carries the newest trade's time, a line says when this morning has no prices yet, and a star marks a stock that
+    hasn't traded this session."""
+    page = render_scanner.PAGE
+    assert "if (xL && xAt) xL += ', ' + xAt;" in page and "(liveNow ? 'Live as of ' : 'Checked ')" in page
+    assert 'No pre-market prices for this morning yet.' in page and '* No trade yet this session' in page
+
+
 def test_record_log_shows_only_the_latest_move():
     """Dec 16, 2026: the record card shows only your latest move (the full history stays in docs/my_calls.json,
     so the card doesn't grow over the years)."""
