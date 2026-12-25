@@ -8037,5 +8037,65 @@
       "time": "Pre-market",
       "vsExp": "n/a"
     }
+  },
+  {
+    "id": "2026-12-25-1-trump-to-sign-chip-bill-china-warns",
+    "data": {
+      "addedAt": "2026-12-25",
+      "category": "Policy",
+      "date": "2026-12-25",
+      "day": "Fri",
+      "direction": "Bearish",
+      "event": "President Trump said he will sign the chip export bill, ending the veto question. NBC News reported it Thursday about 22 minutes before the early 1:00 PM ET close, so US stocks have barely traded on it. China's Foreign Ministry warned of \"resolute countermeasures\" if the US goes ahead; Beijing has reportedly weighed a rare earth export ban. The bill had not been reported as signed as of this morning. US markets are closed today for Christmas and reopen Monday.",
+      "impact": "High",
+      "numbers": "Senate passed by unanimous consent, House 331-0; bill keeps the ban on Nvidia Blackwell-class chip exports to China for at least 18 months; signing date n/a; NVDA move after the headline n/a",
+      "order": 1,
+      "reaction": "Chip stocks dropped on the headline and the S&P 500 gave up some ground into Thursday's close, but still ended higher; the first full US session to react is Monday",
+      "region": "US/China",
+      "source": "https://www.zerohedge.com/ai/veto-machine-trump-sign-nvidia-bill-after-all-and-now-its-beijings-move",
+      "tickers": "NVDA, AMD, AVGO, SMH, QQQ, Nasdaq, MP, USAR",
+      "time": "Pre-market",
+      "vsExp": "n/a (Trump had been undecided)"
+    }
+  },
+  {
+    "id": "2026-12-25-2-japan-china-slip-us-shut-for-christmas",
+    "data": {
+      "addedAt": "2026-12-25",
+      "category": "Market",
+      "date": "2026-12-25",
+      "day": "Fri",
+      "direction": "Mixed",
+      "event": "Japanese and Chinese stocks slipped in thin Christmas trading as the US chip bill revived trade worries. Most other Asian and European markets were closed, and US markets are shut until Monday. On Thursday, Wall Street finished its shortened session higher for a second straight weekly gain.",
+      "impact": "Low",
+      "numbers": "Nikkei ~-0.6% to ~60,245; Shanghai Composite down 0.4-0.8% (reports vary; ~3,558 in the latest); Thu close S&P 500 +0.71% to 7,430.93, Dow +0.86% to 50,539.15, Nasdaq Comp +0.63% to 25,187.15; week S&P +1.8%, Dow +1.95%, Nasdaq +1.2%; US 10Y 5.028% Thu",
+      "order": 2,
+      "reaction": "Modest declines in Tokyo and Shanghai; no US trading today",
+      "region": "Asia/US",
+      "source": "https://political.org/2026/12/25/tokyo-and-shanghai-stocks-slip-in-thin-christmas-trading-after-wall-streets-second-straight-weekly-gain/",
+      "tickers": "SPY, S&P, QQQ, Nasdaq, Nikkei, EWJ, FXI",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-25-3-tokyo-core-cpi-3-1pct-below-forecast",
+    "data": {
+      "addedAt": "2026-12-25",
+      "category": "Macro",
+      "date": "2026-12-25",
+      "day": "Fri",
+      "direction": "Neutral",
+      "event": "Tokyo core inflation sped up to 3.1% in December, the fastest in about a year and a half but just under the forecast. It comes a week after the Bank of Japan raised its rate to 1.5%. Japan's November unemployment rate rose to 2.5%.",
+      "impact": "Low",
+      "numbers": "Tokyo core CPI 3.1% y/y (est 3.2%, prior 2.9%); headline 3.1% (est 3.1%, prior 2.8%); ex fresh food and energy 2.6% (est 2.6%, prior 2.5%); unemployment 2.5% (est 2.4%)",
+      "order": 3,
+      "reaction": "The dollar slipped against the yen in thin trade; exact move n/a",
+      "region": "Japan",
+      "source": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/",
+      "tickers": "EWJ, Nikkei, FXY, yen",
+      "time": "Pre-market",
+      "vsExp": "Core slightly below; headline in line"
+    }
   }
 ]
