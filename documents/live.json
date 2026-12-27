@@ -1,9 +1,9 @@
 {
- "fetchedAt": "2026-12-26T02:54:09Z",
+ "fetchedAt": "2026-12-27T22:31:53Z",
  "prices": {
   "equities": {
    "ticker": "ES=F",
-   "price": 7494.25,
+   "price": 7490.25,
    "asOf": "2026-12-24",
    "sinceClose": {
     "p": 7496.5,
@@ -14,12 +14,12 @@
   },
   "bonds": {
    "ticker": "ZN=F",
-   "price": 105.890625,
+   "price": 105.921875,
    "asOf": "2026-12-24"
   },
   "gold": {
    "ticker": "GC=F",
-   "price": 3646.699951171875,
+   "price": 3651.5,
    "asOf": "2026-12-24"
   },
   "dollar": {
@@ -29,29 +29,29 @@
   },
   "iwm": {
    "ticker": "RTY=F",
-   "price": 2719.5,
+   "price": 2718.5,
    "asOf": "2026-12-24"
   },
   "qqq": {
    "ticker": "NQ=F",
-   "price": 28272.5,
+   "price": 28246.5,
    "asOf": "2026-12-24"
   }
  },
  "reads": {
   "equities": {
    "ticker": "ES=F",
-   "price": 7494.25,
+   "price": 7490.25,
    "barTs": "2026-12-24T12:30:00-05:00",
-   "ma50": 7428.8612,
-   "ma200": 7420.5986,
-   "rsi14": 58.79,
+   "ma50": 7428.7812,
+   "ma200": 7420.5786,
+   "rsi14": 58.65,
    "hourly": {
     "state": "uptrend",
     "lastBreak": null,
     "lookback": 4,
     "note": null,
-    "bars": 1123,
+    "bars": 1100,
     "swings": [
      {
       "ts": "2026-12-22T21:00:00-05:00",
@@ -2573,17 +2573,17 @@
   },
   "bonds": {
    "ticker": "ZN=F",
-   "price": 105.890625,
+   "price": 105.921875,
    "barTs": "2026-12-24T12:30:00-05:00",
-   "ma50": 106.2259,
-   "ma200": 108.2773,
-   "rsi14": 43.15,
+   "ma50": 106.2266,
+   "ma200": 108.2774,
+   "rsi14": 43.72,
    "hourly": {
     "state": "choppy",
     "lastBreak": null,
     "lookback": 4,
     "note": null,
-    "bars": 1120,
+    "bars": 1097,
     "swings": [
      {
       "ts": "2026-12-23T08:00:00-05:00",
@@ -5099,17 +5099,17 @@
   },
   "gold": {
    "ticker": "GC=F",
-   "price": 3646.699951171875,
+   "price": 3651.5,
    "barTs": "2026-12-24T12:30:00-05:00",
-   "ma50": 3849.838,
-   "ma200": 4280.6655,
-   "rsi14": 42.89,
+   "ma50": 3849.934,
+   "ma200": 4280.6895,
+   "rsi14": 43.3,
    "hourly": {
     "state": "choppy",
     "lastBreak": null,
     "lookback": 4,
     "note": null,
-    "bars": 1120,
+    "bars": 1097,
     "swings": [
      {
       "ts": "2026-12-22T23:00:00-05:00",
@@ -7635,7 +7635,7 @@
     "lastBreak": null,
     "lookback": 4,
     "note": null,
-    "bars": 1162,
+    "bars": 1138,
     "swings": [
      {
       "ts": "2026-12-23T04:00:00-05:00",
@@ -10151,17 +10151,17 @@
   },
   "iwm": {
    "ticker": "RTY=F",
-   "price": 2719.5,
+   "price": 2718.5,
    "barTs": "2026-12-24T12:30:00-05:00",
-   "ma50": 2746.2626,
-   "ma200": 2830.5805,
-   "rsi14": 51.44,
+   "ma50": 2746.2426,
+   "ma200": 2830.5755,
+   "rsi14": 51.33,
    "hourly": {
     "state": "choppy",
     "lastBreak": null,
     "lookback": 4,
     "note": null,
-    "bars": 1120,
+    "bars": 1097,
     "swings": [
      {
       "ts": "2026-12-23T09:00:00-05:00",
@@ -12677,17 +12677,17 @@
   },
   "qqq": {
    "ticker": "NQ=F",
-   "price": 28272.5,
+   "price": 28246.5,
    "barTs": "2026-12-24T12:30:00-05:00",
-   "ma50": 27751.4586,
-   "ma200": 28426.3962,
-   "rsi14": 58.12,
+   "ma50": 27750.9386,
+   "ma200": 28426.2662,
+   "rsi14": 57.94,
    "hourly": {
     "state": "choppy",
     "lastBreak": null,
     "lookback": 4,
     "note": null,
-    "bars": 1121,
+    "bars": 1098,
     "swings": [
      {
       "ts": "2026-12-23T02:00:00-05:00",
