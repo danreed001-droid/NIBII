@@ -582,6 +582,7 @@ footer li { margin-bottom: 6px; }
   <div class="banner" id="banner"></div>
 __STORY__
   <i class="tabmark" data-tab="market"></i>
+__CHANNELS__
 __DROPODDS__
 
   <i class="tabmark" data-tab="today"></i>
@@ -6741,11 +6742,91 @@ def render(scan, growth=None):
     page = page.replace('__CLOCK__', clock_html(scan), 1)
     page = page.replace('__EVENTS__', events_html(), 1)
     page = page.replace('__STORY__', story_html(scan), 1)
+    page = page.replace('__CHANNELS__', channels_html(scan), 1)
     page = page.replace('__DROPODDS__', dropodds_html(scan), 1)
     sys.path.insert(0, ROOT)
     from mtl.events import ADD_URL   # the events page's "Add news" form
     page = page.replace('__ADD_URL__', ADD_URL, 1)
     return page.replace('__DATA__', json.dumps(scan, separators=(',', ':')).replace('</', '<\\/'))
+
+
+CHANNELS_CSS = '''
+.mch { padding: 16px 20px; }
+.mch-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.mch-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin: 0 0 6px; }
+.mch-head b { font-size: 1.02rem; }
+.mch-head span { font-size: .78rem; color: var(--muted); text-align: right; }
+.mch-up { color: var(--pos); } .mch-down { color: var(--neg); } .mch-sideways { color: var(--gold); }
+.mch-tile { min-width: 0; }
+.mch-tile svg { display: block; width: 100%; height: auto; background: var(--surface-2); border-radius: 10px; }
+.mch-note { margin: 14px 0 0; font-size: .8rem; color: var(--muted); line-height: 1.5; }
+@media (max-width: 640px) { .mch-grid { grid-template-columns: minmax(0, 1fr); } .mch { padding: 14px; } }
+'''
+
+
+def _channel_svg(r, n):
+    """One market's channel: the band over its last n closes, the price line, its last close and the direction arrow."""
+    W, H, PAD, ROOM = 600, 230, 18, 74   # ROOM: the space on the right for the arrow
+    ys, lead = r['closes'], len(r['closes']) - n
+    vals = ys + [*r['top'], *r['bottom']]
+    lo, hi = min(vals), max(vals)
+    step = (W - PAD - ROOM) / (len(ys) - 1)
+    x = lambda i: PAD + i * step   # noqa: E731
+    y = lambda v: H - PAD - (v - lo) / ((hi - lo) or 1) * (H - 2 * PAD)   # noqa: E731
+    x0, x1 = x(lead), x(len(ys) - 1)
+    (t0, t1), (b0, b1), (m0, m1) = r['top'], r['bottom'], r['mid']
+    slope = (y(m1) - y(m0)) / (x1 - x0)
+    ax, ay, dx = x1 + 16, y(m1) + slope * 16, 34
+    ay = max(PAD + 8, min(H - PAD - 8, ay))
+    by = max(PAD, min(H - PAD, ay + slope * dx))
+    ln = ((dx * dx) + (by - ay) ** 2) ** .5
+    ux, uy = dx / ln, (by - ay) / ln
+    tip = f'{ax + dx + ux * 14:.1f},{by + uy * 14:.1f} {ax + dx - uy * 9:.1f},{by + ux * 9:.1f} {ax + dx + uy * 9:.1f},{by - ux * 9:.1f}'
+    pts = ' '.join(f'{x(i):.1f},{y(v):.1f}' for i, v in enumerate(ys))
+    return (f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{_e(r["name"])}: 30-day channel {r["dir"]}" class="mch-{r["dir"]}">'
+            f'<polygon points="{x0:.1f},{y(t0):.1f} {x1:.1f},{y(t1):.1f} {x1:.1f},{y(b1):.1f} {x0:.1f},{y(b0):.1f}" fill="currentColor" opacity=".14"/>'
+            f'<path d="M{x0:.1f} {y(t0):.1f}L{x1:.1f} {y(t1):.1f}M{x0:.1f} {y(b0):.1f}L{x1:.1f} {y(b1):.1f}" stroke="currentColor" stroke-width="2.5" fill="none"/>'
+            f'<polyline points="{pts}" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/>'
+            f'<circle cx="{x1:.1f}" cy="{y(ys[-1]):.1f}" r="6.5" fill="var(--ink)"/>'
+            f'<line x1="{ax:.1f}" y1="{ay:.1f}" x2="{ax + dx:.1f}" y2="{by:.1f}" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>'
+            f'<polygon points="{tip}" fill="currentColor"/></svg>')
+
+
+def channels_html(scan=None, path=None, history=None):
+    """The Market tab's "Which way is each one heading?" (mtl/channels.py; information only), from the daily closes the scan
+    saves in docs/ohlc.json and the dollar index's. '' without them: the page builds without the section."""
+    try:
+        sys.path.insert(0, ROOT)
+        from mtl import channels as ch
+        with open(path or os.path.join(ROOT, 'docs', 'ohlc.json')) as f:
+            ohlc = json.load(f)
+        hist = None
+        if len((scan or {}).get('dollarIndex') or []) < ch.N:
+            try:
+                with open(history or os.path.join(ROOT, 'docs', 'growth_history.json')) as f:
+                    hist = json.load(f)
+            except (OSError, ValueError):
+                pass   # no dollar tile; the other three still draw
+        rows = ch.build(ohlc, ch.dollar_closes(scan, hist))
+        if not rows:
+            return ''
+        last = max(r['date'] for r in rows)
+
+        def day(d):
+            return datetime.strptime(d, '%Y-%m-%d').strftime('%b %-d')
+        tiles = ''.join(
+            f'<div class="mch-tile"><p class="mch-head"><b class="mch-{r["dir"]}">{"Dollar" if r["t"] == "DXY" else _e(r["t"])}: {r["dir"].upper()}</b>'
+            f'<span>{ch.place_words(r["place"])}{"" if r["date"] == last else " · " + day(r["date"])}</span></p>{_channel_svg(r, ch.N)}</div>'
+            for r in rows)
+        return (f'<style>{CHANNELS_CSS}</style><section id="channels"><p class="section-label">Which way is each one heading? <span class="hint">'
+                f'the last {ch.N} trading days · close of {day(last)} · information only</span></p>\n'
+                f'  <div class="card mch"><div class="mch-grid">{tiles}</div>'
+                '<p class="mch-note">The arrow shows the channel’s direction and the dot is the last close. GLD = gold, TLT = long bonds, dollar = the DXY index. Up or down = the channel moved more than half '
+                'its own width; otherwise sideways. This shows where price has been, not where it goes next: in tests since 2000 (the dollar since 2006), '
+                'the direction did not predict the next month, and channels broke about as often as they do in random prices.</p></div></section>\n')
+    except Exception as e:   # noqa: BLE001 - information only: a bad file must not stop the page
+        print(f'  market channels skipped: {e}', file=sys.stderr)
+        return ''
 
 
 DROPODDS_CSS = '''
