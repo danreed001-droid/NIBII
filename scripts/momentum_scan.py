@@ -1867,6 +1867,10 @@ def main():
         payload['story'] = story.scan_part(bench['SPY'], calendar, K, (((payload.get('plan') or {}).get('auto') or {}).get('rotation')) or {})
     except Exception as e:
         print(f"  story card data failed: {e}", file=sys.stderr)
+    try:   # the dollar index's last closes, for the Market tab's channels (mtl/channels.py; information only)
+        payload['dollarIndex'] = [[b_[0], round(b_[4], 3)] for b_ in macro_bars.get('DX-Y.NYB') or [] if b_[4] and b_[0] <= as_of][-60:]
+    except Exception as e:
+        print(f"  dollar index closes not saved: {e}", file=sys.stderr)
     try:   # the "any stock" chart at the bottom of the page: the last ~year of daily bars for every stock fetched (mtl/pickchart.py)
         pc_x = fetch(['DBMF'], start=(date.fromisoformat(as_of) - timedelta(days=400)).isoformat(), adjusted=True, volumes=volumes)   # the plan's managed-futures haven
         pc_x = {t_: [b_ for b_ in bs_ if b_[0] <= as_of] for t_, bs_ in pc_x.items()}   # a run while the market is open: not today's unfinished bar
