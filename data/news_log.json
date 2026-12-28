@@ -8117,5 +8117,105 @@
       "time": "Weekend",
       "vsExp": "n/a (escalation from conditional to unconditional threat)"
     }
+  },
+  {
+    "id": "2026-12-27-1-fed-jan27-fomc-hike-odds-kalshi",
+    "data": {
+      "addedAt": "2026-12-27",
+      "category": "Fed",
+      "date": "2026-12-27",
+      "day": "Sun",
+      "direction": "Bearish",
+      "event": "Kalshi prediction-market pricing for the Fed's Jan 27, 2027 FOMC decision leans toward another hike, not a cut — a hawkish signal after the Fed (under Chair Warsh) already delivered its second rate hike of 2026 at the Dec 9-10 meeting and penciled in more hikes for 2027 in its dot plot.",
+      "impact": "Medium",
+      "numbers": "Jan 27 FOMC pricing (Kalshi, as of Dec 27): 25bp hike 89%, hold 11%, 25bp cut 1%, bigger cut 1%, bigger hike 2%. Dec 9-10 FOMC: unanimous 25bp hike to 4.00%-4.25%; 2027 median dot plot pencils in 50bps of further hikes.",
+      "order": 1,
+      "reaction": "No new price action — this is a prediction-market snapshot, not a news event; US markets closed over the weekend",
+      "region": "US",
+      "source": "https://kalshi.com/economics/fed-rate-odds?x=2",
+      "tickers": "SPY, QQQ, TLT, DXY, GLD",
+      "time": "Weekend",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-27-2-oil-near-90-houthi-hormuz-attacks",
+    "data": {
+      "addedAt": "2026-12-27",
+      "category": "Energy",
+      "date": "2026-12-27",
+      "day": "Sun",
+      "direction": "Mixed",
+      "event": "Brent held near $90/bbl heading into the holiday weekend as repeated Houthi attacks on Saudi energy infrastructure (a fatal strike on Jazan port Dec 20; refinery claims since) and Iran-linked tanker attacks near the Strait of Hormuz keep a geopolitical floor under oil, even as 2027 oversupply forecasts weigh on the longer-run outlook.",
+      "impact": "Medium",
+      "numbers": "Brent ~$90.80/bbl (Dec 24 close); IEA sees 2027 global oil supply exceeding demand by roughly 2.5 million b/d",
+      "order": 2,
+      "reaction": "Oil little changed over the weekend window; US and most markets closed Sat/Sun, first test is Monday's open",
+      "region": "Middle East",
+      "source": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Hit-Saudi-Red-Sea-Port-as-Attacks-Intensify.html",
+      "tickers": "USO, BNO, XLE, CVX, XOM",
+      "time": "Weekend",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-28-1-trump-lets-chip-bill-become-law-unsigned",
+    "data": {
+      "addedAt": "2026-12-28",
+      "category": "Policy",
+      "date": "2026-12-28",
+      "day": "Mon",
+      "direction": "Bearish",
+      "event": "President Trump said Sunday he will neither sign nor veto the chip export bill, so it becomes law without his signature around the start of January. That reverses his December 24 pledge to sign it, but the curbs on China still take effect. He called the act \"not necessary\" and said it does \"serious damage\" to relations with China. Beijing has promised \"resolute countermeasures\" and is reportedly weighing a rare earth export ban. Today is the first full US session to react.",
+      "impact": "High",
+      "numbers": "~7:30 ET pre-market: Nasdaq 100 futures -1.08%, S&P 500 futures -0.59%; NVDA -2.7%, AMD -3.1%, INTC -3.2%, MU -4.0%, SMH -2.5%; USAR +8.2%, MP +4.1%. Asia: KOSPI -2.05%, Hang Seng -1.38%, Nikkei -0.49% to 59,947",
+      "order": 1,
+      "reaction": "Chip stocks and Nasdaq futures lead the decline; US rare earth miners jump",
+      "region": "US/China",
+      "source": "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/",
+      "tickers": "NVDA, AMD, INTC, MU, SMH, QQQ, Nasdaq, SPY, S&P, MP, USAR",
+      "time": "Pre-market",
+      "vsExp": "Trump had said he would sign; the outcome (bill becomes law) is unchanged"
+    }
+  },
+  {
+    "id": "2026-12-28-2-us-strikes-cuba-stocks-slip-dollar-up",
+    "data": {
+      "addedAt": "2026-12-28",
+      "category": "Geopolitics",
+      "date": "2026-12-28",
+      "day": "Mon",
+      "direction": "Bearish",
+      "event": "The US launched a \"precision strike\" on a military facility and naval shipyard in the Port of Havana, which Trump said was aimed at Cuba's drone and missile program. The White House said no more strikes are currently planned, but Trump warned of a much more severe attack if Cuba responds. Cuba called it \"unjustified\"; China, Russia and Iran condemned it. Trump was scheduled to address the nation at 9:30 AM ET, right at the open.",
+      "impact": "High",
+      "numbers": "~7:30 ET: S&P 500 futures -0.59%, Dow futures -0.37%, Russell 2000 futures -0.52%; VIX ~17.25 (+16%); Dollar Index 106.41 (+0.32%), US 10Y ~5.02% (about -1bp), gold Feb $3,609 (-1.0%), WTI Feb $81.07 (+0.2%); UAL -3.2%, RCL -3.8%, CCL -3.4%, LMT +1.6%; casualties n/a",
+      "order": 2,
+      "reaction": "Stock futures lower and the dollar higher; gold fell rather than drawing haven buying, and Treasuries and oil barely moved",
+      "region": "US/Cuba",
+      "source": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+      "tickers": "SPY, S&P, IWM, Russell, DXY, USD, dollar, GLD, gold, UAL, AAL, RCL, CCL, LMT",
+      "time": "Pre-market",
+      "vsExp": "n/a (surprise)"
+    }
+  },
+  {
+    "id": "2026-12-28-3-goods-trade-deficit-record-162-7b",
+    "data": {
+      "addedAt": "2026-12-28",
+      "category": "Macro",
+      "date": "2026-12-28",
+      "day": "Mon",
+      "direction": "Bearish",
+      "event": "The US goods trade deficit widened to a record in November, well past forecasts, as exports fell and imports rose. Wholesale inventories grew less than expected. A wider trade gap and slower stockbuilding both weigh on fourth-quarter GDP estimates.",
+      "impact": "Medium",
+      "numbers": "Goods deficit $162.7B (est $147.2B, prior $149.7B revised); exports $210.9B (-3.0%), imports $373.6B (+1.8%); wholesale inventories +0.2% m/m (est +0.5%, prior +1.1% revised); retail inventories -0.1%",
+      "order": 3,
+      "reaction": "n/a",
+      "region": "US",
+      "source": "https://investinglive.com/news/us-advanced-good-trade-balance-162-7b-vs-147-2b-estimate/",
+      "tickers": "SPY, S&P, DXY, USD, dollar",
+      "time": "Pre-market",
+      "vsExp": "Deficit much wider than expected; inventories below"
+    }
   }
 ]
