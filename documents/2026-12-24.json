@@ -337,7 +337,7 @@
       [
        "bear",
        "Shortly before the 1pm close on S, NBC News reported the President saying he will sign the chip export bill (The Hill; Reuters, S), a day after he had warned it could start a trade war; his deadline is 1 January. Reuters (S) reports China is weighing broad new rare earth restrictions in retaliation. The US-China trade truce was extended to 10 July 2027 and China's commerce ministry confirmed it on S (news log 2026-12-24-1), though Reuters says it is unclear whether the critical-minerals waiver remains in it. Chips lagged on S: the PHLX Semiconductor index -0.90%, AMD -1.34%, Micron -1.41%, Marvell -2.41%; Nvidia's gain narrowed from +1.40% at 10am to +0.72% at the close and it was down a further 0.68% after hours at 4:59pm ET (StockTitan; swingfolio, S). The headline ends the veto question and came too late for most of the short session to trade it; bearish for Monday's session.",
-       false
+       true
       ],
       [
        "neu",
@@ -360,8 +360,8 @@
        false
       ]
      ],
-     "maturityClose": 7461.5,
-     "ret": -0.00437,
+     "maturityClose": 7452.25,
+     "ret": -0.005604,
      "correct": false,
      "shadowCorrect": false,
      "preReversionCorrect": false,
@@ -2364,8 +2364,8 @@
        null
       ]
      ],
-     "maturityClose": 105.96875,
-     "ret": 0.000443,
+     "maturityClose": 105.984375,
+     "ret": 0.00059,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5057,8 +5057,8 @@
        null
       ]
      ],
-     "maturityClose": 3607.89990234375,
-     "ret": -0.01064,
+     "maturityClose": 3609.10009765625,
+     "ret": -0.010311,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7058,8 +7058,8 @@
        null
       ]
      ],
-     "maturityClose": 106.4209976196289,
-     "ret": 0.003366,
+     "maturityClose": 106.4219970703125,
+     "ret": 0.003375,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -9169,8 +9169,8 @@
        null
       ]
      ],
-     "maturityClose": 2709.89990234375,
-     "ret": -0.00353,
+     "maturityClose": 2709.10009765625,
+     "ret": -0.003824,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11215,8 +11215,8 @@
        null
       ]
      ],
-     "maturityClose": 28088.75,
-     "ret": -0.006499,
+     "maturityClose": 28013.0,
+     "ret": -0.009179,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
