@@ -190,6 +190,9 @@ __DOMCSS__
 .banner { margin-top: 18px; display: flex; gap: 10px 16px; align-items: center; flex-wrap: wrap; background: var(--surface);
   border: 1px solid var(--hairline); border-left: 4px solid var(--gold); border-radius: 12px; padding: 12px 16px; font-size: 0.88rem; }
 .banner b { font-weight: 600; }
+.banner .otherplan { flex-basis: 100%; display: flex; gap: 8px 12px; align-items: center; flex-wrap: wrap; padding-bottom: 10px; border-bottom: 1px solid var(--hairline); }
+.banner .otherplan.on > b { color: var(--gold); }
+.banner .otherplan button { font: inherit; font-size: .82rem; font-weight: 600; color: var(--accent); background: none; border: 1px solid var(--accent); border-radius: 999px; padding: 4px 12px; cursor: pointer; }
 .banner .why { flex-basis: 100%; margin: 2px 0 0; padding-left: 18px; font-size: 0.85rem; color: var(--ink-2); }
 .banner .why li { margin-top: 3px; }
 .tag { display: inline-flex; align-items: center; gap: 4px; border-radius: 999px; padding: 2px 9px; font-size: 0.74rem; font-weight: 600;
@@ -2003,6 +2006,20 @@ __ISSUES__
       '<span class="muted">Signal ' + fmtDate(D.signalDate, wd) + ' → trade ' + fmtDate(D.tradeDate, wd) + ' before the close.</span>' + callWhy(pm2);
   }
   });
+  __g("banner: the default plan when another plan is picked", function () {   // the box above follows the plan picked on this device: say so, and never hide the default plan's trade
+    var dflt = D.plan && D.plan['default'], RTd = D.plan && D.plan.auto && D.plan.auto.rotation, pick = dflt;
+    try { pick = localStorage.getItem('nibii-plan-mix5') || dflt; } catch (e) {}
+    if (dflt !== 'rotation' || !RTd || pick === dflt) return;
+    var names = { auto: 'Auto', boost: 'Boost', boost100: 'Boost 100%', cushion: 'Boost + cushion', guard: 'Guard', steps: 'Steps', mine: 'Mine' };
+    var when = RTd.trade || (RTd.whip && RTd.whip.trade), box = document.createElement('div');
+    box.className = 'otherplan' + (when ? ' on' : '');
+    box.innerHTML = (when ? '<b>The default plan (Boost + rotation) trades at the close ' + fmtDate(when, wd) + ':</b> ' + rotTag(RTd)
+        : '<b>The default plan (Boost + rotation)</b> has no switch to trade; it holds ' + esc(rotName(RTd.mode)) + '.') +
+      '<span class="muted">The rest of this box is for “' + esc(names[pick] || pick) + '”, the plan picked on this device.</span>' +
+      '<button type="button" id="use-default">Show the default plan</button>';
+    $('banner').insertBefore(box, $('banner').firstChild);
+    $('use-default').onclick = function () { try { localStorage.setItem('nibii-plan-mix5', dflt); } catch (e) {} location.reload(); };
+  });
 
   // a small line chart for your record and the paper record: every line ends in a label (a colour swatch, its name and its value in $)
   // and the labels are pushed apart so none overprint, with room on the right for the longest; a dashed line marks the $100 start
@@ -3072,7 +3089,7 @@ __ISSUES__
 
     // ---- your call for the coming trade (keyed by its signal Friday)
     var FRI = D.signalDate, wkNow = WK[FRI], pick = null;
-    $('call-title').textContent = 'Your call for the week of Mon ' + fmtDate(D.tradeDate, md);
+    $('call-title').textContent = 'Your call for the week of ' + fmtDate(D.tradeDate, { weekday: 'short', month: 'short', day: 'numeric' });
     $('call-sub').textContent = (D.signalDay ? 'Uses today’s' : 'Will use ' + fmtDate(FRI, { weekday: 'short', month: 'short', day: 'numeric' }) + '’s') + ' signal · trade ' + fmtDate(D.tradeDate, { weekday: 'short', month: 'short', day: 'numeric' }) + ', 3:30–4:00 pm ET · held until the next Monday trade';
     function autoNow(kind) {
       var col = kind === 'auto' ? 2 : kind === 'boost' ? 4 : kind === 'cushion' ? 5 : 3;

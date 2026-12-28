@@ -633,3 +633,9 @@ def test_no_weekday_is_typed_next_to_a_date():
     with open(render_scanner.__file__) as f:
         src = f.read()
     assert not re.findall(r"\b(?:Mon|Tue|Wed|Thu|Fri|Monday|Friday) ' \+ fmtDate\(", src)
+
+
+def test_another_plan_picked_never_hides_the_default_plans_trade():
+    # Dec 28, 2026: with "Boost 100%" picked on the device, the Today box left out the default plan's move to TLT
+    page = render_scanner.render(SCAN)
+    assert 'The default plan (Boost + rotation) trades at the close' in page and 'id="use-default"' in page
