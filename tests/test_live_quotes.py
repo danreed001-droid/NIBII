@@ -58,9 +58,9 @@ def test_refresh_reads_the_futures_and_falls_back_to_the_saved_price(monkeypatch
     now = datetime.now(lq.NY)
     fut = {'p': 7490.0, 'base': 7442.25, 'd': '2026-12-23', 't': 2}
     monkeypatch.setattr(fetch_live, 'fetch_ohlc', lambda *a, **k: [(now.isoformat(), 1, 1, 1, 1.0)])
-    monkeypatch.setattr(fetch_live, 'since_close', lambda bars: fut)
+    monkeypatch.setattr(fetch_live, 'since_close', lambda bars, **k: fut)
     assert lq.fetch_futures() == fut
-    monkeypatch.setattr(fetch_live, 'since_close', lambda bars: None)
+    monkeypatch.setattr(fetch_live, 'since_close', lambda bars, **k: None)
     assert lq.fetch_futures() is None
     monkeypatch.setattr(fetch_live, 'fetch_ohlc', lambda *a, **k: 1 / 0)
     assert lq.fetch_futures() is None

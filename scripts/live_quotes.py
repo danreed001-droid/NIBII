@@ -91,7 +91,11 @@ def tiingo_entries(data, now=None):
             mins, d = at.hour * 60 + at.minute, at.date()
             shut = close_hour(d) * 60   # 4 pm, or 1 pm on an early-close day
             close_at = datetime(d.year, d.month, d.day, shut // 60, 0, tzinfo=NY).timestamp()
-            if mins < 570:   # before the open: the last regular price is the previous close
+            if not is_trading_day(d):   # Tiingo stamps holidays too (Christmas 2026): the price is the last session's close
+                c, last_day = q.get('tngoLast'), previous_trading_day(d)
+                day, closed = last_day.isoformat(), True
+                at = datetime(last_day.year, last_day.month, last_day.day, close_hour(last_day), tzinfo=NY)
+            elif mins < 570:   # before the open: the last regular price is the previous close
                 c, day, closed = q.get('prevClose'), previous_trading_day(d).isoformat(), True
             else:
                 day, closed = d.isoformat(), mins >= shut or now >= close_at
@@ -102,7 +106,7 @@ def tiingo_entries(data, now=None):
             if ls and isinstance(lp, (int, float)) and lp > 0:
                 la = datetime.fromisoformat(ls.replace('Z', '+00:00')).astimezone(NY)
                 lm = la.hour * 60 + la.minute
-                if (lm < 570 or lm >= shut) and la.date() == d:
+                if (lm < 570 or lm >= shut) and la.date() == d and is_trading_day(d):
                     e['ext'] = {'k': 'pre' if lm < 570 else 'post', 'd': la.date().isoformat(), 'p': round(float(lp), 4), 't': int(la.timestamp())}
             out[t] = e
         except (KeyError, TypeError, ValueError):
@@ -246,7 +250,7 @@ def fetch_futures():
     failure (the stock prices never wait on it)."""
     try:
         import fetch_live
-        return futures({'prices': {'equities': {'sinceClose': fetch_live.since_close(fetch_live.fetch_ohlc('ES=F', interval='60m', period='5d'))}}})
+        return futures({'prices': {'equities': {'sinceClose': fetch_live.fetch_since_close()}}})
     except Exception as ex:  # noqa: BLE001 - the last saved price stands in
         print(f'futures: {type(ex).__name__}: {ex}', file=sys.stderr)
         return None
