@@ -124,6 +124,18 @@
    },
    "note": "followed the plan at the Dec 21 close (signal Dec 18): sold MU, bought JBL, and set the plan's weights: MRNA 33.3%, JBL 33.3%, OKTA 16.7%, CRL 8.3%, MPWR 8.3%",
    "at": "2026-12-21T19:11:00.000Z"
+  },
+  "2026-12-28": {
+   "to": "mix",
+   "mix": {
+    "MRNA": 0.3077,
+    "OKTA": 0.1538,
+    "CRL": 0.0769,
+    "JBL": 0.3077,
+    "ACN": 0.1538
+   },
+   "note": "followed the plan at the Dec 28 close",
+   "at": "2026-12-28T19:31:54.795Z"
   }
  },
  "record_start": {
