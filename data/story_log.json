@@ -2390,6 +2390,92 @@
     "Fri Jan 1: market closed (New Year's Day)"
    ],
    "by": "script"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Stocks little changed",
+   "tape": [
+    {
+     "t": "SPY",
+     "n": "S&P 500",
+     "pct": -0.0022,
+     "close": 738.58
+    },
+    {
+     "t": "QQQ",
+     "n": "Nasdaq-100",
+     "pct": -0.0032
+    },
+    {
+     "t": "RSP",
+     "n": "Equal-weight S&P",
+     "pct": -0.0006
+    }
+   ],
+   "facts": [
+    "SPY is 4.9% under its 1-year high (Tue Oct 6, 2026).",
+    "246 of 503 S&P 500 stocks rose."
+   ],
+   "up": [
+    {
+     "t": "DLTR",
+     "n": "Dollar Tree",
+     "pct": 0.0426
+    },
+    {
+     "t": "LRCX",
+     "n": "Lam Research",
+     "pct": 0.0384
+    },
+    {
+     "t": "DG",
+     "n": "Dollar General",
+     "pct": 0.0352
+    }
+   ],
+   "down": [
+    {
+     "t": "MRNA",
+     "n": "Moderna",
+     "pct": -0.0639
+    },
+    {
+     "t": "EXE",
+     "n": "Expand Energy",
+     "pct": -0.0439
+    },
+    {
+     "t": "HOOD",
+     "n": "Robinhood Markets",
+     "pct": -0.0367
+    }
+   ],
+   "headlines": [
+    {
+     "src": "WSJ",
+     "t": "Cuba Strike, Chip Bill Send Nasdaq Lower",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUpkeFRleENEbUVaajFwcGFHVmo0UndTY0NfREYxLXBOUVBOenRpTmY2aU1aZ092ZEhJWjcyX2stRHRyQzRTYlFiYkpGd0xUQTNzM2YxY2dsS3pZZi1JTDU2alVRWXRuV0NvdU5TMXBiQm9fS05vRjBKQ0U5cmVIXzAyWEtPZ21vYmRoTXVGd0hxei0xVTFtbGV5NA?oc=5"
+    },
+    {
+     "src": "Reuters",
+     "t": "Nasdaq, S&P 500 end lower as Cuba attack dampens risk appetite",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5"
+    },
+    {
+     "src": "AP News",
+     "t": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1U2UEJFbWU1aE84WHdrLU92S0lhZGloenZiZkE0ZzV1TnJFTl9nUnpMbFJwbXFrN19VVEJQemlOTEJoVDg5V3otX09DYUVIVXJiYnNsQmkxR2VLcTNCYW5INV9zWHVrRXZ0NlRoUjA3Ny1UV1VLN0tkUVE4dTFkbE5jMUdQN3pWa3N6Y2ExRnY?oc=5"
+    },
+    {
+     "src": "Kiplinger",
+     "t": "Stocks End Lower After US Attacks Cuba: Stock Market Today",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVhfLUNHTUJPNFBma3RTSjZvWlpyckl4M3RDZnlibkRCUWVOWWRnX3ZRRTBSVWdEMGxTblF4UWJTeTIxaURJT1pIcXlTeWF6dWloN3pJanJYWW1JVGM4R1N3Ui15d1R3Qk03aHZ0bkpScGJSTVJqVktjQTdNaDJmZy1NS0ZZVm95ZkxMN3FSc2F5R09FMVBEb2JnTlBCdnpjVEE?oc=5"
+    }
+   ],
+   "coming": [
+    "Fri Jan 1: market closed (New Year's Day)"
+   ],
+   "by": "script"
   }
  ],
  "about": "Today's story on the scanner page (docs/scanner.html), built each weekday evening by scripts/story_build.py from the scanner's prices (docs/ohlc.json), the saved news headlines (data/headlines_log.json) and the exchange and Fed calendars - no AI writing. Oldest first, the last 60 sessions. Information only: never part of the plan."
