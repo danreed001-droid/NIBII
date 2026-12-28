@@ -1984,7 +1984,7 @@ __ISSUES__
     var sleeveOn = pm === 'auto' || pm === 'steps' ? slPart(PM && PM.split) > 0 : pm === 'boost' ? slPart(BO && BO.split) > 0
       : pm === 'cushion' ? slPart(CUb && CUb.split) > 0 : pm === 'mine' ? true : String(pm).indexOf('/') > 0 ? slPart(pm) > 0 : false;
     var sw = sleeveOn && SLb && SLb.held !== SLb.prevHeld ? '<span class="tag sell">sell ' + esc(SLb.prevHeld) + ' (sleeve)</span><span class="tag buy">buy ' + esc(SLb.held) + ' (sleeve)</span>' : '';
-    $('banner').innerHTML = '<b>Trade Mon ' + fmtDate(D.tradeDate, md) + ', 3:30–4:00 pm ET</b><span class="muted">signal from ' + fmtDate(D.asOf, wd) + '’s close:</span>' +
+    $('banner').innerHTML = '<b>Trade ' + fmtDate(D.tradeDate, wd) + ', 3:30–4:00 pm ET</b><span class="muted">signal from ' + fmtDate(D.asOf, wd) + '’s close:</span>' +
       (tags || sw || mixTag ? tags + sw + mixTag : '<span>No stock, sleeve or mix changes — just reset to your mix.</span>') + callWhy(pm);
   } else {
     var RTm = D.plan && D.plan.auto && D.plan.auto.rotation, pm2 = (D.plan && D.plan['default']) || 'auto';
@@ -2000,7 +2000,7 @@ __ISSUES__
     }
     $('banner').innerHTML = (RTm && RTm.rsiWarn && RTm.rsiWarn.on ? '<span class="tag sell">RSI support-line break, SPY near or below its 150-day (info only)</span>' : '') + (RTm && RTm.trendWatch && RTm.trendWatch.on ? '<span class="tag sell">SPY closed under its rising trendline (info only)</span>' : '') + (RTm && RTm.chop && RTm.chop.on ? '<span class="tag sell">choppy-market watch ON: the plan moved ' + RTm.chop.n + ' times in ' + RTm.chop.look + ' sessions (info only)</span>' : '') + (RTm && RTm.credit && (RTm.credit.on || RTm.credit.early) ? '<span class="tag sell">credit watch ' + (RTm.credit.on ? 'ON' : 'early read ON') + ': banks ' + Math.round(-RTm.credit.banks * 100) + '% and junk bonds ' + (-RTm.credit.junk * 100).toFixed(1) + '% under their highs (info only)</span>' : '') + (RTm && RTm.warn ? '<span class="tag sell">downtrend warning: SPY below its 150-day in a daily downtrend, ' + esc(RTm.warn) + ' rising (info only)</span>' : '') + (pm2 === 'rotation' && RTm && (RTm.trade || (RTm.whip && RTm.whip.trade)) ? '<b>Boost + rotation — trade at the close ' + fmtDate(RTm.trade || RTm.whip.trade, wd) + ':</b>' + rotTag(RTm) + '<br>' : '') + (tags ? '<b>Preview — if Friday’s signal were ' + fmtDate(D.asOf, wd) + '’s close:</b>' + tags
         : '<b>No changes so far</b><span class="muted">At ' + fmtDate(D.asOf, wd) + '’s close ' + noBoost + '.</span>') +
-      '<span class="muted">Signal Fri ' + fmtDate(D.signalDate, md) + ' → trade Mon ' + fmtDate(D.tradeDate, md) + ' before the close.</span>' + callWhy(pm2);
+      '<span class="muted">Signal ' + fmtDate(D.signalDate, wd) + ' → trade ' + fmtDate(D.tradeDate, wd) + ' before the close.</span>' + callWhy(pm2);
   }
   });
 
@@ -3073,7 +3073,7 @@ __ISSUES__
     // ---- your call for the coming trade (keyed by its signal Friday)
     var FRI = D.signalDate, wkNow = WK[FRI], pick = null;
     $('call-title').textContent = 'Your call for the week of Mon ' + fmtDate(D.tradeDate, md);
-    $('call-sub').textContent = (D.signalDay ? 'Uses today’s' : 'Will use Friday ' + fmtDate(FRI, md) + '’s') + ' signal · trade Mon ' + fmtDate(D.tradeDate, md) + ', 3:30–4:00 pm ET · held until the next Monday trade';
+    $('call-sub').textContent = (D.signalDay ? 'Uses today’s' : 'Will use ' + fmtDate(FRI, { weekday: 'short', month: 'short', day: 'numeric' }) + '’s') + ' signal · trade ' + fmtDate(D.tradeDate, { weekday: 'short', month: 'short', day: 'numeric' }) + ', 3:30–4:00 pm ET · held until the next Monday trade';
     function autoNow(kind) {
       var col = kind === 'auto' ? 2 : kind === 'boost' ? 4 : kind === 'cushion' ? 5 : 3;
       if (wkNow && wkNow[col] != null) return mixTxt([wkNow[col], 1 - wkNow[col], 0]) + ' this week';
@@ -3218,7 +3218,7 @@ __ISSUES__
       if (!keys.length) { box.innerHTML = '<p class="swnote">No calls yet. Make your first call on the left — your record starts at that week’s Monday trade and is compared with simply following the default plan, Auto or Steps over the same weeks.</p>'; return; }
       var w0 = HU.weeks.filter(function (w) { return w[0] >= keys[0]; })[0];
       var f0 = keys[0], start = w0 ? w0[1] : D.tradeDate, lastDay = HU.days[HU.days.length - 1][0];
-      if (start > lastDay) { box.innerHTML = '<p class="swnote">Your record starts at the close of <b>Mon ' + fmtDate(start, md) + '</b>, when your first call (' + esc(callLabel(act[f0])) + ') is traded. Check back after that close.</p>'; return; }
+      if (start > lastDay) { box.innerHTML = '<p class="swnote">Your record starts at the close of <b>' + fmtDate(start, { weekday: 'short', month: 'short', day: 'numeric' }) + '</b>, when your first call (' + esc(callLabel(act[f0])) + ') is traded. Check back after that close.</p>'; return; }
       var me = simulate(function (f) { return mixOf(callFor(f), f); }, start);
       // the daily update scores swaps / drops on real prices from the repo copy of the calls;
       // use it when it scored exactly these calls, else this page's estimate (model stocks)
@@ -3249,7 +3249,7 @@ __ISSUES__
         : hasPicks && !scored ? '<p class="swnote" style="margin:4px 0 0">Swaps and drops are scored on real prices by the next daily update (after 5:20pm ET) once your calls are synced to the repo — until then “You” uses the model’s stocks.</p>' : '';
       var html = '<div class="rec-tiles">' + SER2.map(function (s) {
         return '<div class="rec-tile"><div class="k"><i style="--c:' + s[2] + '"></i>' + s[0] + '</div><div class="v ' + tone(tot(s[1])) + '">' + pct(tot(s[1])) + '</div><div class="d">worst ' + pct(dd(s[1])) + '</div></div>';
-      }).join('') + '</div>' + pickNote + '<p class="chart-sub" style="margin:0">' + (ra === start && rb === lastDay ? 'Since Mon ' + fmtDate(start, md) : fmtDate(ra, md) + ' – ' + fmtDate(rb, md)) + ' · ' + (me.length - 1) + ' trading days</p><div class="chart" id="rec-chart"></div>';
+      }).join('') + '</div>' + pickNote + '<p class="chart-sub" style="margin:0">' + (ra === start && rb === lastDay ? 'Since ' + fmtDate(start, { weekday: 'short', month: 'short', day: 'numeric' }) : fmtDate(ra, md) + ' – ' + fmtDate(rb, md)) + ' · ' + (me.length - 1) + ' trading days</p><div class="chart" id="rec-chart"></div>';
       // weekly table, newest first
       var wks = HU.weeks.filter(function (w) { return w[1] >= start && w[1] <= lastDay; });
       var allW = wks; wks = wks.filter(function (w, i) { var e2 = i + 1 < allW.length ? allW[i + 1][1] : lastDay; return e2 > ra && w[1] < rb; });

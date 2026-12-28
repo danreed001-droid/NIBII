@@ -626,3 +626,10 @@ def test_cross_watch_styles_stay_in_their_own_section():
     css = re.sub(r'/\*.*?\*/|</?style>|@media[^{]*\{', '', render_scanner.CROSSWATCH_CSS, flags=re.S)
     for sel in re.findall(r'([^{}]+)\{', css):
         assert all(s.strip().startswith('#crosswatch ') for s in sel.split(',')), sel
+
+
+def test_no_weekday_is_typed_next_to_a_date():
+    # "Signal Fri Dec 31" on a week ending on Thursday (Dec 28, 2026): the weekday must come from the date itself
+    with open(render_scanner.__file__) as f:
+        src = f.read()
+    assert not re.findall(r"\b(?:Mon|Tue|Wed|Thu|Fri|Monday|Friday) ' \+ fmtDate\(", src)
