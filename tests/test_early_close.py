@@ -34,3 +34,11 @@ def test_early_close_takes_yahoos_close_not_tiingos_moving_price():
     ya = {'day': '2026-12-24', 'reg': 250.65, 't': 1, 'closed': True}
     assert lq.merge(ti, ya)['reg'] == 250.65 and lq.merge(ti, dict(ya, closed=False))['reg'] == 249.8
     assert lq.merge(dict(ti, day='2026-12-23'), dict(ya, day='2026-12-23'))['reg'] == 249.8   # a normal day: Tiingo's official close
+
+
+def test_a_holiday_stamp_is_the_last_sessions_close():
+    q = [{'ticker': 'SPY', 'tngoLast': 740.23, 'timestamp': '2026-12-25T16:00:00-05:00', 'prevClose': 740.23,
+          'last': 740.23, 'lastSaleTimestamp': '2026-12-25T16:00:00-05:00'}]   # Christmas 2026: the card showed a "Dec 25" column
+    e = lq.tiingo_entries(q, now=datetime(2026, 12, 28, 8, 30, tzinfo=lq.NY).timestamp())['SPY']
+    assert (e['day'], e['reg'], e['closed']) == ('2026-12-24', 740.23, True) and 'ext' not in e
+    assert e['t'] == int(datetime(2026, 12, 24, 13, 0, tzinfo=lq.NY).timestamp())

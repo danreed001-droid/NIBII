@@ -47,3 +47,20 @@ def test_an_old_price_is_kept_with_its_own_time():
 def test_missing_bars_give_no_line():
     assert fl.since_close([bar(23, 14, 1.0), bar(23, 19, 2.0)], at(23, 19, 10)) is None   # no closing bar
     assert fl.since_close([], at(24, 7, 20)) is None and fl.since_close(None) is None
+
+
+def test_bars_on_the_half_hour_after_an_early_close():
+    hourly = WED + [bar(24, 10, 7490.0, 30), bar(24, 11, 7494.0, 30), bar(24, 12, 7496.5, 30), bar(28, 8, 7460.0)]   # as Yahoo stamped them
+    x = fl.since_close(hourly, at(28, 8, 30))
+    assert (x['p'], x['base'], x['d']) == (7460.0, 7496.5, '2026-12-24')
+
+
+def test_thirty_minute_bars(monkeypatch):
+    b = [bar(23, 15, 7441.0), bar(23, 15, 7442.25, 30), bar(23, 16, 7450.0), bar(24, 12, 7495.0), bar(24, 12, 7496.0, 30), bar(24, 13, 7496.5)]
+    x = fl.since_close(b, at(26, 12, 0), mins=30)
+    assert (x['p'], x['base'], x['d'], x['t']) == (7496.5, 7496.0, '2026-12-24', int(at(24, 13, 15).timestamp()))
+    y = fl.since_close(b[:3], at(24, 7, 20), mins=30)
+    assert (y['base'], y['t']) == (7442.25, int(at(23, 16, 30).timestamp()))
+    seen = {}
+    monkeypatch.setattr(fl, 'fetch_ohlc', lambda t, **k: seen.update(k, t=t) or b)
+    assert fl.fetch_since_close()['base'] == 7496.0 and seen['t'] == 'ES=F' and seen['interval'] == '30m'

@@ -1,0 +1,42 @@
+name: Morning prices
+
+# Since Dec 28, 2026 (owner's ask): GitHub skipped every hourly slot of the holdings card's price job before the open, so
+# the card had no pre-market prices. This job starts in the small hours (several tries, and after any Daily Market Data
+# Fetch), waits, and starts live-quotes.yml at 5:05, 6:05, 7:05, 8:05, 9:05 and 9:25 am New York time on trading days
+# (scripts/morning_prices.py). One runs at a time; a second one waits as the spare and takes over if the first stops.
+# It starts the price job only, never the scanner. Display only.
+
+on:
+  schedule:
+    - cron: '17 5-13 * * 1-5'   # 0:17 am - 8:17 am EST, 1:17 am - 9:17 am EDT
+  workflow_run:
+    workflows: ['Daily Market Data Fetch']
+    types: [completed]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: morning-prices
+  cancel-in-progress: false
+
+jobs:
+  wait:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 1
+      - id: wait
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/morning_prices.py
+      - name: Start the next one
+        if: steps.wait.outputs.again == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run morning-prices.yml --ref main
