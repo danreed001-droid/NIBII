@@ -171,6 +171,12 @@ jobs:
         # Display overlay only; a Yahoo hiccup must never block the re-render.
         run: python scripts/fetch_growth_rank.py || python scripts/log_issue.py daily-fetch "The growth ranking grid's data fetch failed, so the Market Tape page keeps the previous grid."
 
+      - name: Refresh the scanner page's coming-up calendar
+        # information only; the Sunday run brings in the new week's forecasts. A failure keeps the last dates.
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python scripts/market_calendar.py
+
       - name: Re-render the latest published report with fresh live prices
         run: |
           LATEST=$(python scripts/latest_document_date.py)

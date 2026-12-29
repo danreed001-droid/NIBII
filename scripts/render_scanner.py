@@ -584,6 +584,7 @@ footer li { margin-bottom: 6px; }
   <div class="mine" id="mine" hidden></div>
   <div class="banner" id="banner"></div>
 __STORY__
+__MKTCAL__
   <i class="tabmark" data-tab="market"></i>
 __CHANNELS__
 __DROPODDS__
@@ -6762,6 +6763,7 @@ def render(scan, growth=None):
     page = page.replace('__CLOCK__', clock_html(scan), 1)
     page = page.replace('__EVENTS__', events_html(), 1)
     page = page.replace('__STORY__', story_html(scan), 1)
+    page = page.replace('__MKTCAL__', market_calendar_html(), 1)
     page = page.replace('__CHANNELS__', channels_html(scan), 1)
     page = page.replace('__DROPODDS__', dropodds_html(scan), 1)
     sys.path.insert(0, ROOT)
@@ -6847,6 +6849,75 @@ def channels_html(scan=None, path=None, history=None):
     except Exception as e:   # noqa: BLE001 - information only: a bad file must not stop the page
         print(f'  market channels skipped: {e}', file=sys.stderr)
         return ''
+
+
+MKTCAL_CSS = """
+.mcal { padding: 10px 20px 14px; }
+.mcal-r { display: grid; grid-template-columns: 112px 74px minmax(0, 1fr) auto; gap: 2px 12px; padding: 9px 0; border-bottom: 1px solid var(--hairline); align-items: baseline; }
+.mcal-d { font-weight: 600; font-size: .84rem; } .mcal-d small { display: block; color: var(--muted); font-weight: 400; font-size: .7rem; }
+.mcal-t { color: var(--muted); font-size: .8rem; white-space: nowrap; }
+.mcal-e { font-size: .9rem; min-width: 0; } .mcal-e small { display: block; color: var(--muted); font-size: .74rem; line-height: 1.4; }
+.mcal-big .mcal-e b { font-weight: 700; } .mcal-e b { font-weight: 500; }
+.mcal-big .mcal-e b::before { content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--gold, #ffd166); margin-right: 7px; vertical-align: 1px; }
+.mcal-n { font-size: .8rem; text-align: right; font-variant-numeric: tabular-nums; color: var(--ink-2); } .mcal-n span { display: block; white-space: nowrap; }
+.mcal-past { opacity: .5; }
+.mcal-h { font-size: .74rem; color: var(--muted); margin: 14px 0 0; }
+.mcal-later { margin: 6px 0 0; font-size: .82rem; line-height: 1.7; } .mcal-later span { display: inline-block; margin-right: 14px; white-space: nowrap; }
+.mcal details { margin-top: 10px; font-size: .8rem; line-height: 1.5; } .mcal summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.mcal details ul { margin: 4px 0 0 18px; padding: 0; }
+@media (max-width: 640px) { .mcal { padding: 6px 14px 14px; } .mcal-r { grid-template-columns: 90px minmax(0, 1fr); } .mcal-d { grid-row: 1 / span 3; } .mcal-t { grid-column: 2; font-size: .74rem; } .mcal-e { grid-column: 2; } .mcal-n { grid-column: 2; text-align: left; } }
+"""
+
+MKTCAL_JS = r"""(function () {
+  var box = document.getElementById('mcal-list'), el = document.getElementById('mcal-data'); if (!box || !el) return;
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function noon(d) { var p = d.split('-'); return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2], 12)); }
+  function day(d) { return noon(d).toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric' }); }
+  function clock(t) { if (!t) return ''; var h = +t.slice(0, 2); return (h % 12 || 12) + ':' + t.slice(3, 5) + (h < 12 ? ' am' : ' pm'); }
+  function now() {
+    var p = {}; new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour12: false, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' })
+      .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+    return { d: p.year + '-' + p.month + '-' + p.day, t: (p.hour === '24' ? '00' : p.hour) + ':' + p.minute };
+  }
+  function draw(C) {
+    var n = now(), t0 = noon(n.d), away = function (d) { return Math.round((noon(d) - t0) / 864e5); }, last = '', h = '';
+    var up = (C.events || []).filter(function (e) { return e.date >= n.d; });
+    up.filter(function (e) { return away(e.date) <= 14; }).forEach(function (e) {
+      var k = away(e.date), past = !k && e.time && e.time <= n.t, first = e.date !== last; last = e.date;
+      var nums = (e.nums || []).map(function (x) { return '<span>' + (x[0] ? esc(x[0]) + ' ' : '') + (x[2] ? (x[1] ? esc(x[1]) + ' → ' : 'forecast ') + '<b>' + esc(x[2]) + '</b>' : 'last ' + esc(x[1])) + '</span>'; }).join('');
+      h += '<div class="mcal-r' + (e.big ? ' mcal-big' : '') + (past ? ' mcal-past' : '') + '"><div class="mcal-d">' + (first ? day(e.date) + '<small>' + (k === 0 ? 'today' : k === 1 ? 'tomorrow' : 'in ' + k + ' days') + '</small>' : '') + '</div>' +
+        '<div class="mcal-t">' + clock(e.time) + (past ? ' · passed' : '') + '</div><div class="mcal-e"><b>' + esc(e.title) + '</b>' + (e.why || e.est ? '<small>' + esc(e.why) + (e.est ? ' Usual day, not confirmed yet.' : '') + '</small>' : '') + '</div><div class="mcal-n">' + nums + '</div></div>';
+    });
+    var later = up.filter(function (e) { return e.big && away(e.date) > 14 && away(e.date) <= 45; });
+    if (later.length) h += '<p class="mcal-h">The big ones after that</p><div class="mcal-later">' + later.map(function (e) { return '<span><b>' + day(e.date) + '</b> ' + esc(e.title) + '</span>'; }).join('') + '</div>';
+    var old = C.asOf ? -away(C.asOf) : 0;
+    box.innerHTML = (h || '<p class="mcal-h">No dates saved for the next two weeks.</p>') + '<p class="mcal-h">Times are New York. Last checked ' + (C.asOf ? day(C.asOf) : 'never') + (old > 5 ? ' (' + old + ' days ago: dates may have changed)' : '') + '.</p>';
+  }
+  var C; try { C = JSON.parse(el.textContent); draw(C); } catch (e) { return; }
+  // the daily price job refreshes the file between scans: take it when it is newer
+  if (location.protocol.indexOf('http') === 0) fetch('market_calendar.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (j) { if (j && j.events && (j.at || '') > (C.at || '')) { C = j; draw(C); } }).catch(function () {});
+  setInterval(function () { draw(C); }, 6e5);
+})();"""
+
+
+def market_calendar_html(path=None):
+    """The Today tab's "Coming up": the next two weeks' market-moving events (mtl/market_calendar.py; information only).
+    '' without its file."""
+    try:
+        with open(path or os.path.join(ROOT, 'docs', 'market_calendar.json')) as f:
+            C = json.load(f)
+        data = json.dumps(dict(asOf=C['asOf'], at=C.get('at'), events=C['events']), separators=(',', ':'), ensure_ascii=False).replace('</', '<\\/')
+    except (OSError, ValueError, KeyError, TypeError):
+        return ''
+    return (f'<section id="market-calendar"><style>{MKTCAL_CSS}</style><p class="section-label">Coming up: next 2 weeks <span class="hint">what can move the market. Information only, not a rule.</span></p>\n'
+            '<div class="card mcal"><div id="mcal-list"></div><details><summary>Where this comes from</summary><ul>'
+            '<li>GitHub refreshes it by itself, at every scan and with the daily price job.</li>'
+            '<li><b>Gold dot</b> = one of the biggest. <b>Last → forecast</b> shows for this week’s reports only; the free calendar it comes from (Forex Factory’s weekly export) covers one week at a time.</li>'
+            '<li>Fed: its published 2027 dates; minutes three weeks after each meeting. Auctions: the Treasury. Retail sales: the Census Bureau. GDP and PCE: the Commerce Department. Earnings: Yahoo.</li>'
+            '<li>Jobs, CPI and PPI: the government’s 2027 schedule, saved by hand. They need next year’s dates once a year; the Issues list says when.</li>'
+            '<li>“Usually” notes are the common reaction, not a forecast; the market can do the opposite.</li></ul></details></div>\n'
+            f'<script type="application/json" id="mcal-data">{data}</script><script>{MKTCAL_JS}</script></section>\n')
 
 
 SITUATIONS_CSS = '''
