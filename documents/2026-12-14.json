@@ -548,8 +548,8 @@
        null
       ]
      ],
-     "maturityClose": 7473.5,
-     "ret": 0.068903,
+     "maturityClose": 7459.5,
+     "ret": 0.0669,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -2594,8 +2594,8 @@
        null
       ]
      ],
-     "maturityClose": 105.65625,
-     "ret": -0.012703,
+     "maturityClose": 105.671875,
+     "ret": -0.012557,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5110,7 +5110,7 @@
       [
        "bear",
        "The computed weekly read (structure.weekly): weekly DOWNTREND - last labeled swings: LL 3955.4 (2026-06-29), LH 4755 (2026-08-24), LH 4157.7 (2026-11-09), LL 3425.2 (2026-11-23). Lower highs at 4755 and 4157.7 and a lower low at 3425.2; the weekly downtrend is intact. Bearish.",
-       false
+       true
       ],
       [
        "neu",
@@ -5135,7 +5135,7 @@
       [
        "bear",
        "St. Louis Fed President Musalem said on S that the economy is strong enough to support rate hikes, with core inflation near 3.5% and broad (investingLive Americas wrap headline, dated S). The Fed hiked 25bp to 4.00-4.25% on 9 December with two more hikes in the 2027 dots (news log 2026-12-10-3), and Waller, Goolsbee and Cook leaned hawkish on 11 December. Futures priced roughly an 83% chance of a January hike (FXStreet 14 December, 82.7%, via search; 83% per Stocktwits on 11 December). Goldman cut its 2027 US GDP forecast to 2.0% from 2.3% (investingLive wrap, S). Bearish.",
-       false
+       true
       ],
       [
        "neu",
@@ -5170,11 +5170,11 @@
       [
        "bear",
        "Weekly structure is downtrend - last labeled swings: LL/LH/LH/LL.",
-       false
+       true
       ]
      ],
-     "maturityClose": 3601.5,
-     "ret": -0.023878,
+     "maturityClose": 3567.199951171875,
+     "ret": -0.033174,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7140,7 +7140,7 @@
       [
        "bull",
        "The computed weekly read (structure.weekly): weekly UPTREND - last labeled swings: HL 98.56 (2026-08-17), HL 98.6 (2026-09-08), HH 102.95 (2026-10-12), HL 101.1 (2026-11-02). Higher lows at 98.56/98.6 and 101.1 and a higher high at 102.95 - the weekly uptrend is intact. Bullish.",
-       false
+       true
       ],
       [
        "neu",
@@ -7165,7 +7165,7 @@
       [
        "bull",
        "St. Louis Fed President Musalem said on S that the economy is strong enough to support rate hikes, with core inflation near 3.5% and broad (investingLive Americas wrap headline, dated S). The Fed hiked 25bp to 4.00-4.25% on 9 December with two more hikes in the 2027 dots (news log 2026-12-10-3), and Waller, Goolsbee and Cook leaned hawkish on 11 December. Futures priced roughly an 83% chance of a January hike (FXStreet 14 December, 82.7%, via search; 83% per Stocktwits on 11 December). Goldman cut its 2027 US GDP forecast to 2.0% from 2.3% (investingLive wrap, S). Bullish.",
-       false
+       true
       ],
       [
        "neu",
@@ -7200,11 +7200,11 @@
       [
        "bull",
        "Weekly structure is uptrend - last labeled swings: HL/HL/HH/HL.",
-       false
+       true
       ]
      ],
-     "maturityClose": 106.37000274658203,
-     "ret": 0.004249,
+     "maturityClose": 106.68199920654297,
+     "ret": 0.007194,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -9302,8 +9302,8 @@
        null
       ]
      ],
-     "maturityClose": 2705.89990234375,
-     "ret": 0.031526,
+     "maturityClose": 2705.10009765625,
+     "ret": 0.031221,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11303,8 +11303,8 @@
        null
       ]
      ],
-     "maturityClose": 28120.25,
-     "ret": 0.082079,
+     "maturityClose": 28133.5,
+     "ret": 0.082589,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,

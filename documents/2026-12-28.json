@@ -357,8 +357,8 @@
        null
       ]
      ],
-     "maturityClose": 7473.5,
-     "ret": -0.000836,
+     "maturityClose": 7459.5,
+     "ret": -0.002707,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -2337,8 +2337,8 @@
        null
       ]
      ],
-     "maturityClose": 105.65625,
-     "ret": -0.002508,
+     "maturityClose": 105.671875,
+     "ret": -0.00236,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -4958,7 +4958,7 @@
       [
        "bear",
        "Gold on S: GC=F 3618.50 in the draft, -0.77% from 3646.70; February futures settled at $3,603.10 (-1.2%) and silver at $41.89 (-2.0%) (Investrade); Bloomberg put spot's low at $3,581.74. Reuters ties the fall to the stronger dollar and Fed hike bets; the Cuba strike drew no lasting haven bid. Gold and silver fell together; mildly bearish for one session.",
-       false
+       true
       ],
       [
        "neu",
@@ -5008,7 +5008,7 @@
       [
        "bear",
        "The dollar index closed 106.42 on S (engine), +0.34%, 0.2% below its 252-session closing high of 106.62. In CNBC's afternoon report the euro was $1.0673 (-0.22%), sterling $1.2774 (-0.2%), the Australian dollar $0.6496 (-0.41%) and the yen 162.54 per dollar, its weakest since late July. StoneX's Daniel Pavilonis calls dollar strength the biggest factor for metals (Reuters, S); mildly bearish for one session.",
-       false
+       true
       ],
       [
        "neu",
@@ -5016,8 +5016,8 @@
        null
       ]
      ],
-     "maturityClose": 3601.5,
-     "ret": -0.004698,
+     "maturityClose": 3567.199951171875,
+     "ret": -0.014177,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -6898,12 +6898,12 @@
       [
        "bull",
        "The computed hourly read (structure.hourly) is CHOPPY - last labeled swings: HL 106.19 (2026-12-28 01:00); LH 106.46 (2026-12-28 03:00); HH 106.47 (2026-12-28 07:00); HH 106.47 (2026-12-28 13:00). Close 106.42 vs 50-day 103.77 and 200-day 100.88, RSI 65.92 (engine, S). The state is choppy, so category 13 is neutral, but the last two labels are higher highs and the close is within 0.1 of the latest; mildly bullish for one session.",
-       false
+       true
       ],
       [
        "bull",
        "The dollar index closed 106.42 on S (engine), +0.34%, 0.2% below its 252-session closing high of 106.62. In CNBC's afternoon report the euro was $1.0673 (-0.22%), sterling $1.2774 (-0.2%), the Australian dollar $0.6496 (-0.41%) and the yen 162.54 per dollar, its weakest since late July. A broad gain against four major currencies; mildly bullish for one session.",
-       false
+       true
       ],
       [
        "neu",
@@ -6961,8 +6961,8 @@
        null
       ]
      ],
-     "maturityClose": 106.37000274658203,
-     "ret": -0.000489,
+     "maturityClose": 106.68199920654297,
+     "ret": 0.002443,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -9031,8 +9031,8 @@
        null
       ]
      ],
-     "maturityClose": 2705.89990234375,
-     "ret": -0.002065,
+     "maturityClose": 2705.10009765625,
+     "ret": -0.00236,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11079,8 +11079,8 @@
        null
       ]
      ],
-     "maturityClose": 28120.25,
-     "ret": -0.003234,
+     "maturityClose": 28133.5,
+     "ret": -0.002765,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,

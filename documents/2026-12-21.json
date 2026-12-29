@@ -454,8 +454,8 @@
        null
       ]
      ],
-     "maturityClose": 7473.5,
-     "ret": 0.007686,
+     "maturityClose": 7459.5,
+     "ret": 0.005798,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -2515,8 +2515,8 @@
        null
       ]
      ],
-     "maturityClose": 105.65625,
-     "ret": -0.002655,
+     "maturityClose": 105.671875,
+     "ret": -0.002507,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5141,7 +5141,7 @@
       [
        "bear",
        "The computed weekly read (structure.weekly) is DOWNTREND - last labeled swings: LH 4755.00 (week of 2026-08-24); LH 4157.70 (week of 2026-11-09); LL 3425.20 (week of 2026-11-23); LH 3881.20 (week of 2026-12-07). Close 3640.80 vs 50-day 3882.00 and 200-day 4303.95, RSI 41.25 (engine, S). Lower highs and lower lows, with price far below both averages; bearish (category 13 carries the same read at weight 3).",
-       false
+       true
       ],
       [
        "neu",
@@ -5161,12 +5161,12 @@
       [
        "bear",
        "Yields rose on S: 10-year 5.02% (+4bp), its first close above 5% since 8 December, 2-year 4.86% (+5bp), 30-year 5.41% (+4bp), 2s10s 16bp (Closing Look; CEO Economy; CNBC). The return above 5% raises the cost of holding a non-yielding metal, and CNBC and Kitco (S) both cite it. Counterpoint: gold's 21-session correlation with the 10-year is +0.368, so this rests on sources and the big-2-year-day pattern (-0.617); mildly bearish.",
-       false
+       true
       ],
       [
        "bear",
        "Fed path: CME FedWatch put a 25bp January hike at 83-85% (Swingfolio, Kitco, CNBC, S), Polymarket and Kalshi at 85% (Closing Look, S), and another quarter point in March at 60% (CNBC, S). The Fed range is 4.00-4.25% after December's hike, with at least two more signaled for the new year (CNBC, S); New York Fed President Williams said on 18 December that AI spending could add to inflation over the next couple of years. The rate path stays a headwind over a week; bearish.",
-       false
+       true
       ],
       [
        "bull",
@@ -5201,14 +5201,14 @@
       [
        "bear",
        "Weekly structure is downtrend - last labeled swings: LH/LH/LL/LH.",
-       false
+       true
       ]
      ],
-     "maturityClose": 3601.5,
-     "ret": -0.010794,
-     "correct": false,
-     "shadowCorrect": false,
-     "preReversionCorrect": false,
+     "maturityClose": 3567.199951171875,
+     "ret": -0.020215,
+     "correct": true,
+     "shadowCorrect": true,
+     "preReversionCorrect": true,
      "settlementNote": "graded against GC=F",
      "provisional": true
     },
@@ -7186,7 +7186,7 @@
       [
        "bull",
        "The computed weekly read (structure.weekly) is UPTREND - last labeled swings: HL 98.56 (week of 2026-08-17); HL 98.6 (week of 2026-09-08); HH 102.95 (week of 2026-10-12); HL 101.1 (week of 2026-11-02). Close 106.14 vs 50-day 103.46 and 200-day 100.74, RSI 66.18 (engine, S). Higher lows and a higher high, with price well above both averages; bullish (category 13 carries the same read at weight 3).",
-       false
+       true
       ],
       [
        "neu",
@@ -7246,11 +7246,11 @@
       [
        "bull",
        "Weekly structure is uptrend - last labeled swings: HL/HL/HH/HL.",
-       false
+       true
       ]
      ],
-     "maturityClose": 106.37000274658203,
-     "ret": 0.00212,
+     "maturityClose": 106.68199920654297,
+     "ret": 0.005059,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -9360,8 +9360,8 @@
        null
       ]
      ],
-     "maturityClose": 2705.89990234375,
-     "ret": -0.004415,
+     "maturityClose": 2705.10009765625,
+     "ret": -0.004709,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11423,8 +11423,8 @@
        null
       ]
      ],
-     "maturityClose": 28120.25,
-     "ret": -0.001855,
+     "maturityClose": 28133.5,
+     "ret": -0.001384,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
