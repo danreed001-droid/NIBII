@@ -80,3 +80,20 @@ def test_intake_reads_moves_and_merges_them(tmp_path, monkeypatch):
     import json as _j
     doc = _j.loads(path.read_text())
     assert doc['moves'] == {'2026-11-13': {'to': 'cash', 'note': 'sold Friday', 'at': '2026-11-17T01:00:00Z'}} and doc['record_start']
+
+
+def test_a_morning_sale_into_cash_counts_its_sale_prices_not_the_close():
+    base = [['2026-12-24', 1.0]]
+    cal = ['2026-12-28', '2026-12-29', '2026-12-30']
+    px = {'AAA': {'2026-12-28': 100.0, '2026-12-29': 80.0, '2026-12-30': 70.0}, 'BBB': {'2026-12-28': 50.0, '2026-12-29': 50.0, '2026-12-30': 50.0}}
+    e = {'to': 'cash', 'note': '', 'sold': {'AAA': 104.0, 'BBB': 49.0}, 'soldRef': {'AAA': 100.0, 'BBB': 50.0}}
+    doc = {'moves': {'2026-12-28': {'to': 'mix', 'mix': {'AAA': 0.5, 'BBB': 0.5}}, '2026-12-29': e}}
+    run = lambda p, sales: dict(record.mine_curve(base, {}, cal, record.moves_of(doc), cost=0, prices=p, sales=sales))
+    c = run(px, record.sales_of(doc))
+    assert abs(c['2026-12-29'] - 1.01) < 1e-9 and c['2026-12-30'] == c['2026-12-29']
+    # closes adjusted later for a dividend: the same gain
+    adj = {t: {d: v * 0.99 for d, v in q.items()} for t, q in px.items()}
+    assert abs(run(adj, record.sales_of(doc))['2026-12-29'] - 1.01) < 1e-9
+    # no sale prices yet: the day's close, as before
+    del e['sold']
+    assert record.sales_of(doc) == {} and abs(run(px, record.sales_of(doc))['2026-12-29'] - 0.9) < 1e-9

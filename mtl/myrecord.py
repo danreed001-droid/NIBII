@@ -54,18 +54,34 @@ def moves_of(doc):
     return out
 
 
+def sales_of(doc):
+    """{date: {ticker: (sale price, reference close)}} of moves into cash logged with their sale prices ("sold"): the
+    record then ends the day at what the stocks were sold for, not at a close the viewer no longer held them for.
+    "soldRef" holds the closes of the session before, as they were that day, so a later dividend adjustment of the
+    closes doesn't distort the gain; without it the reference is None and the sale price is used as it is."""
+    out = {}
+    good = lambda v: isinstance(v, (int, float)) and not isinstance(v, bool) and v > 0
+    for d, e in ((doc or {}).get('moves') or {}).items():
+        if isinstance(e, dict) and e.get('m') != 'del' and e.get('to') == 'cash' and isinstance(e.get('sold'), dict):
+            ref = e.get('soldRef') if isinstance(e.get('soldRef'), dict) else {}
+            w = {str(t).upper(): (float(v), float(ref[t]) if good(ref.get(t)) else None) for t, v in e['sold'].items() if good(v)}
+            if w:
+                out[d] = w
+    return out
+
+
 def start_curve(doc):
     """The saved start of the record [[date, value]] (docs/my_calls.json "record_start")."""
     c = ((doc or {}).get('record_start') or {}).get('curve') or []
     return [[d, float(v)] for d, v in c if isinstance(d, str) and isinstance(v, (int, float)) and v > 0]
 
 
-def mine_curve(base, asset_px, calendar, moves, cost=SWITCH_COST, prices=None):
+def mine_curve(base, asset_px, calendar, moves, cost=SWITCH_COST, prices=None, sales=None):
     """[[date, value]] from base's first date to calendar's last: the saved start (base) until the first logged
     move, then what each move went into, from the close of the move's date (a non-session date counts at the
     session before it; one before the start at the start). A mix {ticker: share} is bought at the move's close and
     left to drift (prices: {ticker: {date: close}}, else asset_px; a missing close keeps the last one); a switch
-    costs `cost` of the account."""
+    costs `cost` of the account. sales (sales_of): on a day in it, a mix is valued at its sale prices."""
     if not base:
         return []
     bv, end = dict(base), base[-1][0]
@@ -93,8 +109,13 @@ def mine_curve(base, asset_px, calendar, moves, cost=SWITCH_COST, prices=None):
     out, val, held, prev, units = [], base[0][1] or 1.0, 'base', None, {}
     for d in ds:
         if isinstance(held, dict):
+            sold = (sales or {}).get(d) or {} if d in at and at[d] == 'cash' else {}
             for t in held:
+                before = last_px.get(t)
                 px(t, d)
+                if t in sold:
+                    p_, ref = sold[t]
+                    last_px[t] = before * p_ / ref if ref and before else p_
             if prev is not None:
                 val = sum(u * (last_px.get(t) or 0) for t, u in units.items())
         elif prev is not None:
@@ -133,7 +154,7 @@ def record_block(doc, asset_px, calendar, plan_curve, spy_px, k, prices=None, qq
     base = [[d, v] for d, v in start_curve(doc) if d <= day]
     if base:
         lab = lambda x: mix_label(x) if isinstance(x, dict) else x
-        mc = mine_curve(base, asset_px, calendar[:k + 1], mv, prices=prices)
+        mc = mine_curve(base, asset_px, calendar[:k + 1], mv, prices=prices, sales=sales_of(doc))
         last = [to for to, _ in mv.values()]
         out.update(mine=[[d, round(v, 4)] for d, v in mc], moves=[[d, lab(to), note] for d, (to, note) in mv.items()],
                    mineHolds=('CASH' if last[-1] == 'cash' else lab(last[-1])) if last else None)

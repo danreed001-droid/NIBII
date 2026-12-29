@@ -136,6 +136,19 @@
    },
    "note": "followed the plan at the Dec 28 close",
    "at": "2026-12-28T19:31:54.795Z"
+  },
+  "2026-12-29": {
+   "to": "cash",
+   "note": "sold all five stocks (MRNA, JBL, OKTA, ACN, CRL) at 9:45 am on Dec 29 and went to cash; the plan said TLT at the Dec 29 close. Skipped TLT because of its weekly chart: lower highs and two red weeks under short-term support",
+   "at": "2026-12-29T14:45:00.000Z",
+   "soldAt": "2026-12-29T14:45:00.000Z",
+   "soldRef": {
+    "MRNA": 234.82,
+    "JBL": 297.9,
+    "OKTA": 230.97,
+    "ACN": 227.42,
+    "CRL": 361.4
+   }
   }
  },
  "record_start": {
