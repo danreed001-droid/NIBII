@@ -6749,7 +6749,7 @@ def render(scan, growth=None):
     page = page.replace('__FITNESS__', fitness_html(), 1)
     page = page.replace('__WORLD__', world_html(), 1)
     page = page.replace('__FLOWBOX__', flowbox_html(), 1)
-    page = page.replace('__RESEARCH__', widenet_html(scan) + ignition_html() + lab_html() + research_html(), 1)
+    page = page.replace('__RESEARCH__', situations_html() + widenet_html(scan) + ignition_html() + lab_html() + research_html(), 1)
     page = page.replace('__ISSUES__', issues_html(scan), 1)
     page = page.replace('__WATCHRULE__', watchrule_html(), 1)
     page = page.replace('__CROSSWATCH__', crosswatch_html(), 1)   # the weekly-cross watch and its paper record (mtl/crossline.py); '' without its file
@@ -6846,6 +6846,98 @@ def channels_html(scan=None, path=None, history=None):
                 'the direction did not predict the next month, and channels broke about as often as they do in random prices.</p></div></section>\n')
     except Exception as e:   # noqa: BLE001 - information only: a bad file must not stop the page
         print(f'  market channels skipped: {e}', file=sys.stderr)
+        return ''
+
+
+SITUATIONS_CSS = '''
+.sit { padding: 16px 20px; }
+.sit-bar { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; font-size: .8rem; color: var(--muted); margin-bottom: 10px; }
+.sit-bar .bt { font: inherit; font-weight: 600; color: var(--ink-2); background: var(--surface-2); border: 1px solid var(--hairline); border-radius: 8px; padding: 5px 11px; cursor: pointer; }
+.sit-bar .bt.on { color: #fff; background: var(--accent); border-color: var(--accent); }
+.sit-k { padding: 1px 7px; border-radius: 5px; color: var(--ink); }
+.sit-sc { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.sit table { border-collapse: separate; border-spacing: 3px; font-variant-numeric: tabular-nums; width: 100%; }
+.sit th, .sit td { padding: 0; border: 0; font-size: .78rem; text-align: center; white-space: nowrap; text-transform: none; letter-spacing: 0; }
+.sit th { color: var(--muted); font-weight: 500; font-size: .7rem; }
+.sit .sit-l { position: sticky; left: 0; z-index: 2; background: var(--surface); text-align: left; min-width: 148px; padding: 3px 8px 3px 0; color: var(--ink); font-size: .8rem; font-weight: 600; line-height: 1.25; }
+.sit .sit-l small { display: block; color: var(--muted); font-weight: 400; font-size: .66rem; white-space: normal; }
+.sit .sit-m { font-size: 1.05rem; font-weight: 700; padding-top: 14px; }
+.sit .sit-c { min-width: 41px; height: 32px; border-radius: 6px; background: var(--surface-2); color: var(--ink); font-weight: 600; position: relative; }
+.sit .sit-c i { position: absolute; right: 3px; top: 0; font-style: normal; font-size: .42rem; line-height: 1.4; }
+.sit svg { display: block; width: 92px; height: 28px; }
+.sit .sit-now { display: inline-block; margin-left: 5px; padding: 0 6px; border-radius: 999px; background: var(--accent); color: #fff; font-size: .62rem; font-weight: 600; vertical-align: 1px; }
+.sit .sit-n { color: var(--muted); padding: 0 4px; }
+.sit[data-v="avg"] .sit-lost, .sit[data-v="lost"] .sit-avg { display: none; }
+.sit details { margin-top: 12px; font-size: .82rem; line-height: 1.5; }
+.sit summary { cursor: pointer; font-weight: 600; color: var(--accent); padding: 4px 0; }
+.sit details ul { margin: 4px 0 0 18px; padding: 0; } .sit details li { margin: 3px 0; }
+@media (max-width: 640px) { .sit { padding: 14px; } .sit .sit-l { min-width: 104px; max-width: 112px; white-space: normal; font-size: .74rem; } }
+'''
+
+
+def _sit_line(path, base):
+    """The small line: the average year before (grey), the day (dot) and the next 14 months, on its own scale; dashed = any day."""
+    from mtl.situations import AFTER, BEFORE
+    nb = len(BEFORE)
+    vals = path + [0] + (base[nb:] if base else [])
+    lo, hi = min(vals), max(vals)
+    x = lambda d: 4 + (d + 252) / 546 * 152   # noqa: E731
+    y = lambda v: 38 - (v - lo) / ((hi - lo) or 1) * 34   # noqa: E731
+    pts = lambda ds, vs: ' '.join(f'{x(d):.0f},{y(v):.1f}' for d, v in zip(ds, vs))   # noqa: E731
+    up = base is None or sum(path[nb:]) >= sum(base[nb:])
+    col = 'var(--muted)' if base is None else 'var(--pos)' if up else 'var(--neg)'
+    dash = '' if base is None else f'<polyline points="{pts(AFTER, base[nb:])}" fill="none" stroke="var(--ink-2)" stroke-width="1.4" stroke-dasharray="3 4"/>'
+    return (f'<svg viewBox="0 0 160 42" aria-hidden="true"><polyline points="{pts(BEFORE + [0], path[:nb] + [0])}" fill="none" stroke="var(--muted)" stroke-width="1.6"/>'
+            f'{dash}<polyline points="{pts(AFTER, path[nb:])}" fill="none" stroke="{col}" stroke-width="2.2"/><circle cx="{x(0):.0f}" cy="{y(0):.1f}" r="3" fill="var(--ink)"/></svg>')
+
+
+def situations_html(markets=None):
+    """The Research tab's "What happens next, by situation" (mtl/situations.py; information only), worked out from the saved
+    closes at every render. '' when they can't be read."""
+    try:
+        sys.path.insert(0, ROOT)
+        from mtl import situations as sz
+        M = sz.build() if markets is None else markets
+        heads = ''.join(f'<th>{h}</th>' for h, _ in sz.HORIZONS)
+
+        def cell(c, kind):
+            if c is None:
+                return f'<td class="sit-c sit-{kind}">–</td>'
+            bg = '' if abs(c['c']) < .03 else f' style="background:rgba({"24,160,104" if c["c"] > 0 else "205,62,62"},{.12 + .73 * abs(c["c"]):.2f})"'
+            txt = ('0.0' if not c["v"] else f'{c["v"]:+.1f}') if kind == 'avg' else f'{c["v"]}%'
+            return f'<td class="sit-c sit-{kind}"{bg}>{txt.replace("-", "−")}{"<i>●</i>" if c["both"] else ""}</td>'
+        body = ''
+        for m in M:
+            base = m['rows'][0]['path']
+            body += f'<tr><th class="sit-l sit-m">{_e(m["name"])}</th><th>before ● after</th>{heads}<th>times</th></tr>'
+            for i, r in enumerate(m['rows']):
+                now = '<span class="sit-now">now</span>' if r.get('now') else ''
+                body += (f'<tr><th class="sit-l" scope="row">{_e(r["name"])}{now}<small>{_e(r["when"])}</small></th><td>{_sit_line(r["path"], base if i else None)}</td>'
+                         + ''.join(cell(c, 'avg') for c in r['avg']) + ''.join(cell(c, 'lost') for c in r['lost']) + f'<td class="sit-n">{r["times"] or ""}</td></tr>')
+        day = lambda d: datetime.strptime(d, '%Y-%m-%d').strftime('%b %-d, %Y')   # noqa: E731
+        spans = '; '.join(f'{_e(m["name"])} {day(m["first"])} to {day(m["last"])}' for m in M)
+        return (f'<section id="situations"><style>{SITUATIONS_CSS}</style><p class="section-label">What happens next, by situation '
+                '<span class="hint">SPY, gold, long bonds and the dollar, 1 week to 14 months later. Information only, not a rule.</span></p>\n'
+                '<div class="card sit" data-v="avg"><div class="sit-bar"><span><button type="button" class="bt on" data-v="avg">Average move</button> '
+                '<button type="button" class="bt" data-v="lost">How often it lost</button></span>'
+                '<span><span class="sit-k" style="background:rgba(24,160,104,.7)">green</span> better than any day &nbsp;<span class="sit-k" style="background:rgba(205,62,62,.7)">red</span> worse</span>'
+                '<span>● same result in both halves of the data</span></div>'
+                f'<div class="sit-sc" tabindex="0" role="region" aria-label="What happens next, by situation"><table>{body}</table></div>'
+                '<details><summary>How this is made</summary><ul>'
+                '<li><b>Situation:</b> each day, where the close sits inside its last week, month, 6 months and year. The top third is "high", the bottom third is "low".</li>'
+                '<li><b>Numbers:</b> the average move in % from every past day in that situation, or how often the price was lower. "Any day" is the average of all days. Colour compares the two.</li>'
+                '<li><b>Times:</b> separate stretches, more than a month apart. The days inside a stretch overlap, so with few times (under about 20) don’t lean on it.</li>'
+                '<li><b>● :</b> better (or worse) than any day in both the first and the second half of the years. No dot means it flipped.</li>'
+                '<li><b>Small line:</b> the average year before (grey), the day itself (dot), and the next 14 months, green when above any day on average. Dashed is any day. Each line has its own scale.</li>'
+                f'<li><b>Days counted:</b> {spans}. The first three years of prices are left out.</li>'
+                '<li><b>Prices:</b> SPY with dividends, gold and long-bond prices as in the plan’s backtest, then the funds’ daily closes (SPY, GLD, TLT). The dollar is the Federal Reserve’s broad index to Dec 18, 2026, then the US Dollar Index.</li>'
+                '<li><b>Updates:</b> worked out again from the latest closes each time this page is rebuilt. "Now" marks the situation at the last close. No trading costs.</li>'
+                '</ul></details></div>'
+                "<script>(function () { var s = document.querySelector('#situations .sit'); if (!s) return; [].forEach.call(s.querySelectorAll('.sit-bar .bt'), function (b) { "
+                "b.setAttribute('aria-pressed', b.classList.contains('on')); b.onclick = function () { s.setAttribute('data-v', b.getAttribute('data-v')); "
+                "[].forEach.call(s.querySelectorAll('.sit-bar .bt'), function (o) { o.classList.toggle('on', o === b); o.setAttribute('aria-pressed', o === b); }); }; }); })();</script></section>\n")
+    except Exception as e:   # noqa: BLE001 - information only: a bad file must not stop the page
+        print(f'  situations skipped: {e}', file=sys.stderr)
         return ''
 
 
