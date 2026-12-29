@@ -2476,6 +2476,92 @@
     "Fri Jan 1: market closed (New Year's Day)"
    ],
    "by": "script"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Stocks slip 0.3%",
+   "tape": [
+    {
+     "t": "SPY",
+     "n": "S&P 500",
+     "pct": -0.0031,
+     "close": 736.27
+    },
+    {
+     "t": "QQQ",
+     "n": "Nasdaq-100",
+     "pct": -0.0058
+    },
+    {
+     "t": "RSP",
+     "n": "Equal-weight S&P",
+     "pct": -0.0016
+    }
+   ],
+   "facts": [
+    "SPY is 5.2% under its 1-year high (Tue Oct 6, 2026).",
+    "207 of 503 S&P 500 stocks rose."
+   ],
+   "up": [
+    {
+     "t": "MRNA",
+     "n": "Moderna",
+     "pct": 0.0689
+    },
+    {
+     "t": "OKTA",
+     "n": "Okta, Inc.",
+     "pct": 0.0499
+    },
+    {
+     "t": "AKAM",
+     "n": "Akamai Technologies",
+     "pct": 0.0402
+    }
+   ],
+   "down": [
+    {
+     "t": "MU",
+     "n": "Micron Technology",
+     "pct": -0.0454
+    },
+    {
+     "t": "RDDT",
+     "n": "Reddit",
+     "pct": -0.0393
+    },
+    {
+     "t": "TER",
+     "n": "Teradyne",
+     "pct": -0.034
+    }
+   ],
+   "headlines": [
+    {
+     "src": "AP News",
+     "t": "Wall Street losing ground as declines in big tech and travel stocks weigh on market",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOG5oR3N3ZnRqaU5oQVdOWldqOVdZdGdNZi14U19aSzAyVnZvQU03SnFiVy1YUHZIMEJTcDQ4eU9ZUnFMSWR0M3dYekNkRlN3WjR2UWlnY29yVW5yOVBuUnJlS29hdWN0UGdVd0F0dGRLUE9EYlpxak9iM0hJSTd5eHNpV2ZxWFZtREsweTc5WHNYSFlxZExRZVdB?oc=5"
+    },
+    {
+     "src": "CNBC",
+     "t": "Our top 10 things to watch in the stock market Tuesday",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWkNLU3E1ZW5TZldlbmZmSHotVGUtcVFsMDU2ejRuUGNCcjl5N21iU0hrTDAwaXByWi1Zc0hjbXVqOU9GdnNCRmtTN0hZcEp2ZDZ1c21pdXJ6TkdKMVdydjVudlpBRnJsLWJaTng4Z3FQYmJJcHhGNV95U2dXWkk1cUlFbXZKZG5URmR0RWpkNDZKeDJsdHFyRGprN3RrUzhWZmZCWXZzUTk?oc=5"
+    },
+    {
+     "src": "Kiplinger",
+     "t": "Stocks Drop as Treasury Yields Rise: Stock Market Today",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUxYeDE2ZTdScTVYWGRKQ0gtNUlvY1JhZ0xjWHZPN2p1TFVzQXdBOWMweGtRTEhCbmdibk56Mm9fTlg2b05DR0hFdkNPOTJ4WXNIcm9HSHdZSExLbWZ4Q0JEc0M4eVpFY20ybFFtaFZ4MjZUME51b2RXdnl4ZTVPRkF3cHg3NkE4Tk50N2FfUWJGeG9NUzFvcWM4QnhYZw?oc=5"
+    },
+    {
+     "src": "Barron's",
+     "t": "The Stock Market’s Latest 2026 Surprise Is One Too Many",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdkM1X1Fld244WWpOOW1BWU52VVh3VGxpUDFxN3JTdVR6emNiUnB5R1BhOE5DOVJCaVRDLUNTRmRHM3dvVE9hY1JUQnF6UnUwNlc1bi13OTBVeTlIaEh5Y1A3R0oyZFJrWXhkM09LdWVOSnQtc2syM3VhbHdRWU5sTg?oc=5"
+    }
+   ],
+   "coming": [
+    "Fri Jan 1: market closed (New Year's Day)"
+   ],
+   "by": "script"
   }
  ],
  "about": "Today's story on the scanner page (docs/scanner.html), built each weekday evening by scripts/story_build.py from the scanner's prices (docs/ohlc.json), the saved news headlines (data/headlines_log.json) and the exchange and Fed calendars - no AI writing. Oldest first, the last 60 sessions. Information only: never part of the plan."

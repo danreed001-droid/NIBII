@@ -1,7 +1,7 @@
 {
  "about": "Analyst-revisions forward test: do the ranked stocks with the biggest rises in estimates beat the rest over the next 4 weeks? (mtl/revisions_forward.py). Information only.",
- "updated": "2026-12-28T22:03:47+00:00",
- "asOf": "2026-12-28",
+ "updated": "2026-12-29T23:12:25+00:00",
+ "asOf": "2026-12-29",
  "started": "2026-10-31",
  "minN": 20,
  "h": 20,
@@ -259,9 +259,9 @@
     "top25": {
      "n_a": 13,
      "n_b": 13,
-     "a": 0.10954,
+     "a": 0.10956,
      "b": 0.04067,
-     "edge": 0.06887,
+     "edge": 0.06889,
      "hit": true
     },
     "top10": {
