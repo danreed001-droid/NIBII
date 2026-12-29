@@ -1826,7 +1826,7 @@ __ISSUES__
       var cmp = CMP.filter(function (t) { return !(hold.length === 1 && hold[0][0] === t); }).map(row);   // SPY and QQQ to compare
       var tw = 0; rows.forEach(function (r) { tw += r.w; });
       function tot(k) { var s = 0, w = 0; rows.forEach(function (r) { if (r[k] != null) { s += r.w * r[k]; w += r.w; } }); return w > 0 ? s / w : null; }
-      var today = nyDate(Date.now()), ph = phase(), liveNow = cur === today && ph === 'reg' && rows.some(function (r) { var o = closes(r.t)[cur]; return o && o.live; });
+      var today = nyDate(Date.now()), ph = phase(), liveNow = cur === today && ph === 'reg' && rows.concat(cmp).some(function (r) { var o = closes(r.t)[cur]; return o && o.live; });
       var curL = !cur ? 'Latest close' : cur === today ? (liveNow ? 'Today · live' : 'Today') : fmtDate(cur, wd) + (ph === 'pre' ? ' close' : ' (last close)');
       var xL = xk ? (xk.k === 'night' ? 'Overnight' : (xk.k === 'pre' ? 'Pre-market' : 'After hours') + (xk.d === today ? '' : ' ' + fmtDate(xk.d, { weekday: 'short' }))) : '';
       // the time of the newest extended-hours trade shown: the check can be minutes old and the trade from the evening before
@@ -1844,7 +1844,8 @@ __ISSUES__
         fut = '<p class="mine-key mine-fut">S&amp;P 500 futures: <b>' + pc(FU.p / FU.base - 1) + '</b> since ' + (FU.d === today ? 'today’s' : fmtDate(FU.d, { weekday: 'short' }) + '’s') + ' close<br><small>' + (fold ? 'Last price we have: ' : 'As of ') +
           (fd === today ? '' : fmtDate(fd, wd) + ', ') + new Date(FU.t * 1000).toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' }).toLowerCase() + '</small></p>';
       } else if (qAt) fut = '<p class="mine-key mine-fut">S&amp;P 500 futures: no price saved yet</p>';
-      if (!rows.length) h += '<p class="mine-key">In cash: nothing moves with the market.</p>' + fut;
+      var inCash = !rows.length;   // in cash: no totals, but SPY and QQQ still show (owner's ask, Dec 29, 2026)
+      if (inCash) h += '<p class="mine-key">In cash: nothing you hold moves with the market.</p>' + fut;
       else {
         var boxes = [[curL, tot('today')], [prev ? fmtDate(prev, wd) : 'Day before', tot('prior')]];
         if (xk) boxes.splice(early(xk) ? 0 : 1, 0, [xL, tot('ext')]);
@@ -1859,22 +1860,24 @@ __ISSUES__
         h += '<div class="mine-tot' + (boxes.length === 3 ? ' three' : boxes.length >= 4 ? ' four' : '') + '">' + boxes.map(function (b) { return '<div><span>' + esc(b[0]) + '</span><b>' + pc(b[1]) + '</b></div>'; }).join('') + '</div>';
         if (dayNote) h += '<p class="mine-key">' + dayNote + '</p>';
         h += fut;
+      }
+      if (!inCash || cur) {
         if (ph === 'pre' && (!xk || xk.k !== 'pre')) h += '<p class="mine-key"><b>No pre-market prices for this morning yet.</b> ' + (xk && xk.k === 'post' ? '“After” is ' + (Date.parse(today) - Date.parse(xk.d) < 129600000 ? 'last night’s' : fmtDate(xk.d, { weekday: 'long' }) + '’s after-hours') + ' move' + (xAt ? ', last trade ' + xAt : '') + '.' : xk ? '“Night” is the overnight move' + (xAt ? ', last trade ' + xAt : '') + '.' : 'These are the last closes.') + '</p>';
         else if (xk && early(xk) && rows.concat(cmp).some(function (r) { return r.old; })) h += '<p class="mine-key">* No trade yet this session: its last price from before.</p>';
         var cols = [['today', cur ? (cur === today ? 'Today' : fmtDate(cur, md)) : 'Today'], ['prior', prev ? fmtDate(prev, md) : 'Before']];
         if (xk) cols.splice(early(xk) ? 0 : 1, 0, ['ext', xk.k === 'night' ? 'Night' : xk.k === 'pre' ? 'Pre' : 'After']);
         if (BUY) cols.push(['buy', 'Since buy']);
-        h += '<div class="mine-tw"><table><thead><tr><th>Holding</th><th>Share</th><th class="px">Price</th>' + cols.map(function (c) { return '<th>' + esc(c[1]) + '</th>'; }).join('') + '</tr></thead><tbody>' +
+        h += '<div class="mine-tw"><table><thead><tr><th>' + (inCash ? 'Market' : 'Holding') + '</th>' + (inCash ? '' : '<th>Share</th>') + '<th class="px">Price</th>' + cols.map(function (c) { return '<th>' + esc(c[1]) + '</th>'; }).join('') + '</tr></thead><tbody>' +
           rows.map(function (r) { return '<tr><td><b>' + esc(r.t) + '</b>' + (NM[r.t] ? ' <small class="nm">' + NM[r.t] + '</small>' : '') + '</td><td>' + Math.round(r.w / (tw || 1) * 100) + '%</td><td class="px">' + ((r.xpx || r.px) ? (r.xpx || r.px).toFixed(2) : '–') + '</td>' + cols.map(function (c) { return '<td>' + pc(r[c[0]]) + (c[0] === 'ext' && r.old ? '*' : '') + '</td>'; }).join('') + '</tr>'; }).join('') +
-          cmp.map(function (q) { return '<tr><td><small>' + q.t + ' <span class="nm">(compare)</span></small></td><td></td><td class="px"><small>' + ((q.xpx || q.px) ? (q.xpx || q.px).toFixed(2) : '–') + '</small></td>' + cols.map(function (c) { return '<td>' + pc(q[c[0]]) + (c[0] === 'ext' && q.old ? '*' : '') + '</td>'; }).join('') + '</tr>'; }).join('') +
+          cmp.map(function (q) { return '<tr><td><small>' + q.t + ' <span class="nm">' + (inCash ? { SPY: 'S&amp;P 500', QQQ: 'Nasdaq 100' }[q.t] : '(compare)') + '</span></small></td>' + (inCash ? '' : '<td></td>') + '<td class="px"><small>' + ((q.xpx || q.px) ? (q.xpx || q.px).toFixed(2) : '–') + '</small></td>' + cols.map(function (c) { return '<td>' + pc(q[c[0]]) + (c[0] === 'ext' && q.old ? '*' : '') + '</td>'; }).join('') + '</tr>'; }).join('') +
           '</tbody></table></div>';
       }
       var tk = tok();
       if (updating) h += '<div class="mine-key">' + (tokOk ? '<b>Your token works:</b> GitHub started the price job. ' : '') + '<b>Updating prices…</b> GitHub is fetching them (about a minute).</div>';
       else if (tk && askErr) h += '<div class="mine-key"><b>Your GitHub token can’t start the price job</b> (GitHub said ' + askErr + '). Give it <b>Actions: Read and write</b> on NIBII, or paste a new one below.</div>';
-      if (rows.length && !tk) h += '<div class="mine-key">Prices update hourly from 5 am to 8 pm New York time on trading days, and every 4 hours overnight. To update them each time you open this page, paste a GitHub token with <b>Actions</b> and <b>Contents: Read and write</b> on NIBII. It stays in this browser only.</div>';
-      if (rows.length && (!tk || askErr)) h += '<div class="mine-key"><input id="mine-tk" type="password" autocomplete="off" placeholder="github_pat_…" aria-label="GitHub token"> <button type="button" id="mine-tks">Save</button></div>';
-      else if (rows.length) h += '<div class="mine-key">Prices update when you open this page, every 5 minutes while it stays open in the day, hourly from 5 am to 8 pm New York time on trading days, and every 4 hours overnight.' + (updating ? '' : ' <button type="button" id="mine-up">Update now</button>') + '</div>';
+      if (!tk) h += '<div class="mine-key">Prices update hourly from 5 am to 8 pm New York time on trading days, and every 4 hours overnight. To update them each time you open this page, paste a GitHub token with <b>Actions</b> and <b>Contents: Read and write</b> on NIBII. It stays in this browser only.</div>';
+      if (!tk || askErr) h += '<div class="mine-key"><input id="mine-tk" type="password" autocomplete="off" placeholder="github_pat_…" aria-label="GitHub token"> <button type="button" id="mine-tks">Save</button></div>';
+      else h += '<div class="mine-key">Prices update when you open this page, every 5 minutes while it stays open in the day, hourly from 5 am to 8 pm New York time on trading days, and every 4 hours overnight.' + (updating ? '' : ' <button type="button" id="mine-up">Update now</button>') + '</div>';
       box.innerHTML = h; box.hidden = false;
       var tks = $('mine-tks'), up = $('mine-up');
       if (up) up.onclick = function () { askErr = 0; refresh(true); };

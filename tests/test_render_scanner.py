@@ -591,7 +591,16 @@ def test_holdings_card_always_shows_futures_with_their_time():
     """Dec 24, 2026 (owner's ask): the S&P 500 futures line always shows, market open or not; an old price says so."""
     page = render_scanner.PAGE
     assert 'S&amp;P 500 futures: ' in page and "fold ? 'Last price we have: ' : 'As of '" in page
-    assert 'S&amp;P 500 futures: no price saved yet' in page and "nothing moves with the market.</p>' + fut;" in page
+    assert 'S&amp;P 500 futures: no price saved yet' in page and "nothing you hold moves with the market.</p>' + fut;" in page
+
+
+def test_holdings_card_in_cash_still_shows_spy_and_qqq():
+    """Dec 29, 2026 (owner's ask): in cash the card keeps the SPY and QQQ rows, without the Share column, and the
+    Update now button; only the account's totals go."""
+    page = render_scanner.PAGE
+    assert "if (!inCash || cur) {" in page and "{ SPY: 'S&amp;P 500', QQQ: 'Nasdaq 100' }[q.t]" in page
+    assert "(inCash ? '' : '<th>Share</th>')" in page and 'rows.concat(cmp).some(function (r) { var o' in page
+    assert "if (rows.length" not in page[page.index('var tk = tok();\n      if (updating)'):page.index('function readLive()')]
 
 
 def test_record_log_shows_only_the_latest_move():
