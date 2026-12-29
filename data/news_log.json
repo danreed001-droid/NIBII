@@ -8217,5 +8217,65 @@
       "time": "Pre-market",
       "vsExp": "Deficit much wider than expected; inventories below"
     }
+  },
+  {
+    "id": "2026-12-29-1-10y-yield-hits-5-10-before-7y-auction",
+    "data": {
+      "addedAt": "2026-12-29",
+      "category": "Rates",
+      "date": "2026-12-29",
+      "day": "Tue",
+      "direction": "Bearish",
+      "event": "The 10-year Treasury yield rose to about 5.10% overnight, its highest since December 4, before easing somewhat ahead of the open. The Treasury sells $44 billion of 7-year notes at 1:00 PM ET, after Monday's two auctions were reported as weak. Minutes of the Fed's December meeting are due Wednesday, and markets see another rate hike in January as likely.",
+      "impact": "High",
+      "numbers": "10Y ~5.10% overnight high, ~5.06% (+3bp) at ~8:26 ET; Dollar Index ~106.42, near its 21-month high of 106.65; gold spot ~$3,590 (-0.2%) after a $3,624 high; January 25bp hike odds ~82-83% (CME FedWatch)",
+      "order": 1,
+      "reaction": "Treasuries lower and the dollar firm; gold slipped back below $3,600 and Nasdaq futures lagged",
+      "region": "US",
+      "source": "https://dailyletter.us/story/ten-year-yield-climbs-5-10-percent-futures-slip-before-44-billion-dollar-note-sale",
+      "tickers": "TLT, 10Y, yield, Treasury, DXY, USD, dollar, GLD, gold, SPY, S&P, QQQ, Nasdaq",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-29-2-cuba-strike-fallout-muted-futures-flat",
+    "data": {
+      "addedAt": "2026-12-29",
+      "category": "Geopolitics",
+      "date": "2026-12-29",
+      "day": "Tue",
+      "direction": "Mixed",
+      "event": "Markets largely shrugged off Monday's US strike on Cuba. Havana cut its remaining diplomatic ties with Washington, but no military retaliation has been reported. Trump said he hopes the strike leads to talks while leaving further military action possible. US stock futures were little changed to slightly lower, and Asian stocks rebounded.",
+      "impact": "Medium",
+      "numbers": "~8:26 ET: S&P 500 futures -0.05%, Dow futures -0.07%, Nasdaq 100 futures -0.26%, Russell 2000 futures -0.19%; VIX 15.81 (+2.5%). Asia: Nikkei +1.4%, KOSPI +1.9%; Europe roughly flat (DAX about +0.1%)",
+      "order": 2,
+      "reaction": "Index futures flat to slightly lower; Nasdaq weakest",
+      "region": "US/Cuba",
+      "source": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html",
+      "tickers": "SPY, S&P, QQQ, Nasdaq, IWM, Russell, DIA",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-29-3-hormuz-tankers-mines-spr-record-low",
+    "data": {
+      "addedAt": "2026-12-29",
+      "category": "Energy",
+      "date": "2026-12-29",
+      "day": "Tue",
+      "direction": "Mixed",
+      "event": "Iran's Revolutionary Guard navy said three oil tankers struck mines in the Strait of Hormuz on Tuesday, and UK Maritime Trade Operations has issued four alerts about tanker attacks there since Sunday. Trump said Monday the US has \"total control\" of the strait. Separately, the US Strategic Petroleum Reserve fell to its lowest level since weekly records began in 1982.",
+      "impact": "Medium",
+      "numbers": "5:20 ET: Brent $90.98 (+0.9%), WTI $81.02 (+1.4%); WTI back to ~$79.97 (+0.1%) by ~8:26 ET. SPR 255.7M barrels (-3.7M in the week ended Dec 25), near the 252.4M statutory threshold that limits some drawdowns",
+      "order": 3,
+      "reaction": "Oil rose early, then gave back most of the gain before the open",
+      "region": "Middle East/US",
+      "source": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html",
+      "tickers": "USO, BNO, XLE, XOM, CVX, COP",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
   }
 ]
