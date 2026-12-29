@@ -390,62 +390,77 @@
      "votes": [
       [
        "neu",
-       "The computed weekly read (structure.weekly) is CHOPPY - last labeled swings: HH 7838.50 (week of 2026-08-10); HL 7509.25 (week of 2026-09-14); HH 7897.50 (week of 2026-10-05); LL 6898.00 (week of 2026-11-16). Close 7416.50 vs 50-day 7452.19 and 200-day 7410.85, RSI 56.1 (engine, S). The last weekly swing was a lower low and price sits between its two averages; no five-session trend; neutral."
+       "The computed weekly read (structure.weekly) is CHOPPY - last labeled swings: HH 7838.50 (week of 2026-08-10); HL 7509.25 (week of 2026-09-14); HH 7897.50 (week of 2026-10-05); LL 6898.00 (week of 2026-11-16). Close 7416.50 vs 50-day 7452.19 and 200-day 7410.85, RSI 56.1 (engine, S). The last weekly swing was a lower low and price sits between its two averages; no five-session trend; neutral.",
+       null
       ],
       [
        "bull",
-       "BofA's Global Breadth Rule buy signal is still recent: 91% of global equity indices sat below both their 50- and 200-day averages as of 15 December, beyond its 88% threshold (Flow Show, 17 December, carried). 291 S&P 500 members advanced and 198 declined (Swingfolio, S); Closing Look puts it at 60% advancing. The equal-weight RSP is -0.12% per Closing Look but +0.26% per Swingfolio. The recent washed-out breadth signal, plus a positive day, points to recovering participation over a week; bullish."
+       "BofA's Global Breadth Rule buy signal is still recent: 91% of global equity indices sat below both their 50- and 200-day averages as of 15 December, beyond its 88% threshold (Flow Show, 17 December, carried). 291 S&P 500 members advanced and 198 declined (Swingfolio, S); Closing Look puts it at 60% advancing. The equal-weight RSP is -0.12% per Closing Look but +0.26% per Swingfolio. The recent washed-out breadth signal, plus a positive day, points to recovering participation over a week; bullish.",
+       false
       ],
       [
        "bull",
-       "The VIX closed 17.00 (-2.24%, a fourth straight decline; engine ^VIX, CEO Economy), VVIX 87.38 (-0.23%), MOVE 86.93 (-0.12%) (Closing Look, S). No source ranks any of them as a percentile or record. A VIX that has fallen four days running to 17 supports equities over a holiday-shortened week; mildly bullish."
+       "The VIX closed 17.00 (-2.24%, a fourth straight decline; engine ^VIX, CEO Economy), VVIX 87.38 (-0.23%), MOVE 86.93 (-0.12%) (Closing Look, S). No source ranks any of them as a percentile or record. A VIX that has fallen four days running to 17 supports equities over a holiday-shortened week; mildly bullish.",
+       false
       ],
       [
        "bull",
-       "ICE BofA US high-yield OAS was 3.65% on 18 December, from 3.71% on 17 December and 3.91% on 15 December (FRED BAMLH0A0HYM2, read this run); investment-grade 0.97% (Closing Look). It is still 10bp wider than 3.55% on 4 December; S's own print is not yet published. The tightening trend supports equities over five sessions; bullish."
+       "ICE BofA US high-yield OAS was 3.65% on 18 December, from 3.71% on 17 December and 3.91% on 15 December (FRED BAMLH0A0HYM2, read this run); investment-grade 0.97% (Closing Look). It is still 10bp wider than 3.55% on 4 December; S's own print is not yet published. The tightening trend supports equities over five sessions; bullish.",
+       false
       ],
       [
        "neu",
-       "Yields rose on S: 10-year 5.02% (+4bp), its first close above 5% since 8 December, 2-year 4.86% (+5bp), 30-year 5.41% (+4bp), 2s10s 16bp (Closing Look; CEO Economy; CNBC). A 10-year above 5% is a headwind in principle, but the 21-session stock-yield correlation is positive (0.612) and PCE on 23 December can move yields either way; neutral."
+       "Yields rose on S: 10-year 5.02% (+4bp), its first close above 5% since 8 December, 2-year 4.86% (+5bp), 30-year 5.41% (+4bp), 2s10s 16bp (Closing Look; CEO Economy; CNBC). A 10-year above 5% is a headwind in principle, but the 21-session stock-yield correlation is positive (0.612) and PCE on 23 December can move yields either way; neutral.",
+       null
       ],
       [
        "bear",
-       "Fed path: CME FedWatch put a 25bp January hike at 83-85% (Swingfolio, Kitco, CNBC, S), Polymarket and Kalshi at 85% (Closing Look, S), and another quarter point in March at 60% (CNBC, S). The Fed range is 4.00-4.25% after December's hike, with at least two more signaled for the new year (CNBC, S); New York Fed President Williams said on 18 December that AI spending could add to inflation over the next couple of years. A mostly priced January hike and a 60% chance of another in March cap the upside over a window that includes PCE; bearish."
+       "Fed path: CME FedWatch put a 25bp January hike at 83-85% (Swingfolio, Kitco, CNBC, S), Polymarket and Kalshi at 85% (Closing Look, S), and another quarter point in March at 60% (CNBC, S). The Fed range is 4.00-4.25% after December's hike, with at least two more signaled for the new year (CNBC, S); New York Fed President Williams said on 18 December that AI spending could add to inflation over the next couple of years. A mostly priced January hike and a 60% chance of another in March cap the upside over a window that includes PCE; bearish.",
+       false
       ],
       [
        "neu",
-       "AAII bulls 39.2%, bears 40.2% (week to 16 December, released 17 December); CNN Fear & Greed 40, 'Fear', from 44 (Benzinga, S). Bulls and bears are nearly balanced; no contrarian extreme; neutral."
+       "AAII bulls 39.2%, bears 40.2% (week to 16 December, released 17 December); CNN Fear & Greed 40, 'Fear', from 44 (Benzinga, S). Bulls and bears are nearly balanced; no contrarian extreme; neutral.",
+       null
       ],
       [
        "neu",
-       "Flows, carried from the 18 December board (week to 16 December): LSEG Lipper US equity funds -$8.1B, technology funds +$8.39B; EPFR via BofA's Flow Show (17 December) US equity funds +$50.8B, with equity flows and fund-manager positioning at the 97th percentile and the Bull & Bear Indicator at 5.6, neutral. The two providers disagree in sign on US equities. The sign of US equity flows depends on the provider; neutral."
+       "Flows, carried from the 18 December board (week to 16 December): LSEG Lipper US equity funds -$8.1B, technology funds +$8.39B; EPFR via BofA's Flow Show (17 December) US equity funds +$50.8B, with equity flows and fund-manager positioning at the 97th percentile and the Bull & Bear Indicator at 5.6, neutral. The two providers disagree in sign on US equities. The sign of US equity flows depends on the provider; neutral.",
+       null
       ],
       [
        "neu",
-       "Megacaps carried S: Alphabet +2.72%, Broadcom +2.24%, Amazon +1.98%, Meta +1.41%; the PHLX Semiconductor index fell 0.67%, with Applied Materials -3.20% and Lam -3.07% (CEO Economy, Closing Look, S). Anthropic fell 4.24% to $148.50 and GM rose 7.44% in their first Nasdaq-100 session. Only Paychex and KB Home (22 December) report in the window; neutral."
+       "Megacaps carried S: Alphabet +2.72%, Broadcom +2.24%, Amazon +1.98%, Meta +1.41%; the PHLX Semiconductor index fell 0.67%, with Applied Materials -3.20% and Lam -3.07% (CEO Economy, Closing Look, S). Anthropic fell 4.24% to $148.50 and GM rose 7.44% in their first Nasdaq-100 session. Only Paychex and KB Home (22 December) report in the window; neutral.",
+       null
       ],
       [
        "neu",
-       "Ahead (sources dated S): Tuesday 22 December Conference Board confidence, a 20-year Treasury auction, Paychex and KB Home results; Wednesday 23 December November PCE (headline seen flat m/m, 3.7% y/y) and the third Q3 GDP estimate; Thursday 24 December jobless claims and a 1pm close; Friday 25 December closed. The Treasury schedule has 2- and 5-year auctions on 28 December and the 7-year on 29 December. PCE is a two-sided risk; neutral."
+       "Ahead (sources dated S): Tuesday 22 December Conference Board confidence, a 20-year Treasury auction, Paychex and KB Home results; Wednesday 23 December November PCE (headline seen flat m/m, 3.7% y/y) and the third Q3 GDP estimate; Thursday 24 December jobless claims and a 1pm close; Friday 25 December closed. The Treasury schedule has 2- and 5-year auctions on 28 December and the 7-year on 29 December. PCE is a two-sided risk; neutral.",
+       null
       ],
       [
        "bull",
-       "Seasonality: the Santa Claus Rally window runs 24 December 2026 to 5 January 2027; since 1950 the S&P 500 rose in 58 of 76 such windows, average +1.25%, but the last three all fell (Investing.com analysis, 2 December 2026). The five-session window ends 29 December and holds the first three rally sessions; mildly bullish."
+       "Seasonality: the Santa Claus Rally window runs 24 December 2026 to 5 January 2027; since 1950 the S&P 500 rose in 58 of 76 such windows, average +1.25%, but the last three all fell (Investing.com analysis, 2 December 2026). The five-session window ends 29 December and holds the first three rally sessions; mildly bullish.",
+       false
       ],
       [
        "neu",
-       "Cross-asset on S: DXY 106.18 (-0.25%), EUR/USD 1.0702 (+0.31%), USD/JPY 161.65 (-0.08%), copper $5.50 (+0.89%), WTI $81.94 (+0.85%), Brent $90.61 (+0.66%), gold $3,634.60 (-1.18%), bitcoin about $44,872 (-2.45%) (Closing Look). A softer dollar and firmer copper help; oil near $82-91 and falling bitcoin do not; neutral."
+       "Cross-asset on S: DXY 106.18 (-0.25%), EUR/USD 1.0702 (+0.31%), USD/JPY 161.65 (-0.08%), copper $5.50 (+0.89%), WTI $81.94 (+0.85%), Brent $90.61 (+0.66%), gold $3,634.60 (-1.18%), bitcoin about $44,872 (-2.45%) (Closing Look). A softer dollar and firmer copper help; oil near $82-91 and falling bitcoin do not; neutral.",
+       null
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 7479.75,
+     "ret": 0.008528,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against ES=F",
+     "provisional": true
     },
     {
      "h": 10,
@@ -2436,62 +2451,77 @@
      "votes": [
       [
        "neu",
-       "The computed weekly read (structure.weekly) is CHOPPY - last labeled swings: LL 103.891 (week of 2026-09-28); LH 107.5 (week of 2026-11-02); HL 105.078 (week of 2026-11-09); HH 107.531 (week of 2026-11-23). Close 105.94 vs 50-day 106.15 and 200-day 108.37, RSI 43.97 (engine, S). Weekly swings are choppy; price slipped back under its 50-day but holds above November's 105.08 low; neutral."
+       "The computed weekly read (structure.weekly) is CHOPPY - last labeled swings: LL 103.891 (week of 2026-09-28); LH 107.5 (week of 2026-11-02); HL 105.078 (week of 2026-11-09); HH 107.531 (week of 2026-11-23). Close 105.94 vs 50-day 106.15 and 200-day 108.37, RSI 43.97 (engine, S). Weekly swings are choppy; price slipped back under its 50-day but holds above November's 105.08 low; neutral.",
+       null
       ],
       [
        "neu",
-       "No Treasury-specific breadth measure dated at or before S was obtained; neutral."
+       "No Treasury-specific breadth measure dated at or before S was obtained; neutral.",
+       null
       ],
       [
        "neu",
-       "MOVE 86.93 and TLT implied volatility 10.67% (IV rank 25.5) are unremarkable (S); neutral."
+       "MOVE 86.93 and TLT implied volatility 10.67% (IV rank 25.5) are unremarkable (S); neutral.",
+       null
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.65% on 18 December, from 3.71% on 17 December and 3.91% on 15 December (FRED BAMLH0A0HYM2, read this run); investment-grade 0.97% (Closing Look). It is still 10bp wider than 3.55% on 4 December; S's own print is not yet published. No clear five-session read for Treasuries; neutral."
+       "ICE BofA US high-yield OAS was 3.65% on 18 December, from 3.71% on 17 December and 3.91% on 15 December (FRED BAMLH0A0HYM2, read this run); investment-grade 0.97% (Closing Look). It is still 10bp wider than 3.55% on 4 December; S's own print is not yet published. No clear five-session read for Treasuries; neutral.",
+       null
       ],
       [
        "bear",
-       "Yields rose on S: 10-year 5.02% (+4bp), its first close above 5% since 8 December, 2-year 4.86% (+5bp), 30-year 5.41% (+4bp), 2s10s 16bp (Closing Look; CEO Economy; CNBC). The ECB (to 2.75%) and the Bank of Japan (to 1.50%) both hiked last week (news log 2026-12-18-2; ECB carried), so the pressure is global; bearish over five sessions."
+       "Yields rose on S: 10-year 5.02% (+4bp), its first close above 5% since 8 December, 2-year 4.86% (+5bp), 30-year 5.41% (+4bp), 2s10s 16bp (Closing Look; CEO Economy; CNBC). The ECB (to 2.75%) and the Bank of Japan (to 1.50%) both hiked last week (news log 2026-12-18-2; ECB carried), so the pressure is global; bearish over five sessions.",
+       false
       ],
       [
        "bear",
-       "Fed path: CME FedWatch put a 25bp January hike at 83-85% (Swingfolio, Kitco, CNBC, S), Polymarket and Kalshi at 85% (Closing Look, S), and another quarter point in March at 60% (CNBC, S). The Fed range is 4.00-4.25% after December's hike, with at least two more signaled for the new year (CNBC, S); New York Fed President Williams said on 18 December that AI spending could add to inflation over the next couple of years. Guidance points to more hikes; bearish over five sessions."
+       "Fed path: CME FedWatch put a 25bp January hike at 83-85% (Swingfolio, Kitco, CNBC, S), Polymarket and Kalshi at 85% (Closing Look, S), and another quarter point in March at 60% (CNBC, S). The Fed range is 4.00-4.25% after December's hike, with at least two more signaled for the new year (CNBC, S); New York Fed President Williams said on 18 December that AI spending could add to inflation over the next couple of years. Guidance points to more hikes; bearish over five sessions.",
+       false
       ],
       [
        "neu",
-       "No Treasury-specific sentiment figure dated at or before S was obtained; neutral."
+       "No Treasury-specific sentiment figure dated at or before S was obtained; neutral.",
+       null
       ],
       [
        "neu",
-       "BofA's 22nd-percentile bond flows (17 December) and a CTA bond exposure at the 18th percentile (10 December), both carried, are light but not extreme; neutral."
+       "BofA's 22nd-percentile bond flows (17 December) and a CTA bond exposure at the 18th percentile (10 December), both carried, are light but not extreme; neutral.",
+       null
       ],
       [
        "neu",
-       "No earnings input for Treasuries; neutral."
+       "No earnings input for Treasuries; neutral.",
+       null
       ],
       [
        "neu",
-       "Ahead (sources dated S): Tuesday 22 December Conference Board confidence, a 20-year Treasury auction, Paychex and KB Home results; Wednesday 23 December November PCE (headline seen flat m/m, 3.7% y/y) and the third Q3 GDP estimate; Thursday 24 December jobless claims and a 1pm close; Friday 25 December closed. The Treasury schedule has 2- and 5-year auctions on 28 December and the 7-year on 29 December. PCE is two-sided, and the supply calendar is heavy but scheduled; neutral."
+       "Ahead (sources dated S): Tuesday 22 December Conference Board confidence, a 20-year Treasury auction, Paychex and KB Home results; Wednesday 23 December November PCE (headline seen flat m/m, 3.7% y/y) and the third Q3 GDP estimate; Thursday 24 December jobless claims and a 1pm close; Friday 25 December closed. The Treasury schedule has 2- and 5-year auctions on 28 December and the 7-year on 29 December. PCE is two-sided, and the supply calendar is heavy but scheduled; neutral.",
+       null
       ],
       [
        "neu",
-       "No Treasury-specific seasonal statistic dated at or before S was obtained; neutral."
+       "No Treasury-specific seasonal statistic dated at or before S was obtained; neutral.",
+       null
       ],
       [
        "bear",
-       "Cross-asset on S: DXY 106.18 (-0.25%), EUR/USD 1.0702 (+0.31%), USD/JPY 161.65 (-0.08%), copper $5.50 (+0.89%), WTI $81.94 (+0.85%), Brent $90.61 (+0.66%), gold $3,634.60 (-1.18%), bitcoin about $44,872 (-2.45%) (Closing Look). Brent above $90 on Middle East shipping attacks keeps inflation risk alive into PCE; the note's 21-session correlation with oil is -0.357; mildly bearish."
+       "Cross-asset on S: DXY 106.18 (-0.25%), EUR/USD 1.0702 (+0.31%), USD/JPY 161.65 (-0.08%), copper $5.50 (+0.89%), WTI $81.94 (+0.85%), Brent $90.61 (+0.66%), gold $3,634.60 (-1.18%), bitcoin about $44,872 (-2.45%) (Closing Look). Brent above $90 on Middle East shipping attacks keeps inflation risk alive into PCE; the note's 21-session correlation with oil is -0.357; mildly bearish.",
+       false
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 105.609375,
+     "ret": -0.003097,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against ZN=F",
+     "provisional": true
     },
     {
      "h": 10,
@@ -5110,62 +5140,77 @@
      "votes": [
       [
        "bear",
-       "The computed weekly read (structure.weekly) is DOWNTREND - last labeled swings: LH 4755.00 (week of 2026-08-24); LH 4157.70 (week of 2026-11-09); LL 3425.20 (week of 2026-11-23); LH 3881.20 (week of 2026-12-07). Close 3640.80 vs 50-day 3882.00 and 200-day 4303.95, RSI 41.25 (engine, S). Lower highs and lower lows, with price far below both averages; bearish (category 13 carries the same read at weight 3)."
+       "The computed weekly read (structure.weekly) is DOWNTREND - last labeled swings: LH 4755.00 (week of 2026-08-24); LH 4157.70 (week of 2026-11-09); LL 3425.20 (week of 2026-11-23); LH 3881.20 (week of 2026-12-07). Close 3640.80 vs 50-day 3882.00 and 200-day 4303.95, RSI 41.25 (engine, S). Lower highs and lower lows, with price far below both averages; bearish (category 13 carries the same read at weight 3).",
+       false
       ],
       [
        "neu",
-       "Gold on S: GC=F 3640.8, -1.01% from 3677.9 (engine fetch); spot touched $3,612.89, its lowest since 2 December, and is about 35% below January's record (CNBC, S); silver $42.29 (-1.98%) (Closing Look). GVZ 27.72 (engine), up from 27.12. The metals fell together on S, but copper rose 0.89% (Closing Look); neutral over five sessions."
+       "Gold on S: GC=F 3640.8, -1.01% from 3677.9 (engine fetch); spot touched $3,612.89, its lowest since 2 December, and is about 35% below January's record (CNBC, S); silver $42.29 (-1.98%) (Closing Look). GVZ 27.72 (engine), up from 27.12. The metals fell together on S, but copper rose 0.89% (Closing Look); neutral over five sessions.",
+       null
       ],
       [
        "neu",
-       "GVZ 27.72 (engine, S) is unranked; neutral."
+       "GVZ 27.72 (engine, S) is unranked; neutral.",
+       null
       ],
       [
        "neu",
-       "No credit read-through to gold; neutral."
+       "No credit read-through to gold; neutral.",
+       null
       ],
       [
        "bear",
-       "Yields rose on S: 10-year 5.02% (+4bp), its first close above 5% since 8 December, 2-year 4.86% (+5bp), 30-year 5.41% (+4bp), 2s10s 16bp (Closing Look; CEO Economy; CNBC). The return above 5% raises the cost of holding a non-yielding metal, and CNBC and Kitco (S) both cite it. Counterpoint: gold's 21-session correlation with the 10-year is +0.368, so this rests on sources and the big-2-year-day pattern (-0.617); mildly bearish."
+       "Yields rose on S: 10-year 5.02% (+4bp), its first close above 5% since 8 December, 2-year 4.86% (+5bp), 30-year 5.41% (+4bp), 2s10s 16bp (Closing Look; CEO Economy; CNBC). The return above 5% raises the cost of holding a non-yielding metal, and CNBC and Kitco (S) both cite it. Counterpoint: gold's 21-session correlation with the 10-year is +0.368, so this rests on sources and the big-2-year-day pattern (-0.617); mildly bearish.",
+       false
       ],
       [
        "bear",
-       "Fed path: CME FedWatch put a 25bp January hike at 83-85% (Swingfolio, Kitco, CNBC, S), Polymarket and Kalshi at 85% (Closing Look, S), and another quarter point in March at 60% (CNBC, S). The Fed range is 4.00-4.25% after December's hike, with at least two more signaled for the new year (CNBC, S); New York Fed President Williams said on 18 December that AI spending could add to inflation over the next couple of years. The rate path stays a headwind over a week; bearish."
+       "Fed path: CME FedWatch put a 25bp January hike at 83-85% (Swingfolio, Kitco, CNBC, S), Polymarket and Kalshi at 85% (Closing Look, S), and another quarter point in March at 60% (CNBC, S). The Fed range is 4.00-4.25% after December's hike, with at least two more signaled for the new year (CNBC, S); New York Fed President Williams said on 18 December that AI spending could add to inflation over the next couple of years. The rate path stays a headwind over a week; bearish.",
+       false
       ],
       [
        "bull",
-       "BofA's December survey (published 16 December, carried): a record net 33% of managers call gold undervalued; contrarian support over a week; mildly bullish."
+       "BofA's December survey (published 16 December, carried): a record net 33% of managers call gold undervalued; contrarian support over a week; mildly bullish.",
+       false
       ],
       [
        "neu",
-       "CFTC disaggregated gold data, as shown on the CFTC page with a 16 December position date: managed money long 131,231, short 24,321, a net long of 106,910, down 719 from the prior report. India's gold ETFs drew about $1B in November (Kitco, S), a dated monthly figure; neutral over five sessions."
+       "CFTC disaggregated gold data, as shown on the CFTC page with a 16 December position date: managed money long 131,231, short 24,321, a net long of 106,910, down 719 from the prior report. India's gold ETFs drew about $1B in November (Kitco, S), a dated monthly figure; neutral over five sessions.",
+       null
       ],
       [
        "neu",
-       "No earnings input for gold; neutral."
+       "No earnings input for gold; neutral.",
+       null
       ],
       [
        "neu",
-       "Ahead (sources dated S): Tuesday 22 December Conference Board confidence, a 20-year Treasury auction, Paychex and KB Home results; Wednesday 23 December November PCE (headline seen flat m/m, 3.7% y/y) and the third Q3 GDP estimate; Thursday 24 December jobless claims and a 1pm close; Friday 25 December closed. The Treasury schedule has 2- and 5-year auctions on 28 December and the 7-year on 29 December. PCE is two-sided for gold; neutral."
+       "Ahead (sources dated S): Tuesday 22 December Conference Board confidence, a 20-year Treasury auction, Paychex and KB Home results; Wednesday 23 December November PCE (headline seen flat m/m, 3.7% y/y) and the third Q3 GDP estimate; Thursday 24 December jobless claims and a 1pm close; Friday 25 December closed. The Treasury schedule has 2- and 5-year auctions on 28 December and the 7-year on 29 December. PCE is two-sided for gold; neutral.",
+       null
       ],
       [
        "neu",
-       "No dated gold seasonal statistic was obtained; neutral."
+       "No dated gold seasonal statistic was obtained; neutral.",
+       null
       ],
       [
        "neu",
-       "Cross-asset on S: DXY 106.18 (-0.25%), EUR/USD 1.0702 (+0.31%), USD/JPY 161.65 (-0.08%), copper $5.50 (+0.89%), WTI $81.94 (+0.85%), Brent $90.61 (+0.66%), gold $3,634.60 (-1.18%), bitcoin about $44,872 (-2.45%) (Closing Look). Dollar softness and shipping attacks offer some support, but oil has been a negative for gold lately (21-session correlation -0.409); neutral."
+       "Cross-asset on S: DXY 106.18 (-0.25%), EUR/USD 1.0702 (+0.31%), USD/JPY 161.65 (-0.08%), copper $5.50 (+0.89%), WTI $81.94 (+0.85%), Brent $90.61 (+0.66%), gold $3,634.60 (-1.18%), bitcoin about $44,872 (-2.45%) (Closing Look). Dollar softness and shipping attacks offer some support, but oil has been a negative for gold lately (21-session correlation -0.409); neutral.",
+       null
       ],
       [
        "bear",
-       "Weekly structure is downtrend - last labeled swings: LH/LH/LL/LH."
+       "Weekly structure is downtrend - last labeled swings: LH/LH/LL/LH.",
+       false
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
-     "correct": null,
-     "shadowCorrect": null,
-     "preReversionCorrect": null
+     "maturityClose": 3625.5,
+     "ret": -0.004202,
+     "correct": false,
+     "shadowCorrect": false,
+     "preReversionCorrect": false,
+     "settlementNote": "graded against GC=F",
+     "provisional": true
     },
     {
      "h": 10,
@@ -7140,62 +7185,77 @@
      "votes": [
       [
        "bull",
-       "The computed weekly read (structure.weekly) is UPTREND - last labeled swings: HL 98.56 (week of 2026-08-17); HL 98.6 (week of 2026-09-08); HH 102.95 (week of 2026-10-12); HL 101.1 (week of 2026-11-02). Close 106.14 vs 50-day 103.46 and 200-day 100.74, RSI 66.18 (engine, S). Higher lows and a higher high, with price well above both averages; bullish (category 13 carries the same read at weight 3)."
+       "The computed weekly read (structure.weekly) is UPTREND - last labeled swings: HL 98.56 (week of 2026-08-17); HL 98.6 (week of 2026-09-08); HH 102.95 (week of 2026-10-12); HL 101.1 (week of 2026-11-02). Close 106.14 vs 50-day 103.46 and 200-day 100.74, RSI 66.18 (engine, S). Higher lows and a higher high, with price well above both averages; bullish (category 13 carries the same read at weight 3).",
+       false
       ],
       [
        "neu",
-       "DX-Y.NYB closed 106.145 in the engine, -0.14% from 106.29; Closing Look has DXY 106.18 (-0.25%). The dollar slipped against all G10 peers, giving back part of an eight-week run (news log 2026-12-21-2). One broad down day after eight up weeks; neutral over five sessions."
+       "DX-Y.NYB closed 106.145 in the engine, -0.14% from 106.29; Closing Look has DXY 106.18 (-0.25%). The dollar slipped against all G10 peers, giving back part of an eight-week run (news log 2026-12-21-2). One broad down day after eight up weeks; neutral over five sessions.",
+       null
       ],
       [
        "neu",
-       "No reliable FX implied-volatility figure dated S was obtained; neutral."
+       "No reliable FX implied-volatility figure dated S was obtained; neutral.",
+       null
       ],
       [
        "neu",
-       "No credit read-through for the dollar; neutral."
+       "No credit read-through for the dollar; neutral.",
+       null
       ],
       [
        "neu",
-       "Yields rose on S: 10-year 5.02% (+4bp), its first close above 5% since 8 December, 2-year 4.86% (+5bp), 30-year 5.41% (+4bp), 2s10s 16bp (Closing Look; CEO Economy; CNBC). No German or Japanese 2-year close dated S was obtained to measure the rate gap, and the dollar fell despite higher US yields; neutral."
+       "Yields rose on S: 10-year 5.02% (+4bp), its first close above 5% since 8 December, 2-year 4.86% (+5bp), 30-year 5.41% (+4bp), 2s10s 16bp (Closing Look; CEO Economy; CNBC). No German or Japanese 2-year close dated S was obtained to measure the rate gap, and the dollar fell despite higher US yields; neutral.",
+       null
       ],
       [
        "neu",
-       "Fed path: CME FedWatch put a 25bp January hike at 83-85% (Swingfolio, Kitco, CNBC, S), Polymarket and Kalshi at 85% (Closing Look, S), and another quarter point in March at 60% (CNBC, S). The Fed range is 4.00-4.25% after December's hike, with at least two more signaled for the new year (CNBC, S); New York Fed President Williams said on 18 December that AI spending could add to inflation over the next couple of years. January is largely priced; PCE is the next swing factor; neutral."
+       "Fed path: CME FedWatch put a 25bp January hike at 83-85% (Swingfolio, Kitco, CNBC, S), Polymarket and Kalshi at 85% (Closing Look, S), and another quarter point in March at 60% (CNBC, S). The Fed range is 4.00-4.25% after December's hike, with at least two more signaled for the new year (CNBC, S); New York Fed President Williams said on 18 December that AI spending could add to inflation over the next couple of years. January is largely priced; PCE is the next swing factor; neutral.",
+       null
       ],
       [
        "bear",
-       "BofA's December survey names long dollar the most crowded trade (15-16 December, carried), without a percentage; contrarian risk over a week; mildly bearish."
+       "BofA's December survey names long dollar the most crowded trade (15-16 December, carried), without a percentage; contrarian risk over a week; mildly bearish.",
+       false
       ],
       [
        "neu",
-       "No CFTC dollar-index figure for mid-December was obtained from a primary source, and secondary trackers disagree with one another; neutral."
+       "No CFTC dollar-index figure for mid-December was obtained from a primary source, and secondary trackers disagree with one another; neutral.",
+       null
       ],
       [
        "neu",
-       "No earnings input for the dollar; neutral."
+       "No earnings input for the dollar; neutral.",
+       null
       ],
       [
        "neu",
-       "Ahead (sources dated S): Tuesday 22 December Conference Board confidence, a 20-year Treasury auction, Paychex and KB Home results; Wednesday 23 December November PCE (headline seen flat m/m, 3.7% y/y) and the third Q3 GDP estimate; Thursday 24 December jobless claims and a 1pm close; Friday 25 December closed. The Treasury schedule has 2- and 5-year auctions on 28 December and the 7-year on 29 December. PCE is two-sided; neutral."
+       "Ahead (sources dated S): Tuesday 22 December Conference Board confidence, a 20-year Treasury auction, Paychex and KB Home results; Wednesday 23 December November PCE (headline seen flat m/m, 3.7% y/y) and the third Q3 GDP estimate; Thursday 24 December jobless claims and a 1pm close; Friday 25 December closed. The Treasury schedule has 2- and 5-year auctions on 28 December and the 7-year on 29 December. PCE is two-sided; neutral.",
+       null
       ],
       [
        "neu",
-       "No dated dollar seasonal statistic; neutral."
+       "No dated dollar seasonal statistic; neutral.",
+       null
       ],
       [
        "bear",
-       "USD/JPY held 161.65 on S (Closing Look) after the Bank of Japan's hike, and market reports still flag intervention risk (18-21 December); that caps the dollar against a large DXY component; mildly bearish over five sessions."
+       "USD/JPY held 161.65 on S (Closing Look) after the Bank of Japan's hike, and market reports still flag intervention risk (18-21 December); that caps the dollar against a large DXY component; mildly bearish over five sessions.",
+       false
       ],
       [
        "bull",
-       "Weekly structure is uptrend - last labeled swings: HL/HL/HH/HL."
+       "Weekly structure is uptrend - last labeled swings: HL/HL/HH/HL.",
+       false
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 106.48899841308594,
+     "ret": 0.003241,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against DX-Y.NYB",
+     "provisional": true
     },
     {
      "h": 10,
@@ -9236,62 +9296,77 @@
      "votes": [
       [
        "neu",
-       "The computed weekly read (structure.weekly) is CHOPPY - last labeled swings: HL 2902.30 (week of 2026-07-27); HH 3079.90 (week of 2026-08-17); LH 2888.70 (week of 2026-11-02); LL 2578.90 (week of 2026-11-16). Close 2717.90 vs 50-day 2750.92 and 200-day 2828.20, RSI 51.1 (engine, S). Weekly structure is choppy; category 13 is neutral too; neutral."
+       "The computed weekly read (structure.weekly) is CHOPPY - last labeled swings: HL 2902.30 (week of 2026-07-27); HH 3079.90 (week of 2026-08-17); LH 2888.70 (week of 2026-11-02); LL 2578.90 (week of 2026-11-16). Close 2717.90 vs 50-day 2750.92 and 200-day 2828.20, RSI 51.1 (engine, S). Weekly structure is choppy; category 13 is neutral too; neutral.",
+       null
       ],
       [
        "bull",
-       "BofA's Global Breadth Rule buy signal is still recent: 91% of global equity indices sat below both their 50- and 200-day averages as of 15 December, beyond its 88% threshold (Flow Show, 17 December, carried). Washed-out breadth that triggers a buy signal tends to help broad indices; mildly bullish."
+       "BofA's Global Breadth Rule buy signal is still recent: 91% of global equity indices sat below both their 50- and 200-day averages as of 15 December, beyond its 88% threshold (Flow Show, 17 December, carried). Washed-out breadth that triggers a buy signal tends to help broad indices; mildly bullish.",
+       false
       ],
       [
        "bull",
-       "RVX closed 18.54 on 18 December, from 21.41 on 17 December and 25.87 on 15 December (FRED RVXCLS, read this run); S's print is not yet published. Small-cap volatility has eased more than 7 points in three sessions; mildly bullish."
+       "RVX closed 18.54 on 18 December, from 21.41 on 17 December and 25.87 on 15 December (FRED RVXCLS, read this run); S's print is not yet published. Small-cap volatility has eased more than 7 points in three sessions; mildly bullish.",
+       false
       ],
       [
        "bull",
-       "ICE BofA US high-yield OAS was 3.65% on 18 December, from 3.71% on 17 December and 3.91% on 15 December (FRED BAMLH0A0HYM2, read this run); investment-grade 0.97% (Closing Look). It is still 10bp wider than 3.55% on 4 December; S's own print is not yet published. Easier credit supports small-cap financing over a week; mildly bullish."
+       "ICE BofA US high-yield OAS was 3.65% on 18 December, from 3.71% on 17 December and 3.91% on 15 December (FRED BAMLH0A0HYM2, read this run); investment-grade 0.97% (Closing Look). It is still 10bp wider than 3.55% on 4 December; S's own print is not yet published. Easier credit supports small-cap financing over a week; mildly bullish.",
+       false
       ],
       [
        "neu",
-       "Yields rose on S: 10-year 5.02% (+4bp), its first close above 5% since 8 December, 2-year 4.86% (+5bp), 30-year 5.41% (+4bp), 2s10s 16bp (Closing Look; CEO Economy; CNBC). The positive correlation with yields (0.534) and PCE on 23 December leave this two-sided; neutral."
+       "Yields rose on S: 10-year 5.02% (+4bp), its first close above 5% since 8 December, 2-year 4.86% (+5bp), 30-year 5.41% (+4bp), 2s10s 16bp (Closing Look; CEO Economy; CNBC). The positive correlation with yields (0.534) and PCE on 23 December leave this two-sided; neutral.",
+       null
       ],
       [
        "bear",
-       "Fed path: CME FedWatch put a 25bp January hike at 83-85% (Swingfolio, Kitco, CNBC, S), Polymarket and Kalshi at 85% (Closing Look, S), and another quarter point in March at 60% (CNBC, S). The Fed range is 4.00-4.25% after December's hike, with at least two more signaled for the new year (CNBC, S); New York Fed President Williams said on 18 December that AI spending could add to inflation over the next couple of years. Small caps carry more floating-rate debt, so further hikes bite harder; bearish over five sessions."
+       "Fed path: CME FedWatch put a 25bp January hike at 83-85% (Swingfolio, Kitco, CNBC, S), Polymarket and Kalshi at 85% (Closing Look, S), and another quarter point in March at 60% (CNBC, S). The Fed range is 4.00-4.25% after December's hike, with at least two more signaled for the new year (CNBC, S); New York Fed President Williams said on 18 December that AI spending could add to inflation over the next couple of years. Small caps carry more floating-rate debt, so further hikes bite harder; bearish over five sessions.",
+       false
       ],
       [
        "neu",
-       "No dated small-cap sentiment figure; neutral."
+       "No dated small-cap sentiment figure; neutral.",
+       null
       ],
       [
        "neu",
-       "No small-cap flow figure dated at or before S was obtained; neutral."
+       "No small-cap flow figure dated at or before S was obtained; neutral.",
+       null
       ],
       [
        "neu",
-       "KB Home (22 December, after the close) is the main small- and mid-cap read in the window; two-sided; neutral."
+       "KB Home (22 December, after the close) is the main small- and mid-cap read in the window; two-sided; neutral.",
+       null
       ],
       [
        "neu",
-       "Ahead (sources dated S): Tuesday 22 December Conference Board confidence, a 20-year Treasury auction, Paychex and KB Home results; Wednesday 23 December November PCE (headline seen flat m/m, 3.7% y/y) and the third Q3 GDP estimate; Thursday 24 December jobless claims and a 1pm close; Friday 25 December closed. The Treasury schedule has 2- and 5-year auctions on 28 December and the 7-year on 29 December. Two-sided; neutral."
+       "Ahead (sources dated S): Tuesday 22 December Conference Board confidence, a 20-year Treasury auction, Paychex and KB Home results; Wednesday 23 December November PCE (headline seen flat m/m, 3.7% y/y) and the third Q3 GDP estimate; Thursday 24 December jobless claims and a 1pm close; Friday 25 December closed. The Treasury schedule has 2- and 5-year auctions on 28 December and the 7-year on 29 December. Two-sided; neutral.",
+       null
       ],
       [
        "bull",
-       "Seasonality: the Santa Claus Rally window runs 24 December 2026 to 5 January 2027; since 1950 the S&P 500 rose in 58 of 76 such windows, average +1.25%, but the last three all fell (Investing.com analysis, 2 December 2026). This S&P 500 statistic is a proxy, as no small-cap figure was obtained; three rally sessions fall in the window; mildly bullish."
+       "Seasonality: the Santa Claus Rally window runs 24 December 2026 to 5 January 2027; since 1950 the S&P 500 rose in 58 of 76 such windows, average +1.25%, but the last three all fell (Investing.com analysis, 2 December 2026). This S&P 500 statistic is a proxy, as no small-cap figure was obtained; three rally sessions fall in the window; mildly bullish.",
+       false
       ],
       [
        "neu",
-       "Cross-asset on S: DXY 106.18 (-0.25%), EUR/USD 1.0702 (+0.31%), USD/JPY 161.65 (-0.08%), copper $5.50 (+0.89%), WTI $81.94 (+0.85%), Brent $90.61 (+0.66%), gold $3,634.60 (-1.18%), bitcoin about $44,872 (-2.45%) (Closing Look). No clear small-cap read; neutral."
+       "Cross-asset on S: DXY 106.18 (-0.25%), EUR/USD 1.0702 (+0.31%), USD/JPY 161.65 (-0.08%), copper $5.50 (+0.89%), WTI $81.94 (+0.85%), Brent $90.61 (+0.66%), gold $3,634.60 (-1.18%), bitcoin about $44,872 (-2.45%) (Closing Look). No clear small-cap read; neutral.",
+       null
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 2707.60009765625,
+     "ret": -0.00379,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against RTY=F",
+     "provisional": true
     },
     {
      "h": 10,
@@ -11284,62 +11359,77 @@
      "votes": [
       [
        "neu",
-       "The computed weekly read (structure.weekly) is CHOPPY - last labeled swings: LH 30343.00 (week of 2026-08-17); HL 28763.75 (week of 2026-09-14); HH 31616.50 (week of 2026-10-05); LL 24976.50 (week of 2026-11-16). Close 28172.50 vs 50-day 27904.22 and 200-day 28380.01, RSI 58.09 (engine, S). Choppy weekly structure, price between its averages; neutral."
+       "The computed weekly read (structure.weekly) is CHOPPY - last labeled swings: LH 30343.00 (week of 2026-08-17); HL 28763.75 (week of 2026-09-14); HH 31616.50 (week of 2026-10-05); LL 24976.50 (week of 2026-11-16). Close 28172.50 vs 50-day 27904.22 and 200-day 28380.01, RSI 58.09 (engine, S). Choppy weekly structure, price between its averages; neutral.",
+       null
       ],
       [
        "bull",
-       "BofA's Global Breadth Rule buy signal is still recent: 91% of global equity indices sat below both their 50- and 200-day averages as of 15 December, beyond its 88% threshold (Flow Show, 17 December, carried). The Nasdaq Composite is up about 8% since the 15 December close (Eurasia Business News); mildly bullish over five sessions."
+       "BofA's Global Breadth Rule buy signal is still recent: 91% of global equity indices sat below both their 50- and 200-day averages as of 15 December, beyond its 88% threshold (Flow Show, 17 December, carried). The Nasdaq Composite is up about 8% since the 15 December close (Eurasia Business News); mildly bullish over five sessions.",
+       false
       ],
       [
        "bull",
-       "The VXN closed 22.70 (engine ^VXN, S), down from 23.53 on 18 December. Easing tech volatility over a holiday week; mildly bullish."
+       "The VXN closed 22.70 (engine ^VXN, S), down from 23.53 on 18 December. Easing tech volatility over a holiday week; mildly bullish.",
+       false
       ],
       [
        "neu",
-       "ICE BofA US high-yield OAS was 3.65% on 18 December, from 3.71% on 17 December and 3.91% on 15 December (FRED BAMLH0A0HYM2, read this run); investment-grade 0.97% (Closing Look). It is still 10bp wider than 3.55% on 4 December; S's own print is not yet published. Helpful, but AI-company credit was the top tail risk in BofA's December survey (carried); neutral."
+       "ICE BofA US high-yield OAS was 3.65% on 18 December, from 3.71% on 17 December and 3.91% on 15 December (FRED BAMLH0A0HYM2, read this run); investment-grade 0.97% (Closing Look). It is still 10bp wider than 3.55% on 4 December; S's own print is not yet published. Helpful, but AI-company credit was the top tail risk in BofA's December survey (carried); neutral.",
+       null
       ],
       [
        "neu",
-       "Yields rose on S: 10-year 5.02% (+4bp), its first close above 5% since 8 December, 2-year 4.86% (+5bp), 30-year 5.41% (+4bp), 2s10s 16bp (Closing Look; CEO Economy; CNBC). Positive 21-session correlation (0.626) and a two-sided PCE; neutral."
+       "Yields rose on S: 10-year 5.02% (+4bp), its first close above 5% since 8 December, 2-year 4.86% (+5bp), 30-year 5.41% (+4bp), 2s10s 16bp (Closing Look; CEO Economy; CNBC). Positive 21-session correlation (0.626) and a two-sided PCE; neutral.",
+       null
       ],
       [
        "bear",
-       "Fed path: CME FedWatch put a 25bp January hike at 83-85% (Swingfolio, Kitco, CNBC, S), Polymarket and Kalshi at 85% (Closing Look, S), and another quarter point in March at 60% (CNBC, S). The Fed range is 4.00-4.25% after December's hike, with at least two more signaled for the new year (CNBC, S); New York Fed President Williams said on 18 December that AI spending could add to inflation over the next couple of years. Williams tied tighter policy to AI spending, this index's core theme; bearish over five sessions."
+       "Fed path: CME FedWatch put a 25bp January hike at 83-85% (Swingfolio, Kitco, CNBC, S), Polymarket and Kalshi at 85% (Closing Look, S), and another quarter point in March at 60% (CNBC, S). The Fed range is 4.00-4.25% after December's hike, with at least two more signaled for the new year (CNBC, S); New York Fed President Williams said on 18 December that AI spending could add to inflation over the next couple of years. Williams tied tighter policy to AI spending, this index's core theme; bearish over five sessions.",
+       false
       ],
       [
        "neu",
-       "AAII bulls 39.2%, bears 40.2% (week to 16 December, released 17 December); CNN Fear & Greed 40, 'Fear', from 44 (Benzinga, S). Nothing Nasdaq-specific; neutral."
+       "AAII bulls 39.2%, bears 40.2% (week to 16 December, released 17 December); CNN Fear & Greed 40, 'Fear', from 44 (Benzinga, S). Nothing Nasdaq-specific; neutral.",
+       null
       ],
       [
        "bull",
-       "LSEG Lipper: technology funds took in $8.39B in the week to 16 December, ending three weeks of outflows (carried from the 18 December board); mildly bullish."
+       "LSEG Lipper: technology funds took in $8.39B in the week to 16 December, ending three weeks of outflows (carried from the 18 December board); mildly bullish.",
+       false
       ],
       [
        "bear",
-       "The House passed the AI chip export-control package 331-0 on S, after the Senate's unanimous passage on Sunday (news log 2026-12-21-1), and sent it to the President (CNBC, updated 17:08 ET on S). The bill now awaits the President's decision; restrictions on chip sales are a policy headwind; mildly bearish."
+       "The House passed the AI chip export-control package 331-0 on S, after the Senate's unanimous passage on Sunday (news log 2026-12-21-1), and sent it to the President (CNBC, updated 17:08 ET on S). The bill now awaits the President's decision; restrictions on chip sales are a policy headwind; mildly bearish.",
+       false
       ],
       [
        "neu",
-       "Ahead (sources dated S): Tuesday 22 December Conference Board confidence, a 20-year Treasury auction, Paychex and KB Home results; Wednesday 23 December November PCE (headline seen flat m/m, 3.7% y/y) and the third Q3 GDP estimate; Thursday 24 December jobless claims and a 1pm close; Friday 25 December closed. The Treasury schedule has 2- and 5-year auctions on 28 December and the 7-year on 29 December. Two-sided; neutral."
+       "Ahead (sources dated S): Tuesday 22 December Conference Board confidence, a 20-year Treasury auction, Paychex and KB Home results; Wednesday 23 December November PCE (headline seen flat m/m, 3.7% y/y) and the third Q3 GDP estimate; Thursday 24 December jobless claims and a 1pm close; Friday 25 December closed. The Treasury schedule has 2- and 5-year auctions on 28 December and the 7-year on 29 December. Two-sided; neutral.",
+       null
       ],
       [
        "bull",
-       "Seasonality: the Santa Claus Rally window runs 24 December 2026 to 5 January 2027; since 1950 the S&P 500 rose in 58 of 76 such windows, average +1.25%, but the last three all fell (Investing.com analysis, 2 December 2026). S&P 500 statistic used as a proxy; mildly bullish."
+       "Seasonality: the Santa Claus Rally window runs 24 December 2026 to 5 January 2027; since 1950 the S&P 500 rose in 58 of 76 such windows, average +1.25%, but the last three all fell (Investing.com analysis, 2 December 2026). S&P 500 statistic used as a proxy; mildly bullish.",
+       false
       ],
       [
        "neu",
-       "Cross-asset on S: DXY 106.18 (-0.25%), EUR/USD 1.0702 (+0.31%), USD/JPY 161.65 (-0.08%), copper $5.50 (+0.89%), WTI $81.94 (+0.85%), Brent $90.61 (+0.66%), gold $3,634.60 (-1.18%), bitcoin about $44,872 (-2.45%) (Closing Look). No clear five-session lean; neutral."
+       "Cross-asset on S: DXY 106.18 (-0.25%), EUR/USD 1.0702 (+0.31%), USD/JPY 161.65 (-0.08%), copper $5.50 (+0.89%), WTI $81.94 (+0.85%), Brent $90.61 (+0.66%), gold $3,634.60 (-1.18%), bitcoin about $44,872 (-2.45%) (Closing Look). No clear five-session lean; neutral.",
+       null
       ],
       [
        "neu",
-       "Weekly structure is choppy - no consistent run of higher or lower swings."
+       "Weekly structure is choppy - no consistent run of higher or lower swings.",
+       null
       ]
      ],
-     "maturityClose": null,
-     "ret": null,
+     "maturityClose": 28208.25,
+     "ret": 0.001269,
      "correct": null,
      "shadowCorrect": null,
-     "preReversionCorrect": null
+     "preReversionCorrect": null,
+     "settlementNote": "graded against NQ=F",
+     "provisional": true
     },
     {
      "h": 10,
