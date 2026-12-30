@@ -92,3 +92,12 @@ def test_heat_counts_days_spent_and_never_looks_ahead():
     assert r['flat'] == [.25, 1.25, 19.25]   # a flat price heats up by one day a day
     assert r['short'] is None and r['gap'] is None
     assert r['prices'][:2] == [None, 1] and r['prices'][3] == pytest.approx(1.01 * .99)
+
+
+@pytest.mark.skipif(not shutil.which('node'), reason='needs node')
+def test_card_script_parses(scan, ohlc, tmp_path):
+    js = re.findall(r'<script>(.*?)</script>', rs.heatline_html(scan, ohlc), re.S)
+    assert len(js) == 1
+    p = tmp_path / 'card.js'
+    p.write_text(js[0])
+    subprocess.run(['node', '--check', str(p)], check=True)
