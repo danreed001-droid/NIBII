@@ -2562,6 +2562,92 @@
     "Fri Jan 1: market closed (New Year's Day)"
    ],
    "by": "script"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "Stocks slip 0.9%; 3rd loss in a row",
+   "tape": [
+    {
+     "t": "SPY",
+     "n": "S&P 500",
+     "pct": -0.009,
+     "close": 729.61
+    },
+    {
+     "t": "QQQ",
+     "n": "Nasdaq-100",
+     "pct": -0.0075
+    },
+    {
+     "t": "RSP",
+     "n": "Equal-weight S&P",
+     "pct": -0.0092
+    }
+   ],
+   "facts": [
+    "SPY is 6.0% under its 1-year high (Tue Oct 6, 2026).",
+    "68 of 503 S&P 500 stocks rose."
+   ],
+   "up": [
+    {
+     "t": "OKTA",
+     "n": "Okta, Inc.",
+     "pct": 0.0476
+    },
+    {
+     "t": "GEN",
+     "n": "Gen Digital",
+     "pct": 0.0459
+    },
+    {
+     "t": "ABT",
+     "n": "Abbott Laboratories",
+     "pct": 0.0417
+    }
+   ],
+   "down": [
+    {
+     "t": "SKYD",
+     "n": "Skydance",
+     "pct": -0.0634
+    },
+    {
+     "t": "LEN",
+     "n": "Lennar",
+     "pct": -0.042
+    },
+    {
+     "t": "RKT",
+     "n": "Rocket Companies",
+     "pct": -0.0401
+    }
+   ],
+   "headlines": [
+    {
+     "src": "Reuters",
+     "t": "Stocks drop as AI uncertainty mounts",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5"
+    },
+    {
+     "src": "CNBC",
+     "t": "Our top 10 things to watch in the stock market Wednesday",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcWZqX2UwUFdiSVlObll3WUdocHBpUnQ4RGgxRFc0OU1xMlpmMkJjOF9IYTNBNWdHcVozaGxOVmphNmRPVDBXdzZwVlh3ZEh5ZHlpb0hTN083bFB3UGlCMHBlY0FjNk13V1d0STNPdjVFMjllVUFmU3FVdGZqWlJFMGM0TVRvbmVuaDNPeTlLdG5xTWZoRmJJbkRUcXloOHZvVFNNSWI0UHEwVTg?oc=5"
+    },
+    {
+     "src": "Kiplinger",
+     "t": "Santa Claus Rally at Risk After Stocks' Latest Slide: Stock Market Today",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ2MzQVlRb01PWF9oRHFpOWN4TWFHUUdKWWFLN1hFRTRfVHBpM25aYmxlYW9pNEZZdUhfaDBUckVRVThYQkxrUUZEQTA0djEzMWJyOWg2YnVoV0V6SEE0NWhVR0t2alNGcDVlUVVKQjZxV1ZqUjQ4bDExMkY0U3BGRjdnMThoTi1aajQ5RTJUNFEtUGEzc1drNktvX1lFQzV5T0tSVWM3S3BLMy1UQ3o2OWlqbw?oc=5"
+    },
+    {
+     "src": "Barron's",
+     "t": "AI Hacks Keep Powering One of the Stock Market’s Few Sure Bets",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONU9Ma0luU1o5MGpON2JzUkgwRmxjamFfNEUyTVpjTHBaQVJKQ1RpYTVmam5xM0xRcUVHTEo4Q1lJMFZZdlZLemNNUnA3VDE4U2FaYVJUMWhJMDU0UVFlZ1AxTXN0ZGc1T3M5TzBYUjlmQlFjb0M5Nm5uYmhpdUNqUQ?oc=5"
+    }
+   ],
+   "coming": [
+    "Fri Jan 1: market closed (New Year's Day)"
+   ],
+   "by": "script"
   }
  ],
  "about": "Today's story on the scanner page (docs/scanner.html), built each weekday evening by scripts/story_build.py from the scanner's prices (docs/ohlc.json), the saved news headlines (data/headlines_log.json) and the exchange and Fed calendars - no AI writing. Oldest first, the last 60 sessions. Information only: never part of the plan."
