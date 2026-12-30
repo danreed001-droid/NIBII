@@ -452,8 +452,8 @@
        null
       ]
      ],
-     "maturityClose": 7456.25,
-     "ret": 0.009067,
+     "maturityClose": 7378.0,
+     "ret": -0.001522,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -2504,8 +2504,8 @@
        null
       ]
      ],
-     "maturityClose": 105.640625,
-     "ret": -0.002508,
+     "maturityClose": 105.796875,
+     "ret": -0.001033,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5156,7 +5156,7 @@
       [
        "bear",
        "The computed weekly read (structure.weekly) is DOWNTREND - last labeled swings: LH 4755.00 (week of 2026-08-24); LH 4157.70 (week of 2026-11-09); LL 3425.20 (week of 2026-11-23); LH 3881.20 (week of 2026-12-07). Close 3618.80 vs 50-day 3870.47 and 200-day 4296.50, RSI 39.99 (engine, S). Lower highs and lower lows, with price far below both averages; bearish (category 13 carries the same read at weight 3).",
-       false
+       true
       ],
       [
        "neu",
@@ -5176,12 +5176,12 @@
       [
        "bear",
        "Yields barely moved on S: 10-year 5.02% (unchanged), 2-year 4.85% (-1bp), 30-year 5.41% (unchanged) (CEO Economy), leaving 2s10s at 17bp. A 10-year holding above 5% raises the cost of owning a non-yielding metal, and on the six big 2-year days of the last 21 gold's correlation with the 2-year was -0.625. Counterpoint: the ordinary 21-session correlations are weak; mildly bearish.",
-       false
+       true
       ],
       [
        "bear",
        "Fed path: CME FedWatch put a 25bp January hike at about 85% (Kitco, S), from 83-85% a day earlier; a further quarter point in March was at 60% on 21 December (CNBC, carried). The Fed range is 4.00-4.25%. The rate path stays a headwind over a week; bearish.",
-       false
+       true
       ],
       [
        "bull",
@@ -5211,19 +5211,19 @@
       [
        "bear",
        "Cross-asset on S: WTI settled at $84.34 (+3.3%) on attacks on Gulf shipping and energy sites (Kitco), DXY about 106.1 (flat), EUR/USD 1.0704 (flat), USD/JPY 161.67 (-0.04%) (Finwire), LME copper $11,910 (-1.0%), gold -0.6%, bitcoin about $47,000 (+4-5%). Rising oil has gone with falling gold lately (21-session correlation -0.434), and Middle East attacks did not bring haven buying on S; mildly bearish.",
-       false
+       true
       ],
       [
        "bear",
        "Weekly structure is downtrend - last labeled swings: LH/LH/LL/LH.",
-       false
+       true
       ]
      ],
-     "maturityClose": 3556.0,
-     "ret": -0.017354,
-     "correct": false,
-     "shadowCorrect": false,
-     "preReversionCorrect": false,
+     "maturityClose": 3539.800048828125,
+     "ret": -0.02183,
+     "correct": true,
+     "shadowCorrect": true,
+     "preReversionCorrect": true,
      "settlementNote": "graded against GC=F",
      "provisional": true
     },
@@ -7251,8 +7251,8 @@
        true
       ]
      ],
-     "maturityClose": 106.88800048828125,
-     "ret": 0.006858,
+     "maturityClose": 106.90299987792969,
+     "ret": 0.006999,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -9290,7 +9290,7 @@
       [
        "bear",
        "Fed path: CME FedWatch put a 25bp January hike at about 85% (Kitco, S), from 83-85% a day earlier; a further quarter point in March was at 60% on 21 December (CNBC, carried). The Fed range is 4.00-4.25%. Small caps carry more floating-rate debt, so further hikes bite harder; bearish over five sessions.",
-       false
+       true
       ],
       [
        "neu",
@@ -9328,8 +9328,8 @@
        null
       ]
      ],
-     "maturityClose": 2706.39990234375,
-     "ret": 0.002407,
+     "maturityClose": 2661.5,
+     "ret": -0.014223,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11413,8 +11413,8 @@
        null
       ]
      ],
-     "maturityClose": 28155.25,
-     "ret": 0.011015,
+     "maturityClose": 27729.5,
+     "ret": -0.004273,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,

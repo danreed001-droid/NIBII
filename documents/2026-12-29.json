@@ -293,12 +293,12 @@
       [
        "bear",
        "The computed hourly read (structure.hourly) is CHOPPY - last labeled swings: HL 7467.25 (2026-12-29 06:00); LH 7481.25 (2026-12-29 08:00); LL 7438.00 (2026-12-29 13:00); LH 7459.00 (2026-12-29 15:00). Close 7452.25 vs 50-day 7417.61 and 200-day 7428.69, RSI 56.47 (engine, S). The last three labels are a lower high, a lower low and a lower high. The state is choppy, so category 13 is neutral, and price is still above both averages; mildly bearish for one session.",
-       false
+       true
       ],
       [
        "bear",
        "207 S&P 500 members rose and 292 fell (swingfolio; TheStreet Pro counts 204 to 290), and the equal-weight index slipped 0.17%. NYSE positive volume was 38.3%, the lowest since 15 December and below the 45.9% median for similar losses (TheStreet Pro, S). Selling was broader than the index loss suggests; mildly bearish for one session.",
-       false
+       true
       ],
       [
        "neu",
@@ -356,8 +356,8 @@
        null
       ]
      ],
-     "maturityClose": 7456.25,
-     "ret": 0.000537,
+     "maturityClose": 7378.0,
+     "ret": -0.009963,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -2375,8 +2375,8 @@
        null
       ]
      ],
-     "maturityClose": 105.640625,
-     "ret": -0.000739,
+     "maturityClose": 105.796875,
+     "ret": 0.000739,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5123,8 +5123,8 @@
        null
       ]
      ],
-     "maturityClose": 3556.0,
-     "ret": -2.8e-05,
+     "maturityClose": 3539.800048828125,
+     "ret": -0.004584,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7075,8 +7075,8 @@
        null
       ]
      ],
-     "maturityClose": 106.88800048828125,
-     "ret": 0.001105,
+     "maturityClose": 106.90299987792969,
+     "ret": 0.001246,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -9166,8 +9166,8 @@
        null
       ]
      ],
-     "maturityClose": 2706.39990234375,
-     "ret": 0.000222,
+     "maturityClose": 2661.5,
+     "ret": -0.016372,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11187,12 +11187,12 @@
       [
        "bear",
        "The computed hourly read (structure.hourly) is CHOPPY - last labeled swings: HH 28262.25 (2026-12-29 02:00); LL 28064.50 (2026-12-29 07:00); LH 28212.00 (2026-12-29 09:00); LL 27962.75 (2026-12-29 14:00). Close 28020.75 vs 50-day 27684.86 and 200-day 28462.65, RSI 55.59 (engine, S). The last three labels are a lower low, a lower high and a lower low, with price below the 200-day. The state is choppy, so category 13 is neutral; mildly bearish for one session.",
-       false
+       true
       ],
       [
        "bear",
        "The PHLX Semiconductor index fell 1.94% to its lowest close since 16 December: Micron -4.5%, Teradyne -3.4%, Broadcom -1.5%, Nvidia -1.2%. Alphabet fell 1.6% after disclosing that code from two Gemini models was copied (TheStreet Pro, S). Losses were led by the index's largest group; mildly bearish for one session.",
-       false
+       true
       ],
       [
        "neu",
@@ -11250,8 +11250,8 @@
        null
       ]
      ],
-     "maturityClose": 28155.25,
-     "ret": 0.0048,
+     "maturityClose": 27729.5,
+     "ret": -0.010394,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
