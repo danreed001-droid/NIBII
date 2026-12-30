@@ -3502,7 +3502,7 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
 .hl-big canvas { cursor: pointer; }
 .hl-any { margin-top: 14px; } .hl-any p { margin: 4px 0 8px; font-size: .82rem; color: #c5d1e6; font-variant-numeric: tabular-nums; } .hl-any p b { color: #fff; font-size: 1.1rem; }
 .hl-any #ha-in { width: 170px; text-transform: uppercase; } .hl-any #ha-in::placeholder { text-transform: none; color: #7f90ad; } .hl-any label { display: inline-flex; align-items: center; gap: 6px; color: #9fb0cc; } .hl-any label input { min-height: 0; }
-.hl-any canvas { height: 400px; touch-action: pan-y; } .hl-any #ha-b { height: 320px; } .hl-any #hs-c { height: 460px; } .hl-any .hl-key b { font-size: inherit; } .hl-any .hl-h { margin-top: 8px; } .hl-any #ha-w .hl-ctl { margin: 10px 0 0; }
+.hl-any canvas { height: 400px; touch-action: pan-y; } .hl-any #ha-b { height: 320px; } .hl-any #hs-c { height: 460px; } .hl-any .hl-key b { font-size: inherit; } #hs-no { color: #ffb38a; } #hs-no:empty { display: none; } .hl-any .hl-h { margin-top: 8px; } .hl-any #ha-w .hl-ctl { margin: 10px 0 0; }
 .hl-full { width: 96vw; max-width: 1500px; height: 92vh; max-height: none; border: 1px solid #2a3a5e; border-radius: 14px; padding: 14px 16px; background: #0b0f1a; color: #eef3fb; }
 .hl-full[open] { display: flex; flex-direction: column; gap: 6px; } .hl-full::backdrop { background: rgba(0,0,0,.7); }
 .hl-full .hl-top { display: flex; align-items: center; gap: 8px; } .hl-full .hl-top b { font-size: 1.3rem; margin-right: auto; } .hl-full .hl-top small { font-size: .82rem; font-weight: 400; color: #9fb0cc; }
@@ -3693,7 +3693,7 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
       }
       g.fillStyle = MU; var ld = '', far = S.n > 90, yr = S.per > 1, lx = -99;
       for (i = 0; i < S.n; i++) { var d = S.dt[i], m = yr ? d.slice(0, 4) : far ? d.slice(0, 7) : d, xx = X(i * S.sub);
-        if (m === ld) continue; var first = !ld; ld = m; if (first || xx - lx < 52 || xx > w - R - 26) continue; lx = xx; g.fillText(yr ? m : far ? MON[+d.slice(5, 7) - 1] : day(d), xx - (K && r === 'm' ? 16 : 0), h - 3); }
+        if (m === ld) continue; var first = !ld; ld = m; if (first || xx - lx < 52 || xx > w - R - 26) continue; lx = xx; g.fillText(yr ? m : far ? S.per && d.slice(5, 7) === '01' ? d.slice(0, 4) : MON[+d.slice(5, 7) - 1] : day(d), xx - (K && r === 'm' ? 16 : 0), h - 3); }
     }
     g.restore();
     return { k: K ? K.k : 'line', at: function (px) { var q = 0; if (K) { while (q < S.n - 1 && E[q + 1] <= px) q++; q *= S.sub; } else q = Math.round((px - 4) / PW * (N - 1)); return Math.max(0, Math.min(N - 1, q)); } };
@@ -3828,12 +3828,19 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
   }
   // SPY's own card: every saved day since 1993 (docs/spy_history.json, written by the scan; days newer than the file come from the page).
   var SH = null, SV = null, SS = {}, sr = 'sa', sm = 'l', sh = null, stimer = null, sgeo = null;
+  // A picked range ('c:from:to'): days up to two years, weeks beyond; the colour scale grows with the length like the buttons' own.
+  function along(x, T) { if (x <= T[0][0]) return T[0][1]; for (var i = 1; i < T.length; i++) if (x <= T[i][0]) return T[i - 1][1] + (T[i][1] - T[i - 1][1]) * (x - T[i - 1][0]) / (T[i][0] - T[i - 1][0]); return T[T.length - 1][1]; }
+  function spyPick(a, z) {   // the range's key, or null when it holds too few days to draw
+    var n = SH.filter(function (b) { return b[0] >= a && b[0] <= z; }).length, k = 'c:' + a + ':' + z; if (n < 15) return null;
+    RG[k] = n <= 510 ? { day: 1, mult: along(n, [[22, .5], [64, .75], [127, 1], [253, 1.5]]), full: along(n, [[22, 6], [64, 14], [127, 25], [253, 45], [510, 70]]) } : { mult: 1.5, full: along(n / 5, [[100, 14], [260, 24], [520, 36], [1040, 60], [1770, 80]]) };
+    return k;
+  }
   function spyBars(r) {
     if (SS[r]) return SS[r];
-    var day1 = r === 's1', from = r === 'sa' ? '' : (+SH[SH.length - 1][0].slice(0, 4) - +r.slice(1)) + SH[SH.length - 1][0].slice(4), out = [], key = null, i;
+    var own = r.charAt(0) === 'c' ? r.split(':') : null, day1 = own ? RG[r].day : r === 's1', SX = own ? SH.filter(function (b) { return b[0] <= own[2]; }) : SH, from = own ? own[1] : r === 'sa' ? '' : (+SH[SH.length - 1][0].slice(0, 4) - +r.slice(1)) + SH[SH.length - 1][0].slice(4), out = [], key = null, i;
     var lead = [];   // what came before the window sets how wide "around that level" is
-    if (day1) SH.forEach(function (b, i) { (b[0] >= from ? out : lead).push({ d: b[0], b: b.slice(1), v: SV[i], n: 1 }); });
-    else SH.forEach(function (b, i) {
+    if (day1) SX.forEach(function (b, i) { (b[0] >= from ? out : lead).push({ d: b[0], b: b.slice(1), v: SV[i], n: 1 }); });
+    else SX.forEach(function (b, i) {
       var m = Math.floor((new Date(b[0] + 'T12:00:00Z').getTime() / 864e5 + 3) / 7), q = out[out.length - 1];
       if (m !== key) { key = m; out.push({ d: b[0], b: b.slice(1), v: SV[i], n: 1 }); } else { q.d = b[0]; q.b[1] = Math.max(q.b[1], b[2]); q.b[2] = Math.min(q.b[2], b[3]); q.b[3] = b[4]; q.v += SV[i]; q.n++; } });
     if (!day1) { lead = out.filter(function (q) { return q.d < from; }); out = out.filter(function (q) { return q.d >= from; }); }
@@ -3849,15 +3856,27 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
     $('hs-t').textContent = (S.per > 1 ? 'Week to ' : '') + day(S.dt[j], 1) + ': $' + b[3].toFixed(2) + ', ' + pct((b[3] / S.c[0][3] - 1) * 100) + ' since ' + day(S.dt[0], 1);
     $('hs-o').textContent = 'about ' + Math.round(n) + ' days around this price so far · volume ' + S.vt[j].toFixed(1) + 'x normal' + (sgeo.k === 'line' ? '' : ' · ' + (sgeo.k === 'daily' && S.per > 1 ? 'weekly' : sgeo.k) + ' candles');
   }
+  function spyDates() {   // the two date boxes show the range on screen
+    var S = spyBars(sr), a = $('hs-from'), z = $('hs-to'), own = sr.charAt(0) === 'c' ? sr.split(':') : null; a.min = z.min = SH[0][0]; a.max = z.max = SH[SH.length - 1][0];
+    a.value = own ? own[1] : S.dt[0]; z.value = own ? own[2] : S.dt[S.n - 1];
+  }
+  function spyRange() {
+    var a = $('hs-from').value, z = $('hs-to').value, no = $('hs-no'), k; if (!SH || !a || !z) return; no.textContent = '';
+    if (a < SH[0][0]) a = SH[0][0]; if (z > SH[SH.length - 1][0]) z = SH[SH.length - 1][0];
+    if (a >= z) { no.textContent = 'The first date has to be before the second one.'; return; }
+    k = spyPick(a, z); if (!k) { no.textContent = 'Pick at least 15 trading days (about 3 weeks).'; return; }
+    sr = k; sh = null; spyStop(); spySeg(); spyDraw(1);
+  }
   function spyStop() { if (stimer) clearInterval(stimer); stimer = null; $('hs-play').textContent = 'Play'; }
   function spySeg() { [].forEach.call(document.querySelectorAll('[data-hsr]'), function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-hsr') === sr); }); [].forEach.call(document.querySelectorAll('[data-hsm]'), function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-hsm') === sm); }); }
   function spyStart() {
     $('hs-t').textContent = 'Loading prices…';
     fetch('spy_history.json', { cache: 'no-cache' }).then(function (x) { if (!x.ok) throw new Error(x.status); return x.json(); }).then(function (j) {
       if (!D) load(); var z = j[j.length - 1][0]; (D.bars.SPY || []).forEach(function (b, i) { if (b && b[4] && DT[X0 + i] > z) j.push([DT[X0 + i]].concat(b)); });
-      SH = j; SV = relVol(j.map(function (b) { return b.slice(1); }), j.length); if (!SV) SV = j.map(function () { return 1; }); spySeg(); spyDraw(1);
+      SH = j; SV = relVol(j.map(function (b) { return b.slice(1); }), j.length); if (!SV) SV = j.map(function () { return 1; }); spySeg(); spyDraw(1); spyDates();
     }).catch(function (e) { $('hs-t').textContent = 'SPY’s history could not be loaded. Reload the page to try again.'; if (window.console) console.warn('SPY history skipped: ' + e); });
-    [].forEach.call(document.querySelectorAll('[data-hsr]'), function (b) { b.onclick = function () { sr = b.getAttribute('data-hsr'); sh = null; spyStop(); spySeg(); spyDraw(1); }; });
+    [].forEach.call(document.querySelectorAll('[data-hsr]'), function (b) { b.onclick = function () { if (!SH) return; sr = b.getAttribute('data-hsr'); sh = null; $('hs-no').textContent = ''; spyStop(); spySeg(); spyDraw(1); spyDates(); }; });
+    $('hs-from').onchange = $('hs-to').onchange = spyRange;
     [].forEach.call(document.querySelectorAll('[data-hsm]'), function (b) { b.onclick = function () { sm = b.getAttribute('data-hsm'); sh = null; spyStop(); spySeg(); spyDraw(1); }; });
     $('hs-play').onclick = function () { if (!SH) return; if (stimer) { spyStop(); spyDraw(1); return; } var f = 0; sh = null; this.textContent = 'Stop'; stimer = setInterval(function () { f = Math.min(1, f + 1 / 120); if (!$('hs-c').clientWidth) { spyStop(); return; } spyDraw(f); if (f >= 1) spyStop(); }, 70); };
     var c = $('hs-c'), w0 = c.clientWidth; c.onpointermove = c.onpointerdown = function (e) { if (!sgeo || stimer) return; sh = sgeo.at(e.clientX - c.getBoundingClientRect().left); spyDraw(1); }; c.onpointerleave = function () { if (sh != null) { sh = null; spyDraw(1); } };
@@ -3892,7 +3911,7 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
   if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); go(); } }, { rootMargin: '300px' }); io.observe(box); }
   else { go(); document.addEventListener('click', function () { setTimeout(go, 50); }); }
 })();</script></section>
-<section id="spyall"><p class="section-label">SPY, every day since 1993 <span class="hint">Fire and ice over the whole history, thick where volume was heavy. Information only.</span></p><div class="card hl hl-any"><div class="hl-ctl"><button type="button" data-hsr="sa">All</button><button type="button" data-hsr="s20">20Y</button><button type="button" data-hsr="s10">10Y</button><button type="button" data-hsr="s5">5Y</button><button type="button" data-hsr="s1">1Y daily</button><button type="button" data-hsm="l">Line</button><button type="button" data-hsm="c">Candles</button><button type="button" class="go" id="hs-play">Play</button></div><p class="hl-key"><span>New price</span><i></i><span>Settled</span><span>·</span><span><b>Thick</b> = heavy volume, <b>thin</b> = light volume</span></p><p id="hs-t"></p><p class="o" id="hs-o"></p><canvas id="hs-c" role="img" aria-label="SPY since 1993, coloured by time spent at the price and thick where volume was heavy"></canvas><details><summary>How this is made</summary><ul><li><b>Prices:</b> SPY as it traded, without dividends counted in. Equal steps up the chart are equal % moves.</li><li><b>Points:</b> one a week for All, 20, 10 and 5 years, one a day for 1 year. Candles are the finest that fit the screen.</li><li><b>Thickness:</b> each day’s volume against the average of the 50 days before it, averaged over the week, and over the few weeks around it on the long ranges. So 1995 is compared with 1995, not with today.</li><li><b>Colour:</b> time spent around that price so far inside the range you picked. Yellow-white is about 400 trading days for All, 300 for 20 years, 180 for 10, 120 for 5 and 45 for 1 year.</li><li><b>Stocks:</b> the box above draws any S&amp;P 500 or Nasdaq-100 stock, for about the last year.</li></ul></details></div></section>
+<section id="spyall"><p class="section-label">SPY, every day since 1993 <span class="hint">Fire and ice over the whole history, thick where volume was heavy. Information only.</span></p><div class="card hl hl-any"><div class="hl-ctl"><button type="button" data-hsr="sa">All</button><button type="button" data-hsr="s20">20Y</button><button type="button" data-hsr="s10">10Y</button><button type="button" data-hsr="s5">5Y</button><button type="button" data-hsr="s1">1Y daily</button><button type="button" data-hsm="l">Line</button><button type="button" data-hsm="c">Candles</button><button type="button" class="go" id="hs-play">Play</button></div><div class="hl-ctl"><label>From <input type="date" id="hs-from"></label><label>to <input type="date" id="hs-to"></label></div><p id="hs-no" role="status"></p><p class="hl-key"><span>New price</span><i></i><span>Settled</span><span>·</span><span><b>Thick</b> = heavy volume, <b>thin</b> = light volume</span></p><p id="hs-t"></p><p class="o" id="hs-o"></p><canvas id="hs-c" role="img" aria-label="SPY since 1993, coloured by time spent at the price and thick where volume was heavy"></canvas><details><summary>How this is made</summary><ul><li><b>Prices:</b> SPY as it traded, without dividends counted in. Equal steps up the chart are equal % moves.</li><li><b>Points:</b> one a week for All, 20, 10 and 5 years, one a day for 1 year. Dates you pick show days up to two years and weeks beyond. Candles are the finest that fit the screen.</li><li><b>Thickness:</b> each day’s volume against the average of the 50 days before it, averaged over the week, and over the few weeks around it on the long ranges. So 1995 is compared with 1995, not with today.</li><li><b>Colour:</b> time spent around that price so far inside the range you picked. Yellow-white is about 400 trading days for All, 300 for 20 years, 180 for 10, 120 for 5 and 45 for 1 year; dates you pick use the scale for their length.</li><li><b>Stocks:</b> the box above draws any S&amp;P 500 or Nasdaq-100 stock, for about the last year.</li></ul></details></div></section>
 <section id="situations"><style>
 .sit { padding: 16px 20px; }
 .sit-bar { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; font-size: .8rem; color: var(--muted); margin-bottom: 10px; }
