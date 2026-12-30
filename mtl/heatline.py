@@ -13,6 +13,7 @@ from mtl import marketclock, pickchart
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 BARS = os.path.join(ROOT, 'data', 'heat_bars.json')
 SPY = os.path.join(ROOT, 'docs', 'spy_history.json')
+QQQ = os.path.join(ROOT, 'docs', 'qqq_history.json')
 
 
 def save_bars(bars, as_of, path=BARS, volumes=None):
@@ -28,7 +29,7 @@ def save_bars(bars, as_of, path=BARS, volumes=None):
 
 
 def save_spy(bars, volumes, as_of, path=SPY):
-    """SPY's whole daily history up to as_of for the "SPY since 1993" card: [[date, open, high, low, close, thousands of shares], ...],
+    """SPY's (or with another path, QQQ's) whole daily history up to as_of for the "SPY and QQQ" card: [[date, open, high, low, close, thousands of shares], ...],
     prices as traded. A short or gappy download never replaces a longer file; returns the days saved, 0 if the last file stays."""
     out = [[b[0]] + [round(x, 2) for x in b[1:5]] + [max(1, round((volumes.get(b[0]) or 0) / 1000))]
            for b in bars or [] if b[0] <= as_of and all(x and x == x for x in b[1:5])]

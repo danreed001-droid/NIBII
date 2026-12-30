@@ -84,6 +84,9 @@ def test_spy_history_only_grows(tmp_path):
     assert len(json.load(open(p))) == len(DAYS) - 1 and heatline.save_spy(rows, {}, DAYS[-1], p) == len(DAYS)
     root = os.path.join(os.path.dirname(__file__), '..')
     assert 'docs/spy_history.json' in open(os.path.join(root, '.github', 'workflows', 'scanner.yml')).read()
+    assert 'docs/qqq_history.json' in open(os.path.join(root, '.github', 'workflows', 'scanner.yml')).read()
+    q = json.load(open(heatline.QQQ))
+    assert q[0][0] == '1999-03-10' and len(q) > 6900 and [r[0] for r in q] == sorted({r[0] for r in q})
     h = json.load(open(heatline.SPY))
     assert h[0][0] == '1993-01-29' and len(h) > 8500 and [r[0] for r in h] == sorted({r[0] for r in h})
 

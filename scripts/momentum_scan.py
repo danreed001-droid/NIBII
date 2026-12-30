@@ -1864,13 +1864,14 @@ def main():
         print(f"  wrote data/heat_bars.json: {heatline.save_bars(ck_bars, as_of, volumes=ck_vol)} funds", file=sys.stderr)
     except Exception as e:
         print(f"  sector bars not saved: {e}", file=sys.stderr)
-    try:   # SPY's whole history as traded, for the Research tab's "SPY since 1993" card (information only)
+    try:   # SPY's and QQQ's whole histories, for the Research tab's "SPY and QQQ" card (information only)
         from mtl import heatline
         sh_vol = {}
-        sh_ = fetch(['SPY'], start='1993-01-01', volumes=sh_vol)
-        print(f"  wrote docs/spy_history.json: {heatline.save_spy(sh_.get('SPY'), sh_vol.get('SPY') or {}, as_of)} days", file=sys.stderr)
+        sh_ = fetch(['SPY', 'QQQ'], start='1993-01-01', volumes=sh_vol)
+        for t_, p_ in (('SPY', heatline.SPY), ('QQQ', heatline.QQQ)):
+            print(f"  wrote {t_}'s history: {heatline.save_spy(sh_.get(t_), sh_vol.get(t_) or {}, as_of, p_)} days", file=sys.stderr)
     except Exception as e:
-        print(f"  SPY history not saved: {e}", file=sys.stderr)
+        print(f"  SPY and QQQ histories not saved: {e}", file=sys.stderr)
     try:   # heavy-volume break warning on the holding cards (information only, mtl/volbreak.py)
         payload['volBreak'] = volbreak.check([(h_['t'], h_.get('sec')) for h_ in held_rows + plan_rows], prices, volumes, sector_px, calendar)
     except Exception as e:
