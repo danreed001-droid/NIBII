@@ -69,6 +69,7 @@ def test_card_is_in_the_research_tab_and_escapes_names(scan, ohlc):
     h = rs.heatline_html(scan, ohlc)
     assert h.count('</script>') == 2 and '__MATH__' not in h and 'How this is made' in h
     assert json.loads(re.search(r'id="hl-data">(.*?)</script>', h, re.S).group(1).replace('<\\/', '</'))['groups'][1][1][0][1] == 'Alpha </script>'
+    assert 'id="hl-any"' in h and h.count('<canvas id=') == 5   # two large charts, the big view and the two for any ticker
     i = rs.PAGE.index('__RESEARCH__')
     assert rs.PAGE.rfind('data-tab="research"', 0, i) == rs.PAGE.rfind('data-tab="', 0, i)
 

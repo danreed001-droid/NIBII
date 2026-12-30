@@ -7031,6 +7031,9 @@ HEATLINE_CSS = '''
 .hl-v { display: flex; justify-content: flex-end; align-items: center; gap: 8px; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .hl-p { font-size: .72rem; font-weight: 700; border-radius: 999px; padding: 2px 9px; color: #0b0f1a; }
 .hl-big canvas { cursor: pointer; }
+.hl-any { margin-top: 14px; } .hl-any p { margin: 4px 0 8px; font-size: .82rem; color: #c5d1e6; font-variant-numeric: tabular-nums; } .hl-any p b { color: #fff; font-size: 1.1rem; }
+.hl-any #ha-in { width: 170px; text-transform: uppercase; } .hl-any #ha-in::placeholder { text-transform: none; color: #7f90ad; } .hl-any label { display: inline-flex; align-items: center; gap: 6px; color: #9fb0cc; } .hl-any label input { min-height: 0; }
+.hl-any canvas { height: 400px; touch-action: pan-y; } .hl-any #ha-b { height: 320px; } .hl-any .hl-h { margin-top: 8px; } .hl-any #ha-w .hl-ctl { margin: 10px 0 0; }
 .hl-full { width: 96vw; max-width: 1500px; height: 92vh; max-height: none; border: 1px solid #2a3a5e; border-radius: 14px; padding: 14px 16px; background: #0b0f1a; color: #eef3fb; }
 .hl-full[open] { display: flex; flex-direction: column; gap: 6px; } .hl-full::backdrop { background: rgba(0,0,0,.7); }
 .hl-full .hl-top { display: flex; align-items: center; gap: 8px; } .hl-full .hl-top b { font-size: 1.3rem; margin-right: auto; } .hl-full .hl-top small { font-size: .82rem; font-weight: 400; color: #9fb0cc; }
@@ -7039,7 +7042,7 @@ HEATLINE_CSS = '''
 .hl-ctl button[aria-pressed="true"] { background: #2b62c9; border-color: #2b62c9; color: #fff; }
 .hl details { margin-top: 12px; font-size: .82rem; line-height: 1.5; color: #c5d1e6; } .hl summary { cursor: pointer; font-weight: 600; color: #7fb6ff; padding: 4px 0; }
 .hl details ul { margin: 4px 0 0 18px; padding: 0; } .hl details li { margin: 3px 0; }
-@media (max-width: 700px) { .hl-full { width: 100vw; max-width: 100vw; height: 100vh; height: 100dvh; margin: 0; border: 0; border-radius: 0; padding: 10px 10px 14px; } .hl { padding: 14px 12px; } .hl-big { grid-template-columns: 1fr; } .hl-big canvas { height: 150px; }
+@media (max-width: 700px) { .hl-full { width: 100vw; max-width: 100vw; height: 100vh; height: 100dvh; margin: 0; border: 0; border-radius: 0; padding: 10px 10px 14px; } .hl { padding: 14px 12px; } .hl-any canvas { height: 300px; } .hl-any #ha-b { height: 250px; } .hl-any #ha-in { width: 150px; font-size: 16px; } .hl-big { grid-template-columns: 1fr; } .hl-big canvas { height: 150px; }
   .hl-r { grid-template-columns: 1fr 1fr; gap: 2px 8px; padding: 5px 4px; } .hl-g { grid-template-columns: 1fr 1fr; gap: 2px 8px; padding: 10px 4px 0; } .hl-g span { order: 1; } .hl-g i { order: 3; } .hl-g i:last-child { order: 2; } .hl-n { order: 1; } .hl-v { order: 2; } .hl-r canvas { order: 3; } .hl-n small { display: inline; margin-left: 5px; } }
 '''
 
@@ -7066,7 +7069,7 @@ HEATLINE_JS = r"""(function () {
   if (!box || !src) return;
   if (!clk) { document.getElementById('heatline').hidden = true; return; }
 __MATH__
-  var RG = { m: { n: 22, sub: 8, mult: 0.5, full: 6, name: '1 month' }, y: { n: 253, sub: 4, mult: 1.5, full: 45, name: '1 year' } };
+  var RG = { q: { n: 64, sub: 8, mult: 0.75, full: 14, name: '3 months' }, h: { n: 127, sub: 4, mult: 1, full: 25, name: '6 months' }, m: { n: 22, sub: 8, mult: 0.5, full: 6, name: '1 month' }, y: { n: 253, sub: 4, mult: 1.5, full: 45, name: '1 year' } };
   var BG = '#0b0f1a', INK = '#eef3fb', MU = '#9fb0cc', ST = [[0, 29, 107, 255], [.14, 42, 165, 255], [.27, 90, 95, 208], [.4, 194, 38, 79], [.56, 255, 74, 28], [.75, 255, 154, 31], [.9, 255, 216, 74], [1, 255, 243, 192]];
   var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   var D, DT, BP, X0, end, cur = 'SPY', cache = {}, timer = null, hov = null, G = null, mode = 'c', rng = 'm', geo = {};
@@ -7084,6 +7087,7 @@ __MATH__
     var id = k + r; if (id in cache) return cache[id];
     var R = RG[r], own = D.x[k], o = own ? X0 : 0, px = hlPrices(own || BP[k], Math.max(0, end - o - R.n - 126), end - o);
     var S = end - o < R.n - 1 ? null : hlHeat(px, R.n, R.sub, R.mult), b = D.bars[k], a = end - R.n + 1 - X0;
+    if (S) S.dt = DT.slice(end - R.n + 1, end + 1);
     if (S && b && a >= 0) { b = b.slice(a, a + R.n); if (b[R.n - 1] && b.filter(Boolean).length > R.n * .9) { S.c = b; S.last = b[R.n - 1][3]; } }   // the days' open, high, low, close and the price scale
     return (cache[id] = S);
   }
@@ -7091,14 +7095,17 @@ __MATH__
   function move(S, i) { return S ? (S.v[i == null ? S.v.length - 1 : i] / S.v[0] - 1) * 100 : 0; }
   function mood(S, r) { var q = S.o[S.o.length - 1] / RG[r].full; return q < .25 ? ['New price', '#2aa5ff'] : q < .6 ? ['Warming up', '#ff7a4a'] : ['Settled', '#ffd84a']; }
   // The candles of one window: each day's, or each week's where a day would be too thin. ix = the point its colour is read at.
-  function candles(S, w) {
+  function weeks(S, D1) {
+    var out = [], key = null;
+    D1.forEach(function (b, i) { if (!b) return; var d = new Date(S.dt[i] + 'T12:00:00Z'), m = Math.floor((d.getTime() / 864e5 + 3) / 7), q = out[out.length - 1];
+      if (m !== key) { key = m; out.push({ a: i, z: i, o: b.o, h: b.h, l: b.l, c: b.c }); } else { q.z = i; q.h = Math.max(q.h, b.h); q.l = Math.min(q.l, b.l); q.c = b.c; } });
+    return out;
+  }
+  function candles(S, w, daily) {
     if (!S.c) return null;
     var D1 = S.c.map(function (b, i) { return b && { a: i, z: i, o: b[0], h: b[1], l: b[2], c: b[3] }; });
-    if (w / S.n >= 3.4) return { k: 'daily', b: D1.filter(Boolean) };
-    var out = [], key = null;
-    D1.forEach(function (b, i) { if (!b) return; var d = new Date(DT[end - S.n + 1 + i] + 'T12:00:00Z'), m = Math.floor((d.getTime() / 864e5 + 3) / 7), q = out[out.length - 1];
-      if (m !== key) { key = m; out.push({ a: i, z: i, o: b.o, h: b.h, l: b.l, c: b.c }); } else { q.z = i; q.h = Math.max(q.h, b.h); q.l = Math.min(q.l, b.l); q.c = b.c; } });
-    return { k: 'weekly', b: out };
+    if (daily || w / S.n >= 3.4) return { k: 'daily', b: D1.filter(Boolean), w: weeks(S, D1) };
+    return { k: 'weekly', b: weeks(S, D1) };
   }
   // One glowing line (or its candles) into the box x, y, w, h of g. The glow is the drawing made small and stretched, so it
   // works in every browser. Returns what the pointer needs: at(px) -> the point under it.
@@ -7106,10 +7113,10 @@ __MATH__
     if (!S || w < 8 || h < 8) return null;
     o = o || {};
     var N = S.v.length, last = Math.max(1, Math.round((N - 1) * frac)), full = RG[r].full, step = o.small ? S.sub / (r === 'm' ? 4 : 1) : 1, big = !o.small, i;
-    var usd = big && S.last ? S.last / S.v[N - 1] : null, R = usd ? 50 : 10, K = big && o.candle ? candles(S, w - 4 - R) : null, k1 = usd || 1;
+    var usd = big && S.last ? S.last / S.v[N - 1] : null, R = usd ? 50 : 10, K = big && o.candle ? candles(S, w - 4 - R, o.plain) : null, k1 = usd || 1, UP = '#2fbf71', DN = '#ef5350';
     var lo = Math.min.apply(null, S.v) * k1, hi = Math.max.apply(null, S.v) * k1;
     if (K) K.b.forEach(function (b) { lo = Math.min(lo, b.l); hi = Math.max(hi, b.h); });
-    var pt = h * (o.small ? .2 : .08), pb = o.small ? pt : Math.max(30, h * .1), PW = w - 4 - R;
+    var pt = h * (o.small ? .2 : .08), VH = o.vol && S.vol ? Math.min(70, h * .18) : 0, pb = o.small ? pt : Math.max(30, h * .08) + VH, PW = w - 4 - R;
     var X = function (i) { return K ? 4 + PW * (i / S.sub + .5) / S.n : 4 + PW * i / (N - 1); }, Y = function (p) { return pt + (h - pt - pb) * (1 - (p - lo) / ((hi - lo) || 1)); };
     function lv(i) { return Math.min(30, Math.round(30 * Math.min(1, S.o[i] / full))); }
     var ix = []; for (i = 0; i < last; i += step) ix.push(i); ix.push(last);
@@ -7119,10 +7126,10 @@ __MATH__
       if (K) {
         K.b.forEach(function (b) {
           if (b.a > day1) return;
-          var L = lv(Math.min(b.z * S.sub, last)), xm = (X(b.a * S.sub) + X(b.z * S.sub)) / 2, bw = Math.max(1.6, Math.min(26, PW / K.b.length * .62)), top = Y(Math.max(b.o, b.c)), bot = Y(Math.min(b.o, b.c)), soft = k < 1;
-          c.strokeStyle = c.fillStyle = COL[L]; c.globalAlpha = soft ? al + (1 - al) * .6 * L / 30 : 1; c.lineWidth = soft ? lw * .5 * k : 1.3;
+          var L = lv(Math.min(b.z * S.sub, last)), xm = (X(b.a * S.sub) + X(b.z * S.sub)) / 2, bw = Math.max(1, Math.min(26, PW / K.b.length * .62)), top = Y(Math.max(b.o, b.c)), bot = Y(Math.min(b.o, b.c)), soft = k < 1;
+          c.strokeStyle = c.fillStyle = o.plain ? (b.c < b.o ? DN : UP) : COL[L]; c.globalAlpha = soft ? al + (1 - al) * .6 * L / 30 : 1; c.lineWidth = soft ? lw * .5 * k : 1.3;
           c.beginPath(); c.moveTo(xm * k, Y(b.h) * k); c.lineTo(xm * k, top * k); c.moveTo(xm * k, bot * k); c.lineTo(xm * k, Y(b.l) * k); c.stroke();
-          if (b.c < b.o || bw < 3) c.fillRect((xm - bw / 2) * k, top * k, bw * k, Math.max(1.4, bot - top) * k);
+          if (o.plain || b.c < b.o || bw < 3) c.fillRect((xm - bw / 2) * k, top * k, bw * k, Math.max(1.4, bot - top) * k);
           else c.strokeRect((xm - bw / 2 + .7) * k, top * k, (bw - 1.4) * k, Math.max(1.4, bot - top) * k);
         });
         c.globalAlpha = 1; return;
@@ -7140,8 +7147,14 @@ __MATH__
       var sp = (hi - lo) / 4, mg = Math.pow(10, Math.floor(Math.log10(sp))), st = [1, 2, 2.5, 5, 10].map(function (q) { return q * mg; }).filter(function (q) { return q >= sp; })[0], pv;
       g.strokeStyle = '#18223a'; g.lineWidth = 1; g.beginPath(); for (pv = Math.ceil(lo / st) * st; pv <= hi; pv += st) { g.moveTo(x, y + Y(pv)); g.lineTo(x + w - R, y + Y(pv)); } g.stroke();
     }
+    if (o.week && K && K.w) K.w.forEach(function (b) {   // the week's candle behind its days: blue up, yellow down
+      if (b.a > day1) return;
+      var c = b.c >= b.o ? '#4d9bff' : '#e8c33a', x0 = x + X(b.a * S.sub) - PW / S.n * .46, x1 = x + X(b.z * S.sub) + PW / S.n * .46, xm = (x0 + x1) / 2, y0 = y + Y(Math.max(b.o, b.c)), y1 = y + Y(Math.min(b.o, b.c));
+      g.strokeStyle = g.fillStyle = c; g.lineWidth = 1.2; g.globalAlpha = .7; g.beginPath(); g.moveTo(xm, y + Y(b.h)); g.lineTo(xm, y0); g.moveTo(xm, y1); g.lineTo(xm, y + Y(b.l)); g.stroke();
+      g.strokeRect(x0, y0, x1 - x0, Math.max(1, y1 - y0)); g.globalAlpha = .16; g.fillRect(x0, y0, x1 - x0, Math.max(1, y1 - y0)); g.globalAlpha = 1;
+    });
     g.imageSmoothingEnabled = true; g.imageSmoothingQuality = 'high'; g.globalCompositeOperation = 'lighter';
-    (o.small ? [[2, 4, .3], [4, 8, .2]] : [[3, 8, .3], [8, 18, .22]]).forEach(function (p) {
+    if (!o.plain) (o.small ? [[2, 4, .3], [4, 8, .2]] : [[3, 8, .3], [8, 18, .22]]).forEach(function (p) {
       var a = cv(w / p[0], h / p[0]), c = a.getContext('2d'); strokes(c, 1 / p[0], p[1], .5, p[1] * .5);
       var b = cv(w / p[0] / 2, h / p[0] / 2), d = b.getContext('2d'); d.imageSmoothingEnabled = true; d.drawImage(a, 0, 0, b.width, b.height);
       var e = cv(a.width, a.height), f = e.getContext('2d'); f.imageSmoothingEnabled = true; f.drawImage(b, 0, 0, a.width, a.height);
@@ -7151,7 +7164,12 @@ __MATH__
     g.globalAlpha = 1; g.globalCompositeOperation = 'source-over';
     [[0, 0, 0, h * (big ? .07 : .22), 0], [0, h, 0, h - (big ? 22 : h * .22), 0], [0, 0, 6, 0, 1], [w, 0, w - 8, 0, 1]].forEach(function (e) {   // the glow fades out before the edge
       var q = g.createLinearGradient(x + e[0], y + e[1], x + e[2], y + e[3]); q.addColorStop(0, BG); q.addColorStop(1, 'rgba(11,15,26,0)'); g.fillStyle = q; g.fillRect(x, y, w, h); });
-    g.translate(x, y); strokes(g, 1, o.small ? 1.3 : 1.7, .85, o.small ? .9 : 1.4);
+    g.translate(x, y);
+    if (VH) {   // volume under the prices
+      var mv = Math.max.apply(null, S.vol.map(function (q) { return q || 0; })) || 1, vw = Math.max(1, PW / S.n * .62);
+      S.vol.forEach(function (q, i) { if (!q || i > day1) return; var b = S.c[i]; g.fillStyle = b && b[3] < b[0] ? DN : UP; g.globalAlpha = .6; g.fillRect(X(i * S.sub) - vw / 2, h - 20 - VH * .88 * q / mv, vw, VH * .88 * q / mv); }); g.globalAlpha = 1;
+    }
+    strokes(g, 1, o.small ? 1.3 : 1.7, .85, o.small ? .9 : 1.4);
     var at = o.at != null ? o.at : last, P = S.v[at] * k1;
     if (o.at != null) { g.strokeStyle = 'rgba(238,243,251,.35)'; g.setLineDash([3, 4]); g.beginPath(); g.moveTo(X(at), 0); g.lineTo(X(at), h - 18); g.stroke(); g.setLineDash([]); }
     if (!K || o.at != null) { g.fillStyle = '#fff'; g.strokeStyle = BG; g.lineWidth = 1.5; g.beginPath(); g.arc(X(at), Y(P), o.small ? 2.8 : 4.5, 0, 7); g.fill(); g.stroke(); }
@@ -7160,18 +7178,18 @@ __MATH__
       function money(p) { return '$' + p.toFixed(p >= 200 ? 0 : p >= 20 ? 1 : 2); }
       if (usd) {
         g.fillStyle = MU; for (pv = Math.ceil(lo / st) * st; pv <= hi; pv += st) if (Math.abs(Y(pv) - Y(P)) > 13) g.fillText(money(pv), w - R + 6, Y(pv) + 4);
-        g.fillStyle = COL[lv(at)]; g.fillRect(w - R + 2, Y(P) - 9, R - 2, 18); g.fillStyle = lv(at) < 9 || (lv(at) > 9 && lv(at) < 15) ? '#fff' : '#0b0f1a'; g.font = '700 11px ' + (o.ff || 'sans-serif'); g.fillText(money(P), w - R + 6, Y(P) + 4); g.font = '11px ' + (o.ff || 'sans-serif');
+        g.fillStyle = o.plain ? '#dbe5f5' : COL[lv(at)]; g.fillRect(w - R + 2, Y(P) - 9, R - 2, 18); g.fillStyle = !o.plain && lv(at) < 15 ? '#fff' : '#0b0f1a'; g.font = '700 11px ' + (o.ff || 'sans-serif'); g.fillText(money(P), w - R + 6, Y(P) + 4); g.font = '11px ' + (o.ff || 'sans-serif');
       }
-      g.fillStyle = MU; var ld = '', s0 = end - S.n + 1, lx = -99;
-      for (i = 0; i < S.n; i++) { var d = DT[s0 + i], m = r === 'y' ? d.slice(0, 7) : d, xx = X(i * S.sub);
-        if (m === ld) continue; var first = !ld; ld = m; if (first || xx - lx < 52 || xx > w - R - 26) continue; lx = xx; g.fillText(r === 'y' ? MON[+d.slice(5, 7) - 1] : day(d), xx - (K && r === 'm' ? 16 : 0), h - 3); }
+      g.fillStyle = MU; var ld = '', far = S.n > 90, lx = -99;
+      for (i = 0; i < S.n; i++) { var d = S.dt[i], m = far ? d.slice(0, 7) : d, xx = X(i * S.sub);
+        if (m === ld) continue; var first = !ld; ld = m; if (first || xx - lx < 52 || xx > w - R - 26) continue; lx = xx; g.fillText(far ? MON[+d.slice(5, 7) - 1] : day(d), xx - (K && r === 'm' ? 16 : 0), h - 3); }
     }
     g.restore();
     return { k: K ? K.k : 'line', at: function (px) { var q = K ? Math.floor((px - 4) / PW * S.n) * S.sub : Math.round((px - 4) / PW * (N - 1)); return Math.max(0, Math.min(N - 1, q)); } };
   }
   function fit(c) { var r = Math.min(2, window.devicePixelRatio || 1), w = c.clientWidth, h = c.clientHeight; if (!w) return null; if (c.width !== Math.round(w * r)) c.width = Math.round(w * r); if (c.height !== Math.round(h * r)) c.height = Math.round(h * r); var g = c.getContext('2d'); g.setTransform(r, 0, 0, r, 0, 0); return [g, w, h]; }
   function name(k) { var o = null; D.groups.forEach(function (g) { g[1].forEach(function (x) { if (x[0] === k) o = x[1]; }); }); return o; }
-  function dateAt(S, i) { return DT[end - S.n + 1 + Math.floor(i / S.sub)]; }
+  function dateAt(S, i) { return S.dt[Math.floor(i / S.sub)]; }
   function said(S, r, i) { return day(dateAt(S, i), 1) + ': ' + pct(move(S, i)) + ', ' + S.o[i].toFixed(1) + ' days at this price'; }
   function ohlc(S, i) { var b = S.c && S.c[Math.floor(i / S.sub)]; return b ? 'open ' + b[0].toFixed(2) + ' · high ' + b[1].toFixed(2) + ' · low ' + b[2].toFixed(2) + ' · close ' + b[3].toFixed(2) : ''; }
   function one(c, txt, id, r, frac) {   // draws one large chart and its line of text
@@ -7231,9 +7249,9 @@ __MATH__
       });
     } };
   }
-  function gif(btn, all) {
+  function gif(btn, all, own) {
     if (!window.nibiiGifEncode || G) return;
-    stop(); draw(); var P = paint(all, getComputedStyle(box).fontFamily), c = document.createElement('canvas'), fr = [], n = all ? 36 : 54, i = 0, lab = btn.textContent; c.width = P.w; c.height = P.h; var g = c.getContext('2d', { willReadFrequently: true });
+    stop(); draw(); var P = own || paint(all, getComputedStyle(box).fontFamily), c = document.createElement('canvas'), fr = [], n = all ? 36 : 54, i = 0, lab = btn.textContent; c.width = P.w; c.height = P.h; var g = c.getContext('2d', { willReadFrequently: true });
     G = 1; btn.disabled = true;
     function done() { G = null; btn.disabled = false; btn.textContent = lab; }
     (function step() {
@@ -7243,15 +7261,61 @@ __MATH__
         setTimeout(function () {
           try {
             var b = new Blob([window.nibiiGifEncode(fr, P.w, P.h, fr.map(function (_, j) { return j === n - 1 ? 350 : all ? 16 : 11; }), pal())], { type: 'image/gif' }), a = document.createElement('a');
-            a.href = URL.createObjectURL(b); a.download = (all ? 'all-markets' : cur.toLowerCase()) + '-heat-' + DT[end] + '.gif'; document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 8000);
+            a.href = URL.createObjectURL(b); a.download = (own ? own.name : all ? 'all-markets' : cur.toLowerCase()) + '-heat-' + (own ? own.day : DT[end]) + '.gif'; document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 8000);
           } finally { done(); }
         }, 30);
       } catch (e) { done(); }
     })();
   }
+  // Any ticker: the usual chart (daily and weekly candles, volume) and the heat chart under it, on the same days.
+  var PK = null, AS = null, AT = null, ar = 'h', ah = null, aw = true, atimer = null, ageo = null;
+  function anyLoad(cb) {
+    if (PK) return cb();
+    $('ha-t').textContent = 'Loading prices…';
+    fetch('ohlc.json', { cache: 'no-cache' }).then(function (x) { if (!x.ok) throw new Error(x.status); return x.json(); }).then(function (j) { PK = j; cb(); }).catch(function () { $('ha-t').textContent = 'The prices could not be loaded. Try again.'; });
+  }
+  function anyBars(t) { if (PK.t[t]) return [PK.dates, PK.t[t], (PK.n && PK.n[t]) || name(t) || '']; if (D.bars[t]) return [DT.slice(X0), D.bars[t], name(t) || '']; return null; }
+  function anySet() {   // the picked ticker's last n sessions with a price
+    var B = anyBars(AT), R = RG[ar], dt = [], bs = []; B[1].forEach(function (b, i) { if (b && b[3]) { dt.push(B[0][i]); bs.push(b); } });
+    AS = null; if (bs.length < 25) return;
+    var n = Math.min(R.n, bs.length), px = bs.map(function (b) { return b[3]; }); AS = hlHeat(px, n, R.sub, R.mult); if (!AS) return;
+    AS.dt = dt.slice(-n); AS.c = bs.slice(-n); AS.last = px[px.length - 1]; AS.vol = AS.c.map(function (b) { return b[4] || 0; }); if (!AS.vol.some(Boolean)) AS.vol = null;
+  }
+  function anyDraw(fr) {
+    if (!AT) return; var A = $('ha-a'), B = $('ha-b');
+    if (!AS) { $('ha-t').textContent = AT + ': too few saved prices.'; $('ha-w').hidden = true; return; }
+    $('ha-w').hidden = false; var i = ah != null ? ah : Math.max(1, Math.round((AS.v.length - 1) * fr)), F = fit(A), G2 = fit(B), ff = getComputedStyle(box).fontFamily; if (!F || !G2) return;
+    ageo = chart(F[0], 0, 0, F[1], F[2], AS, ar, fr, { at: ah, candle: 1, plain: 1, week: aw, vol: 1, ff: ff }); chart(G2[0], 0, 0, G2[1], G2[2], AS, ar, fr, { at: ah, candle: 1, ff: ff });
+    var v = AS.vol && AS.vol[Math.floor(i / AS.sub)]; $('ha-t').innerHTML = '<b>' + esc(AT) + '</b> ' + esc(anyBars(AT)[2]); $('ha-o').textContent = said(AS, ar, i) + ' · ' + ohlc(AS, i) + (v ? ' · volume ' + (v / 1e6).toFixed(1) + 'M' : '');
+  }
+  function anyStop() { if (atimer) clearInterval(atimer); atimer = null; $('ha-play').textContent = 'Play'; }
+  function anyGo() {
+    var t = $('ha-in').value.trim().toUpperCase().replace('.', '-'); if (!t) return;
+    anyLoad(function () {
+      if (!$('ha-list').children.length) $('ha-list').innerHTML = Object.keys(PK.t).map(function (k) { return '<option value="' + esc(k) + '">' + esc((PK.n && PK.n[k]) || '') + '</option>'; }).join('');
+      if (!anyBars(t)) { $('ha-t').textContent = t + ' is not in the saved prices (S&P 500, Nasdaq-100, the sector funds, SPY, QQQ, RSP, GLD, TLT, IEF, UUP, DBC, BIL, DBMF).'; return; }
+      AT = t; ah = null; anyStop(); anySet(); anyDraw(1);
+    });
+  }
+  function anyPaint() {
+    var ff = getComputedStyle(box).fontFamily, S = AS, r = ar, t = AT, w = aw;
+    return { w: 640, h: 620, name: t.toLowerCase(), day: S.dt[S.dt.length - 1], f: function (g, fr) {
+      var i = Math.max(1, Math.round((S.v.length - 1) * fr)); g.fillStyle = BG; g.fillRect(0, 0, 640, 620); g.textBaseline = 'alphabetic'; g.textAlign = 'left';
+      g.fillStyle = '#fff'; g.font = '700 20px ' + ff; g.fillText(t + ', ' + RG[r].name, 16, 30); g.fillStyle = MU; g.font = '12px ' + ff; g.fillText(said(S, r, i), 16, 50);
+      chart(g, 12, 60, 616, 290, S, r, fr, { candle: 1, plain: 1, week: w, vol: 1, ff: ff }); chart(g, 12, 356, 616, 256, S, r, fr, { candle: 1, ff: ff });
+    } };
+  }
+  function anyStart() {
+    $('ha-go').onclick = anyGo; $('ha-in').onkeydown = function (e) { if (e.key === 'Enter') anyGo(); }; $('ha-in').onchange = function () { if (PK && anyBars(this.value.trim().toUpperCase())) anyGo(); };
+    [].forEach.call(document.querySelectorAll('[data-har]'), function (b) { b.onclick = function () { ar = b.getAttribute('data-har'); ah = null; anyStop(); [].forEach.call(document.querySelectorAll('[data-har]'), function (q) { q.setAttribute('aria-pressed', q === b); }); if (AT) { anySet(); anyDraw(1); } }; });
+    $('ha-wk').onchange = function () { aw = this.checked; anyDraw(1); };
+    $('ha-play').onclick = function () { if (!AS) return; if (atimer) { anyStop(); anyDraw(1); return; } var f = 0; ah = null; this.textContent = 'Stop'; atimer = setInterval(function () { f = Math.min(1, f + 1 / 90); if (!box.offsetWidth) { anyStop(); return; } anyDraw(f); if (f >= 1) anyStop(); }, 70); };
+    $('ha-gif').onclick = function () { if (AS) { anyStop(); gif(this, 0, anyPaint()); } };
+    ['ha-a', 'ha-b'].forEach(function (id) { var c = $(id); c.onpointermove = c.onpointerdown = function (e) { if (!ageo || atimer) return; ah = ageo.at(e.clientX - c.getBoundingClientRect().left); anyDraw(1); }; c.onpointerleave = function () { if (ah != null) { ah = null; anyDraw(1); } }; });
+  }
   function setDate(d) { var k = DT.length - 1; while (k > 300 && DT[k] > d) k--; end = k; $('hl-date').value = DT[k]; cache = {}; hov = null; stop(); build(); draw(); }
   function start() {
-    load(); title(); build(); draw();
+    load(); title(); build(); draw(); anyStart();
     $('hl-play').onclick = $('hl-fplay').onclick = play; $('hl-gif').onclick = $('hl-fgif').onclick = function () { gif(this, 0); };
     [].forEach.call(document.querySelectorAll('[data-hlr]'), function (b) { b.onclick = function () { rng = b.getAttribute('data-hlr'); hov = null; stop(); seg(); full(1); }; });
     [].forEach.call(document.querySelectorAll('[data-hlm]'), function (b) { b.onclick = function () { mode = b.getAttribute('data-hlm'); hov = null; stop(); seg(); big(1); full(1); }; });
@@ -7264,7 +7328,7 @@ __MATH__
       c.onpointermove = c.onpointerdown = function (e) { if (!geo[id] || timer) return; hov = { id: id, i: geo[id].at(e.clientX - c.getBoundingClientRect().left) }; re(); };
       c.onpointerleave = function () { if (hov) { hov = null; re(); } };
       if (id !== 'f') c.onclick = function () { hov = null; open(id); }; });
-    var w0 = box.clientWidth; window.addEventListener('resize', function () { if (box.clientWidth && box.clientWidth !== w0) { w0 = box.clientWidth; if (!timer) draw(); } else if (!timer) full(1); });
+    var w0 = box.clientWidth; window.addEventListener('resize', function () { if (box.clientWidth && box.clientWidth !== w0) { w0 = box.clientWidth; if (!timer) draw(); if (!atimer) anyDraw(1); } else if (!timer) full(1); });
   }
   var on = false;   // nothing is read or drawn until the card is on screen
   function go() { if (!on && box.clientWidth) { on = true; start(); } }
@@ -7294,21 +7358,30 @@ def heatline_html(scan, path=None):
                 '<div id="hl-rows"></div>'
                 '<dialog class="hl-full" id="hl-full" aria-label="Big view"><div class="hl-top hl-ctl"><b id="hl-fn"></b><button type="button" id="hl-prev" aria-label="Previous market">◀</button>'
                 '<button type="button" id="hl-next" aria-label="Next market">▶</button><button type="button" id="hl-close" aria-label="Close">✕</button></div>'
-                '<div class="hl-ctl"><button type="button" data-hlr="m">1 month</button><button type="button" data-hlr="y">1 year</button>'
+                '<div class="hl-ctl"><button type="button" data-hlr="m">1M</button><button type="button" data-hlr="q">3M</button><button type="button" data-hlr="h">6M</button><button type="button" data-hlr="y">1Y</button>'
                 '<button type="button" data-hlm="c">Candles</button><button type="button" data-hlm="l">Line</button>'
                 '<button type="button" class="go" id="hl-fplay">Play</button><button type="button" id="hl-fgif">Save GIF</button></div>'
                 '<p id="hl-ft"></p><p class="o" id="hl-fo"></p><div class="hl-w"><canvas id="hl-fc" role="img" aria-label="Price with its heat"></canvas></div>'
                 '<p class="o">Hollow candle = up, filled = down. Colour = days spent around that price so far.</p></dialog>'
                 '<details><summary>How this is made</summary><ul>'
                 '<li><b>Colour:</b> at each point, how many days the price had spent around that level so far. Only time already spent counts, so later prices never change it. If price leaves and comes back, the old days still count.</li>'
-                '<li><b>Around that level:</b> within half of that market’s average daily move for 1 month, and one and a half for 1 year. The average comes from the half year before the window, or from the window itself where there is no earlier price saved.</li>'
-                '<li><b>Same scale for all:</b> yellow-white is 6 days or more in 1 month, 45 or more in 1 year.</li>'
+                '<li><b>Around that level:</b> within half of that market’s average daily move for 1 month, three quarters for 3 months, one for 6 months, and one and a half for 1 year. The average comes from the half year before the window, or from the window itself where there is no earlier price saved.</li>'
+                '<li><b>Same scale for all:</b> yellow-white is 6 days or more in 1 month, 14 in 3 months, 25 in 6 months, 45 in 1 year.</li>'
                 '<li><b>New price, Warming up, Settled:</b> where the last point sits on the 1-month scale: under 1.5 days, under 3.6, or more. The % is the 1-year move.</li>'
                 '<li><b>Rows:</b> biggest 1-year gain on top in each group. The Boost list is the list this page shows now, also when you pick an older date.</li>'
                 '<li><b>Candles:</b> in the large charts, coloured by the close. Hollow is up, filled is down. A year on a narrow screen shows weekly candles. Highs and lows are saved for about the last year; older dates show the line.</li>'
                 '<li><b>Prices:</b> the heat uses daily closes, straight lines between them. Funds have their dividends counted in, so their older prices sit a little lower than they traded; stocks do not. Funds go back to 2000 where they existed, QQQ and the stocks about a year.</li>'
                 '<li><b>Updates:</b> by itself with each nightly scan. Settled does not say which way price goes next; that is not tested.</li>'
                 '</ul></details></div>\n'
+                '<div class="card hl hl-any" id="hl-any"><div class="hl-t">Any ticker, two charts</div><div class="hl-ctl">'
+                '<input type="text" id="ha-in" list="ha-list" placeholder="Ticker, e.g. NVDA" aria-label="Ticker" autocomplete="off" autocapitalize="characters" spellcheck="false"><datalist id="ha-list"></datalist>'
+                '<button type="button" class="go" id="ha-go">Show</button><button type="button" data-har="m" aria-pressed="false">1M</button><button type="button" data-har="q" aria-pressed="false">3M</button>'
+                '<button type="button" data-har="h" aria-pressed="true">6M</button><button type="button" data-har="y" aria-pressed="false">1Y</button>'
+                '<label><input type="checkbox" id="ha-wk" checked> Weekly candles (blue up, yellow down)</label></div>'
+                '<p id="ha-t">S&amp;P 500 and Nasdaq-100 stocks, the sector funds, SPY, QQQ, TLT, GLD, DBMF and a few more. Prices load when you pick one.</p>'
+                '<div id="ha-w" hidden><p class="o" id="ha-o"></p><div class="hl-h"><b>Candles and volume</b><span>green up, red down</span></div><canvas id="ha-a" role="img" aria-label="Daily and weekly candles with volume"></canvas>'
+                '<div class="hl-h"><b>Heat</b><span>blue = new price, yellow = settled</span></div><canvas id="ha-b" role="img" aria-label="The same days, coloured by time spent at the price"></canvas>'
+                '<div class="hl-ctl"><button type="button" class="go" id="ha-play">Play</button><button type="button" id="ha-gif">Save GIF</button></div></div></div>\n'
                 f'<script type="application/json" id="hl-data">{js}</script>\n<script>{HEATLINE_JS.replace("__MATH__", HEATLINE_MATH, 1)}</script></section>\n')
     except Exception as e:   # noqa: BLE001 - information only: a bad file must not stop the page
         print(f'  heat lines skipped: {e}', file=sys.stderr)
