@@ -7558,7 +7558,7 @@ __MATH__
     }
     if (SL[k]) return show();
     SH = null; $('hs-t').textContent = 'Loading prices…'; $('hs-o').textContent = '';
-    spyRows(k).then(function (j) {
+    Promise.resolve(k).then(spyRows).then(function (j) {
       if (!j || j.length < 15) { if (sk === k) { spyLoad(SL[was] ? was : 'SPY'); $('hs-no').textContent = k + (j ? ' has too few saved prices yet.' : ' is not in the saved prices (S&P 500 and Nasdaq-100 stocks, and the funds on this page).'); } return; }
       var z = j.z || 0, cut = function (b) { return b.slice(1); }, wv = z && relVol(j.slice(0, z).map(cut), z), rv = relVol(j.slice(z).map(cut), j.length - z), one = function () { return 1; };   // weeks against the 50 weeks before, days against the 50 days before
       SL[k] = { h: j, v: (z ? wv || j.slice(0, z).map(one) : []).concat(rv || j.slice(z).map(one)), nv: !rv, z: z, s: {} }; if (sk === k) show();
