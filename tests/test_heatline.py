@@ -169,7 +169,7 @@ def test_weekly_history_for_the_5_and_10_year_buttons(tmp_path):
     assert json.load(open(os.path.join(f, 'AAA.json'))) == w and heatline.save_weekly({'AAA': rows}, {'AAA': vol}, '2027-01-08', f) == 1
     root = os.path.join(os.path.dirname(__file__), '..')
     assert 'docs/weekly ' in open(os.path.join(root, '.github', 'workflows', 'scanner.yml')).read() and os.path.isdir(heatline.WEEKLY)   # git add fails on a missing folder
-    assert 'heatline.save_weekly(wk_' in open(os.path.join(root, 'scripts', 'momentum_scan.py')).read()
+    assert 'heatline.save_weekly(wk_, wk_vol, as_of)' in open(os.path.join(root, 'scripts', 'momentum_scan.py')).read()
 
 
 @pytest.mark.skipif(not shutil.which('node'), reason='needs node')

@@ -1899,7 +1899,9 @@ def main():
         wk_.update(bars)
         wk_.update(asset_bars or {})
         wk_.update({t_: bench[t_] for t_ in ('RSP',) if bench.get(t_)})
-        print(f"  wrote docs/weekly: {heatline.save_weekly(wk_, {**(locals().get('ck_vol') or {}), **volumes}, as_of)} of {len(wk_)} tickers", file=sys.stderr)
+        wk_ckv = locals().get('ck_vol') or {}
+        wk_vol = {t_: {**(wk_ckv.get(t_) or {}), **(volumes.get(t_) or {})} for t_ in wk_}   # day by day: TLT's and DBMF's volumes here hold the last year only
+        print(f"  wrote docs/weekly: {heatline.save_weekly(wk_, wk_vol, as_of)} of {len(wk_)} tickers", file=sys.stderr)
     except Exception as e:
         print(f"  weekly histories not saved: {e}", file=sys.stderr)
     with open(OUT, 'w') as f:
