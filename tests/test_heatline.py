@@ -103,3 +103,10 @@ def test_card_script_parses(scan, ohlc, tmp_path):
     p = tmp_path / 'card.js'
     p.write_text(js[0])
     subprocess.run(['node', '--check', str(p)], check=True)
+
+
+def test_card_is_shared_by_market_and_research():
+    page = rs.PAGE
+    spot, market = page.index('<i id="hl-market" hidden></i>'), page.index('__CHANNELS__')
+    assert market < spot < page.index('__DROPODDS__')   # in the Market tab, under "Which way is each one heading?"
+    assert 'share(t)' in page and page.count('id="hl-market"') == 1
