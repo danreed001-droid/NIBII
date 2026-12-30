@@ -87,9 +87,11 @@ def test_heat_counts_days_spent_and_never_looks_ahead():
       var flat = px.slice(0, 280); for (i = 0; i < 20; i++) flat.push(100); var f = hlHeat(flat, 20, 4, .5);
       console.log(JSON.stringify({ same: a.o.slice(0, 29 * 4 + 1).every(function (x, i) { return x === b.o[i]; }), differs: a.o[230] !== b.o[230], n: a.o.length,
         flat: [f.o[0], f.o[4], f.o[f.o.length - 1]], short: hlHeat(px.slice(0, 10), 60, 4, .5), gap: hlHeat([null].concat(px.slice(0, 59)), 60, 4, .5),
+        level: [0, 50, 230].every(function (i) { return hlLevel(a, a.v[i], i) === a.o[i]; }), away: hlLevel(a, a.v[230] * 3, 230), later: hlLevel(a, a.v[100], 100) === hlLevel(b, a.v[100], 100),
         prices: hlPrices([null, 0, 100, -100], 0, 3) }));""")
     assert r['same'] and r['differs'] and r['n'] == 59 * 4 + 1
     assert r['flat'] == [.25, 1.25, 19.25]   # a flat price heats up by one day a day
+    assert r['level'] and r['away'] == 0 and r['later']   # inside a candle: the same count at any price, never from later days
     assert r['short'] is None and r['gap'] is None
     assert r['prices'][:2] == [None, 1] and r['prices'][3] == pytest.approx(1.01 * .99)
 

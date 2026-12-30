@@ -7060,8 +7060,10 @@ HEATLINE_MATH = r"""
     v.push(w[n - 1]);
     for (i = 0; i < v.length; i++) g.push(Math.log(v[i]));
     for (i = 0; i < v.length; i++) { var c = 0; for (j = 0; j <= i; j++) if (Math.abs(g[j] - g[i]) <= band) c++; o.push(c / sub); }
-    return { v: v, o: o, band: band, sub: sub, n: n };
+    return { v: v, o: o, g: g, band: band, sub: sub, n: n };
   }
+  // The days spent around any price v up to point i (at the line's own price this is o[i]).
+  function hlLevel(S, v, i) { var c = 0, q = Math.log(v); for (var j = 0; j <= i; j++) if (Math.abs(S.g[j] - q) <= S.band) c++; return c / S.sub; }
 """
 
 HEATLINE_JS = r"""(function () {
@@ -7121,13 +7123,24 @@ __MATH__
     function lv(i) { return Math.min(30, Math.round(30 * Math.min(1, S.o[i] / full))); }
     var ix = []; for (i = 0; i < last; i += step) ix.push(i); ix.push(last);
     var lev = ix.map(lv), day1 = Math.floor(last / S.sub + 1e-9);
+    // A candle's colour by price level: from its high to its low, how long price had spent around each price by that day.
+    function levels(b) {
+      var z = Math.min(b.z * S.sub, last), id = K.k + b.a + '_' + z, C = S.lev || (S.lev = {}); if (C[id]) return C[id];
+      var n = Math.max(2, Math.min(28, Math.round((Y(b.l) - Y(b.h)) / 4))), out = [], mx = 0;
+      for (var q = 0; q <= n; q++) { var d = Math.min(1, hlLevel(S, (b.h - (b.h - b.l) * q / n) / k1, z) / full); mx = Math.max(mx, d); out.push(d); }
+      return (C[id] = { q: out, L: Math.round(30 * mx) });
+    }
+    function ink(c, b, k) {
+      var v = levels(b), y0 = Y(b.h) * k, y1 = Y(b.l) * k; if (y1 - y0 < .5) return COL[v.L];
+      var gr = c.createLinearGradient(0, y0, 0, y1); v.q.forEach(function (d, i) { gr.addColorStop(i / (v.q.length - 1), css(rgb(d))); }); return gr;
+    }
     function strokes(c, k, lw, al, grow) {
       c.lineCap = c.lineJoin = 'round';
       if (K) {
         K.b.forEach(function (b) {
           if (b.a > day1) return;
-          var L = lv(Math.min(b.z * S.sub, last)), xm = (X(b.a * S.sub) + X(b.z * S.sub)) / 2, bw = Math.max(1, Math.min(26, PW / K.b.length * .62)), top = Y(Math.max(b.o, b.c)), bot = Y(Math.min(b.o, b.c)), soft = k < 1;
-          c.strokeStyle = c.fillStyle = o.plain ? (b.c < b.o ? DN : UP) : COL[L]; c.globalAlpha = soft ? al + (1 - al) * .6 * L / 30 : 1; c.lineWidth = soft ? lw * .5 * k : 1.3;
+          var L = o.plain ? 0 : levels(b).L, xm = (X(b.a * S.sub) + X(b.z * S.sub)) / 2, bw = Math.max(1, Math.min(26, PW / K.b.length * .62)), top = Y(Math.max(b.o, b.c)), bot = Y(Math.min(b.o, b.c)), soft = k < 1;
+          c.strokeStyle = c.fillStyle = o.plain ? (b.c < b.o ? DN : UP) : ink(c, b, k); c.globalAlpha = soft ? al + (1 - al) * .6 * L / 30 : 1; c.lineWidth = soft ? lw * .5 * k : 1.3;
           c.beginPath(); c.moveTo(xm * k, Y(b.h) * k); c.lineTo(xm * k, top * k); c.moveTo(xm * k, bot * k); c.lineTo(xm * k, Y(b.l) * k); c.stroke();
           if (o.plain || b.c < b.o || bw < 3) c.fillRect((xm - bw / 2) * k, top * k, bw * k, Math.max(1.4, bot - top) * k);
           else c.strokeRect((xm - bw / 2 + .7) * k, top * k, (bw - 1.4) * k, Math.max(1.4, bot - top) * k);
@@ -7364,14 +7377,14 @@ def heatline_html(scan, path=None):
                 '<button type="button" data-hlm="c">Candles</button><button type="button" data-hlm="l">Line</button>'
                 '<button type="button" class="go" id="hl-fplay">Play</button><button type="button" id="hl-fgif">Save GIF</button></div>'
                 '<p id="hl-ft"></p><p class="o" id="hl-fo"></p><div class="hl-w"><canvas id="hl-fc" role="img" aria-label="Price with its heat"></canvas></div>'
-                '<p class="o">Hollow candle = up, filled = down. Colour = days spent around that price so far.</p></dialog>'
+                '<p class="o">Hollow candle = up, filled = down. Each part of a candle is coloured by the days spent around that price so far.</p></dialog>'
                 '<details><summary>How this is made</summary><ul>'
                 '<li><b>Colour:</b> at each point, how many days the price had spent around that level so far. Only time already spent counts, so later prices never change it. If price leaves and comes back, the old days still count.</li>'
                 '<li><b>Around that level:</b> within half of that market’s average daily move for 1 month, three quarters for 3 months, one for 6 months, and one and a half for 1 year. The average comes from the half year before the window, or from the window itself where there is no earlier price saved.</li>'
                 '<li><b>Same scale for all:</b> yellow-white is 6 days or more in 1 month, 14 in 3 months, 25 in 6 months, 45 in 1 year.</li>'
                 '<li><b>New price, Warming up, Settled:</b> where the last point sits on the 1-month scale: under 1.5 days, under 3.6, or more. The % is the 1-year move.</li>'
                 '<li><b>Rows:</b> biggest 1-year gain on top in each group. The Boost list is the list this page shows now, also when you pick an older date.</li>'
-                '<li><b>Candles:</b> in the large charts, coloured by the close. Hollow is up, filled is down. A year on a narrow screen shows weekly candles. Highs and lows are saved for about the last year; older dates show the line.</li>'
+                '<li><b>Candles:</b> in the large charts, coloured by price level: each part of a candle shows how long price had spent around that price by then. Hollow is up, filled is down. A year on a narrow screen shows weekly candles. Highs and lows are saved for about the last year; older dates show the line.</li>'
                 '<li><b>Prices:</b> the heat uses daily closes, straight lines between them. Funds have their dividends counted in, so their older prices sit a little lower than they traded; stocks do not. Funds go back to 2000 where they existed, QQQ and the stocks about a year.</li>'
                 '<li><b>Updates:</b> by itself with each nightly scan. Settled does not say which way price goes next; that is not tested.</li>'
                 '</ul></details></div>\n'
