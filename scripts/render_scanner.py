@@ -7088,7 +7088,7 @@ __MATH__
     var R = RG[r], own = D.x[k], o = own ? X0 : 0, px = hlPrices(own || BP[k], Math.max(0, end - o - R.n - 126), end - o);
     var S = end - o < R.n - 1 ? null : hlHeat(px, R.n, R.sub, R.mult), b = D.bars[k], a = end - R.n + 1 - X0;
     if (S) S.dt = DT.slice(end - R.n + 1, end + 1);
-    if (S && b && a >= 0) { b = b.slice(a, a + R.n); if (b[R.n - 1] && b.filter(Boolean).length > R.n * .9) { S.c = b; S.last = b[R.n - 1][3]; } }   // the days' open, high, low, close and the price scale
+    if (S && b && a >= 0) { b = b.slice(a, a + R.n); var q = R.n - 1; while (q > 0 && !b[q]) q--; if (q > R.n - 6 && b.filter(Boolean).length > R.n * .75) { S.c = b; S.last = b[q][3] * S.v[S.v.length - 1] / S.v[q * R.sub]; } }   // the days' open, high, low, close and the price scale
     return (cache[id] = S);
   }
   function pct(x) { return (x >= 0 ? '+' : '−') + Math.abs(x).toFixed(1) + '%'; }
@@ -7200,13 +7200,13 @@ __MATH__
   }
   function big(frac) { ['m', 'y'].forEach(function (r) { one($('hl-' + r), $('hl-' + r + 't'), r, r, frac); }); }
   function full(frac) {   // the full-screen view
-    if (!dlg.open) return;
+    if (!dlg.hasAttribute('open')) return;
     var i = one($('hl-fc'), $('hl-ft'), 'f', rng, frac), S = ser(cur, rng); if (!S || i == null) { $('hl-fo').textContent = ''; return; }
     $('hl-fo').textContent = !S.c ? 'candles need saved highs and lows, which go back about a year: line only here' : geo.f.k === 'line' ? '' : ohlc(S, i) + (geo.f.k === 'weekly' ? ' · weekly candles, daily numbers' : '');
   }
   function seg() { [].forEach.call(document.querySelectorAll('[data-hlr]'), function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-hlr') === rng); }); [].forEach.call(document.querySelectorAll('[data-hlm]'), function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-hlm') === mode); }); }
   function pick(k) { cur = k; hov = null; [].forEach.call(box.querySelectorAll('.hl-r'), function (o) { var on = o.getAttribute('data-k') === k; o.classList.toggle('on', on); o.setAttribute('aria-pressed', on); }); title(); }
-  function open(r) { stop(); if (r) rng = r; if (!dlg.open) dlg.showModal(); seg(); big(1); full(1); }
+  function open(r) { stop(); if (r) rng = r; if (!dlg.hasAttribute('open')) { if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', ''); } seg(); big(1); full(1); }
   function next(d) { var L = []; D.groups.forEach(function (g) { order(g).forEach(function (x) { L.push(x[0]); }); }); stop(); pick(L[(L.indexOf(cur) + d + L.length) % L.length]); big(1); full(1); }
   function rows(frac) { [].forEach.call(box.querySelectorAll('.hl-r canvas'), function (c) { var F = fit(c); if (F) { F[0].fillStyle = BG; F[0].fillRect(0, 0, F[1], F[2]); chart(F[0], 0, 0, F[1], F[2], ser(c.getAttribute('data-k'), c.getAttribute('data-r')), c.getAttribute('data-r'), frac, { small: 1 }); } }); }
   function order(g) { return g[1].slice().sort(function (a, b) { if (g[0] === 'The market') return 0; return move(ser(b[0], 'y')) - move(ser(a[0], 'y')); }); }
@@ -7227,7 +7227,7 @@ __MATH__
   function play() {
     if (timer) { stop(); draw(); return; }
     var f = 0; hov = null; $('hl-play').textContent = $('hl-fplay').textContent = 'Stop';
-    timer = setInterval(function () { f = Math.min(1, f + 1 / 90); if (!box.offsetWidth) { stop(); return; } if (dlg.open) full(f); else { big(f); rows(f); } if (f >= 1) stop(); }, 70);
+    timer = setInterval(function () { f = Math.min(1, f + 1 / 90); if (!box.offsetWidth) { stop(); return; } if (dlg.hasAttribute('open')) full(f); else { big(f); rows(f); } if (f >= 1) stop(); }, 70);
   }
   function pal() { var p = []; for (var a = 0; a < 24; a++) for (var b = 1; b <= 9; b++) { var c = rgb(a / 23), f = b / 9; p.push([Math.round(11 + (c[0] - 11) * f), Math.round(15 + (c[1] - 15) * f), Math.round(26 + (c[2] - 26) * f)]); } [[255, 255, 255, 24], [95, 208, 138, 8], [255, 122, 112, 8]].forEach(function (c) { for (var k = 0; k < c[3]; k++) { var t = k / (c[3] - 1); p.push([Math.round(11 + (c[0] - 11) * t), Math.round(15 + (c[1] - 15) * t), Math.round(26 + (c[2] - 26) * t)]); } }); return p; }
   function paint(all, ff) {   // {w, h, f(ctx, frac)}: the picture a GIF frame shows
@@ -7250,7 +7250,7 @@ __MATH__
     } };
   }
   function gif(btn, all, own) {
-    if (!window.nibiiGifEncode || G) return;
+    if (G) return; if (!window.nibiiGifEncode) { btn.textContent = 'GIF not available'; return; }
     stop(); draw(); var P = own || paint(all, getComputedStyle(box).fontFamily), c = document.createElement('canvas'), fr = [], n = all ? 36 : 54, i = 0, lab = btn.textContent; c.width = P.w; c.height = P.h; var g = c.getContext('2d', { willReadFrequently: true });
     G = 1; btn.disabled = true;
     function done() { G = null; btn.disabled = false; btn.textContent = lab; }
@@ -7269,12 +7269,14 @@ __MATH__
   }
   // Any ticker: the usual chart (daily and weekly candles, volume) and the heat chart under it, on the same days.
   var PK = null, AS = null, AT = null, ar = 'h', ah = null, aw = true, atimer = null, ageo = null;
+  function want() { return $('ha-in').value.trim().toUpperCase().replace('.', '-'); }
   function anyLoad(cb) {
     if (PK) return cb();
     $('ha-t').textContent = 'Loading prices…';
-    fetch('ohlc.json', { cache: 'no-cache' }).then(function (x) { if (!x.ok) throw new Error(x.status); return x.json(); }).then(function (j) { PK = j; cb(); }).catch(function () { $('ha-t').textContent = 'The prices could not be loaded. Try again.'; });
+    fetch('ohlc.json', { cache: 'no-cache' }).then(function (x) { if (!x.ok) throw new Error(x.status); return x.json(); }).then(function (j) { if (!j || !j.t || !j.dates) throw new Error('bad file'); PK = j; }).then(cb, function () {   // no price file: the card's own names still work, and the next try loads again
+      if (D.bars[want()]) { PK = { dates: [], t: {} }; try { cb(); } finally { PK = null; } } else $('ha-t').textContent = 'The prices could not be loaded. Try again, or pick a name from the list above.'; });
   }
-  function anyBars(t) { if (PK.t[t]) return [PK.dates, PK.t[t], (PK.n && PK.n[t]) || name(t) || '']; if (D.bars[t]) return [DT.slice(X0), D.bars[t], name(t) || '']; return null; }
+  function anyBars(t) { if (PK && PK.t[t]) return [PK.dates, PK.t[t], (PK.n && PK.n[t]) || name(t) || '']; if (D.bars[t]) return [DT.slice(X0), D.bars[t], name(t) || '']; return null; }
   function anySet() {   // the picked ticker's last n sessions with a price
     var B = anyBars(AT), R = RG[ar], dt = [], bs = []; B[1].forEach(function (b, i) { if (b && b[3]) { dt.push(B[0][i]); bs.push(b); } });
     AS = null; if (bs.length < 25) return;
@@ -7290,7 +7292,7 @@ __MATH__
   }
   function anyStop() { if (atimer) clearInterval(atimer); atimer = null; $('ha-play').textContent = 'Play'; }
   function anyGo() {
-    var t = $('ha-in').value.trim().toUpperCase().replace('.', '-'); if (!t) return;
+    var t = want(); if (!t) return;
     anyLoad(function () {
       if (!$('ha-list').children.length) $('ha-list').innerHTML = Object.keys(PK.t).map(function (k) { return '<option value="' + esc(k) + '">' + esc((PK.n && PK.n[k]) || '') + '</option>'; }).join('');
       if (!anyBars(t)) { $('ha-t').textContent = t + ' is not in the saved prices (S&P 500, Nasdaq-100, the sector funds, SPY, QQQ, RSP, GLD, TLT, IEF, UUP, DBC, BIL, DBMF).'; return; }
@@ -7319,7 +7321,7 @@ __MATH__
     $('hl-play').onclick = $('hl-fplay').onclick = play; $('hl-gif').onclick = $('hl-fgif').onclick = function () { gif(this, 0); };
     [].forEach.call(document.querySelectorAll('[data-hlr]'), function (b) { b.onclick = function () { rng = b.getAttribute('data-hlr'); hov = null; stop(); seg(); full(1); }; });
     [].forEach.call(document.querySelectorAll('[data-hlm]'), function (b) { b.onclick = function () { mode = b.getAttribute('data-hlm'); hov = null; stop(); seg(); big(1); full(1); }; });
-    $('hl-prev').onclick = function () { next(-1); }; $('hl-next').onclick = function () { next(1); }; $('hl-close').onclick = function () { dlg.close(); };
+    $('hl-prev').onclick = function () { next(-1); }; $('hl-next').onclick = function () { next(1); }; $('hl-close').onclick = function () { if (dlg.close) dlg.close(); else dlg.removeAttribute('open'); };
     dlg.addEventListener('close', function () { hov = null; stop(); draw(); }); dlg.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') next(-1); else if (e.key === 'ArrowRight') next(1); });
     seg(); $('hl-gifall').onclick = function () { gif(this, 1); };
     $('hl-date').onchange = function () { if (this.value) setDate(this.value); }; $('hl-last').onclick = function () { setDate(DT[DT.length - 1]); };
@@ -7330,8 +7332,8 @@ __MATH__
       if (id !== 'f') c.onclick = function () { hov = null; open(id); }; });
     var w0 = box.clientWidth; window.addEventListener('resize', function () { if (box.clientWidth && box.clientWidth !== w0) { w0 = box.clientWidth; if (!timer) draw(); if (!atimer) anyDraw(1); } else if (!timer) full(1); });
   }
-  var on = false;   // nothing is read or drawn until the card is on screen
-  function go() { if (!on && box.clientWidth) { on = true; start(); } }
+  var on = false;   // nothing is read or drawn until the card is on screen; bad data hides this card and nothing else
+  function go() { if (!on && box.clientWidth) { on = true; try { start(); } catch (e) { document.getElementById('heatline').hidden = true; if (window.console) console.warn('heat charts skipped: ' + e); } } }
   if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); go(); } }, { rootMargin: '300px' }); io.observe(box); }
   else { go(); document.addEventListener('click', function () { setTimeout(go, 50); }); }
 })();"""
