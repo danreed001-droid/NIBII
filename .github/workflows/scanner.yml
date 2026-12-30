@@ -239,7 +239,7 @@ jobs:
           python scripts/log_issue.py ratesfwd "Tonight's rates model forward test step failed, so its record shows the last figures (information only; the plan is unaffected)."
 
       - name: World index trends (S&P 500, DAX, FTSE 100 and seven more)
-        # weekly closes and the trend of ten stock indexes for the page's world markets section (data/world_trend.json,
+        # weekly closes and the trend of eleven stock indexes for the page's world markets section (data/world_trend.json,
         # information only); a failure keeps the last file and never blocks the dashboard
         id: world
         continue-on-error: true

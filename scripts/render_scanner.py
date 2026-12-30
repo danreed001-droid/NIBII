@@ -5198,7 +5198,7 @@ def plan_chart_html(scan):
 
 WORLD_PATH = os.path.join(ROOT, 'data', 'world_trend.json')
 FITWORLD_PATH = os.path.join(ROOT, 'data', 'market_fitness_world.json')
-WORLD_SECTION = r'''<section id="world"><p class="section-label">World markets <span class="hint">the S&amp;P 500 next to the DAX, the FTSE 100 and seven more, each in its own currency · information only</span></p>
+WORLD_SECTION = r'''<section id="world"><p class="section-label">World markets <span class="hint">the S&amp;P 500 next to __WMNEXT__, each in its own currency · information only</span></p>
 <div class="card wm">
   <div class="wm-bar">
     <span class="seg" id="wm-pre" role="group" aria-label="Range"><button type="button" data-y="1">1Y</button><button type="button" data-y="3">3Y</button><button type="button" data-y="5">5Y</button><button type="button" data-y="10">10Y</button><button type="button" data-y="all">All</button></span>
@@ -5211,8 +5211,8 @@ WORLD_SECTION = r'''<section id="world"><p class="section-label">World markets <
 __WMTABLE__
 __WMFIT__
 <style>
-#world { --wm-0: #4a8ee0; --wm-1: #e0a43a; --wm-2: #d55181; --wm-3: #9277e6; --wm-4: #3fb8a0; --wm-5: #9aa86a; --wm-6: #e5605a; --wm-7: #f2d03b; --wm-8: #4fd1e8; --wm-9: #c3c2b7; }
-:root[data-mtl-theme="light"] #world { --wm-0: #2a78d6; --wm-1: #b7791f; --wm-2: #c2457a; --wm-3: #6d44d4; --wm-4: #13866f; --wm-5: #6b7a33; --wm-6: #c43232; --wm-7: #8a6d00; --wm-8: #0a8aa3; --wm-9: #52514e; }
+#world { --wm-0: #4a8ee0; --wm-1: #e0a43a; --wm-2: #d55181; --wm-3: #9277e6; --wm-4: #3fb8a0; --wm-5: #9aa86a; --wm-6: #e5605a; --wm-7: #f2d03b; --wm-8: #4fd1e8; --wm-9: #c3c2b7; --wm-10: #ff8a3d; }
+:root[data-mtl-theme="light"] #world { --wm-0: #2a78d6; --wm-1: #b7791f; --wm-2: #c2457a; --wm-3: #6d44d4; --wm-4: #13866f; --wm-5: #6b7a33; --wm-6: #c43232; --wm-7: #8a6d00; --wm-8: #0a8aa3; --wm-9: #52514e; --wm-10: #c2500a; }
 #world .wm-bar { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin-bottom: 6px; }
 #world .wm-wrap { position: relative; }
 #world .legend i.ln { width: 16px; height: 3px; border-radius: 2px; background: var(--c); display: inline-block; }
@@ -5439,7 +5439,11 @@ def world_html():
         print(f'  world section skipped: {e}', file=sys.stderr)
         return ''
     data = dict(d=W['d'], markets=[dict(t=m['t'], name=m['name'], country=m['country'], on=m.get('on'), v=m['v']) for m in W['markets']])
-    return (WORLD_SECTION.replace('__WMTABLE__', tbl, 1).replace('__WMFIT__', fit, 1)
+    on = [('Japan\'s ' if m['country'] == 'Japan' else 'the ') + _e(m['name']) for m in W['markets'] if m.get('on') and m['t'] != '^GSPC']
+    more = len(W['markets']) - 1 - len(on)
+    parts = on + ([f'{more} more'] if more > 0 else [])
+    nxt = ', '.join(parts[:-1]) + (' and ' if len(parts) > 1 else '') + parts[-1] if parts else 'other markets'
+    return (WORLD_SECTION.replace('__WMNEXT__', nxt, 1).replace('__WMTABLE__', tbl, 1).replace('__WMFIT__', fit, 1)
             .replace('__WMDATA__', json.dumps(data, separators=(',', ':')).replace('</', '<\\/'), 1))
 
 

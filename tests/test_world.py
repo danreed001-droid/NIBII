@@ -63,3 +63,36 @@ def test_world_section_renders(tmp_path, monkeypatch):
     assert 'Runner quality by market' in R.world_html() and 'wm-data' not in R.world_html()
     monkeypatch.setattr(R, 'FITWORLD_PATH', str(tmp_path / 'none.json'))
     assert R.world_html() == ''
+
+
+def test_japan_is_there_with_fred_as_the_backup():
+    """Dec 30, 2026: the Nikkei 225, from Yahoo, or FRED on a night Yahoo has nothing; without either the rest still shows."""
+    days = _days(300, lambda i: 100 + i)
+
+    def yahoo(t, start, period):
+        if t == '^N225':
+            raise RuntimeError('429')
+        return days if t in world.SHOWN else []
+    s = world.fetch_all(fetch_closes=yahoo, backup=lambda sid, start: days if sid == 'NIKKEI225' else [])
+    doc = world.build(s)
+    assert [m['name'] for m in doc['markets']] == ['S&P 500', 'DAX', 'FTSE 100', 'Nikkei 225'] and doc['markets'][-1]['on']
+
+    def down(sid, start):
+        raise RuntimeError('down')
+    assert [m['t'] for m in world.build(world.fetch_all(fetch_closes=yahoo, backup=down))['markets']] == list(world.SHOWN)
+    assert '^N225' not in world.SHOWN   # a night without Japan must not stop the refresh
+
+
+def test_fred_closes_skip_holidays():
+    class R:
+        text = 'observation_date,NIKKEI225\n2026-12-22,59000.5\n2026-12-23,.\n2026-12-24,\n2026-12-25,60245.04\n'
+
+        def raise_for_status(self):
+            pass
+    assert world.fred_closes('NIKKEI225', get=lambda u: R()) == [('2026-12-22', 59000.5), ('2026-12-25', 60245.04)]
+
+
+def test_every_market_has_a_colour():
+    import render_scanner as R
+    for j in range(len(world.MARKETS)):
+        assert R.WORLD_SECTION.count(f'--wm-{j}:') == 2   # dark and light

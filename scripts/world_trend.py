@@ -1,4 +1,4 @@
-"""Refresh data/world_trend.json: weekly closes and the trend of the S&P 500, the DAX, the FTSE 100 and seven other
+"""Refresh data/world_trend.json: weekly closes and the trend of the S&P 500, the DAX, the FTSE 100, the Nikkei 225 and seven other
 markets since 2005 (mtl/world.py), for the scanner page's world markets section. Information only; run nightly by
 the scanner workflow, where a failure never blocks the page (it keeps the last file)."""
 import json

@@ -1,4 +1,4 @@
-"""World index trends for the scanner page: the S&P 500 next to the DAX, the FTSE 100 and seven other markets.
+"""World index trends for the scanner page: the S&P 500 next to the DAX, the FTSE 100, the Nikkei 225 and seven other markets.
 Information only: nothing here changes the plan.
 
 trend(closes) reads one index's daily closes (local currency) into its recent changes, its gap to its 200-day
@@ -6,13 +6,16 @@ average and to its 1-year high, and a trend label:
 - 'up': above a rising 200-day average (higher than 21 sessions earlier);
 - 'down': below a falling 200-day average;
 - 'mixed': anything else.
-weekly(closes) keeps the last close of each week, for the chart. fetch_all() downloads them (yfinance)."""
+weekly(closes) keeps the last close of each week, for the chart. fetch_all() downloads them (yfinance;
+the Nikkei from FRED when Yahoo has none)."""
 
 MARKETS = [('^GSPC', 'S&P 500', 'US'), ('^GDAXI', 'DAX', 'Germany'), ('^FTSE', 'FTSE 100', 'UK'),
            ('^FCHI', 'CAC 40', 'France'), ('^GSPTSE', 'TSX', 'Canada'), ('^AXJO', 'ASX 200', 'Australia'),
            ('^HSI', 'Hang Seng', 'Hong Kong'), ('^IBEX', 'IBEX 35', 'Spain'), ('FTSEMIB.MI', 'FTSE MIB', 'Italy'),
-           ('^OMX', 'OMX 30', 'Sweden')]
-SHOWN = ('^GSPC', '^GDAXI', '^FTSE')     # on the chart by default
+           ('^OMX', 'OMX 30', 'Sweden'), ('^N225', 'Nikkei 225', 'Japan')]
+SHOWN = ('^GSPC', '^GDAXI', '^FTSE')     # on the chart by default, and a refresh without them is not saved
+ALSO_ON = ('^N225',)                     # on the chart by default, but the rest is saved without it
+FRED_BACKUP = {'^N225': 'NIKKEI225'}     # the same index on FRED, for a night Yahoo has nothing
 START = '2005-01-01'
 MA = 200
 SLOPE = 21
@@ -79,18 +82,44 @@ def build(series):
                 last = wv[k]
             vals.append(None if last is None else float(f'{last:.4g}'))
         tr = trend(series[t])
-        out.append(dict(t=t, name=name, country=country, on=t in SHOWN, v=vals,
+        out.append(dict(t=t, name=name, country=country, on=t in SHOWN + ALSO_ON, v=vals,
                         trend=None if tr is None else {k: (round(x, 4) if isinstance(x, float) else x) for k, x in tr.items()}))
     return dict(d=cal, markets=out)
 
 
-def fetch_all(start=START):
-    """Download every market's daily closes since `start` (yfinance); a market that fails is left out."""
-    from mtl import fetch
+def fred_closes(sid, start=START, get=None):
+    """A daily index from FRED: [(isodate, close)], holidays left out."""
+    if get is None:
+        import requests
+        get = lambda u: requests.get(u, timeout=30)   # noqa: E731
+    r = get(f'https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}&cosd={start}')
+    r.raise_for_status()
+    out = []
+    for line in r.text.splitlines()[1:]:
+        d, _, v = line.partition(',')
+        try:
+            out.append((d, float(v)))
+        except ValueError:   # a holiday: '.' or empty
+            continue
+    return out
+
+
+def fetch_all(start=START, fetch_closes=None, backup=fred_closes):
+    """Download every market's daily closes since `start` (yfinance, then FRED for the ones it has); a market that
+    fails is left out."""
+    if fetch_closes is None:
+        from mtl import fetch
+        fetch_closes = fetch.fetch_closes
     series = {}
     for t, _, _ in MARKETS:
         try:
-            series[t] = fetch.fetch_closes(t, start=start, period='max')
+            series[t] = fetch_closes(t, start=start, period='max')
         except Exception as e:   # one market down must not lose the rest
             print(f'  {t}: {e}')
+        if not series.get(t) and t in FRED_BACKUP:
+            try:
+                series[t] = backup(FRED_BACKUP[t], start)
+                print(f'  {t}: from FRED ({len(series[t])} closes)')
+            except Exception as e:
+                print(f'  {t} from FRED: {e}')
     return series
