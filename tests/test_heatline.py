@@ -75,6 +75,19 @@ def test_thickness_is_volume_against_the_50_days_before():
     assert r['none'] is None and r['gap'] == [1]   # no saved volume: the plain line; a missing day counts as normal
 
 
+def test_spy_history_only_grows(tmp_path):
+    p = str(tmp_path / 's.json')
+    rows = [(d, 5.0, 6.0, 4.0, 5.5) for d in DAYS]
+    assert heatline.save_spy(rows, {DAYS[0]: 4000}, DAYS[-2], p) == len(DAYS) - 1   # nothing after the scan's date
+    assert json.load(open(p))[0] == [DAYS[0], 5, 6, 4, 5.5, 4]
+    assert heatline.save_spy(rows[5:], {}, DAYS[-1], p) == 0 and heatline.save_spy(None, {}, DAYS[-1], p) == 0   # a short or failed download
+    assert len(json.load(open(p))) == len(DAYS) - 1 and heatline.save_spy(rows, {}, DAYS[-1], p) == len(DAYS)
+    root = os.path.join(os.path.dirname(__file__), '..')
+    assert 'docs/spy_history.json' in open(os.path.join(root, '.github', 'workflows', 'scanner.yml')).read()
+    h = json.load(open(heatline.SPY))
+    assert h[0][0] == '1993-01-29' and len(h) > 8500 and [r[0] for r in h] == sorted({r[0] for r in h})
+
+
 def test_the_scan_saves_and_commits_the_sector_bars():
     root = os.path.join(os.path.dirname(__file__), '..')
     assert 'heatline.save_bars(ck_bars, as_of, volumes=ck_vol)' in open(os.path.join(root, 'scripts', 'momentum_scan.py')).read()
@@ -92,7 +105,8 @@ def test_card_is_in_the_research_tab_and_escapes_names(scan, ohlc):
     h = rs.heatline_html(scan, ohlc)
     assert h.count('</script>') == 2 and '__MATH__' not in h and 'How this is made' in h
     assert json.loads(re.search(r'id="hl-data">(.*?)</script>', h, re.S).group(1).replace('<\\/', '</'))['groups'][1][1][0][1] == 'Alpha </script>'
-    assert 'id="hl-any"' in h and h.count('<canvas id=') == 5   # two large charts, the big view and the two for any ticker
+    assert 'id="hl-any"' in h and h.count('<canvas id=') == 6   # two large charts, the big view, the two for any ticker and SPY's history
+    assert '<section id="spyall">' in h and h.count('<section') == h.count('</section>') == 2
     i = rs.PAGE.index('__RESEARCH__')
     assert rs.PAGE.rfind('data-tab="research"', 0, i) == rs.PAGE.rfind('data-tab="', 0, i)
 

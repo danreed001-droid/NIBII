@@ -3502,7 +3502,7 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
 .hl-big canvas { cursor: pointer; }
 .hl-any { margin-top: 14px; } .hl-any p { margin: 4px 0 8px; font-size: .82rem; color: #c5d1e6; font-variant-numeric: tabular-nums; } .hl-any p b { color: #fff; font-size: 1.1rem; }
 .hl-any #ha-in { width: 170px; text-transform: uppercase; } .hl-any #ha-in::placeholder { text-transform: none; color: #7f90ad; } .hl-any label { display: inline-flex; align-items: center; gap: 6px; color: #9fb0cc; } .hl-any label input { min-height: 0; }
-.hl-any canvas { height: 400px; touch-action: pan-y; } .hl-any #ha-b { height: 320px; } .hl-any .hl-h { margin-top: 8px; } .hl-any #ha-w .hl-ctl { margin: 10px 0 0; }
+.hl-any canvas { height: 400px; touch-action: pan-y; } .hl-any #ha-b { height: 320px; } .hl-any #hs-c { height: 460px; } .hl-any .hl-key b { font-size: inherit; } .hl-any .hl-h { margin-top: 8px; } .hl-any #ha-w .hl-ctl { margin: 10px 0 0; }
 .hl-full { width: 96vw; max-width: 1500px; height: 92vh; max-height: none; border: 1px solid #2a3a5e; border-radius: 14px; padding: 14px 16px; background: #0b0f1a; color: #eef3fb; }
 .hl-full[open] { display: flex; flex-direction: column; gap: 6px; } .hl-full::backdrop { background: rgba(0,0,0,.7); }
 .hl-full .hl-top { display: flex; align-items: center; gap: 8px; } .hl-full .hl-top b { font-size: 1.3rem; margin-right: auto; } .hl-full .hl-top small { font-size: .82rem; font-weight: 400; color: #9fb0cc; }
@@ -3540,7 +3540,8 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
   // The days spent around any price v up to point i (at the line's own price this is o[i]).
   function hlLevel(S, v, i) { var c = 0, q = Math.log(v); for (var j = 0; j <= i; j++) if (Math.abs(S.g[j] - q) <= S.band) c++; return c / S.sub; }
 
-  var RG = { q: { n: 64, sub: 8, mult: 0.75, full: 14, name: '3 months' }, h: { n: 127, sub: 4, mult: 1, full: 25, name: '6 months' }, m: { n: 22, sub: 8, mult: 0.5, full: 6, name: '1 month' }, y: { n: 253, sub: 4, mult: 1.5, full: 45, name: '1 year' } };
+  var RG = { q: { n: 64, sub: 8, mult: 0.75, full: 14, name: '3 months' }, h: { n: 127, sub: 4, mult: 1, full: 25, name: '6 months' }, m: { n: 22, sub: 8, mult: 0.5, full: 6, name: '1 month' }, y: { n: 253, sub: 4, mult: 1.5, full: 45, name: '1 year' },
+    sa: { mult: 1.5, full: 80, name: 'All' }, s20: { mult: 1.5, full: 60, name: '20 years' }, s10: { mult: 1.5, full: 36, name: '10 years' }, s5: { mult: 1.5, full: 24, name: '5 years' }, s1: { mult: 1.5, full: 45, name: '1 year' } };   // the s ones: SPY's own long card (weeks, and days for 1 year)
   var BG = '#0b0f1a', INK = '#eef3fb', MU = '#9fb0cc', ST = [[0, 29, 107, 255], [.14, 42, 165, 255], [.27, 90, 95, 208], [.4, 194, 38, 79], [.56, 255, 74, 28], [.75, 255, 154, 31], [.9, 255, 216, 74], [1, 255, 243, 192]];
   var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   var D, DT, BP, X0, end, cur = 'SPY', cache = {}, timer = null, hov = null, G = null, mode = 'c', rng = 'm', geo = {};
@@ -3566,9 +3567,9 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
   function move(S, i) { return S ? (S.v[i == null ? S.v.length - 1 : i] / S.v[0] - 1) * 100 : 0; }
   function mood(S, r) { var q = S.o[S.o.length - 1] / RG[r].full; return q < .25 ? ['New price', '#2aa5ff'] : q < .6 ? ['Warming up', '#ff7a4a'] : ['Settled', '#ffd84a']; }
   // The candles of one window: each day's, or each week's where a day would be too thin. ix = the point its colour is read at.
-  function weeks(S, D1) {
+  function weeks(S, D1, by) {   // by: 'm' months, 'q' quarters, 'y' years instead of weeks
     var out = [], key = null;
-    D1.forEach(function (b, i) { if (!b) return; var d = new Date(S.dt[i] + 'T12:00:00Z'), m = Math.floor((d.getTime() / 864e5 + 3) / 7), q = out[out.length - 1];
+    D1.forEach(function (b, i) { if (!b) return; var t = S.dt[i], d = new Date(t + 'T12:00:00Z'), m = by === 'y' ? t.slice(0, 4) : by === 'q' ? t.slice(0, 4) + Math.floor((+t.slice(5, 7) - 1) / 3) : by === 'm' ? t.slice(0, 7) : Math.floor((d.getTime() / 864e5 + 3) / 7), q = out[out.length - 1];
       if (m !== key) { key = m; out.push({ a: i, z: i, o: b.o, h: b.h, l: b.l, c: b.c }); } else { q.z = i; q.h = Math.max(q.h, b.h); q.l = Math.min(q.l, b.l); q.c = b.c; } });
     return out;
   }
@@ -3576,6 +3577,10 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
     if (!S.c) return null;
     var D1 = S.c.map(function (b, i) { return b && { a: i, z: i, o: b[0], h: b[1], l: b[2], c: b[3] }; });
     if (daily || w / S.n >= 3.4) return { k: 'daily', b: D1.filter(Boolean), w: weeks(S, D1) };
+    if (S.per > 1) {   // years of data: the finest candles that still have room
+      var pick = [['monthly', 'm'], ['quarterly', 'q'], ['yearly', 'y']];
+      for (var i = 0; i < 3; i++) { var g = weeks(S, D1, pick[i][1]); if (w / g.length >= 5 || i === 2) return { k: pick[i][0], b: g }; }
+    }
     return { k: 'weekly', b: weeks(S, D1) };
   }
   // Each day's volume against the average of the 50 days before it (a name's first 20 saved days: against its first 50).
@@ -3597,7 +3602,7 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
     var E = null; if (K) { var wt = S.c.map(function (b, i) { return S.rv ? S.rv[i] : 1; }), sm = wt.reduce(function (a, b) { return a + b; }, 0); E = [4]; wt.forEach(function (q) { E.push(E[E.length - 1] + PW * q / sm); }); }
     function mid(d) { return (E[d] + E[d + 1]) / 2; }
     function thick(i) { if (!S.rv) return null; var d = i / S.sub, a = Math.floor(d), f = d - a, G3 = function (q) { q = Math.max(0, Math.min(S.n - 1, q)); var c = 0, t = 0; for (var z = q - 1; z <= q + 1; z++) if (S.rv[z] != null) { t += S.rv[z] * (z === q ? 2 : 1); c += z === q ? 2 : 1; } return t / c; }; return G3(a) * (1 - f) + G3(a + 1) * f; }
-    var X = function (i) { if (K) { var d = i / S.sub, a = Math.min(S.n - 1, Math.floor(d)), f = d - a; return f && a < S.n - 1 ? mid(a) + (mid(a + 1) - mid(a)) * f : mid(a); } return K ? 4 + PW * (i / S.sub + .5) / S.n : 4 + PW * i / (N - 1); }, Y = function (p) { return pt + (h - pt - pb) * (1 - (p - lo) / ((hi - lo) || 1)); };
+    var X = function (i) { if (K) { var d = i / S.sub, a = Math.min(S.n - 1, Math.floor(d)), f = d - a; return f && a < S.n - 1 ? mid(a) + (mid(a + 1) - mid(a)) * f : mid(a); } return K ? 4 + PW * (i / S.sub + .5) / S.n : 4 + PW * i / (N - 1); }, sc = o.log ? Math.log : function (p) { return p; }, Y = function (p) { return pt + (h - pt - pb) * (1 - (sc(p) - sc(lo)) / ((sc(hi) - sc(lo)) || 1)); };
     function lv(i) { return Math.min(30, Math.round(30 * Math.min(1, S.o[i] / full))); }
     var ix = []; for (i = 0; i < last; i += step) ix.push(i); ix.push(last);
     var lev = ix.map(lv), day1 = Math.floor(last / S.sub + 1e-9);
@@ -3626,7 +3631,7 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
         c.globalAlpha = 1; return;
       }
       if (S.rv) {   // thick on heavy volume, thin on light; the colour is still the heat
-        var top1 = o.small ? 5.5 : Math.min(13, h * .06), th0 = o.small ? .9 : 1.3;
+        var top1 = o.small ? 5.5 : S.per > 1 ? Math.max(4, Math.min(10, PW / 90)) : Math.min(13, h * .06), th0 = o.small ? .9 : 1.3;
         function wid(p) { return Math.max(th0, Math.min(top1, th0 + (thick(p) - .6) * top1 * .8)); }
         function heat(p) { return Math.min(1, S.o[p] / full); }
         for (var e = 1; e < ix.length; e++) {   // short pieces, so width and colour change smoothly
@@ -3649,8 +3654,9 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
     function cv(a, b) { var c = document.createElement('canvas'); c.width = Math.max(2, Math.ceil(a)); c.height = Math.max(2, Math.ceil(b)); return c; }
     g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip(); g.fillStyle = BG; g.fillRect(x, y, w, h);
     if (usd) {   // price lines
-      var sp = (hi - lo) / 4, mg = Math.pow(10, Math.floor(Math.log10(sp))), st = [1, 2, 2.5, 5, 10].map(function (q) { return q * mg; }).filter(function (q) { return q >= sp; })[0], pv;
-      g.strokeStyle = '#18223a'; g.lineWidth = 1; g.beginPath(); for (pv = Math.ceil(lo / st) * st; pv <= hi; pv += st) { g.moveTo(x, y + Y(pv)); g.lineTo(x + w - R, y + Y(pv)); } g.stroke();
+      var sp = (hi - lo) / 4, mg = Math.pow(10, Math.floor(Math.log10(sp))), st = [1, 2, 2.5, 5, 10].map(function (q) { return q * mg; }).filter(function (q) { return q >= sp; })[0], pv, PL = [];
+      if (o.log && hi / lo > 3) for (pv = 25; pv <= hi; pv *= 2) { if (pv >= lo) PL.push(pv); } else for (pv = Math.ceil(lo / st) * st; pv <= hi; pv += st) PL.push(pv);
+      g.strokeStyle = '#18223a'; g.lineWidth = 1; g.beginPath(); PL.forEach(function (pv) { g.moveTo(x, y + Y(pv)); g.lineTo(x + w - R, y + Y(pv)); }); g.stroke();
     }
     if (o.week && K && K.w) K.w.forEach(function (b) {   // the week's candle behind its days: blue up, yellow down
       if (b.a > day1) return;
@@ -3680,14 +3686,14 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
     if (!K || o.at != null) { g.fillStyle = '#fff'; g.strokeStyle = BG; g.lineWidth = 1.5; g.beginPath(); g.arc(X(at), Y(P), o.small ? 2.8 : 4.5, 0, 7); g.fill(); g.stroke(); }
     if (big) {
       g.font = '11px ' + (o.ff || 'sans-serif'); g.textBaseline = 'alphabetic';
-      function money(p) { return '$' + p.toFixed(p >= 200 ? 0 : p >= 20 ? 1 : 2); }
+      function money(p) { return '$' + p.toFixed(p >= 200 || S.per && p % 1 === 0 ? 0 : p >= 20 ? 1 : 2); }
       if (usd) {
-        g.fillStyle = MU; for (pv = Math.ceil(lo / st) * st; pv <= hi; pv += st) if (Math.abs(Y(pv) - Y(P)) > 13) g.fillText(money(pv), w - R + 6, Y(pv) + 4);
+        g.fillStyle = MU; PL.forEach(function (pv) { if (Math.abs(Y(pv) - Y(P)) > 13) g.fillText(money(pv), w - R + 6, Y(pv) + 4); });
         g.fillStyle = o.plain ? '#dbe5f5' : COL[lv(at)]; g.fillRect(w - R + 2, Y(P) - 9, R - 2, 18); g.fillStyle = !o.plain && lv(at) < 15 ? '#fff' : '#0b0f1a'; g.font = '700 11px ' + (o.ff || 'sans-serif'); g.fillText(money(P), w - R + 6, Y(P) + 4); g.font = '11px ' + (o.ff || 'sans-serif');
       }
-      g.fillStyle = MU; var ld = '', far = S.n > 90, lx = -99;
-      for (i = 0; i < S.n; i++) { var d = S.dt[i], m = far ? d.slice(0, 7) : d, xx = X(i * S.sub);
-        if (m === ld) continue; var first = !ld; ld = m; if (first || xx - lx < 52 || xx > w - R - 26) continue; lx = xx; g.fillText(far ? MON[+d.slice(5, 7) - 1] : day(d), xx - (K && r === 'm' ? 16 : 0), h - 3); }
+      g.fillStyle = MU; var ld = '', far = S.n > 90, yr = S.per > 1, lx = -99;
+      for (i = 0; i < S.n; i++) { var d = S.dt[i], m = yr ? d.slice(0, 4) : far ? d.slice(0, 7) : d, xx = X(i * S.sub);
+        if (m === ld) continue; var first = !ld; ld = m; if (first || xx - lx < 52 || xx > w - R - 26) continue; lx = xx; g.fillText(yr ? m : far ? MON[+d.slice(5, 7) - 1] : day(d), xx - (K && r === 'm' ? 16 : 0), h - 3); }
     }
     g.restore();
     return { k: K ? K.k : 'line', at: function (px) { var q = 0; if (K) { while (q < S.n - 1 && E[q + 1] <= px) q++; q *= S.sub; } else q = Math.round((px - 4) / PW * (N - 1)); return Math.max(0, Math.min(N - 1, q)); } };
@@ -3820,6 +3826,50 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
     $('ha-gif').onclick = function () { if (AS) { anyStop(); gif(this, 0, anyPaint()); } };
     ['ha-a', 'ha-b'].forEach(function (id) { var c = $(id); c.onpointermove = c.onpointerdown = function (e) { if (!ageo || atimer) return; ah = ageo.at(e.clientX - c.getBoundingClientRect().left); anyDraw(1); }; c.onpointerleave = function () { if (ah != null) { ah = null; anyDraw(1); } }; });
   }
+  // SPY's own card: every saved day since 1993 (docs/spy_history.json, written by the scan; days newer than the file come from the page).
+  var SH = null, SV = null, SS = {}, sr = 'sa', sm = 'l', sh = null, stimer = null, sgeo = null;
+  function spyBars(r) {
+    if (SS[r]) return SS[r];
+    var day1 = r === 's1', from = r === 'sa' ? '' : (+SH[SH.length - 1][0].slice(0, 4) - +r.slice(1)) + SH[SH.length - 1][0].slice(4), out = [], key = null, i;
+    var lead = [];   // what came before the window sets how wide "around that level" is
+    if (day1) SH.forEach(function (b, i) { (b[0] >= from ? out : lead).push({ d: b[0], b: b.slice(1), v: SV[i], n: 1 }); });
+    else SH.forEach(function (b, i) {
+      var m = Math.floor((new Date(b[0] + 'T12:00:00Z').getTime() / 864e5 + 3) / 7), q = out[out.length - 1];
+      if (m !== key) { key = m; out.push({ d: b[0], b: b.slice(1), v: SV[i], n: 1 }); } else { q.d = b[0]; q.b[1] = Math.max(q.b[1], b[2]); q.b[2] = Math.min(q.b[2], b[3]); q.b[3] = b[4]; q.v += SV[i]; q.n++; } });
+    if (!day1) { lead = out.filter(function (q) { return q.d < from; }); out = out.filter(function (q) { return q.d >= from; }); }
+    var px = lead.concat(out).map(function (q) { return q.b[3]; }), S = hlHeat(px, out.length, day1 ? 4 : 2, RG[r].mult);
+    S.per = day1 ? 1 : 5; S.dt = out.map(function (q) { return q.d; }); S.c = out.map(function (q) { return q.b; }); S.vt = out.map(function (q) { return q.v / q.n; }); S.last = px[px.length - 1];
+    var z = S.n > 900 ? 4 : S.n > 400 ? 2 : S.per > 1 ? 1 : 0;   // long ranges: thickness is averaged with the weeks around it, so it reads
+    S.rv = S.vt.map(function (_, i) { var a = S.vt.slice(Math.max(0, i - z), i + z + 1); return a.reduce(function (p, q) { return p + q; }, 0) / a.length; });
+    return (SS[r] = S);
+  }
+  function spyDraw(fr) {
+    var F = fit($('hs-c')); if (!F || !SH) return; var S = spyBars(sr), i = sh != null ? sh : Math.max(1, Math.round((S.v.length - 1) * fr)), j = Math.min(S.n - 1, Math.floor(i / S.sub)), b = S.c[j], n = S.o[i] * S.per;
+    sgeo = chart(F[0], 0, 0, F[1], F[2], S, sr, fr, { at: sh, candle: sm === 'c', log: 1, ff: getComputedStyle($('hs-c')).fontFamily });
+    $('hs-t').textContent = (S.per > 1 ? 'Week to ' : '') + day(S.dt[j], 1) + ': $' + b[3].toFixed(2) + ', ' + pct((b[3] / S.c[0][3] - 1) * 100) + ' since ' + day(S.dt[0], 1);
+    $('hs-o').textContent = 'about ' + Math.round(n) + ' days around this price so far · volume ' + S.vt[j].toFixed(1) + 'x normal' + (sgeo.k === 'line' ? '' : ' · ' + (sgeo.k === 'daily' && S.per > 1 ? 'weekly' : sgeo.k) + ' candles');
+  }
+  function spyStop() { if (stimer) clearInterval(stimer); stimer = null; $('hs-play').textContent = 'Play'; }
+  function spySeg() { [].forEach.call(document.querySelectorAll('[data-hsr]'), function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-hsr') === sr); }); [].forEach.call(document.querySelectorAll('[data-hsm]'), function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-hsm') === sm); }); }
+  function spyStart() {
+    $('hs-t').textContent = 'Loading prices…';
+    fetch('spy_history.json', { cache: 'no-cache' }).then(function (x) { if (!x.ok) throw new Error(x.status); return x.json(); }).then(function (j) {
+      if (!D) load(); var z = j[j.length - 1][0]; (D.bars.SPY || []).forEach(function (b, i) { if (b && b[4] && DT[X0 + i] > z) j.push([DT[X0 + i]].concat(b)); });
+      SH = j; SV = relVol(j.map(function (b) { return b.slice(1); }), j.length); if (!SV) SV = j.map(function () { return 1; }); spySeg(); spyDraw(1);
+    }).catch(function (e) { $('hs-t').textContent = 'SPY’s history could not be loaded. Reload the page to try again.'; if (window.console) console.warn('SPY history skipped: ' + e); });
+    [].forEach.call(document.querySelectorAll('[data-hsr]'), function (b) { b.onclick = function () { sr = b.getAttribute('data-hsr'); sh = null; spyStop(); spySeg(); spyDraw(1); }; });
+    [].forEach.call(document.querySelectorAll('[data-hsm]'), function (b) { b.onclick = function () { sm = b.getAttribute('data-hsm'); sh = null; spyStop(); spySeg(); spyDraw(1); }; });
+    $('hs-play').onclick = function () { if (!SH) return; if (stimer) { spyStop(); spyDraw(1); return; } var f = 0; sh = null; this.textContent = 'Stop'; stimer = setInterval(function () { f = Math.min(1, f + 1 / 120); if (!$('hs-c').clientWidth) { spyStop(); return; } spyDraw(f); if (f >= 1) spyStop(); }, 70); };
+    var c = $('hs-c'), w0 = c.clientWidth; c.onpointermove = c.onpointerdown = function (e) { if (!sgeo || stimer) return; sh = sgeo.at(e.clientX - c.getBoundingClientRect().left); spyDraw(1); }; c.onpointerleave = function () { if (sh != null) { sh = null; spyDraw(1); } };
+    window.addEventListener('resize', function () { if (c.clientWidth && c.clientWidth !== w0) { w0 = c.clientWidth; if (!stimer) spyDraw(1); } });
+  }
+  function spyWait() {   // like the card above: nothing is read until it is on screen
+    var el = $('hs-c'), ran = false; if (!el) return;
+    function run() { if (!ran && el.clientWidth) { ran = true; spyStart(); } }
+    if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); run(); } }, { rootMargin: '300px' }); io.observe(el); }
+    else { run(); document.addEventListener('click', function () { setTimeout(run, 50); }); }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', spyWait); else spyWait();
   function setDate(d) { var k = DT.length - 1; while (k > 300 && DT[k] > d) k--; end = k; $('hl-date').value = DT[k]; cache = {}; hov = null; stop(); build(); draw(); }
   function start() {
     load(); title(); build(); draw(); anyStart();
@@ -3842,6 +3892,7 @@ window.mtlOverlay = window.mtlOverlay || function (box, opts) {
   if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); go(); } }, { rootMargin: '300px' }); io.observe(box); }
   else { go(); document.addEventListener('click', function () { setTimeout(go, 50); }); }
 })();</script></section>
+<section id="spyall"><p class="section-label">SPY, every day since 1993 <span class="hint">Fire and ice over the whole history, thick where volume was heavy. Information only.</span></p><div class="card hl hl-any"><div class="hl-ctl"><button type="button" data-hsr="sa">All</button><button type="button" data-hsr="s20">20Y</button><button type="button" data-hsr="s10">10Y</button><button type="button" data-hsr="s5">5Y</button><button type="button" data-hsr="s1">1Y daily</button><button type="button" data-hsm="l">Line</button><button type="button" data-hsm="c">Candles</button><button type="button" class="go" id="hs-play">Play</button></div><p class="hl-key"><span>New price</span><i></i><span>Settled</span><span>·</span><span><b>Thick</b> = heavy volume, <b>thin</b> = light volume</span></p><p id="hs-t"></p><p class="o" id="hs-o"></p><canvas id="hs-c" role="img" aria-label="SPY since 1993, coloured by time spent at the price and thick where volume was heavy"></canvas><details><summary>How this is made</summary><ul><li><b>Prices:</b> SPY as it traded, without dividends counted in. Equal steps up the chart are equal % moves.</li><li><b>Points:</b> one a week for All, 20, 10 and 5 years, one a day for 1 year. Candles are the finest that fit the screen.</li><li><b>Thickness:</b> each day’s volume against the average of the 50 days before it, averaged over the week, and over the few weeks around it on the long ranges. So 1995 is compared with 1995, not with today.</li><li><b>Colour:</b> time spent around that price so far inside the range you picked. Yellow-white is about 400 trading days for All, 300 for 20 years, 180 for 10, 120 for 5 and 45 for 1 year.</li><li><b>Stocks:</b> the box above draws any S&amp;P 500 or Nasdaq-100 stock, for about the last year.</li></ul></details></div></section>
 <section id="situations"><style>
 .sit { padding: 16px 20px; }
 .sit-bar { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; font-size: .8rem; color: var(--muted); margin-bottom: 10px; }
