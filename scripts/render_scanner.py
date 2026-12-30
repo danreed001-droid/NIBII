@@ -587,6 +587,7 @@ __STORY__
 __MKTCAL__
   <i class="tabmark" data-tab="market"></i>
 __CHANNELS__
+  <i id="hl-market" hidden></i>
 __DROPODDS__
 
   <i class="tabmark" data-tab="today"></i>
@@ -964,9 +965,16 @@ __ISSUES__
     [].forEach.call(wrap.children, function (e) { var k = e.getAttribute('data-tab-in'); if (!k || e === bar) return; var off = k !== 'all' && k !== cur; if (e.classList.contains('tab-off') !== off) e.classList.toggle('tab-off', off); });
     [].forEach.call(bar.querySelectorAll('button'), function (b) { var on = b.getAttribute('data-tab') === cur; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
   }
+  var both = null;   // where the fire and ice card lives in Research; Market has its own spot for it
+  function share(t) {   // one card, two tabs: it moves to the tab that is open (nothing is loaded or drawn twice)
+    var c = document.getElementById('heatline'), m = document.getElementById('hl-market');
+    if (!c || !m || c.parentNode !== wrap || (t !== 'market' && t !== 'research')) return;
+    if (!both) { both = document.createComment('heatline'); wrap.insertBefore(both, c); }
+    var at = t === 'market' ? m : both; if (at.nextSibling !== c) wrap.insertBefore(c, at.nextSibling);
+  }
   function show(t) {
     if (TABS.indexOf(t) < 0) t = 'today';
-    var changed = cur !== t; cur = t; apply();
+    var changed = cur !== t; cur = t; try { share(t); } catch (e) {} apply();
     try { localStorage.setItem(KEY, t); } catch (e) {}
     if (changed) setTimeout(function () { try { window.dispatchEvent(new Event('resize')); } catch (e) {} }, 0);   // charts that size themselves on resize
   }
@@ -4164,7 +4172,7 @@ __ISSUES__
   if (!btn || !wrap) return;
   var NAMES = { 'banner': 'This week’s trade', 'story': 'Today’s market', 'plan-holdings': 'What the plan holds', 'holdings': 'The top 5 stocks', 'optcheck': 'Option check',
     'watchrule': 'Watch rule and lessons', 'crosswatch': 'Weekly cross watch', 'events-recent': 'Recent events', 'news-forward': 'News forward test', 'dominoes': 'Dominoes and past times like now',
-    'crowding': 'Crowded markets', 'flowbox': 'Money flow', 'events-find': 'Market events search', 'monthly-wrap': 'Monthly boost', 'mylog': 'Your plans and why',
+    'heatline': 'Fire and ice charts', 'crowding': 'Crowded markets', 'flowbox': 'Money flow', 'events-find': 'Market events search', 'monthly-wrap': 'Monthly boost', 'mylog': 'Your plans and why',
     'stats': 'Track record', 'planwhere': 'Where the plan was', 'wallst': 'Wall Street tests', 'world': 'World markets', 'heat-ov': 'Top 15, week by week',
     'pv': 'Top 10 price and volume', 'growthRank': 'Growth ranking', 'widenet': 'Wide net', 'watch': 'Flags and stops', 'lab': 'Strategy lab',
     'winners': 'AI suppliers study', 'trk-card': 'Refresh the track record', 'pick-card': 'Any stock chart', 'issues': 'Issues' };
@@ -4184,6 +4192,7 @@ __ISSUES__
       if (label.length > 48) label = label.slice(0, 46) + '…';
       if (items.length && items[items.length - 1].label === label) return;
       items.push({ el: e, label: label, tab: window.mtlTabs ? window.mtlTabs.of(e) : null });
+      if (e.id === 'heatline' && window.mtlTabs && document.getElementById('hl-market')) items.push({ el: e, label: label, tab: window.mtlTabs.of(e) === 'market' ? 'research' : 'market' });   // it is in both tabs
     });
     var TO = window.mtlTabs ? window.mtlTabs.order : [], TN = { today: 'Today', plan: 'Plan', market: 'Market', research: 'Research', mine: 'Mine' };
     var rank = function (it) { var r = TO.indexOf(it.tab); return r < 0 ? (it.tab === 'all' ? 99 : 98) : r; };
@@ -4204,7 +4213,7 @@ __ISSUES__
   }
   function current() {
     var on = -1;
-    items.forEach(function (it, i) { if (!it.el.classList.contains('tab-off') && it.el.getBoundingClientRect().top < window.innerHeight * 0.35) on = i; });
+    items.forEach(function (it, i) { if (!it.el.classList.contains('tab-off') && (it.el.id !== 'heatline' || !window.mtlTabs || it.tab === window.mtlTabs.cur()) && it.el.getBoundingClientRect().top < window.innerHeight * 0.35) on = i; });
     [].forEach.call(panel.querySelectorAll('a[data-i]'), function (a) { a.classList.toggle('on', +a.dataset.i === on); });
   }
   function close() { panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); }
