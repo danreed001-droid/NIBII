@@ -48,13 +48,36 @@ def test_candles_come_from_the_page_bars_and_the_sector_file(scan, ohlc, tmp_pat
     assert heatline.save_bars({'XLE': rows, 'SPY': rows}, DAYS[-2], p) == 1   # sector funds only, nothing after the scan's date
     d = heatline.build(scan, ohlc, p)
     assert d['bars']['XLE'][0] == [5, 6, 4, 5.5] and d['bars']['XLE'][-1] is None and len(d['bars']['XLE']) == 60
-    assert d['bars']['QQQ'][1] == [1, 2, 1, 101] and 'SPY' not in d['bars']
+    assert d['bars']['QQQ'][1] == [1, 2, 1, 101, 1] and 'SPY' not in d['bars']
     assert heatline.save_bars({}, DAYS[-1], p) == 0 and json.load(open(p))['t']   # a failed fetch keeps the last file
+
+
+def test_volume_comes_with_the_candles(scan, ohlc, tmp_path):
+    p = str(tmp_path / 'hb.json')
+    rows = [(d, 5.0, 6.0, 4.0, 5.5) for d in DAYS]
+    assert heatline.save_bars({'XLE': rows, 'GLD': rows}, DAYS[-1], p, volumes={'XLE': {d: 2000000 for d in DAYS[1:]}, 'GLD': {DAYS[-1]: 7000}}) == 2
+    j = json.load(open(ohlc))
+    j['t']['GLD'] = [[5, 6, 4, 5.5, None]] * 60   # gold's prices are in the page's file without volume
+    with open(ohlc, 'w') as f:
+        json.dump(j, f)
+    d = heatline.build(scan, ohlc, p)
+    assert d['bars']['XLE'][-1] == [5, 6, 4, 5.5, 2000]   # thousands of shares
+    assert d['bars']['GLD'][-1] == [5, 6, 4, 5.5, 7] and d['bars']['GLD'][0] == [5, 6, 4, 5.5]
+
+
+@pytest.mark.skipif(not shutil.which('node'), reason='needs node')
+def test_thickness_is_volume_against_the_50_days_before():
+    fn = re.search(r'  function relVol.*?\n  }\n', rs.HEATLINE_JS, re.S).group(0)
+    r = node(fn + """
+      var b = [], i; for (i = 0; i < 80; i++) b.push([1, 1, 1, 1, i === 79 ? 300 : i === 78 ? 50 : 100]);
+      console.log(JSON.stringify({ v: relVol(b, 3), none: relVol(b.map(function (q) { return q.slice(0, 4); }), 3), gap: relVol(b.concat([null]), 1) }));""")
+    assert r['v'] == [1, .5, 3]   # capped at 3x
+    assert r['none'] is None and r['gap'] == [1]   # no saved volume: the plain line; a missing day counts as normal
 
 
 def test_the_scan_saves_and_commits_the_sector_bars():
     root = os.path.join(os.path.dirname(__file__), '..')
-    assert 'heatline.save_bars(ck_bars, as_of)' in open(os.path.join(root, 'scripts', 'momentum_scan.py')).read()
+    assert 'heatline.save_bars(ck_bars, as_of, volumes=ck_vol)' in open(os.path.join(root, 'scripts', 'momentum_scan.py')).read()
     assert 'data/heat_bars.json' in open(os.path.join(root, '.github', 'workflows', 'scanner.yml')).read() and os.path.exists(heatline.BARS)
 
 

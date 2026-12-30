@@ -3,7 +3,8 @@
 The funds' daily moves are already on the page (the clock's data, mtl/marketclock.py trend_lines); this adds the ones that
 are not there, the Nasdaq-100 fund and the Boost list's stocks, from docs/ohlc.json, and the days' open, high, low and close for
 the candles (docs/ohlc.json; the sector funds' from data/heat_bars.json, saved by the nightly scan). The page does the rest: each point of a
-line is coloured by the days the price has spent near that level so far (render_scanner.py, HEATLINE_MATH)."""
+line is coloured by the days the price has spent near that level so far (render_scanner.py, HEATLINE_MATH), and is as thick as
+the day's volume against the 50 days before."""
 import json
 import os
 
@@ -13,14 +14,15 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 BARS = os.path.join(ROOT, 'data', 'heat_bars.json')
 
 
-def save_bars(bars, as_of, path=BARS):
-    """The sector funds' last ~year of daily bars {ticker: [(date, o, h, l, c)]} up to as_of, for the candles."""
-    keep = {k: [b for b in bars.get(k) or [] if b[0] <= as_of] for k, _ in marketclock.TREND}
-    out = pickchart.build({k: v for k, v in keep.items() if v})
+def save_bars(bars, as_of, path=BARS, volumes=None):
+    """The sector funds' (and gold's, whose volume docs/ohlc.json lacks) last ~year of daily bars {ticker: [(date, o, h, l, c)]}
+    up to as_of, for the candles, with the shares traded from volumes {ticker: {date: shares}} where known."""
+    keep = {k: [b for b in bars.get(k) or [] if b[0] <= as_of] for k in [k for k, _ in marketclock.TREND] + ['GLD']}
+    out = pickchart.build({k: v for k, v in keep.items() if v}, volumes=volumes)
     if not out['t']:
         return 0   # nothing fetched: the last file stays
     with open(path, 'w') as f:
-        json.dump({'dates': out['dates'], 't': {k: [b and b[:4] for b in v] for k, v in out['t'].items()}}, f, separators=(',', ':'))
+        json.dump({'dates': out['dates'], 't': {k: [b and (b if b[4] else b[:4]) for b in v] for k, v in out['t'].items()}}, f, separators=(',', ':'))
     return len(out['t'])
 
 
@@ -40,7 +42,7 @@ def stocks(scan):
 
 
 def build(scan, path=None, bars_path=None):
-    """{'groups': [[title, [[key, name], ...]], ...], 'from': first date of x and bars, 'x': {key: moves}, 'bars': {key: [[o, h, l, c] or None]}}
+    """{'groups': [[title, [[key, name], ...]], ...], 'from': first date of x and bars, 'x': {key: moves}, 'bars': {key: [[o, h, l, c, thousands of shares where known] or None]}}
     or None without the clock's prices.
 
     x holds moves in basis points on the clock's dates from 'from' on; a name with no saved price is left out."""
@@ -66,6 +68,10 @@ def build(scan, path=None, bars_path=None):
     for t in [k for g in groups for k, _ in g[1]]:
         src = oh if t in (oh.get('t') or {}) else hb
         by = {d: b[:4] for d, b in zip(src.get('dates') or [], (src.get('t') or {}).get(t) or []) if b and all(b[:4])}
+        for f in (hb, src):   # the day's volume, from either file
+            for d, b in zip(f.get('dates') or [], (f.get('t') or {}).get(t) or []):
+                if d in by and b and len(b) > 4 and b[4]:
+                    by[d] = by[d][:4] + [max(1, round(b[4] / 1000))]
         if by:
             bars[t] = [by.get(d) for d in days]
     return {'groups': groups, 'from': days[0] if days else None, 'x': x, 'bars': bars}

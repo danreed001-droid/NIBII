@@ -1848,7 +1848,8 @@ def main():
         print(f"  sector RSI failed: {e}", file=sys.stderr)
     try:   # the market chronograph above the market events (mtl/marketclock.py; information only): its own long history from
         # 1999 (gold futures before GLD, the Vanguard long-term Treasury fund before TLT), so the page's date picker reaches back to 2000
-        ck_bars = fetch(['SPY', 'GLD', 'GC=F', 'TLT', 'VUSTX', 'CL=F', 'DBMF'] + [k for k, _ in marketclock.TREND], start='1999-01-01', adjusted=True)
+        ck_vol = {}
+        ck_bars = fetch(['SPY', 'GLD', 'GC=F', 'TLT', 'VUSTX', 'CL=F', 'DBMF'] + [k for k, _ in marketclock.TREND], start='1999-01-01', adjusted=True, volumes=ck_vol)
         ck_ = {t_: {b[0]: b[4] for b in bs if b[4] and b[0] <= as_of} for t_, bs in ck_bars.items() if bs}
         ck_cal = sorted(ck_.get('SPY') or {})
         payload['marketClock'] = marketclock.build({'SPY': ck_.get('SPY') or {}, 'GLD': marketclock.splice(ck_.get('GLD'), ck_.get('GC=F')),
@@ -1860,7 +1861,7 @@ def main():
         print(f"  market clock failed: {e}", file=sys.stderr)
     try:   # the sector funds' daily bars, for the Research tab's candles (mtl/heatline.py; information only)
         from mtl import heatline
-        print(f"  wrote data/heat_bars.json: {heatline.save_bars(ck_bars, as_of)} funds", file=sys.stderr)
+        print(f"  wrote data/heat_bars.json: {heatline.save_bars(ck_bars, as_of, volumes=ck_vol)} funds", file=sys.stderr)
     except Exception as e:
         print(f"  sector bars not saved: {e}", file=sys.stderr)
     try:   # heavy-volume break warning on the holding cards (information only, mtl/volbreak.py)

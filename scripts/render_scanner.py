@@ -7206,7 +7206,7 @@ __MATH__
     var R = RG[r], own = D.x[k], o = own ? X0 : 0, px = hlPrices(own || BP[k], Math.max(0, end - o - R.n - 126), end - o);
     var S = end - o < R.n - 1 ? null : hlHeat(px, R.n, R.sub, R.mult), b = D.bars[k], a = end - R.n + 1 - X0;
     if (S) S.dt = DT.slice(end - R.n + 1, end + 1);
-    if (S && b && a >= 0) { b = b.slice(a, a + R.n); var q = R.n - 1; while (q > 0 && !b[q]) q--; if (q > R.n - 6 && b.filter(Boolean).length > R.n * .75) { S.c = b; S.last = b[q][3] * S.v[S.v.length - 1] / S.v[q * R.sub]; } }   // the days' open, high, low, close and the price scale
+    if (S && b && a >= 0) { b = b.slice(a, a + R.n); var q = R.n - 1; while (q > 0 && !b[q]) q--; if (q > R.n - 6 && b.filter(Boolean).length > R.n * .75) { S.c = b; S.last = b[q][3] * S.v[S.v.length - 1] / S.v[q * R.sub]; S.rv = relVol(D.bars[k].slice(0, a + R.n), R.n); } }   // the days' open, high, low, close and the price scale
     return (cache[id] = S);
   }
   function pct(x) { return (x >= 0 ? '+' : '−') + Math.abs(x).toFixed(1) + '%'; }
@@ -7225,6 +7225,12 @@ __MATH__
     if (daily || w / S.n >= 3.4) return { k: 'daily', b: D1.filter(Boolean), w: weeks(S, D1) };
     return { k: 'weekly', b: weeks(S, D1) };
   }
+  // Each day's volume against the average of the 50 days before it (a name's first 20 saved days: against its first 50).
+  function relVol(all, n) {
+    var v = all.map(function (b) { return b && b[4] || 0; }), k = v.length - n, f = v.filter(Boolean); if (f.length < v.length * .75) return null;
+    var m0 = f.slice(0, 50).reduce(function (a, b) { return a + b; }, 0) / Math.min(50, f.length);
+    return v.slice(-n).map(function (q, i) { var p = v.slice(Math.max(0, k + i - 50), k + i).filter(Boolean), m = p.length >= 20 ? p.reduce(function (a, b) { return a + b; }, 0) / p.length : m0; return q ? Math.max(.3, Math.min(3, q / m)) : 1; });
+  }
   // One glowing line (or its candles) into the box x, y, w, h of g. The glow is the drawing made small and stretched, so it
   // works in every browser. Returns what the pointer needs: at(px) -> the point under it.
   function chart(g, x, y, w, h, S, r, frac, o) {
@@ -7235,7 +7241,10 @@ __MATH__
     var lo = Math.min.apply(null, S.v) * k1, hi = Math.max.apply(null, S.v) * k1;
     if (K) K.b.forEach(function (b) { lo = Math.min(lo, b.l); hi = Math.max(hi, b.h); });
     var pt = h * (o.small ? .2 : .08), VH = o.vol && S.vol ? Math.min(70, h * .18) : 0, pb = o.small ? pt : Math.max(30, h * .08) + VH, PW = w - 4 - R;
-    var X = function (i) { return K ? 4 + PW * (i / S.sub + .5) / S.n : 4 + PW * i / (N - 1); }, Y = function (p) { return pt + (h - pt - pb) * (1 - (p - lo) / ((hi - lo) || 1)); };
+    var E = null; if (K) { var wt = S.c.map(function (b, i) { return S.rv ? S.rv[i] : 1; }), sm = wt.reduce(function (a, b) { return a + b; }, 0); E = [4]; wt.forEach(function (q) { E.push(E[E.length - 1] + PW * q / sm); }); }
+    function mid(d) { return (E[d] + E[d + 1]) / 2; }
+    function thick(i) { if (!S.rv) return null; var d = i / S.sub, a = Math.floor(d), f = d - a, G3 = function (q) { q = Math.max(0, Math.min(S.n - 1, q)); var c = 0, t = 0; for (var z = q - 1; z <= q + 1; z++) if (S.rv[z] != null) { t += S.rv[z] * (z === q ? 2 : 1); c += z === q ? 2 : 1; } return t / c; }; return G3(a) * (1 - f) + G3(a + 1) * f; }
+    var X = function (i) { if (K) { var d = i / S.sub, a = Math.min(S.n - 1, Math.floor(d)), f = d - a; return f && a < S.n - 1 ? mid(a) + (mid(a + 1) - mid(a)) * f : mid(a); } return K ? 4 + PW * (i / S.sub + .5) / S.n : 4 + PW * i / (N - 1); }, Y = function (p) { return pt + (h - pt - pb) * (1 - (p - lo) / ((hi - lo) || 1)); };
     function lv(i) { return Math.min(30, Math.round(30 * Math.min(1, S.o[i] / full))); }
     var ix = []; for (i = 0; i < last; i += step) ix.push(i); ix.push(last);
     var lev = ix.map(lv), day1 = Math.floor(last / S.sub + 1e-9);
@@ -7255,12 +7264,26 @@ __MATH__
       if (K) {
         K.b.forEach(function (b) {
           if (b.a > day1) return;
-          var L = o.plain ? 0 : levels(b).L, xm = (X(b.a * S.sub) + X(b.z * S.sub)) / 2, bw = Math.max(1, Math.min(26, PW / K.b.length * .62)), top = Y(Math.max(b.o, b.c)), bot = Y(Math.min(b.o, b.c)), soft = k < 1;
+          var L = o.plain ? 0 : levels(b).L, xm = (E[b.a] + E[b.z + 1]) / 2, sw = E[b.z + 1] - E[b.a], bw = S.rv ? Math.max(1.2, sw - Math.min(3, sw * .25)) : Math.max(1, Math.min(26, PW / K.b.length * .62)), top = Y(Math.max(b.o, b.c)), bot = Y(Math.min(b.o, b.c)), soft = k < 1;
           c.strokeStyle = c.fillStyle = o.plain ? (b.c < b.o ? DN : UP) : ink(c, b, k); c.globalAlpha = soft ? al + (1 - al) * .6 * L / 30 : 1; c.lineWidth = soft ? lw * .5 * k : 1.3;
           c.beginPath(); c.moveTo(xm * k, Y(b.h) * k); c.lineTo(xm * k, top * k); c.moveTo(xm * k, bot * k); c.lineTo(xm * k, Y(b.l) * k); c.stroke();
           if (o.plain || b.c < b.o || bw < 3) c.fillRect((xm - bw / 2) * k, top * k, bw * k, Math.max(1.4, bot - top) * k);
-          else c.strokeRect((xm - bw / 2 + .7) * k, top * k, (bw - 1.4) * k, Math.max(1.4, bot - top) * k);
+          else { if (S.rv && !soft) { c.globalAlpha = .22; c.fillRect((xm - bw / 2) * k, top * k, bw * k, Math.max(1.4, bot - top) * k); c.globalAlpha = 1; } c.strokeRect((xm - bw / 2 + .7) * k, top * k, (bw - 1.4) * k, Math.max(1.4, bot - top) * k); }
         });
+        c.globalAlpha = 1; return;
+      }
+      if (S.rv) {   // thick on heavy volume, thin on light; the colour is still the heat
+        var top1 = o.small ? 5.5 : Math.min(13, h * .06), th0 = o.small ? .9 : 1.3;
+        function wid(p) { return Math.max(th0, Math.min(top1, th0 + (thick(p) - .6) * top1 * .8)); }
+        function heat(p) { return Math.min(1, S.o[p] / full); }
+        for (var e = 1; e < ix.length; e++) {   // short pieces, so width and colour change smoothly
+          var i0 = ix[e - 1], i1 = ix[e], x0 = X(i0), y0 = Y(S.v[i0] * k1), dx = X(i1) - x0, dy = Y(S.v[i1] * k1) - y0, m = Math.max(1, Math.min(24, Math.ceil(Math.sqrt(dx * dx + dy * dy) * k / 2))), w0 = wid(i0), w1 = wid(i1), h0 = heat(i0), h1 = heat(i1);
+          for (var u = 0; u < m; u++) {
+            var f = (u + .5) / m, ht = h0 + (h1 - h0) * f, wd = w0 + (w1 - w0) * f, dim = k < 1 ? al + (1 - al) * .6 * ht : 1;
+            c.strokeStyle = css(rgb(ht).map(function (q) { return Math.round(q * dim); })); c.lineWidth = (k < 1 ? wd * .8 + lw * .9 + grow * ht : wd) * k;
+            c.beginPath(); c.moveTo((x0 + dx * u / m) * k, (y0 + dy * u / m) * k); c.lineTo((x0 + dx * (u + 1) / m) * k, (y0 + dy * (u + 1) / m) * k); c.stroke();
+          }
+        }
         c.globalAlpha = 1; return;
       }
       for (var a = 1; a < ix.length;) {
@@ -7278,7 +7301,7 @@ __MATH__
     }
     if (o.week && K && K.w) K.w.forEach(function (b) {   // the week's candle behind its days: blue up, yellow down
       if (b.a > day1) return;
-      var c = b.c >= b.o ? '#4d9bff' : '#e8c33a', x0 = x + X(b.a * S.sub) - PW / S.n * .46, x1 = x + X(b.z * S.sub) + PW / S.n * .46, xm = (x0 + x1) / 2, y0 = y + Y(Math.max(b.o, b.c)), y1 = y + Y(Math.min(b.o, b.c));
+      var c = b.c >= b.o ? '#4d9bff' : '#e8c33a', x0 = x + E[b.a] + .5, x1 = x + E[b.z + 1] - .5, xm = (x0 + x1) / 2, y0 = y + Y(Math.max(b.o, b.c)), y1 = y + Y(Math.min(b.o, b.c));
       g.strokeStyle = g.fillStyle = c; g.lineWidth = 1.2; g.globalAlpha = .7; g.beginPath(); g.moveTo(xm, y + Y(b.h)); g.lineTo(xm, y0); g.moveTo(xm, y1); g.lineTo(xm, y + Y(b.l)); g.stroke();
       g.strokeRect(x0, y0, x1 - x0, Math.max(1, y1 - y0)); g.globalAlpha = .16; g.fillRect(x0, y0, x1 - x0, Math.max(1, y1 - y0)); g.globalAlpha = 1;
     });
@@ -7296,7 +7319,7 @@ __MATH__
     g.translate(x, y);
     if (VH) {   // volume under the prices
       var mv = Math.max.apply(null, S.vol.map(function (q) { return q || 0; })) || 1, vw = Math.max(1, PW / S.n * .62);
-      S.vol.forEach(function (q, i) { if (!q || i > day1) return; var b = S.c[i]; g.fillStyle = b && b[3] < b[0] ? DN : UP; g.globalAlpha = .6; g.fillRect(X(i * S.sub) - vw / 2, h - 20 - VH * .88 * q / mv, vw, VH * .88 * q / mv); }); g.globalAlpha = 1;
+      S.vol.forEach(function (q, i) { if (!q || i > day1) return; var b = S.c[i]; g.fillStyle = b && b[3] < b[0] ? DN : UP; g.globalAlpha = .6; if (E && S.rv) vw = Math.max(1, (E[i + 1] - E[i]) * .75); g.fillRect(X(i * S.sub) - vw / 2, h - 20 - VH * .88 * q / mv, vw, VH * .88 * q / mv); }); g.globalAlpha = 1;
     }
     strokes(g, 1, o.small ? 1.3 : 1.7, .85, o.small ? .9 : 1.4);
     var at = o.at != null ? o.at : last, P = S.v[at] * k1;
@@ -7314,7 +7337,7 @@ __MATH__
         if (m === ld) continue; var first = !ld; ld = m; if (first || xx - lx < 52 || xx > w - R - 26) continue; lx = xx; g.fillText(far ? MON[+d.slice(5, 7) - 1] : day(d), xx - (K && r === 'm' ? 16 : 0), h - 3); }
     }
     g.restore();
-    return { k: K ? K.k : 'line', at: function (px) { var q = K ? Math.floor((px - 4) / PW * S.n) * S.sub : Math.round((px - 4) / PW * (N - 1)); return Math.max(0, Math.min(N - 1, q)); } };
+    return { k: K ? K.k : 'line', at: function (px) { var q = 0; if (K) { while (q < S.n - 1 && E[q + 1] <= px) q++; q *= S.sub; } else q = Math.round((px - 4) / PW * (N - 1)); return Math.max(0, Math.min(N - 1, q)); } };
   }
   function fit(c) { var r = Math.min(2, window.devicePixelRatio || 1), w = c.clientWidth, h = c.clientHeight; if (!w) return null; if (c.width !== Math.round(w * r)) c.width = Math.round(w * r); if (c.height !== Math.round(h * r)) c.height = Math.round(h * r); var g = c.getContext('2d'); g.setTransform(r, 0, 0, r, 0, 0); return [g, w, h]; }
   function name(k) { var o = null; D.groups.forEach(function (g) { g[1].forEach(function (x) { if (x[0] === k) o = x[1]; }); }); return o; }
@@ -7410,7 +7433,7 @@ __MATH__
     var B = anyBars(AT), R = RG[ar], dt = [], bs = []; B[1].forEach(function (b, i) { if (b && b[3]) { dt.push(B[0][i]); bs.push(b); } });
     AS = null; if (bs.length < 25) return;
     var n = Math.min(R.n, bs.length), px = bs.map(function (b) { return b[3]; }); AS = hlHeat(px, n, R.sub, R.mult); if (!AS) return;
-    AS.dt = dt.slice(-n); AS.c = bs.slice(-n); AS.last = px[px.length - 1]; AS.vol = AS.c.map(function (b) { return b[4] || 0; }); if (!AS.vol.some(Boolean)) AS.vol = null;
+    AS.dt = dt.slice(-n); AS.c = bs.slice(-n); AS.last = px[px.length - 1]; AS.rv = relVol(bs, n); AS.vol = AS.c.map(function (b) { return b[4] || 0; }); if (!AS.vol.some(Boolean)) AS.vol = null;
   }
   function anyDraw(fr) {
     if (!AT) return; var A = $('ha-a'), B = $('ha-b');
@@ -7482,7 +7505,7 @@ def heatline_html(scan, path=None):
                 '<div class="card hl" id="hl"><div class="hl-ctl"><button type="button" class="go" id="hl-play">Play</button>'
                 '<button type="button" id="hl-gif">Save GIF</button><button type="button" id="hl-gifall">Save GIF, all</button>'
                 '<input type="date" id="hl-date" aria-label="Show it as of this date"><button type="button" id="hl-last">Latest</button></div>'
-                '<p class="hl-key"><span>New price</span><i></i><span>Settled (6 days or more in 1 month, 45 in 1 year)</span></p>'
+                '<p class="hl-key"><span>New price</span><i></i><span>Settled (6 days or more in 1 month, 45 in 1 year)</span><span>·</span><span><b>Thick</b> = heavy volume, <b>thin</b> = light volume</span></p>'
                 '<div class="hl-t" id="hl-title"></div><div class="hl-big">'
                 '<div><div class="hl-h"><b>1 month</b><span id="hl-mt"></span></div><canvas id="hl-m" role="img" aria-label="1 month"></canvas></div>'
                 '<div><div class="hl-h"><b>1 year</b><span id="hl-yt"></span></div><canvas id="hl-y" role="img" aria-label="1 year"></canvas></div></div>'
@@ -7501,6 +7524,7 @@ def heatline_html(scan, path=None):
                 '<li><b>New price, Warming up, Settled:</b> where the last point sits on the 1-month scale: under 1.5 days, under 3.6, or more. The % is the 1-year move.</li>'
                 '<li><b>Rows:</b> biggest 1-year gain on top in each group. The Boost list is the list this page shows now, also when you pick an older date.</li>'
                 '<li><b>Candles:</b> in the large charts, coloured by price level: each part of a candle shows how long price had spent around that price by then. Hollow is up, filled is down. A year on a narrow screen shows weekly candles. Highs and lows are saved for about the last year; older dates show the line.</li>'
+                '<li><b>Thickness:</b> the day’s volume against the average of the 50 days before it. A thick line or a wide candle is heavy volume, a thin one is light. Busy days take more room in the candle charts, so dates are not evenly spaced. The first days of the saved year are compared with its first 50 days, and dates with no saved volume show the plain line.</li>'
                 '<li><b>Prices:</b> the heat uses daily closes, straight lines between them. Funds have their dividends counted in, so their older prices sit a little lower than they traded; stocks do not. Funds go back to 2000 where they existed, QQQ and the stocks about a year.</li>'
                 '<li><b>Updates:</b> by itself with each nightly scan. Settled does not say which way price goes next; that is not tested.</li>'
                 '</ul></details></div>\n'
