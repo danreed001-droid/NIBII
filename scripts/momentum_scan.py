@@ -1892,6 +1892,16 @@ def main():
         print(f"  wrote docs/ohlc.json: {n_pc} tickers", file=sys.stderr)
     except Exception as e:
         print(f"  any-stock chart data failed: {e}", file=sys.stderr)
+    try:   # ten years of weekly prices for every ticker, for the "any dates" card's 5Y and 10Y (information only)
+        from mtl import heatline
+        wk_ck = locals().get('ck_bars') or {}   # the sector funds and DBMF; missing when the clock's download failed
+        wk_ = {t_: wk_ck[t_] for t_ in [k_ for k_, _ in marketclock.TREND] + ['DBMF'] if wk_ck.get(t_)}
+        wk_.update(bars)
+        wk_.update(asset_bars or {})
+        wk_.update({t_: bench[t_] for t_ in ('RSP',) if bench.get(t_)})
+        print(f"  wrote docs/weekly: {heatline.save_weekly(wk_, {**(locals().get('ck_vol') or {}), **volumes}, as_of)} of {len(wk_)} tickers", file=sys.stderr)
+    except Exception as e:
+        print(f"  weekly histories not saved: {e}", file=sys.stderr)
     with open(OUT, 'w') as f:
         json.dump(payload, f, separators=(',', ':'))
     print(f"wrote {OUT}: as of {as_of}, holdings {', '.join(holdings)}", file=sys.stderr)

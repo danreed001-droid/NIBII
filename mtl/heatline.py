@@ -7,6 +7,7 @@ line is coloured by the days the price has spent near that level so far (render_
 the day's volume against the 50 days before."""
 import json
 import os
+from datetime import date, timedelta
 
 from mtl import marketclock, pickchart
 
@@ -14,6 +15,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 BARS = os.path.join(ROOT, 'data', 'heat_bars.json')
 SPY = os.path.join(ROOT, 'docs', 'spy_history.json')
 QQQ = os.path.join(ROOT, 'docs', 'qqq_history.json')
+WEEKLY = os.path.join(ROOT, 'docs', 'weekly')   # one small file per ticker, read only when it is picked
 
 
 def save_bars(bars, as_of, path=BARS, volumes=None):
@@ -39,6 +41,41 @@ def save_spy(bars, volumes, as_of, path=SPY):
     with open(path, 'w') as f:
         json.dump(out, f, separators=(',', ':'))
     return len(out)
+
+
+
+def weeks(bars, volumes, as_of):
+    """[[last day, open, high, low, close, average thousands of shares a day], ...] for the whole weeks before as_of's own,
+    from January 1 ten years before as_of's year (so the 10Y button is always covered and the file only grows during a year)."""
+    end, first = date.fromisoformat(as_of), f'{int(as_of[:4]) - 10}-01-01'
+    monday, out, key = (end - timedelta(days=end.weekday())).isoformat(), [], None
+    for b in bars or []:
+        if not first <= b[0] < monday or not all(x and x == x for x in b[1:5]):
+            continue
+        k, v = date.fromisoformat(b[0]).isocalendar()[:2], (volumes or {}).get(b[0]) or 0
+        if k != key:
+            key = k
+            out.append([b[0], *b[1:5], v, 1])
+        else:
+            q = out[-1]
+            out[-1] = [b[0], q[1], max(q[2], b[2]), min(q[3], b[3]), b[4], q[5] + v, q[6] + 1]
+    return [[q[0]] + [pickchart._r(x) for x in q[1:5]] + [round(q[5] / q[6] / 1000)] for q in out]
+
+
+def save_weekly(bars, volumes, as_of, folder=WEEKLY):
+    """Ten years of weekly prices per ticker for the "any dates" card's 5Y and 10Y buttons: {ticker: [(date, o, h, l, c)]} to
+    folder/TICKER.json. A download missing more than a tenth of the weeks the last file has keeps that file. Returns the files written."""
+    os.makedirs(folder, exist_ok=True)
+    n = 0
+    for t, bs in bars.items():
+        out, path = weeks(bs, (volumes or {}).get(t), as_of), os.path.join(folder, t + '.json')
+        old = [r for r in _read(path) or [] if out and r[0] >= f'{int(as_of[:4]) - 10}-01-01']
+        if not out or len(out) < .9 * len(old) or out[-1][0] < max([r[0] for r in old] or ['']):
+            continue
+        with open(path, 'w') as f:
+            json.dump(out, f, separators=(',', ':'))
+        n += 1
+    return n
 
 
 def _read(path):
