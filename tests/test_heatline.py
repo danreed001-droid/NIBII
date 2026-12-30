@@ -1,0 +1,93 @@
+"""The Research tab's "Where price has been staying" (mtl/heatline.py): the groups, the heat and the card."""
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+
+import pytest
+
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'scripts'))
+import render_scanner as rs  # noqa: E402
+from mtl import heatline  # noqa: E402
+
+DAYS = [f'2026-{m:02d}-{d:02d}' for m in range(1, 5) for d in range(1, 26)]
+
+
+@pytest.fixture
+def scan():
+    r = {k: [0] + [10] * (len(DAYS) - 1) for k in ('SPY', 'TLT', 'GLD', 'DBMF', 'XLE')}
+    names = [['XLE', 'Energy'], ['GLD', 'Gold'], ['TLT', 'Long bonds'], ['DBMF', 'Futures'], ['SPY', 'S&P 500']]
+    return {'marketClock': {'dates': DAYS, 'trend': {'names': names, 'r': r}},
+            'plan': {'auto': {'boostx': {'holdings': ['AAA', 'GONE', 'BBB'], 'rows': [{'t': 'AAA', 'n': 'Alpha </script>'}]}}}}
+
+
+@pytest.fixture
+def ohlc(tmp_path):
+    bars = [[1, 2, 1, 100 + i, 5] for i in range(60)]
+    p = tmp_path / 'ohlc.json'
+    p.write_text(json.dumps({'dates': DAYS[40:], 't': {'QQQ': bars, 'AAA': bars, 'BBB': [None] * 10 + bars[10:]}}))
+    return str(p)
+
+
+def test_groups_follow_the_boost_list(scan, ohlc):
+    d = heatline.build(scan, ohlc, 'none')
+    assert [(g, [k for k, _ in rows]) for g, rows in d['groups']] == [
+        ('The market', ['SPY', 'QQQ']), ('Boost list', ['AAA', 'BBB']), ('Safe havens', ['TLT', 'GLD', 'DBMF']), ('Sectors', ['XLE'])]
+    assert d['from'] == DAYS[40] and set(d['x']) == {'QQQ', 'AAA', 'BBB'} and all(len(v) == 60 for v in d['x'].values())
+    assert d['x']['AAA'][:2] == [0, 100] and d['x']['BBB'][:11] == [None] * 10 + [0]
+    scan['plan']['auto']['boostx']['holdings'] = ['BBB']
+    assert heatline.build(scan, ohlc, 'none')['groups'][1] == ['Boost list', [['BBB', 'BBB']]]
+
+
+def test_candles_come_from_the_page_bars_and_the_sector_file(scan, ohlc, tmp_path):
+    p = str(tmp_path / 'hb.json')
+    rows = [(d, 5.0, 6.0, 4.0, 5.5) for d in DAYS]
+    assert heatline.save_bars({'XLE': rows, 'SPY': rows}, DAYS[-2], p) == 1   # sector funds only, nothing after the scan's date
+    d = heatline.build(scan, ohlc, p)
+    assert d['bars']['XLE'][0] == [5, 6, 4, 5.5] and d['bars']['XLE'][-1] is None and len(d['bars']['XLE']) == 60
+    assert d['bars']['QQQ'][1] == [1, 2, 1, 101] and 'SPY' not in d['bars']
+    assert heatline.save_bars({}, DAYS[-1], p) == 0 and json.load(open(p))['t']   # a failed fetch keeps the last file
+
+
+def test_the_scan_saves_and_commits_the_sector_bars():
+    root = os.path.join(os.path.dirname(__file__), '..')
+    assert 'heatline.save_bars(ck_bars, as_of)' in open(os.path.join(root, 'scripts', 'momentum_scan.py')).read()
+    assert 'data/heat_bars.json' in open(os.path.join(root, '.github', 'workflows', 'scanner.yml')).read() and os.path.exists(heatline.BARS)
+
+
+def test_funds_show_without_the_stock_prices_and_nothing_without_the_clock(scan, tmp_path):
+    d = heatline.build(scan, str(tmp_path / 'none.json'), 'none')
+    assert [g for g, _ in d['groups']] == ['The market', 'Safe havens', 'Sectors'] and d['x'] == {}
+    assert rs.heatline_html({}) == '' and rs.heatline_html({'marketClock': {'dates': DAYS}}) == ''
+    assert rs.heatline_html({'marketClock': {'dates': 5, 'trend': 7}}) == ''   # a bad file never stops the page
+
+
+def test_card_is_in_the_research_tab_and_escapes_names(scan, ohlc):
+    h = rs.heatline_html(scan, ohlc)
+    assert h.count('</script>') == 2 and '__MATH__' not in h and 'How this is made' in h
+    assert json.loads(re.search(r'id="hl-data">(.*?)</script>', h, re.S).group(1).replace('<\\/', '</'))['groups'][1][1][0][1] == 'Alpha </script>'
+    i = rs.PAGE.index('__RESEARCH__')
+    assert rs.PAGE.rfind('data-tab="research"', 0, i) == rs.PAGE.rfind('data-tab="', 0, i)
+
+
+def node(js):
+    return json.loads(subprocess.run(['node', '-e', rs.HEATLINE_MATH + js], capture_output=True, text=True, check=True).stdout)
+
+
+@pytest.mark.skipif(not shutil.which('node'), reason='needs node')
+def test_heat_counts_days_spent_and_never_looks_ahead():
+    r = node("""
+      var px = [], i; for (i = 0; i < 300; i++) px.push(100 * Math.exp(.05 * Math.sin(i / 9) + .01 * Math.sin(i * 2.3)));
+      var a = hlHeat(px, 60, 4, .5), changed = px.slice(); for (i = 270; i < 300; i++) changed[i] = 500 + i;
+      var b = hlHeat(changed, 60, 4, .5);
+      var flat = px.slice(0, 280); for (i = 0; i < 20; i++) flat.push(100); var f = hlHeat(flat, 20, 4, .5);
+      console.log(JSON.stringify({ same: a.o.slice(0, 29 * 4 + 1).every(function (x, i) { return x === b.o[i]; }), differs: a.o[230] !== b.o[230], n: a.o.length,
+        flat: [f.o[0], f.o[4], f.o[f.o.length - 1]], short: hlHeat(px.slice(0, 10), 60, 4, .5), gap: hlHeat([null].concat(px.slice(0, 59)), 60, 4, .5),
+        prices: hlPrices([null, 0, 100, -100], 0, 3) }));""")
+    assert r['same'] and r['differs'] and r['n'] == 59 * 4 + 1
+    assert r['flat'] == [.25, 1.25, 19.25]   # a flat price heats up by one day a day
+    assert r['short'] is None and r['gap'] is None
+    assert r['prices'][:2] == [None, 1] and r['prices'][3] == pytest.approx(1.01 * .99)
