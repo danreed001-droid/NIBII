@@ -251,6 +251,19 @@ jobs:
         run: |
           python scripts/log_issue.py world "Tonight's world index refresh failed, so the world markets section shows the last closes it had (information only; the plan is unaffected)."
 
+      - name: Country moves (about 45 stock markets by size and return)
+        # 6-month and 1-year returns of each country's US-traded fund for the Research tab's country chart
+        # (data/country_moves.json, information only); a failure keeps the last file and never blocks the dashboard
+        id: countries
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python scripts/country_moves.py
+
+      - name: Log a failed country refresh
+        if: ${{ steps.countries.outcome == 'failure' }}
+        run: |
+          python scripts/log_issue.py countries "Tonight's country refresh failed, so the country chart shows the last returns it had (information only; the plan is unaffected)."
+
       - name: Money flow box (stocks, bonds, gold, managed futures, cash)
         # weekly closes, RSI and what the plan held since 2000 for the page's money flow animation (data/flow_box.json,
         # information only); a failure keeps the last file and never blocks the dashboard
@@ -310,7 +323,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/market_calendar.json data/heat_bars.json data/earnings_dates.json data/story_log.json docs/scanner.html docs/ohlc.json docs/events.html docs/issues.html docs/stress.html docs/forward.html data/dominoes.json data/crowding_history.json data/news_forward.json data/revisions_forward.json data/rates_forward.json data/world_trend.json data/flow_box.json data/cross_watch.json data/market_sizes.json data/major_events.json data/event_patterns.json data/event_forecasts.json data/headlines_log.json data/paper_ledger.json data/issues_log.json data/ignition_scan.json data/listed.csv data/ignition_industries.json data/industries_all.csv data/theme_history.json data/watchlist.json data/revisions_log.json data/sp500.csv data/sp500.asof data/ndx100.csv data/ndx100.asof data/fred_cache
+          git add docs/market_calendar.json data/heat_bars.json data/earnings_dates.json data/story_log.json docs/scanner.html docs/ohlc.json docs/events.html docs/issues.html docs/stress.html docs/forward.html data/dominoes.json data/crowding_history.json data/news_forward.json data/revisions_forward.json data/rates_forward.json data/world_trend.json data/country_moves.json data/flow_box.json data/cross_watch.json data/market_sizes.json data/major_events.json data/event_patterns.json data/event_forecasts.json data/headlines_log.json data/paper_ledger.json data/issues_log.json data/ignition_scan.json data/listed.csv data/ignition_industries.json data/industries_all.csv data/theme_history.json data/watchlist.json data/revisions_log.json data/sp500.csv data/sp500.asof data/ndx100.csv data/ndx100.asof data/fred_cache
           if git diff --cached --quiet; then
             echo "nothing changed"
             exit 0
