@@ -15,6 +15,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 BARS = os.path.join(ROOT, 'data', 'heat_bars.json')
 SPY = os.path.join(ROOT, 'docs', 'spy_history.json')
 QQQ = os.path.join(ROOT, 'docs', 'qqq_history.json')
+DAILY = os.path.join(ROOT, 'docs', 'daily')   # every day since 1993 or the listing, one file per ticker, read only when it is picked
 WEEKLY = os.path.join(ROOT, 'docs', 'weekly')   # one small file per ticker, read only when it is picked
 
 
@@ -76,6 +77,43 @@ def save_weekly(bars, volumes, as_of, folder=WEEKLY):
             json.dump(out, f, separators=(',', ':'))
         n += 1
     return n
+
+
+def _sig(x, n):
+    return float(f'%.{n}g' % x) if x < 1000 else round(x, 1)
+
+
+def save_daily(bars, volumes, as_of, folder=DAILY):
+    """Whole daily histories to folder/TICKER.json as {"d": first day, "g": days from each row to the next, "o"/"h"/"l"/"c": prices,
+    "v": thousands of shares}. The page adds the days since from the prices it already has, so a file needs a fresh copy only now and
+    then (daily_due). A download missing more than a hundredth of the days the last file has keeps that file. Returns the files written."""
+    os.makedirs(folder, exist_ok=True)
+    n = 0
+    for t, bs in bars.items():
+        rows, path = [b for b in bs or [] if b[0] <= as_of and all(x and x == x and x > 0 for x in b[1:5])], os.path.join(folder, t + '.json')
+        bad = [i for i in range(1, len(rows)) if rows[i][0] < '2000' and rows[i][4] > 3 * rows[i - 1][4]]
+        rows = rows[bad[-1]:] if bad else rows   # Yahoo's 1990s hold a few broken starts (Hubbell x10 on Oct 31, 1994)
+        old = _read(path) or {}
+        if len(rows) < 15 or len(rows) < .99 * len(old.get('c') or []):
+            continue
+        ds, vs = [date.fromisoformat(b[0]).toordinal() for b in rows], (volumes or {}).get(t) or {}
+        out = {'d': rows[0][0], 'g': [b - a for a, b in zip(ds, ds[1:])], 'o': [_sig(b[1], 4) for b in rows], 'h': [_sig(b[2], 4) for b in rows],
+               'l': [_sig(b[3], 4) for b in rows], 'c': [_sig(b[4], 5) for b in rows], 'v': [int(float('%.3g' % ((vs.get(b[0]) or 0) / 1000))) for b in rows]}
+        with open(path, 'w') as f:
+            json.dump(out, f, separators=(',', ':'))
+        n += 1
+    return n
+
+
+def daily_due(tickers, as_of, most=40, days=90, folder=DAILY):
+    """The tickers whose daily history is missing or ended over `days` days ago, oldest first, at most `most` a night."""
+    due = []
+    for t in tickers:
+        j = _read(os.path.join(folder, t + '.json'))
+        end = date.fromisoformat(j['d']).toordinal() + sum(j['g']) if j else 0
+        if date.fromisoformat(as_of).toordinal() - end > days:
+            due.append((end, t))
+    return [t for _, t in sorted(due)[:most]]
 
 
 def _read(path):

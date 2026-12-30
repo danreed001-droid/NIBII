@@ -1902,6 +1902,15 @@ def main():
         print(f"  wrote docs/weekly: {heatline.save_weekly(wk_, {**(locals().get('ck_vol') or {}), **volumes}, as_of)} of {len(wk_)} tickers", file=sys.stderr)
     except Exception as e:
         print(f"  weekly histories not saved: {e}", file=sys.stderr)
+    try:   # every day since 1993 per ticker, for the same card: a file is downloaded again about every three months, some each night
+        from mtl import heatline
+        dy_t = heatline.daily_due([t_ for t_ in locals().get('wk_') or {} if t_ not in ('SPY', 'QQQ')], as_of)
+        for ad_ in (False, True):   # stocks as traded; the funds with dividends counted in, like the rest of the page
+            dy_v, part_ = {}, [t_ for t_ in dy_t if (t_ not in bars) == ad_]
+            if part_:
+                print(f"  wrote docs/daily: {heatline.save_daily(fetch(part_, start='1993-01-01', adjusted=ad_, volumes=dy_v), dy_v, as_of)} of {len(part_)} due", file=sys.stderr)
+    except Exception as e:
+        print(f"  daily histories not saved: {e}", file=sys.stderr)
     with open(OUT, 'w') as f:
         json.dump(payload, f, separators=(',', ':'))
     print(f"wrote {OUT}: as of {as_of}, holdings {', '.join(holdings)}", file=sys.stderr)

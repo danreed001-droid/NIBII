@@ -7302,7 +7302,7 @@ __MATH__
     g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip(); g.fillStyle = BG; g.fillRect(x, y, w, h);
     if (usd) {   // price lines
       var sp = (hi - lo) / 4, mg = Math.pow(10, Math.floor(Math.log10(sp))), st = [1, 2, 2.5, 5, 10].map(function (q) { return q * mg; }).filter(function (q) { return q >= sp; })[0], pv, PL = [];
-      if (o.log && hi / lo > 3) for (pv = 25; pv <= hi; pv *= 2) { if (pv >= lo) PL.push(pv); } else for (pv = Math.ceil(lo / st) * st; pv <= hi; pv += st) PL.push(pv);
+      if (o.log && hi / lo > 3) [[1, 2, 5], [1, 5], [1]].some(function (set) { PL = []; for (var e = Math.floor(Math.log10(lo)); Math.pow(10, e) <= hi; e++) set.forEach(function (q) { var p = +(q * Math.pow(10, e)).toPrecision(2); if (p >= lo && p <= hi) PL.push(p); }); return PL.length <= 7; }); else for (pv = Math.ceil(lo / st) * st; pv <= hi; pv += st) PL.push(pv);
       g.strokeStyle = '#18223a'; g.lineWidth = 1; g.beginPath(); PL.forEach(function (pv) { g.moveTo(x, y + Y(pv)); g.lineTo(x + w - R, y + Y(pv)); }); g.stroke();
     }
     if (o.week && K && K.w) K.w.forEach(function (b) {   // the week's candle behind its days: blue up, yellow down
@@ -7474,7 +7474,14 @@ __MATH__
     ['ha-a', 'ha-b'].forEach(function (id) { var c = $(id); c.onpointermove = c.onpointerdown = function (e) { if (!ageo || atimer) return; ah = ageo.at(e.clientX - c.getBoundingClientRect().left); anyDraw(1); }; c.onpointerleave = function () { if (ah != null) { ah = null; anyDraw(1); } }; });
   }
   // The by-date card: SPY and QQQ from every saved day (docs/spy_history.json and qqq_history.json, written by the scan; days newer than the file come from the page),
-  // any other ticker from ten years of weeks (docs/weekly/TICKER.json, written by the scan) and then the last year or so in days (docs/ohlc.json or the page's own bars).
+  // any other ticker from its whole daily history (docs/daily/TICKER.json) and then the last year or so (docs/ohlc.json or the page's own bars); ten years of weeks (docs/weekly) stand in when that file is missing.
+  function spyLong(j, d) {   // the whole history in days, or null when it can't be joined to the page's own days
+    if (!j || !j.c || !d.length) return null; var t = new Date(j.d + 'T12:00:00Z').getTime(), by = {}, f = 0, o = [], i;
+    for (i = 0; i < j.c.length; i++) { if (i) t += j.g[i - 1] * 864e5; o.push([new Date(t).toISOString().slice(0, 10), j.o[i], j.h[i], j.l[i], j.c[i], j.v[i]]); }
+    d.forEach(function (b) { by[b[0]] = b[4]; }); for (i = o.length - 1; i >= 0 && !f; i--) if (by[o[i][0]]) f = by[o[i][0]] / o[i][4]; if (!f) return null;
+    o = o.filter(function (r) { return r[0] < d[0][0]; }); if (Math.abs(f - 1) >= .002) o = o.map(function (r) { return [r[0], r[1] * f, r[2] * f, r[3] * f, r[4] * f, r[5] / f]; });   // a split since the file was made rescales it
+    o = o.concat(d); o.full = 1; return o;
+  }
   function wkOf(d) { return Math.floor((new Date(d + 'T12:00:00Z').getTime() / 864e5 + 3) / 7); }
   function spyJoin(w, d) {   // [rows, how many of them are weeks]: whole weeks up to the one the days start in, then the days
     var by = {}, f = 0, i, z, old; if (!w || !w.length || !d.length) return [d, 0];
@@ -7529,7 +7536,7 @@ __MATH__
   function spyAll() { return sr === 'sa' ? !SF[sk] : sr.charAt(0) === 's' && sr !== 's1' && spyFrom(sr) < SH[0][0]; }   // a range longer than what is saved shows all of it, on the scale for its real length
   function spyKey() { return spyAll() && spyPick(SH[0][0], SH[SH.length - 1][0]) || sr; }
   function spyNote() {   // a button never just does nothing: say why the chart is shorter than asked
-    if (sr !== 'sa' && spyAll()) $('hs-no').textContent = (SZ || SF[sk] ? sk + '’s saved prices start ' + day(SH[0][0], 1) : 'Only prices since ' + day(SH[0][0], 1) + ' are saved for ' + sk + ' so far') + ', so this is all of it.';
+    if (sr !== 'sa' && spyAll()) $('hs-no').textContent = (SZ || SF[sk] || SL[sk].full ? sk + '’s saved prices start ' + day(SH[0][0], 1) : 'Only prices since ' + day(SH[0][0], 1) + ' are saved for ' + sk + ' so far') + ', so this is all of it.';
   }
   function spyNames() { if (PK && !$('ha-list').children.length) $('ha-list').innerHTML = Object.keys(PK.t).map(function (k) { return '<option value="' + esc(k) + '">' + esc((PK.n && PK.n[k]) || '') + '</option>'; }).join(''); }
   function spyPrices() {   // docs/ohlc.json, shared with the box above
@@ -7542,7 +7549,7 @@ __MATH__
       var z = j[j.length - 1][0]; (D.bars[k] || []).forEach(function (b, i) { if (b && b[4] && DT[X0 + i] > z) j.push([DT[X0 + i]].concat(b)); }); return j; });
     function rows(dt, bs, per) { var o = []; bs.forEach(function (b, i) { if (b && b[0] && b[3]) o.push([dt[i], b[0], b[1], b[2], b[3], b[4] ? Math.max(1, b[4] / per) : 0]); }); return o; }
     return (D.bars[k] ? Promise.resolve(rows(DT.slice(X0), D.bars[k], 1)) : spyPrices().then(function (P) { return P.t[k] ? rows(P.dates, P.t[k], 1000) : null; })).then(function (d) {
-      if (!d) return d; return fetch('weekly/' + encodeURIComponent(k) + '.json', { cache: 'no-cache' }).then(function (x) { return x.ok ? x.json() : null; }).then(function (w) { var j = spyJoin(w, d); j[0].z = j[1]; return j[0]; }).catch(function () { return d; }); });
+      if (!d) return d; return fetch('daily/' + encodeURIComponent(k) + '.json', { cache: 'no-cache' }).then(function (x) { return x.ok ? x.json() : null; }).then(function (h) { return spyLong(h, d); }).catch(function () { return null; }).then(function (all) { if (all) return all; return fetch('weekly/' + encodeURIComponent(k) + '.json', { cache: 'no-cache' }).then(function (x) { return x.ok ? x.json() : null; }).then(function (w) { var j = spyJoin(w, d); j[0].z = j[1]; return j[0]; }).catch(function () { return d; }); }); });
   }
   function spyType() {
     var k = $('hs-in').value.trim().toUpperCase().replace('.', '-'); if (!k || k === sk && SH) return;
@@ -7561,7 +7568,7 @@ __MATH__
     Promise.resolve(k).then(spyRows).then(function (j) {
       if (!j || j.length < 15) { if (sk === k) { spyLoad(SL[was] ? was : 'SPY'); $('hs-no').textContent = k + (j ? ' has too few saved prices yet.' : ' is not in the saved prices (S&P 500 and Nasdaq-100 stocks, and the funds on this page).'); } return; }
       var z = j.z || 0, cut = function (b) { return b.slice(1); }, wv = z && relVol(j.slice(0, z).map(cut), z), rv = relVol(j.slice(z).map(cut), j.length - z), one = function () { return 1; };   // weeks against the 50 weeks before, days against the 50 days before
-      SL[k] = { h: j, v: (z ? wv || j.slice(0, z).map(one) : []).concat(rv || j.slice(z).map(one)), nv: !rv, z: z, s: {} }; if (sk === k) show();
+      SL[k] = { h: j, v: (z ? wv || j.slice(0, z).map(one) : []).concat(rv || j.slice(z).map(one)), nv: !rv, z: z, full: j.full, s: {} }; if (sk === k) show();
     }).catch(function (e) { if (sk === k) $('hs-t').textContent = k + '’s history could not be loaded. Reload the page to try again.'; if (window.console) console.warn(k + ' history skipped: ' + e); });
   }
   function spyStart() {
@@ -7652,7 +7659,7 @@ def heatline_html(scan, path=None):
                 '<div class="hl-h"><b>Heat</b><span>blue = new price, yellow = settled</span></div><canvas id="ha-b" role="img" aria-label="The same days, coloured by time spent at the price"></canvas>'
                 '<div class="hl-ctl"><button type="button" class="go" id="ha-play">Play</button><button type="button" id="ha-gif">Save GIF</button></div></div></div>\n'
                 f'<script type="application/json" id="hl-data">{js}</script>\n<script>{HEATLINE_JS.replace("__MATH__", HEATLINE_MATH, 1)}</script></section>\n'
-                '<section id="spyall"><p class="section-label">Fire and ice for any dates <span class="hint">SPY since 1993, QQQ since 1999, and any saved stock for about ten years. Information only.</span></p>'
+                '<section id="spyall"><p class="section-label">Fire and ice for any dates <span class="hint">SPY since 1993, and QQQ and any saved stock since then or since it was listed. Information only.</span></p>'
                 '<div class="card hl hl-any"><div class="hl-ctl"><button type="button" data-hsk="SPY">SPY</button><button type="button" data-hsk="QQQ">QQQ</button><input id="hs-in" list="ha-list" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Or type a ticker" aria-label="Ticker"><button type="button" class="go" id="hs-go">Show</button></div>'
                 '<div class="hl-ctl"><button type="button" data-hsr="sa">All</button><button type="button" data-hsr="s20">20Y</button><button type="button" data-hsr="s10">10Y</button>'
                 '<button type="button" data-hsr="s5">5Y</button><button type="button" data-hsr="s1">1Y daily</button><button type="button" data-hsm="l">Line</button><button type="button" data-hsm="c">Candles</button>'
@@ -7663,9 +7670,9 @@ def heatline_html(scan, path=None):
                 '<details><summary>How this is made</summary><ul>'
                 '<li><b>Prices:</b> SPY from January 1993 and QQQ from March 1999, without dividends counted in; QQQ’s prices before its March 2000 split are halved to match. Stocks are as traded, adjusted for splits; the other funds have their dividends counted in. Equal steps up the chart are equal % moves.</li>'
                 '<li><b>Points:</b> one a week for All, 20, 10 and 5 years, one a day for 1 year. Dates you pick show days up to two years and weeks beyond. Candles are the finest that fit the screen.</li>'
-                '<li><b>Thickness:</b> each day’s volume against the average of the 50 days before it, averaged over the week, and over the few weeks around it on the long ranges. A stock’s older weeks are measured against the 50 weeks before them. So 1995 is compared with 1995, not with today.</li>'
+                '<li><b>Thickness:</b> each day’s volume against the average of the 50 days before it, averaged over the week, and over the few weeks around it on the long ranges. So 1995 is compared with 1995, not with today.</li>'
                 '<li><b>Colour:</b> time spent around that price so far inside the range you picked. Yellow-white is about 400 trading days for All, 300 for 20 years, 180 for 10, 120 for 5 and 45 for 1 year; dates you pick use the scale for their length.</li>'
-                '<li><b>Stocks:</b> any S&amp;P 500 or Nasdaq-100 stock and the funds on this page, in weeks for about ten years, or since they were listed, and in days for about the last year. A button that asks for more than that shows all there is and says so.</li>'
+                '<li><b>Stocks:</b> any S&amp;P 500 or Nasdaq-100 stock and the funds on this page, every day since January 1993 or since they were listed. A button that asks for more than that shows all there is and says so. A company that changed its name or merged carries the history its ticker has today, and one that split off a big part or paid out a huge one-time dividend shows a sudden drop that day.</li>'
                 '</ul></details></div></section>\n')
     except Exception as e:   # noqa: BLE001 - information only: a bad file must not stop the page
         print(f'  heat lines skipped: {e}', file=sys.stderr)

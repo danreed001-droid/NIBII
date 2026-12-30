@@ -184,3 +184,23 @@ def test_weeks_and_days_join_without_a_gap_and_survive_a_split():
 
 def test_no_range_button_is_ever_dead():
     assert "b.disabled = r !==" not in rs.HEATLINE_JS and 'so this is all of it' in rs.HEATLINE_JS
+
+
+def test_whole_daily_histories(tmp_path):
+    f = str(tmp_path / 'daily')
+    rows = [(d, 50.0, 60.0, 40.0, 55.123) for d in DAYS]
+    assert heatline.save_daily({'AAA': rows, 'NEW': rows[:5]}, {'AAA': {DAYS[0]: 4567890}}, DAYS[-1], f) == 1   # too few days: no file
+    j = json.load(open(os.path.join(f, 'AAA.json')))
+    assert j['d'] == DAYS[0] and len(j['g']) == len(DAYS) - 1 and all(len(j[k]) == len(DAYS) for k in 'ohlcv')
+    assert (j['o'][0], j['h'][0], j['l'][0], j['c'][0], j['v'][0]) == (50, 60, 40, 55.123, 4570)
+    end = heatline.date.fromisoformat(DAYS[0]).toordinal() + sum(j['g'])
+    assert heatline.date.fromordinal(end).isoformat() == DAYS[-1]
+    assert heatline.save_daily({'AAA': rows[len(rows) // 2:]}, {}, DAYS[-1], f) == 0   # half a download never replaces the file
+    later = heatline.date.fromordinal(end + 91).isoformat()
+    assert heatline.daily_due(['AAA', 'ZZZ'], DAYS[-1], folder=f) == ['ZZZ'] and heatline.daily_due(['AAA', 'ZZZ'], later, folder=f) == ['ZZZ', 'AAA']
+    assert heatline.daily_due(['AAA', 'ZZZ'], later, most=1, folder=f) == ['ZZZ']
+    old = [(d.replace(d[:4], str(int(d[:4]) - 30)), *r) for d, *r in rows]   # a broken start in the 1990s is dropped
+    broken = [(b[0], *(x / 10 for x in b[1:])) if i < 9 else b for i, b in enumerate(old)]
+    assert heatline.save_daily({'BAD': broken}, {}, DAYS[-1], f) == 1 and json.load(open(os.path.join(f, 'BAD.json')))['d'] == old[9][0]
+    wf = open(os.path.join(os.path.dirname(__file__), '..', '.github', 'workflows', 'scanner.yml')).read()
+    assert ' docs/daily ' in wf
