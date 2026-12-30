@@ -4172,7 +4172,7 @@ __ISSUES__
   if (!btn || !wrap) return;
   var NAMES = { 'banner': 'This week’s trade', 'story': 'Today’s market', 'plan-holdings': 'What the plan holds', 'holdings': 'The top 5 stocks', 'optcheck': 'Option check',
     'watchrule': 'Watch rule and lessons', 'crosswatch': 'Weekly cross watch', 'events-recent': 'Recent events', 'news-forward': 'News forward test', 'dominoes': 'Dominoes and past times like now',
-    'heatline': 'Fire and ice charts', 'crowding': 'Crowded markets', 'flowbox': 'Money flow', 'events-find': 'Market events search', 'monthly-wrap': 'Monthly boost', 'mylog': 'Your plans and why',
+    'heatline': 'Fire and ice charts', 'countries': 'Countries ranked', 'crowding': 'Crowded markets', 'flowbox': 'Money flow', 'events-find': 'Market events search', 'monthly-wrap': 'Monthly boost', 'mylog': 'Your plans and why',
     'stats': 'Track record', 'planwhere': 'Where the plan was', 'wallst': 'Wall Street tests', 'world': 'World markets', 'heat-ov': 'Top 15, week by week',
     'pv': 'Top 10 price and volume', 'growthRank': 'Growth ranking', 'widenet': 'Wide net', 'watch': 'Flags and stops', 'lab': 'Strategy lab',
     'winners': 'AI suppliers study', 'trk-card': 'Refresh the track record', 'pick-card': 'Any stock chart', 'issues': 'Issues' };
@@ -6763,7 +6763,7 @@ def render(scan, growth=None):
     page = page.replace('__FITNESS__', fitness_html(), 1)
     page = page.replace('__WORLD__', world_html(), 1)
     page = page.replace('__FLOWBOX__', flowbox_html(), 1)
-    page = page.replace('__RESEARCH__', heatline_html(scan) + situations_html() + widenet_html(scan) + ignition_html() + lab_html() + research_html(), 1)
+    page = page.replace('__RESEARCH__', heatline_html(scan) + countries_html() + situations_html() + widenet_html(scan) + ignition_html() + lab_html() + research_html(), 1)
     page = page.replace('__ISSUES__', issues_html(scan), 1)
     page = page.replace('__WATCHRULE__', watchrule_html(), 1)
     page = page.replace('__CROSSWATCH__', crosswatch_html(), 1)   # the weekly-cross watch and its paper record (mtl/crossline.py); '' without its file
@@ -6973,6 +6973,109 @@ def _sit_line(path, base):
     dash = '' if base is None else f'<polyline points="{pts(AFTER, base[nb:])}" fill="none" stroke="var(--ink-2)" stroke-width="1.4" stroke-dasharray="3 4"/>'
     return (f'<svg viewBox="0 0 160 42" aria-hidden="true"><polyline points="{pts(BEFORE + [0], path[:nb] + [0])}" fill="none" stroke="var(--muted)" stroke-width="1.6"/>'
             f'{dash}<polyline points="{pts(AFTER, path[nb:])}" fill="none" stroke="{col}" stroke-width="2.2"/><circle cx="{x(0):.0f}" cy="{y(0):.1f}" r="3" fill="var(--ink)"/></svg>')
+
+
+COUNTRIES_PATH = os.path.join(ROOT, 'data', 'country_moves.json')
+COUNTRIES_CSS = """
+#cn { background: #0a0e18; color: #eef3fb; border: 1px solid #1c2740; border-radius: 14px; padding: 16px; }
+#cn .cn-bar { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-bottom: 8px; }
+#cn button { font: inherit; font-size: .86rem; font-weight: 600; min-height: 38px; padding: 0 14px; border-radius: 9px; border: 1px solid #2a3858; background: #17203a; color: #eef3fb; cursor: pointer; }
+#cn button.on { background: #2a62c9; border-color: #2a62c9; }
+#cn .cn-key { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .82rem; color: #b8c5dc; }
+#cn .cn-key i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--c); margin-right: 6px; }
+#cn .cn-say { margin: 4px 0 6px; font-size: .92rem; min-height: 1.4em; }
+#cn svg { display: block; width: 100%; } #cn svg text { font-size: 11.5px; fill: #9fb0cc; font-family: inherit; } #cn svg .nm { fill: #dbe5f7; pointer-events: none; } #cn svg .us { fill: #fff; font-weight: 700; }
+#cn circle.d { cursor: pointer; } #cn circle.sel { stroke: #fff; stroke-width: 2.5; }
+#cn .cn-rank { columns: 3; column-gap: 26px; list-style: none; margin: 12px 0 0; padding: 0; font-size: .86rem; }
+#cn .cn-rank li { break-inside: avoid; display: grid; grid-template-columns: 1.9em minmax(0, 1fr) auto; gap: 6px; padding: 5px 4px; border-bottom: 1px solid #172138; cursor: pointer; border-radius: 6px; }
+#cn .cn-rank li.sel { background: #17203a; } #cn .cn-rank span { color: #7f90ad; } #cn .cn-rank .up { color: #3ddc97; } #cn .cn-rank .dn { color: #ff7a7a; } #cn .cn-rank b { font-variant-numeric: tabular-nums; }
+#cn .cn-note { font-size: .8rem; color: #9fb0cc; margin: 12px 0 0; line-height: 1.5; } #cn .cn-note a { color: #8ab4ff; }
+@media (max-width: 900px) { #cn .cn-rank { columns: 2; } } @media (max-width: 560px) { #cn { padding: 12px; } #cn .cn-rank { columns: 1; } }
+"""
+COUNTRIES_JS = r"""(function () {
+  var $ = function (id) { return document.getElementById(id); }, src = $('cn-data'), sec = $('countries');
+  if (!src || !sec) return;
+  try {
+    var D = JSON.parse(src.textContent), NS = 'http://www.w3.org/2000/svg', key = 'm12', sel = null;
+    var COL = { 'Americas': '#4da3ff', 'Europe': '#ffb340', 'Asia Pacific': '#ff6b81', 'Middle East and Africa': '#3ddc97' };
+    function pc(v) { return (v > 0 ? '+' : v < 0 ? '\u2212' : '') + Math.abs(v * 100).toFixed(1) + '%'; }
+    function size(b) { return b >= 1000 ? '$' + (b / 1000).toFixed(1) + ' trillion' : '$' + b + ' billion'; }
+    function el(n, a, t) { var e = document.createElementNS(NS, n); for (var k in a) e.setAttribute(k, a[k]); if (t != null) e.textContent = t; return e; }
+    function list() { return D.rows.filter(function (r) { return r[key] != null; }).sort(function (a, b) { return b[key] - a[key]; }); }
+    function say(L) {
+      var us = L.filter(function (r) { return r.t === 'SPY'; })[0], span = key === 'm12' ? '1 year' : '6 months';
+      if (sel) { var i = L.findIndex(function (r) { return r.t === sel; }), r = L[i]; if (r) { $('cn-say').textContent = r.name + ': ' + pc(r[key]) + ' in ' + span + ', number ' + (i + 1) + ' of ' + L.length + ' \u00b7 market size about ' + size(r.cap) + ' \u00b7 fund ' + r.t; return; } }
+      var n = us ? L.filter(function (r) { return r[key] > us[key]; }).length : 0;
+      $('cn-say').textContent = 'Best: ' + L[0].name + ' ' + pc(L[0][key]) + ' \u00b7 worst: ' + L[L.length - 1].name + ' ' + pc(L[L.length - 1][key]) + (us ? ' \u00b7 ' + n + ' of ' + (L.length - 1) + ' beat the US (' + pc(us[key]) + ')' : '');
+    }
+    function draw() {
+      var L = list(), box = $('cn-chart'); if (!L.length) { sec.hidden = true; return; }
+      var W = Math.max(280, box.clientWidth), small = W < 560, H = small ? 460 : 540, m = { l: 48, r: 14, t: 14, b: 40 };
+      var lo = Math.min(0, L[L.length - 1][key]), hi = Math.max(0, L[0][key]), pad = (hi - lo || .1) * .07; lo -= pad; hi += pad;
+      var c0 = Math.log10(Math.min.apply(0, L.map(function (r) { return r.cap; })) * .8), c1 = Math.log10(Math.max.apply(0, L.map(function (r) { return r.cap; })) * 1.35);
+      var X = function (v) { return m.l + (Math.log10(v) - c0) / (c1 - c0) * (W - m.l - m.r); }, Y = function (v) { return m.t + (hi - v) / (hi - lo) * (H - m.t - m.b); };
+      var g = el('svg', { viewBox: '0 0 ' + W + ' ' + H, height: H, role: 'img', 'aria-label': 'Each country: market size across, return up' });
+      var st = [.05, .1, .2, .25, .5, 1, 2, 5].filter(function (s) { return (hi - lo) / s <= 8; })[0] || 10;
+      for (var v = Math.ceil(lo / st) * st; v <= hi + 1e-9; v += st) { var z = Math.abs(v) < 1e-9; g.appendChild(el('line', { x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), stroke: z ? '#4a5d86' : '#18223a', 'stroke-width': z ? 1.5 : 1 })); g.appendChild(el('text', { x: m.l - 7, y: Y(v) + 4, 'text-anchor': 'end' }, z ? '0%' : (v > 0 ? '+' : '\u2212') + Math.round(Math.abs(v) * 100) + '%')); }
+      [100, 1000, 10000, 100000].concat(small ? [] : [300, 3000, 30000]).forEach(function (b) { var l = Math.log10(b); if (l < c0 || l > c1) return; g.appendChild(el('line', { x1: X(b), x2: X(b), y1: m.t, y2: H - m.b, stroke: '#121a2d' })); g.appendChild(el('text', { x: X(b), y: H - m.b + 17, 'text-anchor': 'middle' }, b >= 1000 ? '$' + b / 1000 + 'T' : '$' + b + 'B')); });
+      g.appendChild(el('text', { x: (m.l + W - m.r) / 2, y: H - 5, 'text-anchor': 'middle' }, 'Size of the stock market'));
+      var us = L.filter(function (r) { return r.t === 'SPY'; })[0], used = [];
+      if (us) g.appendChild(el('line', { x1: m.l, x2: W - m.r, y1: Y(us[key]), y2: Y(us[key]), stroke: '#8fa3c7', 'stroke-dasharray': '5 5', opacity: .7 }));
+      var P = L.map(function (r) { return { r: r, x: X(r.cap), y: Y(r[key]) }; });
+      P.forEach(function (p) { used.push([p.x - 7, p.y - 7, p.x + 7, p.y + 7]); });
+      P.forEach(function (p) {
+        g.appendChild(el('circle', { cx: p.x, cy: p.y, r: 12, fill: COL[p.r.region] || '#8fa3c7', opacity: .2, 'pointer-events': 'none' }));
+        var d = el('circle', { 'class': 'd' + (p.r.t === sel ? ' sel' : ''), cx: p.x, cy: p.y, r: 6.5, fill: COL[p.r.region] || '#8fa3c7', 'data-t': p.r.t }); d.appendChild(el('title', {}, p.r.name + ' ' + pc(p.r[key]))); g.appendChild(d);
+      });
+      // names: the selected one, the US, the best and worst first; a name with no clear space is left to the list below
+      P.slice().sort(function (a, b) { function w(p) { var i = P.indexOf(p); return p.r.t === sel ? -2 : p.r.t === 'SPY' ? -1 : Math.min(i, P.length - 1 - i); } return w(a) - w(b); }).forEach(function (p) {
+        var w = p.r.name.length * 6.5 + 4, q = [[p.x + 10, p.y + 4, 'start', p.x + 9], [p.x - 10, p.y + 4, 'end', p.x - 9 - w], [p.x, p.y - 11, 'middle', p.x - w / 2], [p.x, p.y + 20, 'middle', p.x - w / 2]];
+        for (var i = 0; i < 4; i++) {
+          var b = [q[i][3], q[i][1] - 10, q[i][3] + w, q[i][1] + 3];
+          if (b[0] < m.l || b[2] > W - 2 || b[1] < 0 || b[3] > H - m.b) continue;
+          if (used.some(function (u) { return b[0] < u[2] && b[2] > u[0] && b[1] < u[3] && b[3] > u[1]; })) continue;
+          used.push(b); g.appendChild(el('text', { x: q[i][0], y: q[i][1], 'text-anchor': q[i][2], 'class': 'nm' + (p.r.t === 'SPY' ? ' us' : '') }, p.r.name)); break;
+        }
+      });
+      box.textContent = ''; box.appendChild(g);
+      var ol = $('cn-rank'); ol.textContent = '';
+      L.forEach(function (r, i) { var li = document.createElement('li'); li.setAttribute('data-t', r.t); if (r.t === sel) li.className = 'sel'; [['span', i + 1], ['div', r.name], ['b', pc(r[key])]].forEach(function (c) { var e = document.createElement(c[0]); e.textContent = c[1]; if (c[0] === 'b') e.className = r[key] >= 0 ? 'up' : 'dn'; li.appendChild(e); }); ol.appendChild(li); });
+      [].forEach.call(document.querySelectorAll('#cn [data-k]'), function (b) { var on = b.getAttribute('data-k') === key; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); });
+      say(L);
+    }
+    $('cn').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-k]'), t = e.target.closest('[data-t]');
+      if (b) key = b.getAttribute('data-k'); else if (t) { t = t.getAttribute('data-t'); sel = sel === t ? null : t; } else return;
+      draw();
+    });
+    var rt, was = 0; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { var w = $('cn-chart').clientWidth; if (w && w !== was) { was = w; draw(); } }, 120); });
+    draw(); was = $('cn-chart').clientWidth;
+  } catch (e) { sec.hidden = true; if (window.console) console.warn('country chart skipped: ' + e); }   // bad data hides this card and nothing else
+})();"""
+
+
+def countries_html(path=None):
+    """The Research tab's "Countries ranked" chart (data/country_moves.json, mtl/countries.py; information only): market size
+    across, 6-month or 1-year return up. '' without the data."""
+    try:
+        with open(path or COUNTRIES_PATH) as f:
+            D = json.load(f)
+        rows = [dict(t=r['t'], name=r['name'], region=r['region'], cap=r['cap'], m6=r.get('m6'), m12=r.get('m12')) for r in D['rows'] if r['cap'] > 0]
+        if len(rows) < 5:
+            return ''
+        day = datetime.strptime(D['asOf'], '%Y-%m-%d').strftime('%b %-d, %Y')
+        js = json.dumps(dict(rows=rows), separators=(',', ':')).replace('</', '<\\/')
+    except Exception as e:   # noqa: BLE001 - information only: a bad file must not stop the page
+        print(f'  country chart skipped: {e}', file=sys.stderr)
+        return ''
+    key = ''.join(f'<span><i style="--c:{c}"></i>{n}</span>' for n, c in (('Americas', '#4da3ff'), ('Europe', '#ffb340'), ('Asia Pacific', '#ff6b81'), ('Middle East and Africa', '#3ddc97')))
+    return (f'<section id="countries"><style>{COUNTRIES_CSS}</style><p class="section-label">Countries ranked <span class="hint">{len(rows)} stock markets by size and return, in dollars. Information only, not a rule.</span></p>\n'
+            '<div class="card" id="cn"><div class="cn-bar"><button type="button" data-k="m6">6 months</button><button type="button" data-k="m12">1 year</button>'
+            f'<div class="cn-key">{key}</div></div><p class="cn-say" id="cn-say" aria-live="polite"></p><div id="cn-chart"></div><ol class="cn-rank" id="cn-rank"></ol>'
+            f'<p class="cn-note">Higher = did better, further right = a bigger market (each step is several times larger). Dashed line = the US. Tap a dot or a name. '
+            f'Prices to {day}: each country is its US-traded fund, so returns are in dollars and include dividends and the currency. Small markets without such a fund are not here. '
+            'Sizes are rounded 2026 figures from <a href="https://en.wikipedia.org/wiki/List_of_countries_by_stock_market_capitalization" target="_blank" rel="noopener">Wikipedia</a>.</p></div>\n'
+            f'<script type="application/json" id="cn-data">{js}</script>\n<script>{COUNTRIES_JS}</script></section>\n')
 
 
 def situations_html(markets=None):
