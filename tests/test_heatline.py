@@ -150,3 +150,37 @@ def test_card_is_shared_by_market_and_research():
     spot, market = page.index('<i id="hl-market" hidden></i>'), page.index('__CHANNELS__')
     assert market < spot < page.index('__DROPODDS__')   # in the Market tab, under "Which way is each one heading?"
     assert 'share(t)' in page and page.count('id="hl-market"') == 1
+
+
+def test_weekly_history_for_the_5_and_10_year_buttons(tmp_path):
+    from datetime import date, timedelta
+    d0, rows = date(2015, 11, 2), []
+    while d0 <= date(2026, 12, 30):
+        if d0.weekday() < 5:
+            rows.append((d0.isoformat(), 5.0, 6.0 + d0.weekday(), 4.0, 5.5))
+        d0 += timedelta(days=1)
+    vol = {r[0]: 2_000_000 for r in rows}
+    w = heatline.weeks(rows, vol, '2026-12-30')
+    assert w[0][0] == '2016-01-01' and w[1] == ['2016-01-08', 5, 10, 4, 5.5, 2000]   # ten years and more, each week's highest high
+    assert w[-1][0] == '2026-12-25'   # never the unfinished week
+    f = str(tmp_path / 'w')
+    assert heatline.save_weekly({'AAA': rows, 'BRK-B': rows[-300:], 'EMPTY': []}, {'AAA': vol}, '2026-12-30', f) == 2
+    assert heatline.save_weekly({'AAA': rows[-300:]}, {}, '2026-12-30', f) == 0   # a short download never replaces a longer file
+    assert json.load(open(os.path.join(f, 'AAA.json'))) == w and heatline.save_weekly({'AAA': rows}, {'AAA': vol}, '2027-01-08', f) == 1
+    root = os.path.join(os.path.dirname(__file__), '..')
+    assert 'docs/weekly ' in open(os.path.join(root, '.github', 'workflows', 'scanner.yml')).read() and os.path.isdir(heatline.WEEKLY)   # git add fails on a missing folder
+    assert 'heatline.save_weekly(wk_' in open(os.path.join(root, 'scripts', 'momentum_scan.py')).read()
+
+
+@pytest.mark.skipif(not shutil.which('node'), reason='needs node')
+def test_weeks_and_days_join_without_a_gap_and_survive_a_split():
+    fn = re.search(r'  function wkOf.*?\n  }\n', rs.HEATLINE_JS, re.S).group(0)
+    r = node(fn + """
+      var w = [['2026-01-02', 1, 1, 1, 40, 5], ['2026-01-09', 1, 1, 1, 44, 5], ['2026-01-16', 1, 1, 1, 48, 5]], d = [['2026-01-07', 1, 1, 1, 10.5, 9], ['2026-01-09', 1, 1, 1, 11, 9], ['2026-01-12', 1, 1, 1, 11.5, 9], ['2026-01-16', 1, 1, 1, 12, 9]];
+      var j = spyJoin(w, d); console.log(JSON.stringify({ d: j[0].map(function (b) { return b[0]; }), c: j[0].map(function (b) { return b[4]; }), z: j[1], none: spyJoin(null, d)[1], apart: spyJoin([['2020-01-03', 1, 1, 1, 40, 5]], d)[1] }));""")
+    assert r['d'] == ['2026-01-02', '2026-01-09', '2026-01-12', '2026-01-16'] and r['c'] == [10, 11, 11.5, 12]   # the 4-for-1 split is taken out
+    assert r['z'] == 2 and r['none'] == 0 and r['apart'] == 0
+
+
+def test_no_range_button_is_ever_dead():
+    assert "b.disabled = r !==" not in rs.HEATLINE_JS and 'so this is all of it' in rs.HEATLINE_JS
