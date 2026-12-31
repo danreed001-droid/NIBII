@@ -216,3 +216,8 @@ def test_any_dates_card_says_daily_or_weekly():
     src = open(os.path.join(os.path.dirname(__file__), '..', 'scripts', 'render_scanner.py')).read()
     assert src.count('id="hs-v"') == 1 and 'spyView(S);' in src and '1Y daily' not in src
     assert src.count('class="hl-vw"') == 5   # 1 month, 1 year, the big view, candles, heat
+
+
+def test_price_scale_is_normal_unless_log_is_picked(scan, ohlc):
+    h = rs.heatline_html(scan, ohlc)
+    assert "sy = 'auto'" in h and "log: sy === 'log'" in h and h.count('data-hsy="auto"') == h.count('data-hsy="log"') == 1
