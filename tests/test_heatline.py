@@ -204,3 +204,9 @@ def test_whole_daily_histories(tmp_path):
     assert heatline.save_daily({'BAD': broken}, {}, DAYS[-1], f) == 1 and json.load(open(os.path.join(f, 'BAD.json')))['d'] == old[9][0]
     wf = open(os.path.join(os.path.dirname(__file__), '..', '.github', 'workflows', 'scanner.yml')).read()
     assert ' docs/daily ' in wf
+
+
+def test_one_ticker_entry_drives_both_cards():
+    src = open(os.path.join(os.path.dirname(__file__), '..', 'scripts', 'render_scanner.py')).read()
+    assert src.count('id="ha-in"') == 1 and 'hs-in' not in src   # one box; the "any dates" card follows it
+    assert 'spyFollow(t);' in src and 'id="hs-change"' in src
