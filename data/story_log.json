@@ -2648,6 +2648,92 @@
     "Fri Jan 1: market closed (New Year's Day)"
    ],
    "by": "script"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "Stocks slip 0.8%; 4th loss in a row",
+   "tape": [
+    {
+     "t": "SPY",
+     "n": "S&P 500",
+     "pct": -0.0085,
+     "close": 723.41
+    },
+    {
+     "t": "QQQ",
+     "n": "Nasdaq-100",
+     "pct": -0.0106
+    },
+    {
+     "t": "RSP",
+     "n": "Equal-weight S&P",
+     "pct": -0.0096
+    }
+   ],
+   "facts": [
+    "SPY is 6.8% under its 1-year high (Tue Oct 6, 2026).",
+    "58 of 503 S&P 500 stocks rose."
+   ],
+   "up": [
+    {
+     "t": "FCX",
+     "n": "Freeport-McMoRan",
+     "pct": 0.1253
+    },
+    {
+     "t": "BG",
+     "n": "Bunge Global",
+     "pct": 0.0373
+    },
+    {
+     "t": "CHRW",
+     "n": "C.H. Robinson",
+     "pct": 0.0331
+    }
+   ],
+   "down": [
+    {
+     "t": "NCLH",
+     "n": "Norwegian Cruise Line Holdings",
+     "pct": -0.0506
+    },
+    {
+     "t": "UAL",
+     "n": "United Airlines Holdings",
+     "pct": -0.0421
+    },
+    {
+     "t": "CARR",
+     "n": "Carrier Global",
+     "pct": -0.0403
+    }
+   ],
+   "headlines": [
+    {
+     "src": "Reuters",
+     "t": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5"
+    },
+    {
+     "src": "WSJ",
+     "t": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5"
+    },
+    {
+     "src": "Kiplinger",
+     "t": "Dow Slides 441 Points in Final Session of 2026: Stock Market Today",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRFZPT2hVcHFkNi1RU0xfUU5EM0Y2aV9XeWV3ZlNSWlVTWFVyNHJlcUNFM2ZBQXRtU0UxdjdNTUpHdmp2XzlFcmdvZ0hCZXlnNWxXM0NtTlF3clBUTFBrQ0hHUF9qZzZ6Q2d3eHVoQmYwQlhROS1XYXM4MUJBV04zUkxsQkZ0bk1zemtiVTFSekZRc3BvTVhSNHllYUl0TU5XemN6bFhOZG14bC1y?oc=5"
+    },
+    {
+     "src": "CNBC",
+     "t": "Our top 10 things to watch in the stock market Thursday",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX3FDZDliNTN1LU9tQk9SendaZDlSN2J3dlBYOGY4NTRoNE81Q2lCQ0RCYmdYWHh6a2Zvcms4TzlabWJmWkY5MWtqeExtNThYVFJVX2x3dVdNY1ZLYTRRZXE2QVhRaEwzTWNYSkZoMUQ5bThyUUZIakQxUHAtWmlINTVkWG1sSzVCeFU4NGlDZnlDWDdSTGxYTmQ5dnJqUmdxRWM3NWZUYlZtdw?oc=5"
+    }
+   ],
+   "coming": [
+    "Fri Jan 1: market closed (New Year's Day)"
+   ],
+   "by": "script"
   }
  ],
  "about": "Today's story on the scanner page (docs/scanner.html), built each weekday evening by scripts/story_build.py from the scanner's prices (docs/ohlc.json), the saved news headlines (data/headlines_log.json) and the exchange and Fed calendars - no AI writing. Oldest first, the last 60 sessions. Information only: never part of the plan."
