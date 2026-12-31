@@ -7148,7 +7148,7 @@ HEATLINE_CSS = '''
 .hl-p { font-size: .72rem; font-weight: 700; border-radius: 999px; padding: 2px 9px; color: #0b0f1a; }
 .hl-big canvas { cursor: pointer; }
 .hl-any { margin-top: 14px; } .hl-any p { margin: 4px 0 8px; font-size: .82rem; color: #c5d1e6; font-variant-numeric: tabular-nums; } .hl-any p b { color: #fff; font-size: 1.1rem; }
-.hl-any #ha-in { width: 170px; text-transform: uppercase; } .hl-any #ha-in::placeholder { text-transform: none; color: #7f90ad; } .hl-any label { display: inline-flex; align-items: center; gap: 6px; color: #9fb0cc; } .hl-any label input { min-height: 0; }
+.hl #ha-in { width: 170px; text-transform: uppercase; } .hl-ctl span { color: #9fb0cc; } #hl { scroll-margin-top: 84px; } #ha-no { margin: 4px 0 8px; font-size: .82rem; } .hl-pick p { margin: 0 !important; } .hl #ha-in::placeholder { text-transform: none; color: #7f90ad; } .hl-any label { display: inline-flex; align-items: center; gap: 6px; color: #9fb0cc; } .hl-any label input { min-height: 0; }
 .hl-any canvas { height: 400px; touch-action: pan-y; } .hl-any #ha-b { height: 320px; } .hl-any #hs-c { height: 460px; } .hl-pick { display: flex; align-items: center; justify-content: space-between; gap: 12px; } .hl-pick b { font-size: 1.15rem; color: #fff; } .hl-any .hl-key b { font-size: inherit; } #hs-no, #ha-no { color: #ffb38a; } #hs-no:empty, #ha-no:empty { display: none; } .hl-any .hl-h { margin-top: 8px; } .hl-any #ha-w .hl-ctl { margin: 10px 0 0; }
 .hl-full { width: 96vw; max-width: 1500px; height: 92vh; max-height: none; border: 1px solid #2a3a5e; border-radius: 14px; padding: 14px 16px; background: #0b0f1a; color: #eef3fb; }
 .hl-full[open] { display: flex; flex-direction: column; gap: 6px; } .hl-full::backdrop { background: rgba(0,0,0,.7); }
@@ -7158,7 +7158,7 @@ HEATLINE_CSS = '''
 .hl-ctl button[aria-pressed="true"] { background: #2b62c9; border-color: #2b62c9; color: #fff; }
 .hl details { margin-top: 12px; font-size: .82rem; line-height: 1.5; color: #c5d1e6; } .hl summary { cursor: pointer; font-weight: 600; color: #7fb6ff; padding: 4px 0; }
 .hl details ul { margin: 4px 0 0 18px; padding: 0; } .hl details li { margin: 3px 0; }
-@media (max-width: 700px) { .hl-full { width: 100vw; max-width: 100vw; height: 100vh; height: 100dvh; margin: 0; border: 0; border-radius: 0; padding: 10px 10px 14px; } .hl { padding: 14px 12px; } .hl-any canvas { height: 300px; } .hl-any #ha-b { height: 250px; } .hl-any #ha-in { width: 136px; font-size: 16px; } .hl-big { grid-template-columns: 1fr; } .hl-big canvas { height: 150px; }
+@media (max-width: 700px) { .hl-full { width: 100vw; max-width: 100vw; height: 100vh; height: 100dvh; margin: 0; border: 0; border-radius: 0; padding: 10px 10px 14px; } .hl { padding: 14px 12px; } .hl-any canvas { height: 300px; } .hl-any #ha-b { height: 250px; } .hl #ha-in { width: 136px; font-size: 16px; } .hl-big { grid-template-columns: 1fr; } .hl-big canvas { height: 150px; }
   .hl-r { grid-template-columns: 1fr 1fr; gap: 2px 8px; padding: 5px 4px; } .hl-g { grid-template-columns: 1fr 1fr; gap: 2px 8px; padding: 10px 4px 0; } .hl-g span { order: 1; } .hl-g i { order: 3; } .hl-g i:last-child { order: 2; } .hl-n { order: 1; } .hl-v { order: 2; } .hl-r canvas { order: 3; } .hl-n small { display: inline; margin-left: 5px; } }
 '''
 
@@ -7202,12 +7202,19 @@ __MATH__
     var C = JSON.parse(clk.textContent); D = JSON.parse(src.textContent); DT = C.dates; BP = C.trend.r; end = DT.length - 1; X0 = D.from ? DT.indexOf(D.from) : 0;
     var i = $('hl-date'); i.min = DT[300]; i.max = i.value = DT[end];
   }
+  var OT = {};   // tickers outside the list: their moves and candles, made from docs/ohlc.json when picked
+  function other(k) {
+    if (D.x[k] || D.bars[k] || BP[k] || !PK || !PK.t[k]) return null; if (OT[k]) return OT[k];
+    var by = {}, x = [], bars, p = null; PK.t[k].forEach(function (b, i) { if (b && b[3]) by[PK.dates[i]] = b; });
+    bars = DT.slice(X0).map(function (d) { var b = by[d]; if (!b) { x.push(null); return null; } x.push(p ? (b[3] / p - 1) * 1e4 : 0); p = b[3]; return b[0] ? [b[0], b[1], b[2], b[3]].concat(b[4] ? [Math.max(1, b[4] / 1000)] : []) : null; });
+    return (OT[k] = { x: x, bars: bars });
+  }
   function ser(k, r) {   // one market's line for a range, ending on the picked date (kept until the date changes)
     var id = k + r; if (id in cache) return cache[id];
-    var R = RG[r], own = D.x[k], o = own ? X0 : 0, px = hlPrices(own || BP[k], Math.max(0, end - o - R.n - 126), end - o);
-    var S = end - o < R.n - 1 ? null : hlHeat(px, R.n, R.sub, R.mult), b = D.bars[k], a = end - R.n + 1 - X0;
+    var R = RG[r], ot = other(k), own = ot ? ot.x : D.x[k], o = own ? X0 : 0, px = hlPrices(own || BP[k], Math.max(0, end - o - R.n - 126), end - o);
+    var S = end - o < R.n - 1 ? null : hlHeat(px, R.n, R.sub, R.mult), bk = ot ? ot.bars : D.bars[k], b = bk, a = end - R.n + 1 - X0;
     if (S) S.dt = DT.slice(end - R.n + 1, end + 1);
-    if (S && b && a >= 0) { b = b.slice(a, a + R.n); var q = R.n - 1; while (q > 0 && !b[q]) q--; if (q > R.n - 6 && b.filter(Boolean).length > R.n * .75) { S.c = b; S.last = b[q][3] * S.v[S.v.length - 1] / S.v[q * R.sub]; S.rv = relVol(D.bars[k].slice(0, a + R.n), R.n); } }   // the days' open, high, low, close and the price scale
+    if (S && b && a >= 0) { b = b.slice(a, a + R.n); var q = R.n - 1; while (q > 0 && !b[q]) q--; if (q > R.n - 6 && b.filter(Boolean).length > R.n * .75) { S.c = b; S.last = b[q][3] * S.v[S.v.length - 1] / S.v[q * R.sub]; S.rv = relVol(bk.slice(0, a + R.n), R.n); } }   // the days' open, high, low, close and the price scale
     return (cache[id] = S);
   }
   function pct(x) { return (x >= 0 ? '+' : '−') + Math.abs(x).toFixed(1) + '%'; }
@@ -7374,7 +7381,7 @@ __MATH__
     $('hl-fo').textContent = !S.c ? 'candles need saved highs and lows, which go back about a year: line only here' : geo.f.k === 'line' ? '' : ohlc(S, i) + (geo.f.k === 'weekly' ? ' · weekly candles, daily numbers' : '');
   }
   function seg() { [].forEach.call(document.querySelectorAll('[data-hlr]'), function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-hlr') === rng); }); [].forEach.call(document.querySelectorAll('[data-hlm]'), function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-hlm') === mode); }); }
-  function pick(k) { cur = k; hov = null; [].forEach.call(box.querySelectorAll('.hl-r'), function (o) { var on = o.getAttribute('data-k') === k; o.classList.toggle('on', on); o.setAttribute('aria-pressed', on); }); title(); }
+  function pick(k) { cur = k; hov = null; [].forEach.call(box.querySelectorAll('.hl-r'), function (o) { var on = o.getAttribute('data-k') === k; o.classList.toggle('on', on); o.setAttribute('aria-pressed', on); }); title(); if (k !== AT) anyGo(k); }   // a row, an arrow and the ticker box all pick for every chart
   function open(r) { stop(); if (r) rng = r; if (!dlg.hasAttribute('open')) { if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', ''); } seg(); big(1); full(1); }
   function next(d) { var L = []; D.groups.forEach(function (g) { order(g).forEach(function (x) { L.push(x[0]); }); }); stop(); pick(L[(L.indexOf(cur) + d + L.length) % L.length]); big(1); full(1); }
   function rows(frac) { [].forEach.call(box.querySelectorAll('.hl-r canvas'), function (c) { var F = fit(c); if (F) { F[0].fillStyle = BG; F[0].fillRect(0, 0, F[1], F[2]); chart(F[0], 0, 0, F[1], F[2], ser(c.getAttribute('data-k'), c.getAttribute('data-r')), c.getAttribute('data-r'), frac, { small: 1 }); } }); }
@@ -7390,7 +7397,7 @@ __MATH__
     }).join('');
     [].forEach.call(box.querySelectorAll('.hl-r'), function (b) { b.onclick = function () { pick(b.getAttribute('data-k')); open(); }; });
   }
-  function title() { $('hl-title').innerHTML = esc(cur) + '<small>' + esc(name(cur)) + ' · tap any chart for the big view</small>'; $('hl-fn').innerHTML = esc(cur) + ' <small>' + esc(name(cur)) + '</small>'; }
+  function title() { var nm = name(cur) || (PK && PK.n && PK.n[cur]) || ''; $('hl-title').innerHTML = esc(cur) + '<small>' + esc(nm) + (nm ? ' · ' : '') + 'tap any chart for the big view</small>'; $('hl-fn').innerHTML = esc(cur) + ' <small>' + esc(nm) + '</small>'; }
   function draw() { big(1); rows(1); full(1); }
   function stop() { if (timer) clearInterval(timer); timer = null; $('hl-play').textContent = $('hl-fplay').textContent = 'Play'; }
   function play() {
@@ -7460,12 +7467,12 @@ __MATH__
     var v = AS.vol && AS.vol[Math.floor(i / AS.sub)]; $('ha-t').innerHTML = '<b>' + esc(AT) + '</b> ' + esc(anyBars(AT)[2]); $('ha-o').textContent = said(AS, ar, i) + ' · ' + ohlc(AS, i) + (v ? ' · volume ' + (v / 1e6).toFixed(1) + 'M' : '');
   }
   function anyStop() { if (atimer) clearInterval(atimer); atimer = null; $('ha-play').textContent = 'Play'; }
-  function anyGo(k) {   // the one ticker entry: these two charts and the "any dates" card below both follow it
+  function anyGo(k) {   // the one ticker entry: the big chart on top, the two charts under the list and the "any dates" card all follow it
     var t = typeof k === 'string' ? k : want(); if (!t) return; $('ha-no').textContent = '';
     function go() {
       if (!anyBars(t)) { if (AT) anyDraw(1); $('ha-no').textContent = t + ' is not in the saved prices (S&P 500, Nasdaq-100, the sector funds, SPY, QQQ, RSP, GLD, TLT, IEF, UUP, DBC, BIL, DBMF).'; return; }
       AT = t; ah = null; anyStop(); $('ha-in').value = SF[t] ? '' : t; [].forEach.call(document.querySelectorAll('[data-hsk]'), function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-hsk') === t); });
-      anySet(); anyDraw(1); spyFollow(t);
+      if (cur !== t) { stop(); pick(t); big(1); full(1); } anySet(); anyDraw(1); spyFollow(t);
     }
     if (D.bars[t]) go(); else anyLoad(function () { spyNames(); go(); });
   }
@@ -7479,6 +7486,7 @@ __MATH__
   }
   function anyStart() {
     $('ha-go').onclick = function () { anyGo(); }; $('ha-in').onfocus = function () { spyPrices().catch(function () {}); }; [].forEach.call(document.querySelectorAll('[data-hsk]'), function (b) { b.onclick = function () { anyGo(b.getAttribute('data-hsk')); }; }); anyGo('SPY');
+    [].forEach.call(document.querySelectorAll('.hl-chg'), function (b) { b.onclick = function () { box.scrollIntoView({ block: 'start' }); $('ha-in').focus({ preventScroll: true }); $('ha-in').select(); }; });
     $('ha-in').onkeydown = function (e) { if (e.key === 'Enter') anyGo(); }; $('ha-in').onchange = function () { var t = want(); if (t && t !== AT && (PK || D.bars[t]) && anyBars(t)) anyGo(); };
     [].forEach.call(document.querySelectorAll('[data-har]'), function (b) { b.onclick = function () { ar = b.getAttribute('data-har'); ah = null; anyStop(); [].forEach.call(document.querySelectorAll('[data-har]'), function (q) { q.setAttribute('aria-pressed', q === b); }); if (AT) { anySet(); anyDraw(1); } }; });
     $('ha-wk').onchange = function () { aw = this.checked; anyDraw(1); };
@@ -7564,7 +7572,7 @@ __MATH__
       if (!d) return d; return fetch('daily/' + encodeURIComponent(k) + '.json', { cache: 'no-cache' }).then(function (x) { return x.ok ? x.json() : null; }).then(function (h) { return spyLong(h, d); }).catch(function () { return null; }).then(function (all) { if (all) return all; return fetch('weekly/' + encodeURIComponent(k) + '.json', { cache: 'no-cache' }).then(function (x) { return x.ok ? x.json() : null; }).then(function (w) { var j = spyJoin(w, d); j[0].z = j[1]; return j[0]; }).catch(function () { return d; }); }); });
   }
   var spyOn = false, spyNext = null;   // the picked ticker waits here until this card is on screen
-  function spyFollow(k) { if (k === sk && (SH || !spyOn)) { spyNext = null; return; } if (spyOn && $('hs-c').clientWidth) spyLoad(k); else spyNext = k; }
+  function spyFollow(k) { if (k === sk && (SH || !spyOn)) { spyNext = null; return; } var b = $('hs-c').getBoundingClientRect(); if (spyOn && b.width && b.top < window.innerHeight + 320 && b.bottom > -320) spyLoad(k); else spyNext = k; }
   function spyLoad(k) {   // one ticker's history: read once, then kept
     var was = sk; sk = k; sh = null; spyStop(); $('hs-no').textContent = '';
     function show() {
@@ -7583,8 +7591,7 @@ __MATH__
   }
   function spyStart() {
     spyOn = true; var k0 = spyNext || AT || 'SPY'; spyNext = null; spyLoad(k0);
-    $('hs-change').onclick = function () { $('hl-any').scrollIntoView({ block: 'start' }); $('ha-in').focus({ preventScroll: true }); $('ha-in').select(); };
-    [].forEach.call(document.querySelectorAll('[data-hsr]'), function (b) { b.onclick = function () { if (!SH) return; sr = b.getAttribute('data-hsr'); sh = null; $('hs-no').textContent = ''; spyStop(); spySeg(); spyDraw(1); spyDates(); spyNote(); }; });
+        [].forEach.call(document.querySelectorAll('[data-hsr]'), function (b) { b.onclick = function () { if (!SH) return; sr = b.getAttribute('data-hsr'); sh = null; $('hs-no').textContent = ''; spyStop(); spySeg(); spyDraw(1); spyDates(); spyNote(); }; });
     $('hs-from').onchange = $('hs-to').onchange = spyRange;
     [].forEach.call(document.querySelectorAll('[data-hsm]'), function (b) { b.onclick = function () { sm = b.getAttribute('data-hsm'); sh = null; spyStop(); spySeg(); spyDraw(1); }; });
     $('hs-play').onclick = function () { if (!SH) return; if (stimer) { spyStop(); spyDraw(1); return; } var f = 0; sh = null; this.textContent = 'Stop'; stimer = setInterval(function () { f = Math.min(1, f + 1 / 120); if (!$('hs-c').clientWidth) { spyStop(); return; } spyDraw(f); if (f >= 1) spyStop(); }, 70); };
@@ -7633,7 +7640,10 @@ def heatline_html(scan, path=None):
         js = json.dumps(d, separators=(',', ':')).replace('</', '<\\/')
         return (f'<section id="heatline"><style>{HEATLINE_CSS}</style><p class="section-label">Where price has been staying '
                 '<span class="hint">the line heats up the longer price stays at a level, 1 month and 1 year. Information only, not a rule.</span></p>\n'
-                '<div class="card hl" id="hl"><div class="hl-ctl"><button type="button" class="go" id="hl-play">Play</button>'
+                '<div class="card hl" id="hl"><div class="hl-ctl" id="hl-pickrow"><button type="button" data-hsk="SPY">SPY</button><button type="button" data-hsk="QQQ">QQQ</button>'
+                '<input type="text" id="ha-in" list="ha-list" placeholder="Type a ticker" aria-label="Ticker" autocomplete="off" autocapitalize="characters" spellcheck="false"><datalist id="ha-list"></datalist>'
+                '<button type="button" class="go" id="ha-go">Show</button><span>One pick changes every chart below</span></div><p id="ha-no" role="status"></p>'
+                '<div class="hl-ctl"><button type="button" class="go" id="hl-play">Play</button>'
                 '<button type="button" id="hl-gif">Save GIF</button><button type="button" id="hl-gifall">Save GIF, all</button>'
                 '<input type="date" id="hl-date" aria-label="Show it as of this date"><button type="button" id="hl-last">Latest</button></div>'
                 '<p class="hl-key"><span>New price</span><i></i><span>Settled (6 days or more in 1 month, 45 in 1 year)</span><span>·</span><span><b>Thick</b> = heavy volume, <b>thin</b> = light volume</span></p>'
@@ -7659,18 +7669,16 @@ def heatline_html(scan, path=None):
                 '<li><b>Prices:</b> the heat uses daily closes, straight lines between them. Funds have their dividends counted in, so their older prices sit a little lower than they traded; stocks do not. Funds go back to 2000 where they existed, QQQ and the stocks about a year.</li>'
                 '<li><b>Updates:</b> by itself with each nightly scan. Settled does not say which way price goes next; that is not tested.</li>'
                 '</ul></details></div>\n'
-                '<div class="card hl hl-any" id="hl-any"><div class="hl-t">Any ticker</div><p>Pick once: these charts and “Fire and ice for any dates” in Research both follow it.</p><div class="hl-ctl"><button type="button" data-hsk="SPY">SPY</button><button type="button" data-hsk="QQQ">QQQ</button>'
-                '<input type="text" id="ha-in" list="ha-list" placeholder="Type a ticker" aria-label="Ticker" autocomplete="off" autocapitalize="characters" spellcheck="false"><datalist id="ha-list"></datalist>'
-                '<button type="button" class="go" id="ha-go">Show</button></div><div class="hl-ctl"><button type="button" data-har="m" aria-pressed="false">1M</button><button type="button" data-har="q" aria-pressed="false">3M</button>'
+                '<div class="card hl hl-any" id="hl-any"><div class="hl-ctl hl-pick"><p id="ha-t"></p><button type="button" class="hl-chg">Change ticker</button></div><div class="hl-ctl"><button type="button" data-har="m" aria-pressed="false">1M</button><button type="button" data-har="q" aria-pressed="false">3M</button>'
                 '<button type="button" data-har="h" aria-pressed="true">6M</button><button type="button" data-har="y" aria-pressed="false">1Y</button>'
                 '<label><input type="checkbox" id="ha-wk" checked> Weekly candles (blue up, yellow down)</label></div>'
-                '<p id="ha-no" role="status"></p><p id="ha-t"></p>'
+                ''
                 '<div id="ha-w" hidden><p class="o" id="ha-o"></p><div class="hl-h"><b>Candles and volume</b><span>green up, red down</span></div><canvas id="ha-a" role="img" aria-label="Daily and weekly candles with volume"></canvas>'
                 '<div class="hl-h"><b>Heat</b><span>blue = new price, yellow = settled</span></div><canvas id="ha-b" role="img" aria-label="The same days, coloured by time spent at the price"></canvas>'
                 '<div class="hl-ctl"><button type="button" class="go" id="ha-play">Play</button><button type="button" id="ha-gif">Save GIF</button></div></div></div>\n'
                 f'<script type="application/json" id="hl-data">{js}</script>\n<script>{HEATLINE_JS.replace("__MATH__", HEATLINE_MATH, 1)}</script></section>\n'
                 '<section id="spyall"><p class="section-label">Fire and ice for any dates <span class="hint">SPY since 1993, and QQQ and any saved stock since then or since it was listed. Information only.</span></p>'
-                '<div class="card hl hl-any"><div class="hl-ctl hl-pick"><b id="hs-k">SPY</b><button type="button" id="hs-change">Change ticker</button></div>'
+                '<div class="card hl hl-any"><div class="hl-ctl hl-pick"><b id="hs-k">SPY</b><button type="button" class="hl-chg">Change ticker</button></div>'
                 '<div class="hl-ctl"><button type="button" data-hsr="sa">All</button><button type="button" data-hsr="s20">20Y</button><button type="button" data-hsr="s10">10Y</button>'
                 '<button type="button" data-hsr="s5">5Y</button><button type="button" data-hsr="s1">1Y daily</button><button type="button" data-hsm="l">Line</button><button type="button" data-hsm="c">Candles</button>'
                 '<button type="button" class="go" id="hs-play">Play</button></div>'

@@ -209,4 +209,4 @@ def test_whole_daily_histories(tmp_path):
 def test_one_ticker_entry_drives_both_cards():
     src = open(os.path.join(os.path.dirname(__file__), '..', 'scripts', 'render_scanner.py')).read()
     assert src.count('id="ha-in"') == 1 and 'hs-in' not in src   # one box; the "any dates" card follows it
-    assert 'spyFollow(t);' in src and 'id="hs-change"' in src
+    assert 'spyFollow(t);' in src and src.count('class="hl-chg"') == 2 and 'if (k !== AT) anyGo(k);' in src and src.index('id="ha-in"') < src.index('id="hl-rows"')
