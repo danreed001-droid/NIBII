@@ -37,10 +37,48 @@ PAGE = r'''<!doctype html>
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
     window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
   }
+  // A price file with a limit on standing still: 20 seconds with nothing arriving ends the try, and it tries once more.
+  // A slow download that keeps moving is left alone.
+  function steady(u, o) {
+    function go() {
+      return new Promise(function (ok, no) {
+        var ac = window.AbortController ? new AbortController() : null, t, q = {}; for (var k in o || {}) q[k] = o[k]; if (ac) q.signal = ac.signal;
+        function tick() { clearTimeout(t); t = setTimeout(function () { no(new Error('stalled')); if (ac) ac.abort(); }, 20000); }
+        tick();
+        fetch(u, q).then(function (r) {
+          if (!r.ok || !r.body || !r.body.getReader) { if (!r.ok) { clearTimeout(t); ok(r); return; } return r.blob().then(function (b) { clearTimeout(t); ok(new Response(b)); }); }
+          var rd = r.body.getReader(), parts = [];
+          return (function more() { tick(); return rd.read().then(function (x) { if (x.done) { clearTimeout(t); ok(new Response(new Blob(parts))); return; } parts.push(x.value); return more(); }); })();
+        }).catch(function (e) { clearTimeout(t); no(e); });
+      });
+    }
+    return go().catch(go);
+  }
+  // the service worker says when this is the saved page and when the newest one has arrived
+  if ('serviceWorker' in navigator) (function () {
+    var touched = false, mine = null; ['pointerdown', 'keydown'].forEach(function (k) { window.addEventListener(k, function (e) { if (!e.target.closest || !e.target.closest('#pg-note')) touched = true; }, true); });
+    function made(t) { var m = /"generatedAt":\s*"([^"]+)"/.exec(t); return m ? Date.parse(m[1]) : 0; }
+    function note(h, bt) {
+      var n = document.getElementById('pg-note'); if (!h) { if (n) n.remove(); return; }
+      if (!n) { n = document.createElement('div'); n.id = 'pg-note'; n.setAttribute('role', 'status'); n.style.cssText = 'padding:10px 14px;background:#1f2023;color:#fff;border-bottom:1px solid #2c2c2a;font:500 14px/1.45 system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center'; document.body.insertBefore(n, document.body.firstChild); }
+      n.textContent = h; if (bt) { var b = document.createElement('button'); b.type = 'button'; b.textContent = bt; b.style.cssText = 'min-height:36px;padding:6px 14px;border-radius:8px;border:1px solid #3987e5;background:#2b62c9;color:#fff;font:inherit'; b.onclick = function () { location.reload(); }; n.appendChild(b); }
+    }
+    navigator.serviceWorker.addEventListener('message', function (e) {
+      var w = e.data && e.data.page; if (!w) return;
+      if (w === 'saved') note('Slow connection. This is the page saved on this device; the newest one is still loading.');
+      else if (w === 'failed') note('Couldn\u2019t reach the newest page. This is the one saved on this device.', 'Try again');
+      else if (w === 'fresh') caches.match(location.pathname).then(function (r) { return r ? r.text() : ''; }).then(function (t) {
+        mine = mine || made(document.documentElement.innerHTML);
+        if (!(made(t) > mine)) return note('');
+        if (!touched && window.scrollY < 200) location.reload(); else note('A newer page is ready.', 'Show it');
+      }).catch(function () { note(''); });
+    });
+    navigator.serviceWorker.startMessages();
+  })();
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 :root {
   --bg: #0d0d0d; --surface: #17181a; --surface-2: #1f2023; --ink: #ffffff; --ink-2: #c3c2b7;
@@ -1729,7 +1767,7 @@ __ISSUES__
   // view (and every 15 minutes while open), look for a newer build of the page and reload to it
   function checkNewer() {
     if (!window.fetch || location.protocol === 'file:') return;
-    fetch(location.pathname, { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) {
+    fetch(location.pathname, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) {
       var m = /"generatedAt":\s*"([^"]+)"/.exec(t);
       if (m && Date.parse(m[1]) > Date.parse(D.generatedAt)) location.reload();
     }).catch(function () {});
@@ -2706,7 +2744,7 @@ __ISSUES__
       waiters.push(cb);
       if (loading) return;
       loading = true; sub.textContent = 'Loading prices…';
-      fetch('ohlc.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) {
+      steady('ohlc.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) {
         PK = j; loading = false;
         $('pk-list').innerHTML = Object.keys(j.t).map(function (t) { return '<option value="' + esc(t) + '">' + esc((j.n && j.n[t]) || '') + '</option>'; }).join('');
         sub.textContent = Object.keys(j.t).length + ' tickers, daily bars through ' + fmtDate(j.dates[j.dates.length - 1], { month: 'short', day: 'numeric', year: 'numeric' }) + '.';
@@ -7450,7 +7488,7 @@ __MATH__
   function anyLoad(cb) {
     if (PK) return cb();
     $('ha-no').textContent = 'Loading prices…';
-    fetch('ohlc.json', { cache: 'no-cache' }).then(function (x) { if (!x.ok) throw new Error(x.status); return x.json(); }).then(function (j) { if (!j || !j.t || !j.dates) throw new Error('bad file'); PK = j; }).then(cb, function () {   // no price file: the card's own names still work, and the next try loads again
+    steady('ohlc.json', { cache: 'no-cache' }).then(function (x) { if (!x.ok) throw new Error(x.status); return x.json(); }).then(function (j) { if (!j || !j.t || !j.dates) throw new Error('bad file'); PK = j; }).then(cb, function () {   // no price file: the card's own names still work, and the next try loads again
       if (D.bars[want()]) { PK = { dates: [], t: {} }; try { cb(); } finally { PK = null; } } else $('ha-no').textContent = 'The prices could not be loaded. Try again, or pick a name from the list above.'; });
   }
   function anyBars(t) { if (PK && PK.t[t]) return [PK.dates, PK.t[t], (PK.n && PK.n[t]) || name(t) || '']; if (D.bars[t]) return [DT.slice(X0), D.bars[t], name(t) || '']; return null; }
@@ -7569,15 +7607,15 @@ __MATH__
   function spyNames() { if (PK && !$('ha-list').children.length) $('ha-list').innerHTML = Object.keys(PK.t).map(function (k) { return '<option value="' + esc(k) + '">' + esc((PK.n && PK.n[k]) || '') + '</option>'; }).join(''); }
   function spyPrices() {   // docs/ohlc.json, shared with the box above
     if (PK) { spyNames(); return Promise.resolve(PK); }
-    return fetch('ohlc.json', { cache: 'no-cache' }).then(function (x) { if (!x.ok) throw new Error(x.status); return x.json(); }).then(function (j) { if (!j || !j.t || !j.dates) throw new Error('bad file'); PK = j; spyNames(); return j; });
+    return steady('ohlc.json', { cache: 'no-cache' }).then(function (x) { if (!x.ok) throw new Error(x.status); return x.json(); }).then(function (j) { if (!j || !j.t || !j.dates) throw new Error('bad file'); PK = j; spyNames(); return j; });
   }
   function spyRows(k) {   // a promise of [[date, open, high, low, close, thousands of shares], ...], or of null for an unknown ticker
     if (!D) load();
-    if (SF[k]) return fetch(SF[k], { cache: 'no-cache' }).then(function (x) { if (!x.ok) throw new Error(x.status); return x.json(); }).then(function (j) {
+    if (SF[k]) return steady(SF[k], { cache: 'no-cache' }).then(function (x) { if (!x.ok) throw new Error(x.status); return x.json(); }).then(function (j) {
       var z = j[j.length - 1][0]; (D.bars[k] || []).forEach(function (b, i) { if (b && b[4] && DT[X0 + i] > z) j.push([DT[X0 + i]].concat(b)); }); return j; });
     function rows(dt, bs, per) { var o = []; bs.forEach(function (b, i) { if (b && b[0] && b[3]) o.push([dt[i], b[0], b[1], b[2], b[3], b[4] ? Math.max(1, b[4] / per) : 0]); }); return o; }
     return (D.bars[k] ? Promise.resolve(rows(DT.slice(X0), D.bars[k], 1)) : spyPrices().then(function (P) { return P.t[k] ? rows(P.dates, P.t[k], 1000) : null; })).then(function (d) {
-      if (!d) return d; return fetch('daily/' + encodeURIComponent(k) + '.json', { cache: 'no-cache' }).then(function (x) { return x.ok ? x.json() : null; }).then(function (h) { return spyLong(h, d); }).catch(function () { return null; }).then(function (all) { if (all) return all; return fetch('weekly/' + encodeURIComponent(k) + '.json', { cache: 'no-cache' }).then(function (x) { return x.ok ? x.json() : null; }).then(function (w) { var j = spyJoin(w, d); j[0].z = j[1]; return j[0]; }).catch(function () { return d; }); }); });
+      if (!d) return d; return steady('daily/' + encodeURIComponent(k) + '.json', { cache: 'no-cache' }).then(function (x) { return x.ok ? x.json() : null; }).then(function (h) { return spyLong(h, d); }).catch(function () { return null; }).then(function (all) { if (all) return all; return steady('weekly/' + encodeURIComponent(k) + '.json', { cache: 'no-cache' }).then(function (x) { return x.ok ? x.json() : null; }).then(function (w) { var j = spyJoin(w, d); j[0].z = j[1]; return j[0]; }).catch(function () { return d; }); }); });
   }
   var spyOn = false, spyNext = null;   // the picked ticker waits here until this card is on screen
   function spyFollow(k) { if (k === sk && (SH || !spyOn)) { spyNext = null; return; } var b = $('hs-c').getBoundingClientRect(); if (spyOn && b.width && b.top < window.innerHeight + 320 && b.bottom > -320) spyLoad(k); else spyNext = k; }
@@ -7595,7 +7633,7 @@ __MATH__
       if (!j || j.length < 15) { if (sk === k) { spyLoad(SL[was] ? was : 'SPY'); $('hs-no').textContent = k + (j ? ' has too few saved prices yet.' : ' is not in the saved prices (S&P 500 and Nasdaq-100 stocks, and the funds on this page).'); } return; }
       var z = j.z || 0, cut = function (b) { return b.slice(1); }, wv = z && relVol(j.slice(0, z).map(cut), z), rv = relVol(j.slice(z).map(cut), j.length - z), one = function () { return 1; };   // weeks against the 50 weeks before, days against the 50 days before
       SL[k] = { h: j, v: (z ? wv || j.slice(0, z).map(one) : []).concat(rv || j.slice(z).map(one)), nv: !rv, z: z, full: j.full, s: {} }; if (sk === k) show();
-    }).catch(function (e) { if (sk === k) $('hs-t').textContent = k + '’s history could not be loaded. Reload the page to try again.'; if (window.console) console.warn(k + ' history skipped: ' + e); });
+    }).catch(function (e) { if (sk === k) { $('hs-t').innerHTML = esc(k) + '’s history could not be loaded. <button type="button" id="hs-again">Try again</button>'; $('hs-again').onclick = function () { spyLoad(k); }; } if (window.console) console.warn(k + ' history skipped: ' + e); });
   }
   function spyStart() {
     spyOn = true; var k0 = spyNext || AT || 'SPY'; spyNext = null; spyLoad(k0);

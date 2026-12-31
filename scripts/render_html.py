@@ -1466,8 +1466,9 @@ GROWTH_JS = """
   gr.querySelectorAll('.gr-view').forEach(function (v) { views[v.getAttribute('data-view')] = v; original[v.getAttribute('data-view')] = v.innerHTML; });
   function load() {
     if (H) return Promise.resolve(H);
-    if (!loading) loading = fetch(C.src + '?v=' + (C.v || '')).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    if (!loading) loading = (window.steady || fetch)(C.src + '?v=' + (C.v || '')).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (j) { H = j; if (j.days && j.days.length) { input.min = j.days[31] || j.days[0]; } return j; });
+    loading.catch(function () { loading = null; });   // the next try loads again
     return loading;
   }
   function iso(d) { return d.toISOString().slice(0, 10); }

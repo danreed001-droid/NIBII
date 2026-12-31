@@ -648,3 +648,14 @@ def test_another_plan_picked_never_hides_the_default_plans_trade():
     # Dec 28, 2026: with "Boost 100%" picked on the device, the Today box left out the default plan's move to TLT
     page = render_scanner.render(SCAN)
     assert 'The default plan (Boost + rotation) trades at the close' in page and 'id="use-default"' in page
+
+
+def test_page_never_waits_for_good():
+    """A stalled download (a weak phone signal) must not leave the page or its charts stuck."""
+    import render_scanner
+    docs = os.path.join(os.path.dirname(__file__), '..', 'docs')
+    P = render_scanner.PAGE
+    assert 'rel="stylesheet" media="print" onload=' in P                      # the fonts never hold the page up
+    assert "fetch('ohlc.json'" not in P.replace("steady('ohlc.json'", '')     # price files have a time limit
+    sw = open(os.path.join(docs, 'sw.js'), encoding='utf-8').read()
+    assert 'Promise.race' in sw and 'SLOW = 4000' in sw and 'my_calls' not in sw
