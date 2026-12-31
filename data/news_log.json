@@ -8357,5 +8357,125 @@
       "time": "Pre-market",
       "vsExp": "n/a (surprise)"
     }
+  },
+  {
+    "id": "2026-12-30-5-stocks-fall-fed-minutes-2027-hikes",
+    "data": {
+      "addedAt": "2026-12-30",
+      "category": "Market",
+      "date": "2026-12-30",
+      "day": "Wed",
+      "direction": "Bearish",
+      "event": "US stocks closed lower for a third straight session as minutes from the Fed's December 8-9 meeting, released at 2:00 PM ET, bolstered the case for two to three more rate hikes in 2027. Selling accelerated into the afternoon, with nearly 90% of S&P 500 stocks and all 11 sector funds down; the S&P 500 fell back below its 50-day moving average (~7,393) and turned negative for December, on track for its fourth consecutive losing month and longest monthly skid since September 2011.",
+      "impact": "High",
+      "numbers": "S&P 500 close 7,331.44 (-62.23, -0.84%); Dow 49,962.51 (-493.43, -0.98%); Nasdaq Composite 24,729.82 (-206.51, -0.83%); Russell 2000 ~2,645 (-41.16, -1.53%); VIX ~16.8 (from 15.56, highest close since Dec 22); Dollar Index +0.2% to 107.00 (highest since Feb 2025); 10-Yr Treasury yield n/a exact print (reported higher on the day, holding above 5%)",
+      "order": 5,
+      "reaction": "Broad-based selloff into the close; small-caps and tech underperformed, bond yields and dollar firmer",
+      "region": "US",
+      "source": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+      "tickers": "SPY, QQQ, DIA, IWM, TLT, DXY",
+      "time": "Market hours",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-30-6-chicago-pmi-falls-to-53-9",
+    "data": {
+      "addedAt": "2026-12-30",
+      "category": "Macro",
+      "date": "2026-12-30",
+      "day": "Wed",
+      "direction": "Bearish",
+      "event": "The MNI Chicago Business Barometer (Chicago PMI) fell to 53.9 in December, down from a four-year high of 57.4 in November and below the roughly 56 economists had expected, pointing to a cooling in Chicago-area business activity. It was the lone economic data release of the session, landing ahead of the afternoon's Fed minutes.",
+      "impact": "Medium",
+      "numbers": "Chicago PMI 53.9 (Nov: 57.4; est. ~56)",
+      "order": 6,
+      "reaction": "Modest negative contribution to an already cautious tape ahead of the Fed minutes",
+      "region": "US",
+      "source": "https://investrade.com/market-review-december-30-2026/",
+      "tickers": "SPY, DIA",
+      "time": "Market hours",
+      "vsExp": "Missed consensus estimate of ~56; down from November's 57.4"
+    }
+  },
+  {
+    "id": "2026-12-31-1-oil-jumps-us-weighs-iran-strikes",
+    "data": {
+      "addedAt": "2026-12-31",
+      "category": "Geopolitics",
+      "date": "2026-12-31",
+      "day": "Thu",
+      "direction": "Bearish",
+      "event": "Oil jumped more than 5% and stock futures fell after the New York Times reported late Wednesday that the Trump administration is weighing a return to major military strikes on Iran. No final decision has been reported. Iran warned against new strikes and claimed seven tankers hit mines in the Strait of Hormuz, while the Saudi-led coalition said it destroyed a Houthi missile fired at Riyadh. Holiday trading is thin on the last session of 2026.",
+      "impact": "High",
+      "numbers": "WTI Feb $80.69 (+5.7%), Brent Mar $89.08 (+5.7%); ~7:04 ET: S&P 500 futures -0.46%, Nasdaq futures -0.56%; VIX 17.80 (+5.8%); pre-market COP +2.2%, XOM +1.8%, CVX +1.6%, UAL -2.4%, AAL -2.3%, NVDA -0.8%, AMD -1.2%. Stoxx 600 -0.07%; Japan, South Korea and Germany closed",
+      "order": 1,
+      "reaction": "Crude and energy stocks up; index futures, airlines and chip stocks lower",
+      "region": "US/Middle East",
+      "source": "https://swingfolio.com/daily/us/2026-12-31/morning",
+      "tickers": "USO, BNO, WTI, Brent, XLE, XOM, CVX, COP, UAL, AAL, SPY, S&P, QQQ, Nasdaq",
+      "time": "Pre-market",
+      "vsExp": "n/a (surprise)"
+    }
+  },
+  {
+    "id": "2026-12-31-2-10y-yield-5-15-oil-fed-minutes",
+    "data": {
+      "addedAt": "2026-12-31",
+      "category": "Rates",
+      "date": "2026-12-31",
+      "day": "Thu",
+      "direction": "Bearish",
+      "event": "Treasury yields rose across the curve as the oil jump added to inflation worries, a day after Fed minutes showed almost all officials expected more rate increases. The 10-year moved above Tuesday's 5.10% high and is on course for its first year-end close above 5% since 2001. The bond market closes early at 2:00 PM ET; stocks trade a full session, and both are closed Friday.",
+      "impact": "High",
+      "numbers": "After the 8:30 ET data: 10Y 5.146% (+9.0bp), 2Y 4.908% (+6.9bp), 30Y 5.548% (+7.6bp). Earlier: Dollar Index 107.05 (+0.05%), gold Feb ~$3,567 (+0.9%); January 25bp hike odds 85% (CME FedWatch, after the minutes)",
+      "order": 2,
+      "reaction": "Treasuries lower; gold rebounded despite higher yields and the dollar was steady",
+      "region": "US",
+      "source": "https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/",
+      "tickers": "TLT, 10Y, yield, Treasury, GLD, gold, DXY, USD, dollar, SPY, S&P",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-31-3-trump-15pct-refined-copper-tariff",
+    "data": {
+      "addedAt": "2026-12-31",
+      "category": "Policy",
+      "date": "2026-12-31",
+      "day": "Thu",
+      "direction": "Mixed",
+      "event": "President Trump imposed a 15% tariff on refined copper imports starting January 1, 2027, rising to 30% a year later. Copper ores, concentrates and scrap are exempt. US copper futures and miners with US output surged, while London copper gave back most of an early spike.",
+      "impact": "Medium",
+      "numbers": "US copper Mar ~$5.97/lb (about +9%, overnight near $6.30); LME copper +2.6% to $12,321/ton after rising as much as 9%; pre-market FCX about +11% to +13% (reports vary), HBM +11.8%, SCCO +8.9%, TECK +5.8%, BHP +4.4%, RIO +2.5%",
+      "order": 3,
+      "reaction": "Copper miners sharply higher pre-market; copper off its overnight highs",
+      "region": "US/Global",
+      "source": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-copper-miners-cybersecurity-123023558.html",
+      "tickers": "FCX, SCCO, HBM, TECK, BHP, RIO, CPER, COPX",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2026-12-31-4-jobless-claims-188k",
+    "data": {
+      "addedAt": "2026-12-31",
+      "category": "Macro",
+      "date": "2026-12-31",
+      "day": "Thu",
+      "direction": "Neutral",
+      "event": "Weekly jobless claims rose slightly but came in just under forecasts, and continuing claims edged down. Layoffs remain low, which gives the Fed little reason to hold off on further rate increases, though holiday weeks can be noisy.",
+      "impact": "Low",
+      "numbers": "Initial claims 188K (est 190K, prior 182K revised) for the week ended Dec 26; 4-week average 186,250; continuing claims 1.637M (prior 1.638M revised) for the week ended Dec 19",
+      "order": 4,
+      "reaction": "No clear separate reaction; futures stayed lower and yields higher on oil",
+      "region": "US",
+      "source": "https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/",
+      "tickers": "SPY, S&P, TLT, 10Y, yield, Treasury",
+      "time": "Pre-market",
+      "vsExp": "Slightly below the 190K estimate"
+    }
   }
 ]
