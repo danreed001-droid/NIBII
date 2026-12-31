@@ -7178,10 +7178,11 @@ HEATLINE_CSS = '''
 .hl-h { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; font-size: .8rem; color: #9fb0cc; }
 .hl-h b { color: #fff; } .hl-big canvas { height: 190px; touch-action: pan-y; }
 .hl-t { font-size: 1.15rem; font-weight: 700; margin: 4px 0 6px; } .hl-t small { font-size: .78rem; font-weight: 400; color: #9fb0cc; margin-left: 6px; }
-.hl-g { display: grid; grid-template-columns: 132px 1fr 1fr 148px; gap: 2px 14px; font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #9fb0cc; border-top: 1px solid #1c2740; margin: 12px 0 2px; padding: 10px 6px 0; } .hl-g i { font-style: normal; font-weight: 400; letter-spacing: 0; text-transform: none; } .hl-g i:last-child { text-align: right; white-space: nowrap; }
-.hl-r { display: grid; grid-template-columns: 132px 1fr 1fr 148px; gap: 2px 14px; align-items: center; width: 100%; font: inherit; font-size: .84rem; text-align: left; color: inherit; background: none; border: 0; border-radius: 8px; padding: 3px 6px; cursor: pointer; }
-.hl-r:hover { box-shadow: inset 0 0 0 1px #2a3a5e; } .hl-r.on { box-shadow: inset 0 0 0 1px #ff6a2b; } .hl-r canvas { height: 44px; }
-.hl-n { font-weight: 600; line-height: 1.2; min-width: 0; } .hl-n small { display: block; font-weight: 400; font-size: .7rem; color: #9fb0cc; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hl-g { display: grid; grid-column: 1 / -1; grid-template-columns: 1fr 1fr 14px 1fr 1fr; gap: 4px 10px; font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #9fb0cc; border-top: 1px solid #1c2740; margin: 12px 0 2px; padding: 10px 8px 0; } .hl-g span { grid-column: 1 / 4; } .hl-g i:nth-of-type(2) { grid-column: 1; } .hl-g i:nth-of-type(4) { grid-column: 4; } .hl-g i { font-style: normal; font-weight: 400; letter-spacing: 0; text-transform: none; } .hl-g i.k { grid-column: 4 / -1; text-align: right; white-space: nowrap; }
+#hl-rows { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 18px; }
+.hl-r { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 10px; align-items: center; min-width: 0; width: 100%; font: inherit; font-size: .84rem; text-align: left; color: inherit; background: none; border: 0; border-radius: 8px; padding: 8px; cursor: pointer; }
+.hl-r:hover { box-shadow: inset 0 0 0 1px #2a3a5e; } .hl-r.on { box-shadow: inset 0 0 0 1px #ff6a2b; } .hl-r canvas { height: 96px; min-width: 0; }
+.hl-n { font-weight: 600; line-height: 1.2; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .hl-n small { margin-left: 6px; font-weight: 400; font-size: .7rem; color: #9fb0cc; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .hl-v { display: flex; justify-content: flex-end; align-items: center; gap: 8px; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .hl-p { font-size: .72rem; font-weight: 700; border-radius: 999px; padding: 2px 9px; color: #0b0f1a; }
 .hl-big canvas { cursor: pointer; }
@@ -7197,7 +7198,7 @@ HEATLINE_CSS = '''
 .hl details { margin-top: 12px; font-size: .82rem; line-height: 1.5; color: #c5d1e6; } .hl summary { cursor: pointer; font-weight: 600; color: #7fb6ff; padding: 4px 0; }
 .hl details ul { margin: 4px 0 0 18px; padding: 0; } .hl details li { margin: 3px 0; }
 @media (max-width: 700px) { .hl-full { width: 100vw; max-width: 100vw; height: 100vh; height: 100dvh; margin: 0; border: 0; border-radius: 0; padding: 10px 10px 14px; } .hl { padding: 14px 12px; } .hl-any canvas { height: 300px; } .hl-any #ha-b { height: 250px; } .hl #ha-in { width: 136px; font-size: 16px; } .hl-big { grid-template-columns: 1fr; } .hl-big canvas { height: 150px; }
-  .hl-r { grid-template-columns: 1fr 1fr; gap: 2px 8px; padding: 5px 4px; } .hl-g { grid-template-columns: 1fr 1fr; gap: 2px 8px; padding: 10px 4px 0; } .hl-g span { order: 1; } .hl-g i { order: 3; } .hl-g i:last-child { order: 2; } .hl-n { order: 1; } .hl-v { order: 2; } .hl-r canvas { order: 3; } .hl-n small { display: inline; margin-left: 5px; } }
+  #hl-rows { display: block; } .hl-r { gap: 2px 8px; padding: 5px 4px; } .hl-r canvas { height: 84px; } .hl-g { grid-template-columns: 1fr 1fr; gap: 2px 8px; padding: 10px 4px 0; } .hl-g span { grid-column: 1; } .hl-g i.k { grid-column: 2; } .hl-g i.w { display: none; } }
 '''
 
 HEATLINE_MATH = r"""
@@ -7290,7 +7291,7 @@ __MATH__
     var usd = big && S.last ? S.last / S.v[N - 1] : null, R = usd ? 50 : 10, K = big && o.candle ? candles(S, w - 4 - R, o.plain) : null, k1 = usd || 1, UP = '#2fbf71', DN = '#ef5350';
     var lo = Math.min.apply(null, S.v) * k1, hi = Math.max.apply(null, S.v) * k1;
     if (K) K.b.forEach(function (b) { lo = Math.min(lo, b.l); hi = Math.max(hi, b.h); });
-    var pt = h * (o.small ? .2 : .08), VH = o.vol && S.vol ? Math.min(70, h * .18) : 0, pb = o.small ? pt : Math.max(30, h * .08) + VH, PW = w - 4 - R;
+    var pt = h * (o.small ? (h < 60 ? .2 : .1) : .08), VH = o.vol && S.vol ? Math.min(70, h * .18) : 0, pb = o.small ? pt : Math.max(30, h * .08) + VH, PW = w - 4 - R;
     var RV = S.rv;
     // 0 for a chart's quietest stretches, 1 for its busiest: between its own 10th and 95th percentile, so the difference shows at any size.
     function spread(a) { var q = a.slice().sort(function (m, n) { return m - n; }), l = q[Math.floor((q.length - 1) * .1)], d = Math.max(.25, q[Math.floor((q.length - 1) * .95)] - l); return a.map(function (m) { return Math.max(0, Math.min(1, (m - l) / d)); }); }
@@ -7427,11 +7428,11 @@ __MATH__
   function order(g) { return g[1].slice().sort(function (a, b) { if (g[0] === 'The market') return 0; return move(ser(b[0], 'y')) - move(ser(a[0], 'y')); }); }
   function build() {   // the rows, biggest 1-year gain on top in each group
     $('hl-rows').innerHTML = D.groups.map(function (g) {
-      return '<div class="hl-g"><span>' + esc(g[0]) + '</span><i>1 month, daily</i><i>1 year, daily</i><i>1-month heat · 1Y move</i></div>' + order(g).map(function (x) {
+      return '<div class="hl-g"><span>' + esc(g[0]) + '</span><i class="k">1-month heat · 1Y move</i>' + ['', ' class="w"'].map(function (w) { return '<i' + w + '>1 month, daily</i><i' + w + '>1 year, daily</i>'; }).join('') + '</div>' + order(g).map(function (x) {
         var k = x[0], M = ser(k, 'm'), Y = ser(k, 'y'), md = M && mood(M, 'm');
         return '<button type="button" class="hl-r' + (k === cur ? ' on' : '') + '" data-k="' + esc(k) + '" aria-pressed="' + (k === cur) + '"><span class="hl-n">' + esc(k) + '<small>' + esc(x[1]) + '</small></span>' +
-          '<canvas data-k="' + esc(k) + '" data-r="m" aria-hidden="true"></canvas><canvas data-k="' + esc(k) + '" data-r="y" aria-hidden="true"></canvas>' +
-          '<span class="hl-v">' + (md ? '<span class="hl-p" style="background:' + md[1] + '">' + md[0] + '</span>' : '') + (Y ? '<span title="1-year move">' + pct(move(Y)) + '</span>' : '<span>–</span>') + '</span></button>';
+          '<span class="hl-v">' + (md ? '<span class="hl-p" style="background:' + md[1] + '">' + md[0] + '</span>' : '') + (Y ? '<span title="1-year move">' + pct(move(Y)) + '</span>' : '<span>–</span>') + '</span>' +
+          '<canvas data-k="' + esc(k) + '" data-r="m" aria-hidden="true"></canvas><canvas data-k="' + esc(k) + '" data-r="y" aria-hidden="true"></canvas>' + '</button>';
       }).join('');
     }).join('');
     [].forEach.call(box.querySelectorAll('.hl-r'), function (b) { b.onclick = function () { pick(b.getAttribute('data-k')); open(); }; });
