@@ -210,3 +210,8 @@ def test_one_ticker_entry_drives_both_cards():
     src = open(os.path.join(os.path.dirname(__file__), '..', 'scripts', 'render_scanner.py')).read()
     assert src.count('id="ha-in"') == 1 and 'hs-in' not in src   # one box; the "any dates" card follows it
     assert 'spyFollow(t);' in src and src.count('class="hl-chg"') == 2 and 'if (k !== AT) anyGo(k);' in src and src.index('id="ha-in"') < src.index('id="hl-rows"')
+
+
+def test_any_dates_card_says_daily_or_weekly():
+    src = open(os.path.join(os.path.dirname(__file__), '..', 'scripts', 'render_scanner.py')).read()
+    assert src.count('id="hs-v"') == 1 and 'spyView(S);' in src and '1Y daily' not in src
