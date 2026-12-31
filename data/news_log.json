@@ -8477,5 +8477,25 @@
       "time": "Pre-market",
       "vsExp": "Slightly below the 190K estimate"
     }
+  },
+  {
+    "id": "2026-12-31-5-sp500-dow-nasdaq-close-4th-losing-day",
+    "data": {
+      "addedAt": "2026-12-31",
+      "category": "Market",
+      "date": "2026-12-31",
+      "day": "Thu",
+      "direction": "Bearish",
+      "event": "Stocks fell for a fourth straight session to close out 2026, as a sharp overnight oil surge tied to possible US strikes on Iran compounded inflation worries from Tuesday's hawkish Fed minutes. All three major indexes still finished the year higher, but with the S&P 500's weakest annual gain since 2022.",
+      "impact": "High",
+      "numbers": "S&P 500 7,265.61 (-0.90%, -65.83); Dow 49,520.78 (-0.88%, -441.73); Nasdaq Composite 24,493.17 (-0.96%, -236.65); 10-year Treasury yield ~5.06% (eased off the ~5.15% pre-market spike). Full-year 2026: S&P +6.1%, Nasdaq +5.3%, Dow +3.0%. Gold +1.5% to $3,586.20",
+      "order": 5,
+      "reaction": "Fourth consecutive losing session; energy and copper miners (FCX +12.5%, SCCO +4.5%) outperformed while airlines (JBLU -13.1%, ULCC -10.3%) and tech lagged",
+      "region": "US",
+      "source": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/",
+      "tickers": "SPY, DIA, QQQ, ^GSPC, ^DJI, ^IXIC, 10Y, FCX, SCCO, JBLU",
+      "time": "Market hours",
+      "vsExp": "n/a"
+    }
   }
 ]
