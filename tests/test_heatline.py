@@ -215,3 +215,4 @@ def test_one_ticker_entry_drives_both_cards():
 def test_any_dates_card_says_daily_or_weekly():
     src = open(os.path.join(os.path.dirname(__file__), '..', 'scripts', 'render_scanner.py')).read()
     assert src.count('id="hs-v"') == 1 and 'spyView(S);' in src and '1Y daily' not in src
+    assert src.count('class="hl-vw"') == 5   # 1 month, 1 year, the big view, candles, heat

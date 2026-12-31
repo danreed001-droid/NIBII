@@ -7148,7 +7148,7 @@ HEATLINE_CSS = '''
 .hl-p { font-size: .72rem; font-weight: 700; border-radius: 999px; padding: 2px 9px; color: #0b0f1a; }
 .hl-big canvas { cursor: pointer; }
 .hl-any { margin-top: 14px; } .hl-any p { margin: 4px 0 8px; font-size: .82rem; color: #c5d1e6; font-variant-numeric: tabular-nums; } .hl-any p b { color: #fff; font-size: 1.1rem; }
-.hl #ha-in { width: 170px; text-transform: uppercase; } .hl-ctl span { color: #9fb0cc; } #hl { scroll-margin-top: 84px; } #hs-v { color: #9fb0cc; min-height: 1.9em; } .hl-any #hs-v b { display: inline-block; font-size: .84rem; background: #dbe6fb; color: #0b0f1a; border-radius: 999px; padding: 3px 11px; margin-right: 8px; } #ha-no { margin: 4px 0 8px; font-size: .82rem; } .hl-pick p { margin: 0 !important; } .hl #ha-in::placeholder { text-transform: none; color: #7f90ad; } .hl-any label { display: inline-flex; align-items: center; gap: 6px; color: #9fb0cc; } .hl-any label input { min-height: 0; }
+.hl #ha-in { width: 170px; text-transform: uppercase; } .hl-ctl span { color: #9fb0cc; } #hl { scroll-margin-top: 84px; } .hl-vw { display: inline-block; font-style: normal; font-weight: 700; font-size: .72rem; line-height: 1.5; background: #dbe6fb; color: #0b0f1a; border-radius: 999px; padding: 1px 8px; margin-left: 4px; white-space: nowrap; } #hl-fw { margin-left: 0; } .hl-vw[hidden] { display: none; } .hl-h b { white-space: nowrap; } .hl-h span { text-align: right; } #hs-v { color: #9fb0cc; min-height: 1.9em; } .hl-any #hs-v b { display: inline-block; font-size: .84rem; background: #dbe6fb; color: #0b0f1a; border-radius: 999px; padding: 3px 11px; margin-right: 8px; } #ha-no { margin: 4px 0 8px; font-size: .82rem; } .hl-pick p { margin: 0 !important; } .hl #ha-in::placeholder { text-transform: none; color: #7f90ad; } .hl-any label { display: inline-flex; align-items: center; gap: 6px; color: #9fb0cc; } .hl-any label input { min-height: 0; }
 .hl-any canvas { height: 400px; touch-action: pan-y; } .hl-any #ha-b { height: 320px; } .hl-any #hs-c { height: 460px; } .hl-pick { display: flex; align-items: center; justify-content: space-between; gap: 12px; } .hl-pick b { font-size: 1.15rem; color: #fff; } .hl-any .hl-key b { font-size: inherit; } #hs-no, #ha-no { color: #ffb38a; } #hs-no:empty, #ha-no:empty { display: none; } .hl-any .hl-h { margin-top: 8px; } .hl-any #ha-w .hl-ctl { margin: 10px 0 0; }
 .hl-full { width: 96vw; max-width: 1500px; height: 92vh; max-height: none; border: 1px solid #2a3a5e; border-radius: 14px; padding: 14px 16px; background: #0b0f1a; color: #eef3fb; }
 .hl-full[open] { display: flex; flex-direction: column; gap: 6px; } .hl-full::backdrop { background: rgba(0,0,0,.7); }
@@ -7374,10 +7374,11 @@ __MATH__
     var at = hov && hov.id === id ? hov.i : null, i = at != null ? at : Math.max(1, Math.round((S.v.length - 1) * frac));
     geo[id] = chart(F[0], 0, 0, F[1], F[2], S, r, frac, { at: at, candle: mode === 'c', ff: getComputedStyle(box).fontFamily }); txt.textContent = said(S, r, i); return i;
   }
-  function big(frac) { ['m', 'y'].forEach(function (r) { one($('hl-' + r), $('hl-' + r + 't'), r, r, frac); }); }
+  function tag(id, k) { var t = !k ? '' : k === 'line' ? 'Daily' : k.charAt(0).toUpperCase() + k.slice(1), e = $(id); if (e.textContent !== t) e.textContent = t; e.hidden = !t; e.title = !k ? '' : k === 'line' ? '1 point = 1 day' : '1 candle = 1 ' + (k === 'weekly' ? 'week' : 'day'); }   // the daily or weekly label by a chart's name
+  function big(frac) { ['m', 'y'].forEach(function (r) { one($('hl-' + r), $('hl-' + r + 't'), r, r, frac); tag('hl-' + r + 'w', geo[r] && geo[r].k); }); }
   function full(frac) {   // the full-screen view
     if (!dlg.hasAttribute('open')) return;
-    var i = one($('hl-fc'), $('hl-ft'), 'f', rng, frac), S = ser(cur, rng); if (!S || i == null) { $('hl-fo').textContent = ''; return; }
+    var i = one($('hl-fc'), $('hl-ft'), 'f', rng, frac), S = ser(cur, rng); tag('hl-fw', geo.f && geo.f.k); if (!S || i == null) { $('hl-fo').textContent = ''; return; }
     $('hl-fo').textContent = !S.c ? 'candles need saved highs and lows, which go back about a year: line only here' : geo.f.k === 'line' ? '' : ohlc(S, i) + (geo.f.k === 'weekly' ? ' · weekly candles, daily numbers' : '');
   }
   function seg() { [].forEach.call(document.querySelectorAll('[data-hlr]'), function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-hlr') === rng); }); [].forEach.call(document.querySelectorAll('[data-hlm]'), function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-hlm') === mode); }); }
@@ -7388,7 +7389,7 @@ __MATH__
   function order(g) { return g[1].slice().sort(function (a, b) { if (g[0] === 'The market') return 0; return move(ser(b[0], 'y')) - move(ser(a[0], 'y')); }); }
   function build() {   // the rows, biggest 1-year gain on top in each group
     $('hl-rows').innerHTML = D.groups.map(function (g) {
-      return '<div class="hl-g"><span>' + esc(g[0]) + '</span><i>1 month</i><i>1 year</i><i>1-month heat · 1Y move</i></div>' + order(g).map(function (x) {
+      return '<div class="hl-g"><span>' + esc(g[0]) + '</span><i>1 month, daily</i><i>1 year, daily</i><i>1-month heat · 1Y move</i></div>' + order(g).map(function (x) {
         var k = x[0], M = ser(k, 'm'), Y = ser(k, 'y'), md = M && mood(M, 'm');
         return '<button type="button" class="hl-r' + (k === cur ? ' on' : '') + '" data-k="' + esc(k) + '" aria-pressed="' + (k === cur) + '"><span class="hl-n">' + esc(k) + '<small>' + esc(x[1]) + '</small></span>' +
           '<canvas data-k="' + esc(k) + '" data-r="m" aria-hidden="true"></canvas><canvas data-k="' + esc(k) + '" data-r="y" aria-hidden="true"></canvas>' +
@@ -7463,7 +7464,8 @@ __MATH__
     if (!AT) return; var A = $('ha-a'), B = $('ha-b');
     if (!AS) { $('ha-t').textContent = AT + ': too few saved prices.'; $('ha-w').hidden = true; return; }
     $('ha-w').hidden = false; var i = ah != null ? ah : Math.max(1, Math.round((AS.v.length - 1) * fr)), F = fit(A), G2 = fit(B), ff = getComputedStyle(box).fontFamily; if (!F || !G2) return;
-    ageo = chart(F[0], 0, 0, F[1], F[2], AS, ar, fr, { at: ah, candle: 1, plain: 1, week: aw, vol: 1, ff: ff }); chart(G2[0], 0, 0, G2[1], G2[2], AS, ar, fr, { at: ah, candle: 1, ff: ff });
+    ageo = chart(F[0], 0, 0, F[1], F[2], AS, ar, fr, { at: ah, candle: 1, plain: 1, week: aw, vol: 1, ff: ff }); var hk = chart(G2[0], 0, 0, G2[1], G2[2], AS, ar, fr, { at: ah, candle: 1, ff: ff });
+    tag('ha-aw', ageo && ageo.k); if (aw && AS.c) $('ha-aw').textContent = 'Daily + weekly'; tag('ha-bw', hk && hk.k);
     var v = AS.vol && AS.vol[Math.floor(i / AS.sub)]; $('ha-t').innerHTML = '<b>' + esc(AT) + '</b> ' + esc(anyBars(AT)[2]); $('ha-o').textContent = said(AS, ar, i) + ' · ' + ohlc(AS, i) + (v ? ' · volume ' + (v / 1e6).toFixed(1) + 'M' : '');
   }
   function anyStop() { if (atimer) clearInterval(atimer); atimer = null; $('ha-play').textContent = 'Play'; }
@@ -7654,15 +7656,15 @@ def heatline_html(scan, path=None):
                 '<input type="date" id="hl-date" aria-label="Show it as of this date"><button type="button" id="hl-last">Latest</button></div>'
                 '<p class="hl-key"><span>New price</span><i></i><span>Settled (6 days or more in 1 month, 45 in 1 year)</span><span>·</span><span><b>Thick</b> = heavy volume, <b>thin</b> = light volume</span></p>'
                 '<div class="hl-t" id="hl-title"></div><div class="hl-big">'
-                '<div><div class="hl-h"><b>1 month</b><span id="hl-mt"></span></div><canvas id="hl-m" role="img" aria-label="1 month"></canvas></div>'
-                '<div><div class="hl-h"><b>1 year</b><span id="hl-yt"></span></div><canvas id="hl-y" role="img" aria-label="1 year"></canvas></div></div>'
+                '<div><div class="hl-h"><b>1 month <em class="hl-vw" id="hl-mw" hidden></em></b><span id="hl-mt"></span></div><canvas id="hl-m" role="img" aria-label="1 month"></canvas></div>'
+                '<div><div class="hl-h"><b>1 year <em class="hl-vw" id="hl-yw" hidden></em></b><span id="hl-yt"></span></div><canvas id="hl-y" role="img" aria-label="1 year"></canvas></div></div>'
                 '<div id="hl-rows"></div>'
                 '<dialog class="hl-full" id="hl-full" aria-label="Big view"><div class="hl-top hl-ctl"><b id="hl-fn"></b><button type="button" id="hl-prev" aria-label="Previous market">◀</button>'
                 '<button type="button" id="hl-next" aria-label="Next market">▶</button><button type="button" id="hl-close" aria-label="Close">✕</button></div>'
                 '<div class="hl-ctl"><button type="button" data-hlr="m">1M</button><button type="button" data-hlr="q">3M</button><button type="button" data-hlr="h">6M</button><button type="button" data-hlr="y">1Y</button>'
                 '<button type="button" data-hlm="c">Candles</button><button type="button" data-hlm="l">Line</button>'
                 '<button type="button" class="go" id="hl-fplay">Play</button><button type="button" id="hl-fgif">Save GIF</button></div>'
-                '<p id="hl-ft"></p><p class="o" id="hl-fo"></p><div class="hl-w"><canvas id="hl-fc" role="img" aria-label="Price with its heat"></canvas></div>'
+                '<p><em class="hl-vw" id="hl-fw" hidden></em> <span id="hl-ft"></span></p><p class="o" id="hl-fo"></p><div class="hl-w"><canvas id="hl-fc" role="img" aria-label="Price with its heat"></canvas></div>'
                 '<p class="o">Hollow candle = up, filled = down. Each part of a candle is coloured by the days spent around that price so far.</p></dialog>'
                 '<details><summary>How this is made</summary><ul>'
                 '<li><b>Colour:</b> at each point, how many days the price had spent around that level so far. Only time already spent counts, so later prices never change it. If price leaves and comes back, the old days still count.</li>'
@@ -7679,8 +7681,8 @@ def heatline_html(scan, path=None):
                 '<button type="button" data-har="h" aria-pressed="true">6M</button><button type="button" data-har="y" aria-pressed="false">1Y</button>'
                 '<label><input type="checkbox" id="ha-wk" checked> Weekly candles (blue up, yellow down)</label></div>'
                 ''
-                '<div id="ha-w" hidden><p class="o" id="ha-o"></p><div class="hl-h"><b>Candles and volume</b><span>green up, red down</span></div><canvas id="ha-a" role="img" aria-label="Daily and weekly candles with volume"></canvas>'
-                '<div class="hl-h"><b>Heat</b><span>blue = new price, yellow = settled</span></div><canvas id="ha-b" role="img" aria-label="The same days, coloured by time spent at the price"></canvas>'
+                '<div id="ha-w" hidden><p class="o" id="ha-o"></p><div class="hl-h"><b>Candles and volume <em class="hl-vw" id="ha-aw" hidden></em></b><span>green up, red down</span></div><canvas id="ha-a" role="img" aria-label="Daily and weekly candles with volume"></canvas>'
+                '<div class="hl-h"><b>Heat <em class="hl-vw" id="ha-bw" hidden></em></b><span>blue = new price, yellow = settled</span></div><canvas id="ha-b" role="img" aria-label="The same days, coloured by time spent at the price"></canvas>'
                 '<div class="hl-ctl"><button type="button" class="go" id="ha-play">Play</button><button type="button" id="ha-gif">Save GIF</button></div></div></div>\n'
                 f'<script type="application/json" id="hl-data">{js}</script>\n<script>{HEATLINE_JS.replace("__MATH__", HEATLINE_MATH, 1)}</script></section>\n'
                 '<section id="spyall"><p class="section-label">Fire and ice for any dates <span class="hint">SPY since 1993, and QQQ and any saved stock since then or since it was listed. Information only.</span></p>'
