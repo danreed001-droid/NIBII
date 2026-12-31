@@ -7502,8 +7502,8 @@ __MATH__
     if (!AT) return; var A = $('ha-a'), B = $('ha-b');
     if (!AS) { $('ha-t').textContent = AT + ': too few saved prices.'; $('ha-w').hidden = true; return; }
     $('ha-w').hidden = false; var i = ah != null ? ah : Math.max(1, Math.round((AS.v.length - 1) * fr)), F = fit(A), G2 = fit(B), ff = getComputedStyle(box).fontFamily; if (!F || !G2) return;
-    ageo = chart(F[0], 0, 0, F[1], F[2], AS, ar, fr, { at: ah, candle: 1, plain: 1, week: aw, vol: 1, ff: ff }); var hk = chart(G2[0], 0, 0, G2[1], G2[2], AS, ar, fr, { at: ah, candle: 1, ff: ff });
-    tag('ha-aw', ageo && ageo.k); if (aw && AS.c) $('ha-aw').textContent = 'Daily + weekly'; tag('ha-bw', hk && hk.k);
+    ageo = chart(F[0], 0, 0, F[1], F[2], AS, ar, fr, { at: ah, candle: 1, plain: 1, week: aw, vol: 1, ff: ff }); var hk = chart(G2[0], 0, 0, G2[1], G2[2], AS, ar, fr, { at: ah, candle: 1, week: aw, ff: ff });   // the week's boxes only where daily candles have room
+    tag('ha-aw', ageo && ageo.k); if (aw && AS.c) $('ha-aw').textContent = 'Daily + weekly'; tag('ha-bw', hk && hk.k); var wb = aw && AS.c && hk && hk.k === 'daily'; $('ha-bk').hidden = !wb; if (wb) $('ha-bw').textContent = 'Daily + weekly';
     var v = AS.vol && AS.vol[Math.floor(i / AS.sub)]; $('ha-t').innerHTML = '<b>' + esc(AT) + '</b> ' + esc(anyBars(AT)[2]); $('ha-o').textContent = said(AS, ar, i) + ' · ' + ohlc(AS, i) + (v ? ' · volume ' + (v / 1e6).toFixed(1) + 'M' : '');
   }
   function anyStop() { if (atimer) clearInterval(atimer); atimer = null; $('ha-play').textContent = 'Play'; }
@@ -7521,7 +7521,7 @@ __MATH__
     return { w: 640, h: 620, name: t.toLowerCase(), day: S.dt[S.dt.length - 1], f: function (g, fr) {
       var i = Math.max(1, Math.round((S.v.length - 1) * fr)); g.fillStyle = BG; g.fillRect(0, 0, 640, 620); g.textBaseline = 'alphabetic'; g.textAlign = 'left';
       g.fillStyle = '#fff'; g.font = '700 20px ' + ff; g.fillText(t + ', ' + RG[r].name, 16, 30); g.fillStyle = MU; g.font = '12px ' + ff; g.fillText(said(S, r, i), 16, 50);
-      chart(g, 12, 60, 616, 290, S, r, fr, { candle: 1, plain: 1, week: w, vol: 1, ff: ff }); chart(g, 12, 356, 616, 256, S, r, fr, { candle: 1, ff: ff });
+      chart(g, 12, 60, 616, 290, S, r, fr, { candle: 1, plain: 1, week: w, vol: 1, ff: ff }); chart(g, 12, 356, 616, 256, S, r, fr, { candle: 1, week: w, ff: ff });
     } };
   }
   function anyStart() {
@@ -7637,7 +7637,7 @@ __MATH__
   }
   function spyStart() {
     spyOn = true; var k0 = spyNext || AT || 'SPY'; spyNext = null; spyLoad(k0);
-        [].forEach.call(document.querySelectorAll('[data-hsr]'), function (b) { b.onclick = function () { if (!SH) return; sr = b.getAttribute('data-hsr'); sh = null; $('hs-no').textContent = ''; spyStop(); spySeg(); spyDraw(1); spyDates(); spyNote(); }; });
+        [].forEach.call(document.querySelectorAll('[data-hsr]'), function (b) { b.onclick = function () { sr = b.getAttribute('data-hsr'); if (!SH) { spySeg(); return; } sh = null; $('hs-no').textContent = ''; spyStop(); spySeg(); spyDraw(1); spyDates(); spyNote(); }; });
     $('hs-from').onchange = $('hs-to').onchange = spyRange;
     [].forEach.call(document.querySelectorAll('[data-hsy]'), function (b) { b.onclick = function () { sy = b.getAttribute('data-hsy'); sh = null; spyStop(); spySeg(); spyDraw(1); }; });   // the price scale
     [].forEach.call(document.querySelectorAll('[data-hsm]'), function (b) { b.onclick = function () { sm = b.getAttribute('data-hsm'); sh = null; spyStop(); spySeg(); spyDraw(1); }; });
@@ -7711,7 +7711,7 @@ def heatline_html(scan, path=None):
                 '<li><b>Same scale for all:</b> yellow-white is 6 days or more in 1 month, 14 in 3 months, 25 in 6 months, 45 in 1 year.</li>'
                 '<li><b>New price, Warming up, Settled:</b> where the last point sits on the 1-month scale: under 1.5 days, under 3.6, or more. The % is the 1-year move.</li>'
                 '<li><b>Rows:</b> biggest 1-year gain on top in each group. The Boost list is the list this page shows now, also when you pick an older date.</li>'
-                '<li><b>Candles:</b> in the large charts, coloured by price level: each part of a candle shows how long price had spent around that price by then. Hollow is up, filled is down. A year on a narrow screen shows weekly candles. Highs and lows are saved for about the last year; older dates show the line.</li>'
+                '<li><b>Candles:</b> in the large charts, coloured by price level: each part of a candle shows how long price had spent around that price by then. Hollow is up, filled is down. A year on a narrow screen shows weekly candles. With Weekly candles on, the two charts for one ticker also show each week as a box behind its days, blue for an up week and yellow for a down week; the heat chart leaves the boxes out where a day’s candles have no room. Highs and lows are saved for about the last year; older dates show the line.</li>'
                 '<li><b>Thickness:</b> the day’s volume against the average of the 50 days before it. A thick line or a wide candle is heavy volume, a thin one is light. Busy days take more room in the candle charts, so dates are not evenly spaced. The first days of the saved year are compared with its first 50 days, and dates with no saved volume show the plain line.</li>'
                 '<li><b>Prices:</b> the heat uses daily closes, straight lines between them. Funds have their dividends counted in, so their older prices sit a little lower than they traded; stocks do not. Funds go back to 2000 where they existed, QQQ and the stocks about a year.</li>'
                 '<li><b>Updates:</b> by itself with each nightly scan. Settled does not say which way price goes next; that is not tested.</li>'
@@ -7721,7 +7721,7 @@ def heatline_html(scan, path=None):
                 '<label><input type="checkbox" id="ha-wk" checked> Weekly candles (blue up, yellow down)</label></div>'
                 ''
                 '<div id="ha-w" hidden><p class="o" id="ha-o"></p><div class="hl-h"><b>Candles and volume <em class="hl-vw" id="ha-aw" hidden></em></b><span>green up, red down</span></div><canvas id="ha-a" role="img" aria-label="Daily and weekly candles with volume"></canvas>'
-                '<div class="hl-h"><b>Heat <em class="hl-vw" id="ha-bw" hidden></em></b><span>blue = new price, yellow = settled</span></div><canvas id="ha-b" role="img" aria-label="The same days, coloured by time spent at the price"></canvas>'
+                '<div class="hl-h"><b>Heat <em class="hl-vw" id="ha-bw" hidden></em></b><span>blue = new price, yellow = settled<i id="ha-bk" style="font-style:normal" hidden>. Boxes = weeks: blue up, yellow down</i></span></div><canvas id="ha-b" role="img" aria-label="The same days, coloured by time spent at the price"></canvas>'
                 '<div class="hl-ctl"><button type="button" class="go" id="ha-play">Play</button><button type="button" id="ha-gif">Save GIF</button></div></div></div>\n'
                 f'<script type="application/json" id="hl-data">{js}</script>\n<script>{HEATLINE_JS.replace("__MATH__", HEATLINE_MATH, 1)}</script></section>\n'
                 '<section id="spyall"><p class="section-label">Fire and ice for any dates <span class="hint">SPY since 1993, and QQQ and any saved stock since then or since it was listed. Information only.</span></p>'

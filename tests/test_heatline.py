@@ -221,3 +221,9 @@ def test_any_dates_card_says_daily_or_weekly():
 def test_price_scale_is_normal_unless_log_is_picked(scan, ohlc):
     h = rs.heatline_html(scan, ohlc)
     assert "sy = 'auto'" in h and "log: sy === 'log'" in h and h.count('data-hsy="auto"') == h.count('data-hsy="log"') == 1
+
+
+def test_weekly_boxes_on_the_heat_chart_and_no_ignored_taps(scan, ohlc):
+    h = rs.heatline_html(scan, ohlc)
+    assert h.count('id="ha-bk"') == 1 and "AS, ar, fr, { at: ah, candle: 1, week: aw," in h
+    assert "sr = b.getAttribute('data-hsr'); if (!SH) { spySeg(); return; }" in h   # a range picked while prices load is kept
