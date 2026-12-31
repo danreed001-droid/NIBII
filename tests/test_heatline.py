@@ -227,3 +227,10 @@ def test_weekly_boxes_on_the_heat_chart_and_no_ignored_taps(scan, ohlc):
     h = rs.heatline_html(scan, ohlc)
     assert h.count('id="ha-bk"') == 1 and "AS, ar, fr, { at: ah, candle: 1, week: aw," in h
     assert "sr = b.getAttribute('data-hsr'); if (!SH) { spySeg(); return; }" in h   # a range picked while prices load is kept
+
+
+def test_small_charts_are_two_per_row_and_not_stretched(scan, ohlc):
+    h = rs.heatline_html(scan, ohlc)
+    assert "#hl-rows { display: grid; grid-template-columns: 1fr 1fr;" in rs.HEATLINE_CSS and ".hl-r canvas { height: 96px;" in rs.HEATLINE_CSS
+    assert "#hl-rows { display: block; }" in rs.HEATLINE_CSS   # one per row on a phone
+    assert h.index("'<span class=\"hl-v\">'") < h.index("data-r=\"m\" aria-hidden")   # name, numbers, then the charts
