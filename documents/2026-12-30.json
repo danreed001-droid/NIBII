@@ -344,12 +344,12 @@
       [
        "bear",
        "The computed hourly read (structure.hourly) is CHOPPY - last labeled swings: HH 7471.00 (2026-12-30 01:00); HL 7451.50 (2026-12-30 03:00); HH 7472.00 (2026-12-30 07:00); LL 7359.00 (2026-12-30 14:00). Close 7383.75 vs 50-day 7410.65 and 200-day 7432.10, RSI 52.7 (engine, S). The state is choppy, so category 13 is neutral, but the latest label is a lower low and the close is back below both averages; mildly bearish for one session.",
-       false
+       true
       ],
       [
        "bear",
        "67 S&P 500 members rose and 431 fell (TheStreet Pro; swingfolio counts 68 to 435), all 11 sectors fell and the equal-weight index lost 0.9%. At midday 84.2% of NYSE and 70.2% of Nasdaq stocks were down (TheStreet Pro, about noon on S; no closing count was obtained). The selling was broad, not confined to large technology shares; mildly bearish for one session.",
-       false
+       true
       ],
       [
        "neu",
@@ -407,8 +407,8 @@
        null
       ]
      ],
-     "maturityClose": 7364.75,
-     "ret": -0.002573,
+     "maturityClose": 7312.75,
+     "ret": -0.009616,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -2418,8 +2418,8 @@
        null
       ]
      ],
-     "maturityClose": 105.21875,
-     "ret": -0.003993,
+     "maturityClose": 104.9375,
+     "ret": -0.006656,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -5153,8 +5153,8 @@
        null
       ]
      ],
-     "maturityClose": 3583.60009765625,
-     "ret": 0.015155,
+     "maturityClose": 3581.800048828125,
+     "ret": 0.014645,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -7049,7 +7049,7 @@
       [
        "bull",
        "The computed hourly read (structure.hourly) is CHOPPY - last labeled swings: LL 106.70 (2026-12-29 23:00); HH 107.02 (2026-12-30 08:00); HL 106.76 (2026-12-30 10:00); LH 107.00 (2026-12-30 12:00). Close 106.98 vs 50-day 103.97 and 200-day 100.95, RSI 70.17 (engine, S). The state is choppy, so category 13 is neutral, and the latest label is a lower high, but S was another 252-session closing high; mildly bullish for one session.",
-       false
+       true
       ],
       [
        "neu",
@@ -7112,8 +7112,8 @@
        null
       ]
      ],
-     "maturityClose": 107.18000030517578,
-     "ret": 0.00186,
+     "maturityClose": 107.22100067138672,
+     "ret": 0.002243,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -9153,12 +9153,12 @@
       [
        "bear",
        "The computed hourly read (structure.hourly) is CHOPPY - last labeled swings: LH 2709.10 (2026-12-30 01:00); HL 2703.60 (2026-12-30 05:00); HH 2712.10 (2026-12-30 07:00); LL 2653.30 (2026-12-30 15:00). Close 2662.20 vs 50-day 2742.65 and 200-day 2833.59, RSI 43.99 (engine, S). The state is choppy, so category 13 is neutral, but the latest label is a lower low after a 1.6% fall, with price below both averages; mildly bearish for one session.",
-       false
+       true
       ],
       [
        "bear",
        "At midday 84.2% of NYSE and 70.2% of Nasdaq stocks were down (TheStreet Pro, about noon on S; no closing count was obtained). The Russell 2000 fell 1.5%, the most of the major indexes, against 0.8% for the S&P 500; mildly bearish for one session.",
-       false
+       true
       ],
       [
        "neu",
@@ -9216,8 +9216,8 @@
        null
       ]
      ],
-     "maturityClose": 2652.0,
-     "ret": -0.003831,
+     "maturityClose": 2629.5,
+     "ret": -0.012283,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
@@ -11214,7 +11214,7 @@
       [
        "bear",
        "On S Nvidia fell 2.5% and Meta 2.3%, Alphabet and Apple each fell about 1%, and semiconductors took about 18 of the S&P 500's 62 lost points. Cybersecurity shares rose after the Google code theft: CrowdStrike +3.4%, Fortinet +3.3%, Palo Alto Networks +3.0% (CNBC; TheStreet Pro; swingfolio). At midday 84.2% of NYSE and 70.2% of Nasdaq stocks were down (TheStreet Pro, about noon on S; no closing count was obtained). Losses were led by the index's largest members; mildly bearish for one session.",
-       false
+       true
       ],
       [
        "neu",
@@ -11272,8 +11272,8 @@
        null
       ]
      ],
-     "maturityClose": 27700.75,
-     "ret": -0.003346,
+     "maturityClose": 27434.25,
+     "ret": -0.012935,
      "correct": null,
      "shadowCorrect": null,
      "preReversionCorrect": null,
