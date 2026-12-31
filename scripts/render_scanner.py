@@ -7246,9 +7246,20 @@ __MATH__
     var lo = Math.min.apply(null, S.v) * k1, hi = Math.max.apply(null, S.v) * k1;
     if (K) K.b.forEach(function (b) { lo = Math.min(lo, b.l); hi = Math.max(hi, b.h); });
     var pt = h * (o.small ? .2 : .08), VH = o.vol && S.vol ? Math.min(70, h * .18) : 0, pb = o.small ? pt : Math.max(30, h * .08) + VH, PW = w - 4 - R;
-    var E = null; if (K) { var wt = S.c.map(function (b, i) { return S.rv ? S.rv[i] : 1; }), sm = wt.reduce(function (a, b) { return a + b; }, 0); E = [4]; wt.forEach(function (q) { E.push(E[E.length - 1] + PW * q / sm); }); }
+    var RV = S.rv;
+    // 0 for a chart's quietest stretches, 1 for its busiest: between its own 10th and 95th percentile, so the difference shows at any size.
+    function spread(a) { var q = a.slice().sort(function (m, n) { return m - n; }), l = q[Math.floor((q.length - 1) * .1)], d = Math.max(.25, q[Math.floor((q.length - 1) * .95)] - l); return a.map(function (m) { return Math.max(0, Math.min(1, (m - l) / d)); }); }
+    var E = null; if (K) { var wt = S.c.map(function (b, i) { return RV ? RV[i] : 1; });
+      if (RV && (K.k !== 'daily' || S.per > 1)) {   // a week, a quarter or a year averages out near normal: its width is spread out instead
+        var gm = K.b.map(function (b) { var t = 0; for (var q = b.a; q <= b.z; q++) t += wt[q]; return t / (b.z - b.a + 1); }), gs = spread(gm);
+        K.b.forEach(function (b, j) { for (var q = b.a; q <= b.z; q++) wt[q] *= (.35 + 2.4 * gs[j]) / gm[j]; }); }
+      var sm = wt.reduce(function (a, b) { return a + b; }, 0); E = [4]; wt.forEach(function (q) { E.push(E[E.length - 1] + PW * q / sm); }); }
     function mid(d) { return (E[d] + E[d + 1]) / 2; }
-    function thick(i) { if (!S.rv) return null; var d = i / S.sub, a = Math.floor(d), f = d - a, G3 = function (q) { q = Math.max(0, Math.min(S.n - 1, q)); var c = 0, t = 0; for (var z = q - 1; z <= q + 1; z++) if (S.rv[z] != null) { t += S.rv[z] * (z === q ? 2 : 1); c += z === q ? 2 : 1; } return t / c; }; return G3(a) * (1 - f) + G3(a + 1) * f; }
+    var TH = null;
+    function thick(i) {   // the days within a few pixels averaged together, then spread out
+      if (!TH) { var z = Math.max(1, Math.round((o.small ? S.n > 60 ? 7 : 2.5 : S.per > 1 ? 6 : 4) * S.n / PW)); TH = spread(RV.map(function (_, d) { var t = 0, c = 0; for (var q = Math.max(0, d - z); q <= Math.min(S.n - 1, d + z); q++) { var k = z + 1 - Math.abs(q - d); t += RV[q] * k; c += k; } return t / c; })); }
+      var d = i / S.sub, a = Math.min(S.n - 1, Math.floor(d)), f = d - a; return TH[a] * (1 - f) + TH[Math.min(S.n - 1, a + 1)] * f;
+    }
     var X = function (i) { if (K) { var d = i / S.sub, a = Math.min(S.n - 1, Math.floor(d)), f = d - a; return f && a < S.n - 1 ? mid(a) + (mid(a + 1) - mid(a)) * f : mid(a); } return K ? 4 + PW * (i / S.sub + .5) / S.n : 4 + PW * i / (N - 1); }, sc = o.log ? Math.log : function (p) { return p; }, Y = function (p) { return pt + (h - pt - pb) * (1 - (sc(p) - sc(lo)) / ((sc(hi) - sc(lo)) || 1)); };
     function lv(i) { return Math.min(30, Math.round(30 * Math.min(1, S.o[i] / full))); }
     var ix = []; for (i = 0; i < last; i += step) ix.push(i); ix.push(last);
@@ -7278,8 +7289,8 @@ __MATH__
         c.globalAlpha = 1; return;
       }
       if (S.rv) {   // thick on heavy volume, thin on light; the colour is still the heat
-        var top1 = o.small ? 5.5 : S.per > 1 ? Math.max(4, Math.min(10, PW / 90)) : Math.min(13, h * .06), th0 = o.small ? .9 : 1.3;
-        function wid(p) { return Math.max(th0, Math.min(top1, th0 + (thick(p) - .6) * top1 * .8)); }
+        var top1 = o.small ? S.n > 60 ? 7.5 : 8.5 : Math.max(9, Math.min(S.per > 1 ? 18 : 20, h * .04, PW / 20)), th0 = o.small ? .7 : 1;
+        function wid(p) { return th0 + (top1 - th0) * Math.pow(thick(p), 1.6); }
         function heat(p) { return Math.min(1, S.o[p] / full); }
         for (var e = 1; e < ix.length; e++) {   // short pieces, so width and colour change smoothly
           var i0 = ix[e - 1], i1 = ix[e], x0 = X(i0), y0 = Y(S.v[i0] * k1), dx = X(i1) - x0, dy = Y(S.v[i1] * k1) - y0, m = Math.max(1, Math.min(24, Math.ceil(Math.sqrt(dx * dx + dy * dy) * k / 2))), w0 = wid(i0), w1 = wid(i1), h0 = heat(i0), h1 = heat(i1);
@@ -7509,8 +7520,7 @@ __MATH__
     if (!day1) { lead = out.filter(function (q) { return q.d < from; }); out = out.filter(function (q) { return q.d >= from; }); }
     var px = lead.concat(out).map(function (q) { return q.b[3]; }), S = hlHeat(px, out.length, day1 ? 4 : 2, RG[r].mult);
     S.per = day1 ? 1 : 5; S.dt = out.map(function (q) { return q.d; }); S.c = out.map(function (q) { return q.b; }); S.vt = out.map(function (q) { return q.v / q.n; }); S.last = px[px.length - 1];
-    var z = S.n > 900 ? 4 : S.n > 400 ? 2 : S.per > 1 ? 1 : 0;   // long ranges: thickness is averaged with the weeks around it, so it reads
-    S.rv = S.vt.map(function (_, i) { var a = S.vt.slice(Math.max(0, i - z), i + z + 1); return a.reduce(function (p, q) { return p + q; }, 0) / a.length; });
+    S.rv = S.vt;
     return (SS[r] = S);
   }
   function spyDraw(fr) {
@@ -7670,7 +7680,7 @@ def heatline_html(scan, path=None):
                 '<details><summary>How this is made</summary><ul>'
                 '<li><b>Prices:</b> SPY from January 1993 and QQQ from March 1999, without dividends counted in; QQQ’s prices before its March 2000 split are halved to match. Stocks are as traded, adjusted for splits; the other funds have their dividends counted in. Equal steps up the chart are equal % moves.</li>'
                 '<li><b>Points:</b> one a week for All, 20, 10 and 5 years, one a day for 1 year. Dates you pick show days up to two years and weeks beyond. Candles are the finest that fit the screen.</li>'
-                '<li><b>Thickness:</b> each day’s volume against the average of the 50 days before it, averaged over the week, and over the few weeks around it on the long ranges. So 1995 is compared with 1995, not with today.</li>'
+                '<li><b>Thickness:</b> each day’s volume against the average of the 50 days before it, averaged over the days that share the same few pixels. The thinnest and thickest parts are the quietest and busiest stretches of the range on screen, so it shows which times were busier, not by exactly how much: touch the chart for the number. Daily candles are the exception: twice the volume is twice as wide, up to 3x. So 1995 is compared with 1995, not with today.</li>'
                 '<li><b>Colour:</b> time spent around that price so far inside the range you picked. Yellow-white is about 400 trading days for All, 300 for 20 years, 180 for 10, 120 for 5 and 45 for 1 year; dates you pick use the scale for their length.</li>'
                 '<li><b>Stocks:</b> any S&amp;P 500 or Nasdaq-100 stock and the funds on this page, every day since January 1993 or since they were listed. A button that asks for more than that shows all there is and says so. A company that changed its name or merged carries the history its ticker has today, and one that split off a big part or paid out a huge one-time dividend shows a sudden drop that day.</li>'
                 '</ul></details></div></section>\n')
