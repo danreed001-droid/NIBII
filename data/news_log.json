@@ -8497,5 +8497,85 @@
       "time": "Market hours",
       "vsExp": "n/a"
     }
+  },
+  {
+    "id": "2027-01-01-1-trump-iran-nothing-imminent-tehran-talks",
+    "data": {
+      "addedAt": "2027-01-01",
+      "category": "Geopolitics",
+      "date": "2027-01-01",
+      "day": "Fri",
+      "direction": "Mixed",
+      "event": "President Trump said \"Nothing imminent. But Iran is misbehaving\" when asked about new strikes late Thursday, after reports that he was weighing them drove oil up about 6-7% on the day. Iran's foreign minister said its forces are \"locked and loaded.\" Tehran plans to host foreign ministers from Qatar, Turkey, Saudi Arabia, Egypt and Pakistan around Sunday, though attendance by all five is not confirmed. US markets are closed Friday for New Year's Day, so the first stock-market reaction comes Monday, January 4.",
+      "impact": "High",
+      "numbers": "Last settlements (Dec 31, before the remarks): Brent Mar $90.33 (+7.0%), WTI $80.87 (+5.9%); 2026 gains: Brent +48%, WTI nearly +41%, the largest since 2021",
+      "order": 1,
+      "reaction": "n/a (US markets closed; remarks came after Thursday's oil settlement)",
+      "region": "US/Middle East",
+      "source": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+      "tickers": "USO, BNO, WTI, Brent, XLE, SPY, S&P",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2027-01-01-2-trump-canada-auto-tariff-35pct",
+    "data": {
+      "addedAt": "2027-01-01",
+      "category": "Policy",
+      "date": "2027-01-01",
+      "day": "Fri",
+      "direction": "Bearish",
+      "event": "President Trump signed a proclamation after Thursday's close raising tariffs on Canadian passenger vehicles to 35% from 25%, with a 35% duty on core auto parts. For goods that qualify under the US-Mexico-Canada trade deal, the rate applies only to non-US content. It starts within a week of a Commerce Department notice, which had not been published as of Thursday evening. Prime Minister Mark Carney called it \"entirely unjustified\" and said Canada will not hesitate to respond if it takes effect.",
+      "impact": "High",
+      "numbers": "Canadian vehicle tariff 35% (from 25%); core auto parts 35%; stock and Canadian dollar reaction n/a",
+      "order": 2,
+      "reaction": "n/a (announced after the close; US markets shut until Monday, Jan 4)",
+      "region": "US/Canada",
+      "source": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa",
+      "tickers": "GM, F, STLA, EWC",
+      "time": "Pre-market",
+      "vsExp": "Below the 50% rate Trump had threatened"
+    }
+  },
+  {
+    "id": "2027-01-01-3-10y-yield-ends-2026-at-5-21",
+    "data": {
+      "addedAt": "2027-01-01",
+      "category": "Rates",
+      "date": "2027-01-01",
+      "day": "Fri",
+      "direction": "Bearish",
+      "event": "The 10-year Treasury yield ended 2026 at about 5.21%, its first year-end close above 5% in more than two decades, after bonds sold off into Thursday's early close on oil and inflation worries. This final level is above the ~5.06% shown in Thursday's closing entry, which matches the prior day's close. The dollar also finished the year higher. The next big US test is the December jobs report on January 8.",
+      "impact": "Medium",
+      "numbers": "10Y 5.21% (from 5.06%), 2Y 4.99% (from 4.83%); Dollar Index 107.46 (+9.3% for 2026); January quarter-point Fed hike odds about 85%",
+      "order": 3,
+      "reaction": "Treasuries sharply lower in thin year-end trading; bond market closed Friday",
+      "region": "US",
+      "source": "https://www.samuelandcotrading.com/morning-market-brief-1-january-2027-iran-talks-copper-tariff/",
+      "tickers": "TLT, 10Y, yield, Treasury, DXY, USD, dollar",
+      "time": "Pre-market",
+      "vsExp": "n/a"
+    }
+  },
+  {
+    "id": "2027-01-01-4-korea-exports-double-record-chips",
+    "data": {
+      "addedAt": "2027-01-01",
+      "category": "Macro",
+      "date": "2027-01-01",
+      "day": "Fri",
+      "direction": "Bullish",
+      "event": "South Korea's exports more than doubled in December to a monthly record, beating forecasts, as AI demand drove chip and computer shipments. It is an early read on global tech demand and a positive sign for memory-chip makers. Full-year exports topped $1 trillion for the first time.",
+      "impact": "Medium",
+      "numbers": "Dec exports +103.3% y/y to $141.3B (Nov +100.3%); chip exports +258.5% to $74.45B; imports +39.0% to $79.72B; trade surplus a record $61.58B; 2026 exports +68.2% to $1.19T",
+      "order": 4,
+      "reaction": "n/a (South Korean and US markets closed)",
+      "region": "South Korea",
+      "source": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595",
+      "tickers": "EWY, MU, SMH, QQQ, Nasdaq",
+      "time": "Pre-market",
+      "vsExp": "Exports beat the +87.9% Reuters poll; imports above the +35.0% forecast"
+    }
   }
 ]
