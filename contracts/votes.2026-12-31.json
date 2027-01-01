@@ -2,52 +2,52 @@
  "equities": {
   "1": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The computed hourly read (structure.hourly) is DOWNTREND - last labeled swings: LH 7393.50 (2026-12-30 21:00); LL 7351.00 (2026-12-31 03:00); LH 7377.50 (2026-12-31 09:00); LL 7272.00 (2026-12-31 12:00). Close 7306.00 vs 50-day 7401.82 and 200-day 7435.06, RSI 48.72 (engine, S). Lower highs and lower lows, with price below both averages; bearish for one session (category 13 carries the same read at weight 3)."
+   ],
+   [
+    "bear",
+    "58 S&P 500 members rose and 439 fell (TheStreet Pro; swingfolio counts 59 to 442). At 1:21pm ET 86.2% of NYSE and 71.8% of Nasdaq stocks were down (TheStreet Pro; no closing count was obtained). Energy was the only sector to rise; industrials (-1.5%), real estate (-1.4%) and technology (-1.3%) were weakest (TheStreet Pro). The selling was broad for a second day, although the S&P 500 recovered about 48 points from its low; mildly bearish for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The VIX closed 17.69 on S, from 16.82 (+5.2%) (engine ^VIX), after trading at 19.08 at 1:21pm ET (TheStreet Pro). Higher, but it closed well below its midday level and no source ranks it; neutral for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "ICE BofA US high-yield OAS was 3.56% on 30 December, from 3.51% on 29 December and 3.91% on 15 December; investment-grade 0.96% (FRED BAMLH0A0HYM2 and BAMLC0A0CM). S's own print is not yet published. The 5bp widening predates S; neutral for one session."
+   ],
+   [
+    "bear",
+    "Yields at the end of S (CNBC, 4:09pm ET): 2-year 4.983% and 10-year 5.20%, each up more than 14bp, and 30-year 5.581% (almost +11bp), in thin holiday trading. The 10-year's close was its highest since 13 October and the 2-year's its highest since 30 April 2024 (TheStreet Pro). A jump of that size at the front and long end is a fresh valuation headwind. Counterpoint: the 21-session stock-yield correlation is positive (0.321); mildly bearish for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "CME FedWatch put a 25bp January hike at more than 85% on S (CNBC), little changed from 85% after the 30 December minutes, in which almost all participants judged further increases would likely be appropriate (CNBC; Reuters, carried). The Fed range is 4.00-4.25%. The odds barely moved; neutral for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "AAII, week to 30 December: bulls 38.7%, bears 32.8%, against long-run averages of 37.5% and 31.5% (AAII). Third-party pages put CNN Fear & Greed at 40 to 44 on S; CNN's own reading was not obtained. No extreme; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "LSEG Lipper, week to 23 December (Reuters, 28 December, carried; the next week's report was not found): US equity funds +$34.45B, the most since 18 November; large-cap funds +$56.19B; small-cap funds -$7.15B; technology funds -$5.98B; US bond funds -$9.29B, a third weekly outflow. A weekly figure for a period before S; neutral for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The chip export law takes effect on 1 or 2 January (sources differ). China's Foreign Ministry has promised countermeasures, and Reuters reported on 23 December that broader rare earth curbs are being weighed; no announced measure dated at or before S was found. No scheduled earnings catalyst was found for Monday, and the law's start is widely known; neutral for the broad index."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Jobless claims were 188,000 in the week to 26 December, against a 190,000 estimate and 182,000 before; continuing claims were 1.637M (news log 2026-12-31-4, S). Carried: Chicago PMI 53.9 from 57.4, FHFA house prices -0.6% in October, a record $162.7B November goods deficit, Conference Board confidence 92.2 from 102.4. Ahead (fixed schedules or sources dated at or before S): Friday 1 January closed; Tuesday 5 January ISM manufacturing and JOLTS; Thursday 7 January ISM services; Friday 8 January payrolls; 11-13 January 3-, 10- and 30-year Treasury auctions; Wednesday 13 January December CPI. The one-session cells mature on Monday 4 January, the five-session cells on 8 January and the ten-session cells on 15 January. No major release was found for Monday 4 January; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Seasonality: the Santa Claus Rally window runs 24 December 2026 to 5 January 2027. The S&P 500 rose on its first day and has fallen on the four since. In the 13 earlier cases since 1950 with losses on days two and three, days four to seven were higher only 46% of the time, against 61% in all years (TheStreet Pro, 30 December, carried). Monday is day six of the window; the figures do not isolate a single session; neutral."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The New York Times reported late on 30 December that the White House is weighing major new strikes on Iran, with no final decision (news log 2026-12-31-1). WTI settled at $80.87 (+5.9%) and Brent at $90.33 (+7%) (CNBC). Stocks and bonds fell together as oil rose, and the strike question stays open over a long weekend; mildly bearish for one session."
    ],
    [
     "bear",
@@ -56,52 +56,52 @@
   ],
   "5": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The computed weekly read (structure.weekly) is CHOPPY - last labeled swings: HH 7838.50 (week of 2026-08-10); HL 7509.25 (week of 2026-09-14); HH 7897.50 (week of 2026-10-05); LL 6898.00 (week of 2026-11-16). Close 7306.00 vs 50-day 7401.82 and 200-day 7435.06, RSI 48.72 (engine, S). The state is choppy, so category 13 is neutral, but the last weekly swing is a lower low and the close is below both averages; mildly bearish over five sessions."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "BofA's Global Breadth Rule buy signal (Flow Show, 17 December, carried): 91% of global equity indices sat below both their 50- and 200-day averages as of 15 December, beyond its 88% threshold. 58 S&P 500 members rose and 439 fell (TheStreet Pro; swingfolio counts 59 to 442). At 1:21pm ET 86.2% of NYSE and 71.8% of Nasdaq stocks were down (TheStreet Pro; no closing count was obtained). The washout signal still stands, but S was a second broad fall; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The VIX closed 17.69 on S, from 16.82 (+5.2%) (engine ^VIX), after trading at 19.08 at 1:21pm ET (TheStreet Pro). Higher but unranked; neutral over five sessions."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "ICE BofA US high-yield OAS was 3.56% on 30 December, from 3.51% on 29 December and 3.91% on 15 December; investment-grade 0.96% (FRED BAMLH0A0HYM2 and BAMLC0A0CM). S's own print is not yet published. Spreads are 35bp tighter than on 15 December but have started to widen; neutral over five sessions."
+   ],
+   [
+    "bear",
+    "Yields at the end of S (CNBC, 4:09pm ET): 2-year 4.983% and 10-year 5.20%, each up more than 14bp, and 30-year 5.581% (almost +11bp), in thin holiday trading. The 10-year's close was its highest since 13 October and the 2-year's its highest since 30 April 2024 (TheStreet Pro). The 10-year has broken above its recent range while stocks fell; bearish over five sessions."
+   ],
+   [
+    "bear",
+    "CME FedWatch put a 25bp January hike at more than 85% on S (CNBC), little changed from 85% after the 30 December minutes, in which almost all participants judged further increases would likely be appropriate (CNBC; Reuters, carried). The Fed range is 4.00-4.25%. A largely priced January hike with more to follow; bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "AAII, week to 30 December: bulls 38.7%, bears 32.8%, against long-run averages of 37.5% and 31.5% (AAII). Third-party pages put CNN Fear & Greed at 40 to 44 on S; CNN's own reading was not obtained. Close to long-run averages; neutral."
+   ],
+   [
+    "bull",
+    "LSEG Lipper, week to 23 December (Reuters, 28 December, carried; the next week's report was not found): US equity funds +$34.45B, the most since 18 November; large-cap funds +$56.19B; small-cap funds -$7.15B; technology funds -$5.98B; US bond funds -$9.29B, a third weekly outflow. The latest weekly figure available is strong net buying, concentrated in large caps; mildly bullish."
+   ],
+   [
+    "bear",
+    "The chip export law takes effect on 1 or 2 January (sources differ). China's Foreign Ministry has promised countermeasures, and Reuters reported on 23 December that broader rare earth curbs are being weighed; no announced measure dated at or before S was found. The start date and any Chinese answer fall inside the window; mildly bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Jobless claims were 188,000 in the week to 26 December, against a 190,000 estimate and 182,000 before; continuing claims were 1.637M (news log 2026-12-31-4, S). Carried: Chicago PMI 53.9 from 57.4, FHFA house prices -0.6% in October, a record $162.7B November goods deficit, Conference Board confidence 92.2 from 102.4. Ahead (fixed schedules or sources dated at or before S): Friday 1 January closed; Tuesday 5 January ISM manufacturing and JOLTS; Thursday 7 January ISM services; Friday 8 January payrolls; 11-13 January 3-, 10- and 30-year Treasury auctions; Wednesday 13 January December CPI. The one-session cells mature on Monday 4 January, the five-session cells on 8 January and the ten-session cells on 15 January. Firm claims against softer surveys, with payrolls on the maturity date; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Seasonality: the Santa Claus Rally window runs 24 December 2026 to 5 January 2027. The S&P 500 rose on its first day and has fallen on the four since. In the 13 earlier cases since 1950 with losses on days two and three, days four to seven were higher only 46% of the time, against 61% in all years (TheStreet Pro, 30 December, carried). The usual lift has not appeared, and only two of the five sessions fall inside the window; neutral."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The New York Times reported late on 30 December that the White House is weighing major new strikes on Iran, with no final decision (news log 2026-12-31-1). WTI settled at $80.87 (+5.9%) and Brent at $90.33 (+7%) (CNBC). Higher oil adds to inflation pressure and a strike decision could come inside the window; mildly bearish over five sessions."
    ],
    [
     "neu",
@@ -110,52 +110,52 @@
   ],
   "10": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The computed weekly read (structure.weekly) is CHOPPY - last labeled swings: HH 7838.50 (week of 2026-08-10); HL 7509.25 (week of 2026-09-14); HH 7897.50 (week of 2026-10-05); LL 6898.00 (week of 2026-11-16). Close 7306.00 vs 50-day 7401.82 and 200-day 7435.06, RSI 48.72 (engine, S). The close is below both averages and the last weekly swing is a lower low; mildly bearish over ten sessions."
+   ],
+   [
+    "bull",
+    "BofA's Global Breadth Rule buy signal (Flow Show, 17 December, carried): 91% of global equity indices sat below both their 50- and 200-day averages as of 15 December, beyond its 88% threshold. 58 S&P 500 members rose and 439 fell (TheStreet Pro; swingfolio counts 59 to 442). At 1:21pm ET 86.2% of NYSE and 71.8% of Nasdaq stocks were down (TheStreet Pro; no closing count was obtained). A washout of that size is treated as multi-week support, although recent participation is poor; mildly bullish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The VIX closed 17.69 on S, from 16.82 (+5.2%) (engine ^VIX), after trading at 19.08 at 1:21pm ET (TheStreet Pro). No ten-session signal; neutral."
+   ],
+   [
+    "bull",
+    "ICE BofA US high-yield OAS was 3.56% on 30 December, from 3.51% on 29 December and 3.91% on 15 December; investment-grade 0.96% (FRED BAMLH0A0HYM2 and BAMLC0A0CM). S's own print is not yet published. Even after the 5bp rise, spreads are well inside mid-December levels and show no credit stress; mildly bullish."
+   ],
+   [
+    "bear",
+    "Yields at the end of S (CNBC, 4:09pm ET): 2-year 4.983% and 10-year 5.20%, each up more than 14bp, and 30-year 5.581% (almost +11bp), in thin holiday trading. The 10-year's close was its highest since 13 October and the 2-year's its highest since 30 April 2024 (TheStreet Pro). The three note sales on 28-29 December were weak; the $44B 7-year on 29 December had a 1.5bp tail, the largest since December 2023, and a 50.5% indirect share, the lowest since February 2021 (news log 2026-12-30-1, carried). A 10-year near 5.2% with auctions due on 11-13 January keeps the discount rate high; bearish over ten sessions."
+   ],
+   [
+    "bear",
+    "CME FedWatch put a 25bp January hike at more than 85% on S (CNBC), little changed from 85% after the 30 December minutes, in which almost all participants judged further increases would likely be appropriate (CNBC; Reuters, carried). The Fed range is 4.00-4.25%. The hiking path leans against higher valuations; bearish."
+   ],
+   [
+    "bear",
+    "BofA's Flow Show (17 December, carried) puts equity flows and fund-manager positioning at the 97th percentile, with its Bull & Bear Indicator neutral at 5.6. Crowded exposure is a contrarian headwind; mildly bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "LSEG Lipper, week to 23 December (Reuters, 28 December, carried; the next week's report was not found): US equity funds +$34.45B, the most since 18 November; large-cap funds +$56.19B; small-cap funds -$7.15B; technology funds -$5.98B; US bond funds -$9.29B, a third weekly outflow. Strong inflows support prices but add to already heavy positioning; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The chip export law takes effect on 1 or 2 January (sources differ). China's Foreign Ministry has promised countermeasures, and Reuters reported on 23 December that broader rare earth curbs are being weighed; no announced measure dated at or before S was found. Over ten sessions the outcome turns on China's response, which could go either way; neutral."
+   ],
+   [
+    "bear",
+    "Jobless claims were 188,000 in the week to 26 December, against a 190,000 estimate and 182,000 before; continuing claims were 1.637M (news log 2026-12-31-4, S). Carried: Chicago PMI 53.9 from 57.4, FHFA house prices -0.6% in October, a record $162.7B November goods deficit, Conference Board confidence 92.2 from 102.4. Ahead (fixed schedules or sources dated at or before S): Friday 1 January closed; Tuesday 5 January ISM manufacturing and JOLTS; Thursday 7 January ISM services; Friday 8 January payrolls; 11-13 January 3-, 10- and 30-year Treasury auctions; Wednesday 13 January December CPI. The one-session cells mature on Monday 4 January, the five-session cells on 8 January and the ten-session cells on 15 January. Trade, housing, confidence and the Chicago survey point to slower growth, with payrolls and CPI inside the window; mildly bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Seasonality: the Santa Claus Rally window runs 24 December 2026 to 5 January 2027. The S&P 500 rose on its first day and has fallen on the four since. In the 13 earlier cases since 1950 with losses on days two and three, days four to seven were higher only 46% of the time, against 61% in all years (TheStreet Pro, 30 December, carried). Only two of the ten sessions fall inside the window; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "Cross-asset on S: dollar index +0.44% to 107.45 (engine), WTI $80.87 (+5.9%), Brent $90.33 (+7%), February gold futures $3,596.70 (+1.79%), copper about +10% to $6.02 on the 15% refined copper tariff and bitcoin futures about +1.9% (CNBC; Investrade; TheStreet Pro; news log 2026-12-31-3). Ten sessions is long enough for the Iran risk to ease or worsen; neutral."
    ],
    [
     "neu",
@@ -166,52 +166,52 @@
  "bonds": {
   "1": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The computed hourly read (structure.hourly) is CHOPPY - last labeled swings: LL 105.547 (2026-12-30 08:00); HH 105.875 (2026-12-30 14:00); LL 105.172 (2026-12-31 05:00); LH 105.375 (2026-12-31 07:00). Close 104.797 vs 50-day 106.238 and 200-day 108.152, RSI 30.52 (engine, S). The state is choppy, so category 13 is neutral, but the last two labels are a lower low and a lower high and the close is below that low; mildly bearish for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No Treasury-specific breadth measure dated at or before S was obtained; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "TLT 30-day implied volatility was 11.94% on S, IV rank 40.8 and IV percentile 69.8 over one year (OptionCharts), from 11.00%. Higher but not extreme, and not a directional signal; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "ICE BofA US high-yield OAS was 3.56% on 30 December, from 3.51% on 29 December and 3.91% on 15 December; investment-grade 0.96% (FRED BAMLH0A0HYM2 and BAMLC0A0CM). S's own print is not yet published. A small move that predates S; neutral."
+   ],
+   [
+    "bear",
+    "Yields at the end of S (CNBC, 4:09pm ET): 2-year 4.983% and 10-year 5.20%, each up more than 14bp, and 30-year 5.581% (almost +11bp), in thin holiday trading. The 10-year's close was its highest since 13 October and the 2-year's its highest since 30 April 2024 (TheStreet Pro). A sharp selloff that held into the close. Counterpoint: thin year-end trading may have exaggerated it; mildly bearish for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "CME FedWatch put a 25bp January hike at more than 85% on S (CNBC), little changed from 85% after the 30 December minutes, in which almost all participants judged further increases would likely be appropriate (CNBC; Reuters, carried). The Fed range is 4.00-4.25%. The odds barely moved; neutral for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No Treasury-specific sentiment figure dated at or before S was obtained; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The three note sales on 28-29 December were weak; the $44B 7-year on 29 December had a 1.5bp tail, the largest since December 2023, and a 50.5% indirect share, the lowest since February 2021 (news log 2026-12-30-1, carried). That supply is already sold and no coupon auction was found for Monday; neutral for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No earnings input for Treasuries; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Jobless claims were 188,000 in the week to 26 December, against a 190,000 estimate and 182,000 before; continuing claims were 1.637M (news log 2026-12-31-4, S). Carried: Chicago PMI 53.9 from 57.4, FHFA house prices -0.6% in October, a record $162.7B November goods deficit, Conference Board confidence 92.2 from 102.4. Ahead (fixed schedules or sources dated at or before S): Friday 1 January closed; Tuesday 5 January ISM manufacturing and JOLTS; Thursday 7 January ISM services; Friday 8 January payrolls; 11-13 January 3-, 10- and 30-year Treasury auctions; Wednesday 13 January December CPI. The one-session cells mature on Monday 4 January, the five-session cells on 8 January and the ten-session cells on 15 January. Claims are already in the price and no major release was found for Monday; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No Treasury-specific seasonal statistic dated at or before S was obtained; neutral."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The New York Times reported late on 30 December that the White House is weighing major new strikes on Iran, with no final decision (news log 2026-12-31-1). WTI settled at $80.87 (+5.9%) and Brent at $90.33 (+7%) (CNBC). The note future's 21-session correlation with oil is -0.723, and yields rose with crude on S; mildly bearish for one session."
    ],
    [
     "neu",
@@ -220,52 +220,52 @@
   ],
   "5": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The computed weekly read (structure.weekly) is CHOPPY - last labeled swings: LH 107.500 (week of 2026-11-02); HL 105.078 (week of 2026-11-09); HH 107.531 (week of 2026-11-23); LH 107.297 (week of 2026-12-14). Close 104.797 vs 50-day 106.238 and 200-day 108.152, RSI 30.52 (engine, S). The state is choppy, so category 13 is neutral, but the latest swing is a lower high and the close is below the week-of-9-November swing low; mildly bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No Treasury-specific breadth measure dated at or before S was obtained; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "TLT 30-day implied volatility was 11.94% on S, IV rank 40.8 and IV percentile 69.8 over one year (OptionCharts), from 11.00%. Not a directional signal; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "ICE BofA US high-yield OAS was 3.56% on 30 December, from 3.51% on 29 December and 3.91% on 15 December; investment-grade 0.96% (FRED BAMLH0A0HYM2 and BAMLC0A0CM). S's own print is not yet published. No clear five-session read for Treasuries; neutral."
+   ],
+   [
+    "bear",
+    "Yields at the end of S (CNBC, 4:09pm ET): 2-year 4.983% and 10-year 5.20%, each up more than 14bp, and 30-year 5.581% (almost +11bp), in thin holiday trading. The 10-year's close was its highest since 13 October and the 2-year's its highest since 30 April 2024 (TheStreet Pro). The 10-year has moved clear of its 5.03-5.10% late-December range; bearish over five sessions."
+   ],
+   [
+    "bear",
+    "CME FedWatch put a 25bp January hike at more than 85% on S (CNBC), little changed from 85% after the 30 December minutes, in which almost all participants judged further increases would likely be appropriate (CNBC; Reuters, carried). The Fed range is 4.00-4.25%. More hikes are expected; bearish over five sessions."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No Treasury-specific sentiment figure dated at or before S was obtained; neutral."
+   ],
+   [
+    "bear",
+    "The three note sales on 28-29 December were weak; the $44B 7-year on 29 December had a 1.5bp tail, the largest since December 2023, and a 50.5% indirect share, the lowest since February 2021 (news log 2026-12-30-1, carried). US bond funds lost $9.29B in the week to 23 December (LSEG Lipper via Reuters, carried). Weak sales and outflows; bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No earnings input for Treasuries; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Jobless claims were 188,000 in the week to 26 December, against a 190,000 estimate and 182,000 before; continuing claims were 1.637M (news log 2026-12-31-4, S). Carried: Chicago PMI 53.9 from 57.4, FHFA house prices -0.6% in October, a record $162.7B November goods deficit, Conference Board confidence 92.2 from 102.4. Ahead (fixed schedules or sources dated at or before S): Friday 1 January closed; Tuesday 5 January ISM manufacturing and JOLTS; Thursday 7 January ISM services; Friday 8 January payrolls; 11-13 January 3-, 10- and 30-year Treasury auctions; Wednesday 13 January December CPI. The one-session cells mature on Monday 4 January, the five-session cells on 8 January and the ten-session cells on 15 January. Low claims argue for higher yields and softer surveys for lower ones, with payrolls on the maturity date; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No Treasury-specific seasonal statistic dated at or before S was obtained; neutral."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The New York Times reported late on 30 December that the White House is weighing major new strikes on Iran, with no final decision (news log 2026-12-31-1). WTI settled at $80.87 (+5.9%) and Brent at $90.33 (+7%) (CNBC). The 21-session correlation with oil is -0.723, and the Iran question stays open; mildly bearish over five sessions."
    ],
    [
     "neu",
@@ -274,52 +274,52 @@
   ],
   "10": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The computed weekly read (structure.weekly) is CHOPPY - last labeled swings: LH 107.500 (week of 2026-11-02); HL 105.078 (week of 2026-11-09); HH 107.531 (week of 2026-11-23); LH 107.297 (week of 2026-12-14). Close 104.797 vs 50-day 106.238 and 200-day 108.152, RSI 30.52 (engine, S). Choppy, with a lower high last and price below both averages and the early-November swing low; mildly bearish over ten sessions."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No Treasury-specific breadth measure dated at or before S was obtained; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "TLT 30-day implied volatility was 11.94% on S, IV rank 40.8 and IV percentile 69.8 over one year (OptionCharts), from 11.00%. No ten-session signal; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "ICE BofA US high-yield OAS was 3.56% on 30 December, from 3.51% on 29 December and 3.91% on 15 December; investment-grade 0.96% (FRED BAMLH0A0HYM2 and BAMLC0A0CM). S's own print is not yet published. No ten-session read for Treasuries; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Yields at the end of S (CNBC, 4:09pm ET): 2-year 4.983% and 10-year 5.20%, each up more than 14bp, and 30-year 5.581% (almost +11bp), in thin holiday trading. The 10-year's close was its highest since 13 October and the 2-year's its highest since 30 April 2024 (TheStreet Pro). The 10-year is near its 2026 peak close of 5.31% on 5 October (TheStreet Pro); a level like that can attract buyers as easily as mark a downtrend; neutral over ten sessions."
+   ],
+   [
+    "bear",
+    "CME FedWatch put a 25bp January hike at more than 85% on S (CNBC), little changed from 85% after the 30 December minutes, in which almost all participants judged further increases would likely be appropriate (CNBC; Reuters, carried). The Fed range is 4.00-4.25%. The December projections show at least another half-point of increases in 2027 (Reuters, 30 December); bearish over ten sessions."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No Treasury-specific sentiment figure dated at or before S was obtained; neutral."
+   ],
+   [
+    "bear",
+    "The three note sales on 28-29 December were weak; the $44B 7-year on 29 December had a 1.5bp tail, the largest since December 2023, and a 50.5% indirect share, the lowest since February 2021 (news log 2026-12-30-1, carried). New 3-, 10- and 30-year supply is due on 11-13 January, and global bond funds lost $7.34B in the week to 23 December, a seventh weekly outflow (LSEG Lipper via Reuters, carried); bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No earnings input for Treasuries; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Jobless claims were 188,000 in the week to 26 December, against a 190,000 estimate and 182,000 before; continuing claims were 1.637M (news log 2026-12-31-4, S). Carried: Chicago PMI 53.9 from 57.4, FHFA house prices -0.6% in October, a record $162.7B November goods deficit, Conference Board confidence 92.2 from 102.4. Ahead (fixed schedules or sources dated at or before S): Friday 1 January closed; Tuesday 5 January ISM manufacturing and JOLTS; Thursday 7 January ISM services; Friday 8 January payrolls; 11-13 January 3-, 10- and 30-year Treasury auctions; Wednesday 13 January December CPI. The one-session cells mature on Monday 4 January, the five-session cells on 8 January and the ten-session cells on 15 January. Slowing growth argues for lower yields, low claims and inflation for higher ones; payrolls and CPI both fall in the window; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No Treasury-specific seasonal statistic dated at or before S was obtained; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "Cross-asset on S: dollar index +0.44% to 107.45 (engine), WTI $80.87 (+5.9%), Brent $90.33 (+7%), February gold futures $3,596.70 (+1.79%), copper about +10% to $6.02 on the 15% refined copper tariff and bitcoin futures about +1.9% (CNBC; Investrade; TheStreet Pro; news log 2026-12-31-3). The oil shock could fade or grow over ten sessions; neutral."
    ],
    [
     "neu",
@@ -330,52 +330,52 @@
  "gold": {
   "1": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bull",
+    "The computed hourly read (structure.hourly) is CHOPPY - last labeled swings: HH 3591.00 (2026-12-30 23:00); LH 3586.20 (2026-12-31 04:00); HL 3559.00 (2026-12-31 05:00); HH 3606.00 (2026-12-31 10:00). Close 3588.90 vs 50-day 3802.56 and 200-day 4251.12, RSI 41.34 (engine, S). The state is choppy, so category 13 is neutral, but the last two labels are a higher low and a higher high; mildly bullish for one session."
+   ],
+   [
+    "bull",
+    "Gold on S: GC=F 3588.90 in the draft, +1.67%; February futures closed at $3,596.70 (+1.79%) and March silver at $42.74 (+5.34%) (Investrade). Gold fell about 17% in 2026, its worst year since 2013 (Kitco). Silver rose by more than gold, a broad rebound in the metals; mildly bullish for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The GVZ closed 28.37 on S, from 27.18 (engine ^GVZ); no source ranks it. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Credit spreads have no direct one-session read-through to gold; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Yields at the end of S (CNBC, 4:09pm ET): 2-year 4.983% and 10-year 5.20%, each up more than 14bp, and 30-year 5.581% (almost +11bp), in thin holiday trading. The 10-year's close was its highest since 13 October and the 2-year's its highest since 30 April 2024 (TheStreet Pro). Gold rose anyway, and its 21-session correlation with the 10-year is only 0.182; neutral for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "CME FedWatch put a 25bp January hike at more than 85% on S (CNBC), little changed from 85% after the 30 December minutes, in which almost all participants judged further increases would likely be appropriate (CNBC; Reuters, carried). The Fed range is 4.00-4.25%. The odds barely moved; neutral for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No gold sentiment reading dated S was obtained; BofA's record 'undervalued' reading (16 December) is slower-moving; neutral for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "CFTC data with a 21 December position date (carried): managed money net long 105,651, down 1,259 on the week. Little changed; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No earnings input for gold; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Ahead (fixed schedules or sources dated at or before S): Friday 1 January closed; Tuesday 5 January ISM manufacturing and JOLTS; Thursday 7 January ISM services; Friday 8 January payrolls; 11-13 January 3-, 10- and 30-year Treasury auctions; Wednesday 13 January December CPI. The one-session cells mature on Monday 4 January, the five-session cells on 8 January and the ten-session cells on 15 January. No major release was found for Monday; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated gold seasonal statistic was obtained; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "The New York Times reported late on 30 December that the White House is weighing major new strikes on Iran, with no final decision (news log 2026-12-31-1). WTI settled at $80.87 (+5.9%) and Brent at $90.33 (+7%) (CNBC). The dollar index closed 107.45 on S (engine), +0.44%, a new 252-session closing high and its highest since February 2025 (TheStreet Pro). The euro fell to $1.0539 and the dollar rose to 162.93 yen (Investrade). Possible haven demand against a stronger dollar; neutral."
    ],
    [
     "neu",
@@ -384,52 +384,52 @@
   ],
   "5": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The computed weekly read (structure.weekly) is DOWNTREND - last labeled swings: LH 4755.00 (week of 2026-08-24); LH 4157.70 (week of 2026-11-09); LL 3425.20 (week of 2026-11-23); LH 3881.20 (week of 2026-12-07). Close 3588.90 vs 50-day 3802.56 and 200-day 4251.12, RSI 41.34 (engine, S). Lower highs with a lower low, and price far below both averages; bearish (category 13 carries the same read at weight 3)."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Gold on S: GC=F 3588.90 in the draft, +1.67%; February futures closed at $3,596.70 (+1.79%) and March silver at $42.74 (+5.34%) (Investrade). Gold fell about 17% in 2026, its worst year since 2013 (Kitco). One strong day after three falls does not settle direction; neutral over five sessions."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The GVZ closed 28.37 on S, from 27.18 (engine ^GVZ); no source ranks it. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No credit read-through to gold; neutral."
+   ],
+   [
+    "bear",
+    "Yields at the end of S (CNBC, 4:09pm ET): 2-year 4.983% and 10-year 5.20%, each up more than 14bp, and 30-year 5.581% (almost +11bp), in thin holiday trading. The 10-year's close was its highest since 13 October and the 2-year's its highest since 30 April 2024 (TheStreet Pro). Higher yields raise the cost of owning a non-yielding metal. Counterpoint: gold rose with yields on S and the measured link is weak; mildly bearish."
+   ],
+   [
+    "bear",
+    "CME FedWatch put a 25bp January hike at more than 85% on S (CNBC), little changed from 85% after the 30 December minutes, in which almost all participants judged further increases would likely be appropriate (CNBC; Reuters, carried). The Fed range is 4.00-4.25%. More hikes are expected; bearish."
+   ],
+   [
+    "bull",
+    "BofA's December survey (16 December, carried): a record net 33% of managers call gold undervalued. Contrarian support over a week; mildly bullish."
+   ],
+   [
+    "bull",
+    "Gold and other precious metals funds took in $1.7B in the week to 23 December (LSEG Lipper via Reuters, carried). CFTC data with a 21 December position date (carried): managed money net long 105,651, down 1,259 on the week. Fund buying outweighs a small trim by managed money; mildly bullish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No earnings input for gold; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Jobless claims were 188,000 in the week to 26 December, against a 190,000 estimate and 182,000 before; continuing claims were 1.637M (news log 2026-12-31-4, S). Carried: Chicago PMI 53.9 from 57.4, FHFA house prices -0.6% in October, a record $162.7B November goods deficit, Conference Board confidence 92.2 from 102.4. Ahead (fixed schedules or sources dated at or before S): Friday 1 January closed; Tuesday 5 January ISM manufacturing and JOLTS; Thursday 7 January ISM services; Friday 8 January payrolls; 11-13 January 3-, 10- and 30-year Treasury auctions; Wednesday 13 January December CPI. The one-session cells mature on Monday 4 January, the five-session cells on 8 January and the ten-session cells on 15 January. No clear lean for gold before payrolls; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated gold seasonal statistic was obtained; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "The New York Times reported late on 30 December that the White House is weighing major new strikes on Iran, with no final decision (news log 2026-12-31-1). WTI settled at $80.87 (+5.9%) and Brent at $90.33 (+7%) (CNBC). The dollar index closed 107.45 on S (engine), +0.44%, a new 252-session closing high and its highest since February 2025 (TheStreet Pro). The euro fell to $1.0539 and the dollar rose to 162.93 yen (Investrade). Haven demand and a dollar at a new high pull in opposite directions; neutral."
    ],
    [
     "bear",
@@ -438,52 +438,52 @@
   ],
   "10": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The computed weekly read (structure.weekly) is DOWNTREND - last labeled swings: LH 4755.00 (week of 2026-08-24); LH 4157.70 (week of 2026-11-09); LL 3425.20 (week of 2026-11-23); LH 3881.20 (week of 2026-12-07). Close 3588.90 vs 50-day 3802.56 and 200-day 4251.12, RSI 41.34 (engine, S). The weekly downtrend is intact; bearish over ten sessions."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No ten-session breadth read from the metals complex; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The GVZ closed 28.37 on S, from 27.18 (engine ^GVZ); no source ranks it. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No credit read-through to gold; neutral."
+   ],
+   [
+    "bear",
+    "Yields at the end of S (CNBC, 4:09pm ET): 2-year 4.983% and 10-year 5.20%, each up more than 14bp, and 30-year 5.581% (almost +11bp), in thin holiday trading. The 10-year's close was its highest since 13 October and the 2-year's its highest since 30 April 2024 (TheStreet Pro). High nominal yields raise the cost of holding gold; mildly bearish, with the caveat that gold's measured link to yields is weak."
+   ],
+   [
+    "bear",
+    "CME FedWatch put a 25bp January hike at more than 85% on S (CNBC), little changed from 85% after the 30 December minutes, in which almost all participants judged further increases would likely be appropriate (CNBC; Reuters, carried). The Fed range is 4.00-4.25%. Further hikes keep real yields high; bearish over ten sessions."
+   ],
+   [
+    "bull",
+    "BofA's December survey (16 December, carried): a record net 33% of managers call gold undervalued. Mildly bullish over two weeks."
+   ],
+   [
+    "bull",
+    "Central banks bought 675 tonnes in the first nine months of 2026, +6% (Heraeus via Kitco, 18 December, carried). Steady official buying; mildly bullish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No earnings input for gold; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Ahead (fixed schedules or sources dated at or before S): Friday 1 January closed; Tuesday 5 January ISM manufacturing and JOLTS; Thursday 7 January ISM services; Friday 8 January payrolls; 11-13 January 3-, 10- and 30-year Treasury auctions; Wednesday 13 January December CPI. The one-session cells mature on Monday 4 January, the five-session cells on 8 January and the ten-session cells on 15 January. Payrolls and CPI fall in the window with no known direction; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated gold seasonal statistic was obtained; neutral."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The dollar index closed 107.45 on S (engine), +0.44%, a new 252-session closing high and its highest since February 2025 (TheStreet Pro). The euro fell to $1.0539 and the dollar rose to 162.93 yen (Investrade). The dollar's breakout is intact, and it is a longer-lasting influence than a headline-driven haven bid; mildly bearish."
    ],
    [
     "bear",
@@ -494,52 +494,52 @@
  "dollar": {
   "1": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bull",
+    "The computed hourly read (structure.hourly) is CHOPPY - last labeled swings: HL 106.94 (2026-12-30 22:00); HH 107.32 (2026-12-31 03:00); LL 106.89 (2026-12-31 04:00); LL 106.71 (2026-12-31 08:00). Close 107.45 vs 50-day 104.09 and 200-day 100.99, RSI 73.3 (engine, S). The state is choppy and the last two labels are lower lows, so category 13 is neutral, but the close is above every labeled swing and is a new closing high; mildly bullish for one session."
+   ],
+   [
+    "bull",
+    "The dollar index closed 107.45 on S (engine), +0.44%, a new 252-session closing high and its highest since February 2025 (TheStreet Pro). The euro fell to $1.0539 and the dollar rose to 162.93 yen (Investrade). Gains against both the euro and the yen; mildly bullish for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "EUR/USD one-month implied volatility was about 7.02% at midday GMT on S, from about 7.00% a day earlier (Saxo). Not a directional signal; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No credit read-through for the dollar; neutral."
+   ],
+   [
+    "bull",
+    "Yields at the end of S (CNBC, 4:09pm ET): 2-year 4.983% and 10-year 5.20%, each up more than 14bp, and 30-year 5.581% (almost +11bp), in thin holiday trading. The 10-year's close was its highest since 13 October and the 2-year's its highest since 30 April 2024 (TheStreet Pro). On the four days in the 21-session window when the 2-year moved 5bp or more, the dollar moved with it (correlation 0.948, a very small sample); mildly bullish for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "CME FedWatch put a 25bp January hike at more than 85% on S (CNBC), little changed from 85% after the 30 December minutes, in which almost all participants judged further increases would likely be appropriate (CNBC; Reuters, carried). The Fed range is 4.00-4.25%. The odds barely moved; neutral for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "BofA's December survey names long dollar the most crowded trade (15-16 December, carried), with no percentage attached. A slow-moving input; neutral for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No CFTC dollar-index figure for late December was obtained; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No earnings input for the dollar; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Ahead (fixed schedules or sources dated at or before S): Friday 1 January closed; Tuesday 5 January ISM manufacturing and JOLTS; Thursday 7 January ISM services; Friday 8 January payrolls; 11-13 January 3-, 10- and 30-year Treasury auctions; Wednesday 13 January December CPI. The one-session cells mature on Monday 4 January, the five-session cells on 8 January and the ten-session cells on 15 January. No major release was found for Monday; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated dollar seasonal statistic was obtained; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "The New York Times reported late on 30 December that the White House is weighing major new strikes on Iran, with no final decision (news log 2026-12-31-1). WTI settled at $80.87 (+5.9%) and Brent at $90.33 (+7%) (CNBC). At 162.93 per dollar the yen is weaker than on 30 December, when Reuters quoted Monex calling it 'in intervention territory'. Japanese markets were closed on S and reopen on 4 January. Possible haven demand and intervention risk offset; neutral."
    ],
    [
     "neu",
@@ -548,52 +548,52 @@
   ],
   "5": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bull",
+    "The computed weekly read (structure.weekly) is UPTREND - last labeled swings: HL 98.56 (week of 2026-08-17); HL 98.60 (week of 2026-09-08); HH 102.95 (week of 2026-10-12); HL 101.10 (week of 2026-11-02). Close 107.45 vs 50-day 104.09 and 200-day 100.99, RSI 73.3 (engine, S). Higher highs and higher lows, with price well above both averages; bullish (category 13 carries the same read at weight 3)."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The dollar index closed 107.45 on S (engine), +0.44%, a new 252-session closing high and its highest since February 2025 (TheStreet Pro). The euro fell to $1.0539 and the dollar rose to 162.93 yen (Investrade). The breakout is counted in the trend vote; neutral over five sessions."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "EUR/USD one-month implied volatility was about 7.02% at midday GMT on S, from about 7.00% a day earlier (Saxo). Not a directional signal; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No credit read-through for the dollar; neutral."
+   ],
+   [
+    "bull",
+    "Yields at the end of S (CNBC, 4:09pm ET): 2-year 4.983% and 10-year 5.20%, each up more than 14bp, and 30-year 5.581% (almost +11bp), in thin holiday trading. The 10-year's close was its highest since 13 October and the 2-year's its highest since 30 April 2024 (TheStreet Pro). A 2-year near 5% raises the return on holding dollars. Caveat: no German or Japanese 2-year close dated S was obtained to measure the gap; mildly bullish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "CME FedWatch put a 25bp January hike at more than 85% on S (CNBC), little changed from 85% after the 30 December minutes, in which almost all participants judged further increases would likely be appropriate (CNBC; Reuters, carried). The Fed range is 4.00-4.25%. January is largely priced and the odds barely moved; neutral."
+   ],
+   [
+    "bear",
+    "BofA's December survey names long dollar the most crowded trade (15-16 December, carried), with no percentage attached. Contrarian risk over a week, more so at a new high; mildly bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No CFTC dollar-index figure for late December was obtained; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No earnings input for the dollar; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Jobless claims were 188,000 in the week to 26 December, against a 190,000 estimate and 182,000 before; continuing claims were 1.637M (news log 2026-12-31-4, S). Carried: Chicago PMI 53.9 from 57.4, FHFA house prices -0.6% in October, a record $162.7B November goods deficit, Conference Board confidence 92.2 from 102.4. Ahead (fixed schedules or sources dated at or before S): Friday 1 January closed; Tuesday 5 January ISM manufacturing and JOLTS; Thursday 7 January ISM services; Friday 8 January payrolls; 11-13 January 3-, 10- and 30-year Treasury auctions; Wednesday 13 January December CPI. The one-session cells mature on Monday 4 January, the five-session cells on 8 January and the ten-session cells on 15 January. Firm claims against softer surveys, with payrolls on the maturity date; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated dollar seasonal statistic was obtained; neutral."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "At 162.93 per dollar the yen is weaker than on 30 December, when Reuters quoted Monex calling it 'in intervention territory'. Japanese markets were closed on S and reopen on 4 January. A weaker yen and returning Japanese desks raise the risk of official action; mildly bearish over five sessions."
    ],
    [
     "bull",
@@ -602,52 +602,52 @@
   ],
   "10": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bull",
+    "The computed weekly read (structure.weekly) is UPTREND - last labeled swings: HL 98.56 (week of 2026-08-17); HL 98.60 (week of 2026-09-08); HH 102.95 (week of 2026-10-12); HL 101.10 (week of 2026-11-02). Close 107.45 vs 50-day 104.09 and 200-day 100.99, RSI 73.3 (engine, S). The weekly uptrend is intact and S set a new closing high; bullish over ten sessions."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No ten-session breadth read for the dollar; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "EUR/USD one-month implied volatility was about 7.02% at midday GMT on S, from about 7.00% a day earlier (Saxo). Not a directional signal; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No credit read-through for the dollar; neutral."
+   ],
+   [
+    "bull",
+    "Yields at the end of S (CNBC, 4:09pm ET): 2-year 4.983% and 10-year 5.20%, each up more than 14bp, and 30-year 5.581% (almost +11bp), in thin holiday trading. The 10-year's close was its highest since 13 October and the 2-year's its highest since 30 April 2024 (TheStreet Pro). Higher US short-term yields support the dollar, with the caveat that foreign 2-year closes for S were not obtained; mildly bullish."
+   ],
+   [
+    "bull",
+    "CME FedWatch put a 25bp January hike at more than 85% on S (CNBC), little changed from 85% after the 30 December minutes, in which almost all participants judged further increases would likely be appropriate (CNBC; Reuters, carried). The Fed range is 4.00-4.25%. The index gained about 9% in 2026, its best year since 2015, helped by Fed hikes (Reuters, 30 December, and secondary reports on S); bullish over ten sessions."
+   ],
+   [
+    "bear",
+    "BofA's December survey names long dollar the most crowded trade (15-16 December, carried), with no percentage attached. Contrarian risk; mildly bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No CFTC dollar-index figure for late December was obtained; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No earnings input for the dollar; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Jobless claims were 188,000 in the week to 26 December, against a 190,000 estimate and 182,000 before; continuing claims were 1.637M (news log 2026-12-31-4, S). Carried: Chicago PMI 53.9 from 57.4, FHFA house prices -0.6% in October, a record $162.7B November goods deficit, Conference Board confidence 92.2 from 102.4. Ahead (fixed schedules or sources dated at or before S): Friday 1 January closed; Tuesday 5 January ISM manufacturing and JOLTS; Thursday 7 January ISM services; Friday 8 January payrolls; 11-13 January 3-, 10- and 30-year Treasury auctions; Wednesday 13 January December CPI. The one-session cells mature on Monday 4 January, the five-session cells on 8 January and the ten-session cells on 15 January. Payrolls and CPI have no known direction; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated dollar seasonal statistic was obtained; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "The New York Times reported late on 30 December that the White House is weighing major new strikes on Iran, with no final decision (news log 2026-12-31-1). WTI settled at $80.87 (+5.9%) and Brent at $90.33 (+7%) (CNBC). At 162.93 per dollar the yen is weaker than on 30 December, when Reuters quoted Monex calling it 'in intervention territory'. Japanese markets were closed on S and reopen on 4 January. Intervention risk weighs against possible haven demand; neutral over ten sessions."
    ],
    [
     "bull",
@@ -658,52 +658,52 @@
  "iwm": {
   "1": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The computed hourly read (structure.hourly) is DOWNTREND - last labeled swings: LH 2665.00 (2026-12-30 16:00); LL 2649.20 (2026-12-31 03:00); LH 2659.00 (2026-12-31 09:00); LL 2617.10 (2026-12-31 12:00). Close 2629.30 vs 50-day 2739.53 and 200-day 2834.14, RSI 40.28 (engine, S). Lower highs and lower lows, with price below both averages; bearish for one session (category 13 carries the same read at weight 3)."
+   ],
+   [
+    "bear",
+    "58 S&P 500 members rose and 439 fell (TheStreet Pro; swingfolio counts 59 to 442). At 1:21pm ET 86.2% of NYSE and 71.8% of Nasdaq stocks were down (TheStreet Pro; no closing count was obtained). The KRE regional bank fund fell about 1% to its lowest in over a year, and the ITB homebuilder fund to its lowest since November 2023 (CNBC). The Russell 2000 fell 0.90%, in line with the S&P 500, but weakness in regional banks and homebuilders is closer to small caps; mildly bearish for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "RVX closed 19.24 on 30 December, from 17.94 on 29 December (FRED RVXCLS); S's print is not yet published. The VIX closed 17.69 on S, from 16.82 (+5.2%) (engine ^VIX), after trading at 19.08 at 1:21pm ET (TheStreet Pro). No small-cap reading for S; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "ICE BofA US high-yield OAS was 3.56% on 30 December, from 3.51% on 29 December and 3.91% on 15 December; investment-grade 0.96% (FRED BAMLH0A0HYM2 and BAMLC0A0CM). S's own print is not yet published. The 5bp widening predates S; neutral for one session."
+   ],
+   [
+    "bear",
+    "Yields at the end of S (CNBC, 4:09pm ET): 2-year 4.983% and 10-year 5.20%, each up more than 14bp, and 30-year 5.581% (almost +11bp), in thin holiday trading. The 10-year's close was its highest since 13 October and the 2-year's its highest since 30 April 2024 (TheStreet Pro). Small companies carry more floating-rate and short-dated debt, so a jump in the 2-year hits them directly. Counterpoint: the 21-session correlation with yields is positive; mildly bearish for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "CME FedWatch put a 25bp January hike at more than 85% on S (CNBC), little changed from 85% after the 30 December minutes, in which almost all participants judged further increases would likely be appropriate (CNBC; Reuters, carried). The Fed range is 4.00-4.25%. The odds barely moved; neutral for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "AAII, week to 30 December: bulls 38.7%, bears 32.8%, against long-run averages of 37.5% and 31.5% (AAII). Third-party pages put CNN Fear & Greed at 40 to 44 on S; CNN's own reading was not obtained. Nothing small-cap specific; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Small-cap funds lost $7.15B in the week to 23 December, while large-cap funds took in $56.19B (LSEG Lipper via Reuters, carried). It predates S; neutral for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No Russell-relevant earnings report due on 4 January was found; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Ahead (fixed schedules or sources dated at or before S): Friday 1 January closed; Tuesday 5 January ISM manufacturing and JOLTS; Thursday 7 January ISM services; Friday 8 January payrolls; 11-13 January 3-, 10- and 30-year Treasury auctions; Wednesday 13 January December CPI. The one-session cells mature on Monday 4 January, the five-session cells on 8 January and the ten-session cells on 15 January. No major release was found for Monday; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated small-cap seasonal statistic was obtained; neutral."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The New York Times reported late on 30 December that the White House is weighing major new strikes on Iran, with no final decision (news log 2026-12-31-1). WTI settled at $80.87 (+5.9%) and Brent at $90.33 (+7%) (CNBC). Dearer fuel and the open strike question weigh on domestic cyclicals; mildly bearish for one session."
    ],
    [
     "bear",
@@ -712,52 +712,52 @@
   ],
   "5": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The computed weekly read (structure.weekly) is CHOPPY - last labeled swings: HL 2902.30 (week of 2026-07-27); HH 3079.90 (week of 2026-08-17); LH 2888.70 (week of 2026-11-02); LL 2578.90 (week of 2026-11-16). Close 2629.30 vs 50-day 2739.53 and 200-day 2834.14, RSI 40.28 (engine, S). The state is choppy, so category 13 is neutral, but the last two swings are a lower high and a lower low and price is below both averages; mildly bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "BofA's Global Breadth Rule buy signal (Flow Show, 17 December, carried): 91% of global equity indices sat below both their 50- and 200-day averages as of 15 December, beyond its 88% threshold. 58 S&P 500 members rose and 439 fell (TheStreet Pro; swingfolio counts 59 to 442). At 1:21pm ET 86.2% of NYSE and 71.8% of Nasdaq stocks were down (TheStreet Pro; no closing count was obtained). The KRE regional bank fund fell about 1% to its lowest in over a year, and the ITB homebuilder fund to its lowest since November 2023 (CNBC). The washout signal still stands against fresh weakness in rate-sensitive groups; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "RVX closed 19.24 on 30 December, from 17.94 on 29 December (FRED RVXCLS); S's print is not yet published. No five-session signal; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "ICE BofA US high-yield OAS was 3.56% on 30 December, from 3.51% on 29 December and 3.91% on 15 December; investment-grade 0.96% (FRED BAMLH0A0HYM2 and BAMLC0A0CM). S's own print is not yet published. Tighter than on 15 December but starting to widen; neutral over five sessions."
+   ],
+   [
+    "bear",
+    "Yields at the end of S (CNBC, 4:09pm ET): 2-year 4.983% and 10-year 5.20%, each up more than 14bp, and 30-year 5.581% (almost +11bp), in thin holiday trading. The 10-year's close was its highest since 13 October and the 2-year's its highest since 30 April 2024 (TheStreet Pro). Financing costs are rising for the most rate-sensitive companies; bearish over five sessions."
+   ],
+   [
+    "bear",
+    "CME FedWatch put a 25bp January hike at more than 85% on S (CNBC), little changed from 85% after the 30 December minutes, in which almost all participants judged further increases would likely be appropriate (CNBC; Reuters, carried). The Fed range is 4.00-4.25%. Small caps carry more floating-rate debt, so further hikes bite harder; bearish over five sessions."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated small-cap sentiment figure was obtained; neutral."
+   ],
+   [
+    "bear",
+    "Small-cap funds lost $7.15B in the week to 23 December, while large-cap funds took in $56.19B (LSEG Lipper via Reuters, carried). Money was leaving the group in the latest figure available; mildly bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No Russell-relevant earnings report inside the window was found; neutral."
+   ],
+   [
+    "bear",
+    "Jobless claims were 188,000 in the week to 26 December, against a 190,000 estimate and 182,000 before; continuing claims were 1.637M (news log 2026-12-31-4, S). Carried: Chicago PMI 53.9 from 57.4, FHFA house prices -0.6% in October, a record $162.7B November goods deficit, Conference Board confidence 92.2 from 102.4. Smaller companies lean on domestic demand, and housing, confidence and the Chicago survey have weakened, though claims stay low; mildly bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Seasonality: the Santa Claus Rally window runs 24 December 2026 to 5 January 2027. The S&P 500 rose on its first day and has fallen on the four since. In the 13 earlier cases since 1950 with losses on days two and three, days four to seven were higher only 46% of the time, against 61% in all years (TheStreet Pro, 30 December, carried). An S&P 500 proxy, as no small-cap figure was obtained; neutral."
    ],
    [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The New York Times reported late on 30 December that the White House is weighing major new strikes on Iran, with no final decision (news log 2026-12-31-1). WTI settled at $80.87 (+5.9%) and Brent at $90.33 (+7%) (CNBC). Higher fuel costs and an open strike decision; mildly bearish over five sessions."
    ],
    [
     "neu",
@@ -766,52 +766,52 @@
   ],
   "10": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The computed weekly read (structure.weekly) is CHOPPY - last labeled swings: HL 2902.30 (week of 2026-07-27); HH 3079.90 (week of 2026-08-17); LH 2888.70 (week of 2026-11-02); LL 2578.90 (week of 2026-11-16). Close 2629.30 vs 50-day 2739.53 and 200-day 2834.14, RSI 40.28 (engine, S). The last two swings are a lower high and a lower low and price is below both averages; mildly bearish."
+   ],
+   [
+    "bull",
+    "BofA's Global Breadth Rule buy signal (Flow Show, 17 December, carried): 91% of global equity indices sat below both their 50- and 200-day averages as of 15 December, beyond its 88% threshold. Mildly bullish over ten sessions."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "RVX closed 19.24 on 30 December, from 17.94 on 29 December (FRED RVXCLS); S's print is not yet published. Unranked; neutral over ten sessions."
+   ],
+   [
+    "bull",
+    "ICE BofA US high-yield OAS was 3.56% on 30 December, from 3.51% on 29 December and 3.91% on 15 December; investment-grade 0.96% (FRED BAMLH0A0HYM2 and BAMLC0A0CM). S's own print is not yet published. Spreads remain well inside mid-December levels, which supports small-cap financing; mildly bullish."
+   ],
+   [
+    "bear",
+    "Yields at the end of S (CNBC, 4:09pm ET): 2-year 4.983% and 10-year 5.20%, each up more than 14bp, and 30-year 5.581% (almost +11bp), in thin holiday trading. The 10-year's close was its highest since 13 October and the 2-year's its highest since 30 April 2024 (TheStreet Pro). The three note sales on 28-29 December were weak; the $44B 7-year on 29 December had a 1.5bp tail, the largest since December 2023, and a 50.5% indirect share, the lowest since February 2021 (news log 2026-12-30-1, carried). A 10-year near 5.2% raises the hurdle for rate-sensitive small caps; bearish."
+   ],
+   [
+    "bear",
+    "CME FedWatch put a 25bp January hike at more than 85% on S (CNBC), little changed from 85% after the 30 December minutes, in which almost all participants judged further increases would likely be appropriate (CNBC; Reuters, carried). The Fed range is 4.00-4.25%. Rising financing costs weigh on small companies; bearish over ten sessions."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated small-cap sentiment figure was obtained; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Small-cap funds lost $7.15B in the week to 23 December, while large-cap funds took in $56.19B (LSEG Lipper via Reuters, carried). One week of outflows is not a ten-session signal; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No Russell-relevant earnings cluster inside the window was found; neutral."
+   ],
+   [
+    "bear",
+    "Jobless claims were 188,000 in the week to 26 December, against a 190,000 estimate and 182,000 before; continuing claims were 1.637M (news log 2026-12-31-4, S). Carried: Chicago PMI 53.9 from 57.4, FHFA house prices -0.6% in October, a record $162.7B November goods deficit, Conference Board confidence 92.2 from 102.4. Ahead (fixed schedules or sources dated at or before S): Friday 1 January closed; Tuesday 5 January ISM manufacturing and JOLTS; Thursday 7 January ISM services; Friday 8 January payrolls; 11-13 January 3-, 10- and 30-year Treasury auctions; Wednesday 13 January December CPI. The one-session cells mature on Monday 4 January, the five-session cells on 8 January and the ten-session cells on 15 January. Slower growth matters most for domestically focused companies, and payrolls and CPI fall in the window; mildly bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Seasonality: the Santa Claus Rally window runs 24 December 2026 to 5 January 2027. The S&P 500 rose on its first day and has fallen on the four since. In the 13 earlier cases since 1950 with losses on days two and three, days four to seven were higher only 46% of the time, against 61% in all years (TheStreet Pro, 30 December, carried). Only two of the ten sessions fall inside the window, and the figure is an S&P 500 proxy; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "Cross-asset on S: dollar index +0.44% to 107.45 (engine), WTI $80.87 (+5.9%), Brent $90.33 (+7%), February gold futures $3,596.70 (+1.79%), copper about +10% to $6.02 on the 15% refined copper tariff and bitcoin futures about +1.9% (CNBC; Investrade; TheStreet Pro; news log 2026-12-31-3). No clear ten-session read for small caps; neutral."
    ],
    [
     "neu",
@@ -822,52 +822,52 @@
  "qqq": {
   "1": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The computed hourly read (structure.hourly) is CHOPPY - last labeled swings: LH 27884.00 (2026-12-30 21:00); LH 27747.50 (2026-12-31 05:00); HH 27787.50 (2026-12-31 09:00); LL 27267.00 (2026-12-31 12:00). Close 27471.00 vs 50-day 27602.71 and 200-day 28491.75, RSI 50.08 (engine, S). The state is choppy, so category 13 is neutral, but the latest label is a lower low and the close has slipped below the 50-day average; mildly bearish for one session."
+   ],
+   [
+    "bear",
+    "The Philadelphia Semiconductor Index fell about 1.5-1.6%, Micron lost 2-3% in a ninth straight decline, and Nvidia fell about 1.3% (secondary reports; TheStreet Pro). Technology fell 1.3%, among the weakest sectors. 58 S&P 500 members rose and 439 fell (TheStreet Pro; swingfolio counts 59 to 442). At 1:21pm ET 86.2% of NYSE and 71.8% of Nasdaq stocks were down (TheStreet Pro; no closing count was obtained). Chip losses again led the index lower; mildly bearish for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The VXN closed 23.60 on S, from 23.05 (engine ^VXN); no source ranks it. Neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "ICE BofA US high-yield OAS was 3.56% on 30 December, from 3.51% on 29 December and 3.91% on 15 December; investment-grade 0.96% (FRED BAMLH0A0HYM2 and BAMLC0A0CM). S's own print is not yet published. The 5bp widening predates S; neutral for one session."
+   ],
+   [
+    "bear",
+    "Yields at the end of S (CNBC, 4:09pm ET): 2-year 4.983% and 10-year 5.20%, each up more than 14bp, and 30-year 5.581% (almost +11bp), in thin holiday trading. The 10-year's close was its highest since 13 October and the 2-year's its highest since 30 April 2024 (TheStreet Pro). Higher discount rates weigh on long-duration growth shares. Counterpoint: the 21-session correlation with the 10-year is positive (0.301); mildly bearish for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "CME FedWatch put a 25bp January hike at more than 85% on S (CNBC), little changed from 85% after the 30 December minutes, in which almost all participants judged further increases would likely be appropriate (CNBC; Reuters, carried). The Fed range is 4.00-4.25%. The odds barely moved; neutral for one session."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "AAII, week to 30 December: bulls 38.7%, bears 32.8%, against long-run averages of 37.5% and 31.5% (AAII). Third-party pages put CNN Fear & Greed at 40 to 44 on S; CNN's own reading was not obtained. Nothing Nasdaq-specific; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Technology funds lost $5.98B in the week to 23 December, the largest withdrawal since 25 November (LSEG Lipper via Reuters, carried). It predates S; neutral for one session."
+   ],
+   [
+    "bear",
+    "The chip export law takes effect on 1 or 2 January (sources differ). China's Foreign Ministry has promised countermeasures, and Reuters reported on 23 December that broader rare earth curbs are being weighed; no announced measure dated at or before S was found. Monday is the first US session with the law in force, and any Chinese reply would land on chip members first; mildly bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Ahead (fixed schedules or sources dated at or before S): Friday 1 January closed; Tuesday 5 January ISM manufacturing and JOLTS; Thursday 7 January ISM services; Friday 8 January payrolls; 11-13 January 3-, 10- and 30-year Treasury auctions; Wednesday 13 January December CPI. The one-session cells mature on Monday 4 January, the five-session cells on 8 January and the ten-session cells on 15 January. No major release was found for Monday; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "No dated seasonal statistic for a single session was obtained; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "Cross-asset on S: dollar index +0.44% to 107.45 (engine), WTI $80.87 (+5.9%), Brent $90.33 (+7%), February gold futures $3,596.70 (+1.79%), copper about +10% to $6.02 on the 15% refined copper tariff and bitcoin futures about +1.9% (CNBC; Investrade; TheStreet Pro; news log 2026-12-31-3). The index's 21-session correlation with oil is only 0.137; neutral."
    ],
    [
     "neu",
@@ -876,52 +876,52 @@
   ],
   "5": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The computed weekly read (structure.weekly) is CHOPPY - last labeled swings: LH 30343.00 (week of 2026-08-17); HL 28763.75 (week of 2026-09-14); HH 31616.50 (week of 2026-10-05); LL 24976.50 (week of 2026-11-16). Close 27471.00 vs 50-day 27602.71 and 200-day 28491.75, RSI 50.08 (engine, S). The state is choppy, so category 13 is neutral, but the last swing is a lower low and the close is now below both averages; mildly bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "BofA's Global Breadth Rule buy signal (Flow Show, 17 December, carried): 91% of global equity indices sat below both their 50- and 200-day averages as of 15 December, beyond its 88% threshold. Nasdaq new 52-week lows had outnumbered highs for 85 straight sessions through 29 December, the longest run in StockCharts data since 2010 (TheStreet Pro, carried). A global washout signal against poor participation on the Nasdaq; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The VXN closed 23.60 on S, from 23.05 (engine ^VXN); no source ranks it. No five-session signal; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "ICE BofA US high-yield OAS was 3.56% on 30 December, from 3.51% on 29 December and 3.91% on 15 December; investment-grade 0.96% (FRED BAMLH0A0HYM2 and BAMLC0A0CM). S's own print is not yet published. Spreads have started to widen, and S&P cut Nvidia's rating on 22 December (carried), but the level is not stressed; neutral."
+   ],
+   [
+    "bear",
+    "Yields at the end of S (CNBC, 4:09pm ET): 2-year 4.983% and 10-year 5.20%, each up more than 14bp, and 30-year 5.581% (almost +11bp), in thin holiday trading. The 10-year's close was its highest since 13 October and the 2-year's its highest since 30 April 2024 (TheStreet Pro). The break higher in yields weighs on long-duration growth shares; bearish over five sessions."
+   ],
+   [
+    "bear",
+    "CME FedWatch put a 25bp January hike at more than 85% on S (CNBC), little changed from 85% after the 30 December minutes, in which almost all participants judged further increases would likely be appropriate (CNBC; Reuters, carried). The Fed range is 4.00-4.25%. A largely priced January hike with more to follow weighs on growth valuations; bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "AAII, week to 30 December: bulls 38.7%, bears 32.8%, against long-run averages of 37.5% and 31.5% (AAII). Third-party pages put CNN Fear & Greed at 40 to 44 on S; CNN's own reading was not obtained. Nothing Nasdaq-specific; neutral."
+   ],
+   [
+    "bear",
+    "Technology funds lost $5.98B in the week to 23 December, the largest withdrawal since 25 November (LSEG Lipper via Reuters, carried). Mildly bearish."
+   ],
+   [
+    "bear",
+    "The chip export law takes effect on 1 or 2 January (sources differ). China's Foreign Ministry has promised countermeasures, and Reuters reported on 23 December that broader rare earth curbs are being weighed; no announced measure dated at or before S was found. The start date and any Chinese answer fall inside the window and bear directly on chip members; bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Jobless claims were 188,000 in the week to 26 December, against a 190,000 estimate and 182,000 before; continuing claims were 1.637M (news log 2026-12-31-4, S). Carried: Chicago PMI 53.9 from 57.4, FHFA house prices -0.6% in October, a record $162.7B November goods deficit, Conference Board confidence 92.2 from 102.4. The link from these reports to this index is indirect; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Seasonality: the Santa Claus Rally window runs 24 December 2026 to 5 January 2027. The S&P 500 rose on its first day and has fallen on the four since. In the 13 earlier cases since 1950 with losses on days two and three, days four to seven were higher only 46% of the time, against 61% in all years (TheStreet Pro, 30 December, carried). An S&P 500 proxy; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "Cross-asset on S: dollar index +0.44% to 107.45 (engine), WTI $80.87 (+5.9%), Brent $90.33 (+7%), February gold futures $3,596.70 (+1.79%), copper about +10% to $6.02 on the 15% refined copper tariff and bitcoin futures about +1.9% (CNBC; Investrade; TheStreet Pro; news log 2026-12-31-3). No clear five-session lean for large technology shares; neutral."
    ],
    [
     "neu",
@@ -930,52 +930,52 @@
   ],
   "10": [
    [
-    "neu",
-    "TODO: fill in before publish"
+    "bear",
+    "The computed weekly read (structure.weekly) is CHOPPY - last labeled swings: LH 30343.00 (week of 2026-08-17); HL 28763.75 (week of 2026-09-14); HH 31616.50 (week of 2026-10-05); LL 24976.50 (week of 2026-11-16). Close 27471.00 vs 50-day 27602.71 and 200-day 28491.75, RSI 50.08 (engine, S). Price is below both averages and the last weekly swing is a lower low; mildly bearish over ten sessions."
+   ],
+   [
+    "bull",
+    "BofA's Global Breadth Rule buy signal (Flow Show, 17 December, carried): 91% of global equity indices sat below both their 50- and 200-day averages as of 15 December, beyond its 88% threshold. Nasdaq new 52-week lows had outnumbered highs for 85 straight sessions through 29 December (TheStreet Pro, carried). The washout signal is the multi-week input, although participation remains poor; mildly bullish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "The VXN closed 23.60 on S, from 23.05 (engine ^VXN); no source ranks it. Neutral over ten sessions."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "ICE BofA US high-yield OAS was 3.56% on 30 December, from 3.51% on 29 December and 3.91% on 15 December; investment-grade 0.96% (FRED BAMLH0A0HYM2 and BAMLC0A0CM). S's own print is not yet published. Index-wide spreads are inside mid-December levels, but Nvidia's downgrade on 22 December (carried) is a sector credit negative; neutral."
+   ],
+   [
+    "bear",
+    "Yields at the end of S (CNBC, 4:09pm ET): 2-year 4.983% and 10-year 5.20%, each up more than 14bp, and 30-year 5.581% (almost +11bp), in thin holiday trading. The 10-year's close was its highest since 13 October and the 2-year's its highest since 30 April 2024 (TheStreet Pro). The three note sales on 28-29 December were weak; the $44B 7-year on 29 December had a 1.5bp tail, the largest since December 2023, and a 50.5% indirect share, the lowest since February 2021 (news log 2026-12-30-1, carried). A 10-year near 5.2% weighs on long-duration growth valuations; bearish."
+   ],
+   [
+    "bear",
+    "CME FedWatch put a 25bp January hike at more than 85% on S (CNBC), little changed from 85% after the 30 December minutes, in which almost all participants judged further increases would likely be appropriate (CNBC; Reuters, carried). The Fed range is 4.00-4.25%. A hiking path into the new year is a headwind; bearish."
+   ],
+   [
+    "bear",
+    "BofA's Flow Show (17 December, carried) puts equity flows and fund-manager positioning at the 97th percentile, with its Bull & Bear Indicator neutral at 5.6. A contrarian headwind for a heavily owned index; mildly bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Technology funds lost $5.98B in the week to 23 December after taking in $8.39B the week before (LSEG Lipper via Reuters, carried); the weekly figure has flipped sign; neutral over ten sessions."
+   ],
+   [
+    "bear",
+    "The chip export law takes effect on 1 or 2 January (sources differ). China's Foreign Ministry has promised countermeasures, and Reuters reported on 23 December that broader rare earth curbs are being weighed; no announced measure dated at or before S was found. Limits on advanced-chip sales to China cut into members' revenue whatever Beijing does; mildly bearish."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Jobless claims were 188,000 in the week to 26 December, against a 190,000 estimate and 182,000 before; continuing claims were 1.637M (news log 2026-12-31-4, S). Carried: Chicago PMI 53.9 from 57.4, FHFA house prices -0.6% in October, a record $162.7B November goods deficit, Conference Board confidence 92.2 from 102.4. The link from these reports to this index is indirect; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
+    "Seasonality: the Santa Claus Rally window runs 24 December 2026 to 5 January 2027. The S&P 500 rose on its first day and has fallen on the four since. In the 13 earlier cases since 1950 with losses on days two and three, days four to seven were higher only 46% of the time, against 61% in all years (TheStreet Pro, 30 December, carried). Only two of the ten sessions fall inside the window; neutral."
    ],
    [
     "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
-   ],
-   [
-    "neu",
-    "TODO: fill in before publish"
+    "Cross-asset on S: dollar index +0.44% to 107.45 (engine), WTI $80.87 (+5.9%), Brent $90.33 (+7%), February gold futures $3,596.70 (+1.79%), copper about +10% to $6.02 on the 15% refined copper tariff and bitcoin futures about +1.9% (CNBC; Investrade; TheStreet Pro; news log 2026-12-31-3). Mixed; neutral over ten sessions."
    ],
    [
     "neu",
