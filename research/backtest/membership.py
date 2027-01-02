@@ -25,6 +25,9 @@ import os
 import pickle
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sessions  # noqa: E402
+
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DATA = os.path.join(REPO, 'data')
 FROM = '1998-06-01'
@@ -95,7 +98,7 @@ def apply(D, lists, renames, delisted, start=FROM):
 
 
 def main(path):
-    D = pickle.load(open(path, 'rb'))
+    D = sessions.keep_dataset(pickle.load(open(path, 'rb')))
     lists = member_lists()
     renames = json.load(open(os.path.join(DATA, 'sp500_renames.json')))
     delisted = json.load(gzip.open(os.path.join(DATA, 'sp500_delisted.json.gz'), 'rt'))

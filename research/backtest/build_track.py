@@ -4,8 +4,12 @@ top 5 and SPY / QQQ, daily closes rebased to 100, with each line's return a year
 
 usage: python research/backtest/build_track.py <curves_dump.json> <data/track_record.json>"""
 import json
+import os
 import sys
 from datetime import date
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sessions  # noqa: E402
 
 KEYS = {'rotation': 'NBup_boost', 'boost100': 'B1S_boost', 'strategy': 'N1_auto', 'SPY': 'spy', 'QQQ': 'qqq'}
 SOURCE = ('Point-in-time backtest: the stocks in the S&P 500 at each date from the real daily member lists, with prices for '
@@ -20,6 +24,7 @@ def main(src, dst):
     series, stats = {}, {}
     for k, name in KEYS.items():
         c = S[name]['pre'] if isinstance(S[name], dict) else S[name]
+        c = sessions.keep(c)
         base = c[0][1]
         series[k] = [[d[:10], round(v / base * 100, 3)] for d, v in c]
         vals = [v for _, v in c]
