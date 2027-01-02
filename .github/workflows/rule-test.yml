@@ -1,0 +1,68 @@
+name: Rule test (chosen on 2000-2018)
+
+# One-off research job, information only: reruns the point-in-time backtest of the default plan without each of its
+# added rules in turn, then the plan built from only the rules that helped on 2000-2018, and reads both on the years
+# after (research/backtest/ablate.sh). It writes research/validation/rule_test_2018.json and .md and changes nothing
+# else: not the live plan, not the published track record, not the dashboard. Runs from Run workflow, and once when
+# research/validation/rule_test_kick.txt changes on main.
+
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ['research/validation/rule_test_kick.txt']
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: rule-test
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0   # the engine is a commit on the robustness branch
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+
+      - run: pip install -r requirements.txt
+
+      - name: Run the rule test
+        env:
+          ENGINE_PROCS: '2'
+        run: WORK="$RUNNER_TEMP/ruletest" bash research/backtest/ablate.sh
+
+      - name: Commit and push the report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/validation/rule_test_2018.json research/validation/rule_test_2018.md
+          if git diff --cached --quiet; then
+            echo "nothing changed"
+            exit 0
+          fi
+          git commit -m "Rule test: the plan's added rules chosen on 2000-2018"
+          git stash -u -q || true
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            sleep 10
+          done
+          exit 1
+
+      - name: Open an issue if the test stopped
+        if: ${{ failure() || cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          bash scripts/report_failure.sh "Rule test stopped $(date -u +%Y-%m-%d)" \
+            "The one-off rule test (research/backtest/ablate.sh) failed or timed out, so there is no report yet. It is information only: the live plan and the dashboard are not affected. The log says why." ruletest
