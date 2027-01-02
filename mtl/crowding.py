@@ -96,12 +96,29 @@ def gauge(merged, markets=MARKETS):
     return dict(rows=rows, asOf=max((r['date'] for r in rows), default=None), window=WINDOW, crowded=CROWDED) if rows else None
 
 
-def fetch_years(years, timeout=60):
-    """Download and merge the CFTC yearly files (network). The current year's file is refreshed weekly by the CFTC."""
+NEW_YEAR_DAYS = 31    # days into January the new year's file may still be missing (its first report comes out around Jan 8)
+
+
+def fetch_years(years, timeout=60, today=None, get=None):
+    """Download and merge the CFTC yearly files (network). The current year's file is refreshed weekly by the CFTC. In
+    January the new year's file does not exist until its first report is out (Jan 2, 2027: a 404 dropped the whole
+    gauge), so a missing one is skipped then and the older files give the latest reading, with its own date. Any other
+    missing file, or any other failure, still raises."""
+    import urllib.error
     import urllib.request
-    parts = []
-    for y in years:
+    from datetime import datetime, timezone
+    today = today or datetime.now(timezone.utc).date()
+
+    def download(y):
         req = urllib.request.Request(URL.format(year=y), headers={'User-Agent': 'Mozilla/5.0'})
         with urllib.request.urlopen(req, timeout=timeout) as resp:
-            parts.append(parse(resp.read()))
+            return resp.read()
+    parts = []
+    for y in years:
+        try:
+            parts.append(parse((get or download)(y)))
+        except urllib.error.HTTPError as e:
+            if not (e.code == 404 and parts and y == today.year and today.month == 1 and today.day <= NEW_YEAR_DAYS):
+                raise
+            print(f'  CFTC: no {y} file yet, using the years before it')
     return merge(parts)
