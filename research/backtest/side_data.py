@@ -28,6 +28,8 @@ import yfinance as yf
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 from mtl.narrow import narrow_warnings  # noqa: E402
 from mtl import jobwarn, stretchwarn  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sessions  # noqa: E402
 
 START = '1998-01-01'
 XASSET = ['CL=F', 'DX-Y.NYB', 'GC=F', 'GLD', 'HG=F', 'HYG', 'IEF', 'IWM', 'LQD', 'RSP', 'SPY', 'TLT', 'XLK', 'XLU',
@@ -46,7 +48,7 @@ def bars(t, adjusted=True):
         v = [float(o.loc[ts]), float(h.loc[ts]), float(l.loc[ts]), float(c.loc[ts])]
         if v[3] == v[3] and v[3] > 0:
             out.append([ts.date().isoformat()] + v)
-    return out
+    return sessions.keep(out)
 
 
 def splice(proxy, fund):
@@ -75,7 +77,7 @@ def dominoes_counts():
         df = yf.download(t, start='1985-01-01', auto_adjust=True, progress=False)
         c = df['Close']
         c = c[c.columns[0]] if hasattr(c, 'columns') else c
-        ser[k] = {d.date().isoformat(): float(v) for d, v in c.dropna().items()}
+        ser[k] = sessions.keep({d.date().isoformat(): float(v) for d, v in c.dropna().items()})
     for k, sid in stretchwarn.FRED.items():
         ser[k] = fred(sid)
     short = [k for k, v in ser.items() if len(v) < 8000]

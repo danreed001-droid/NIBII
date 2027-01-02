@@ -6,7 +6,11 @@ used (TLT / GLD spliced onto a Treasury fund / gold futures before they existed)
 
 usage: python research/backtest/build_plan_history.py <sched_NBup_boost_track.json> <data/plan_history.json>"""
 import json
+import os
 import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sessions  # noqa: E402
 
 KIND = {'GLDX': 'gold', 'TLTX': 'bonds', 'CASH0': 'cash', 'BIL': 'cash', 'CASH': 'cash', 'MFX': 'futures', 'DBMF': 'futures'}
 ORDER = ('stocks', 'gold', 'bonds', 'cash', 'futures')
@@ -59,7 +63,8 @@ def main(src, dst):
     dump = json.load(open(src))
     spy = dump.get('prices', {}).get('SPY', {})
     end = max(spy)[:10] if spy else max(d for d, _ in dump['sched'])[:10]
-    out = build(dump['sched'], end, dump.get('prices'))
+    end = min(end, sessions.last_complete())
+    out = build(sessions.keep(dump['sched'], end), end, dump.get('prices'))
     with open(dst, 'w') as fh:
         json.dump(out, fh, separators=(',', ':'))
         fh.write('\n')

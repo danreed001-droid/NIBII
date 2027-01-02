@@ -27,6 +27,7 @@ Apr 5, Jul 5 and Oct 5. It also runs from the **Refresh now** button at the bott
 the workflow on GitHub (tap **Run workflow**). A run takes about 15 minutes:
 
 1. Rerun the backtest (`refresh.sh`).
+   Only finished sessions count (`sessions.py`): a run started while the market is open leaves that day out.
 2. Compare the new numbers with the published ones (`compare_track.py`). If the default plan's return a year
    moved more than 3 points, or its worst drop more than 5, it stops without publishing, because that means
    something changed in the data or the engine. Run it with **Publish even if the numbers moved a lot** ticked

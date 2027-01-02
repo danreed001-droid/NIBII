@@ -10,6 +10,9 @@ REPO=$(cd "$(dirname "$0")/../.." && pwd)
 BASE=2482d03db8ec6659ffd4a6f6a9bc1056aa01c819
 WORK=${WORK:-$(mktemp -d)}
 echo "work folder: $WORK"
+# only finished sessions: a run started while the market is open must not save today's mid-day prices as closes
+export LAST_SESSION=$(python "$REPO/research/backtest/sessions.py")
+echo "prices through $LAST_SESSION"
 python -c "import yfinance, lxml, numpy" 2>/dev/null || pip install -q -r "$REPO/requirements.txt"
 git -C "$REPO" cat-file -e "$BASE^{commit}" 2>/dev/null || git -C "$REPO" fetch -q origin tag backtest-engine-base 2>/dev/null \
   || git -C "$REPO" fetch -q origin robustness

@@ -14,6 +14,9 @@ import time
 import numpy as np
 import yfinance as yf
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sessions  # noqa: E402
+
 START = '1998-06-01'
 
 
@@ -35,7 +38,7 @@ def volumes(tickers):
                 v = df[t]['Volume'].dropna()
             except (KeyError, TypeError):
                 continue
-            out[t] = {i.date().isoformat(): int(x) for i, x in v.items() if x == x}
+            out[t] = sessions.keep({i.date().isoformat(): int(x) for i, x in v.items() if x == x})
         print(f'volume {k + len(part)}/{len(tickers)}, {len(out)} found', flush=True)
     return out
 
