@@ -57,7 +57,7 @@ from mtl import candle, candlepat, fedday, fedday_check, reentry_note, resistlin
 from mtl import crashrank, earnjump, earnsell, fallgroup, hotcomm, jobwarn, marketclock, nearhigh, runup, sector_rsi, volbreak, volsell, volweight, volweight_check  # noqa: E402
 from mtl.myplans import plans_block, tickers_of as plan_tickers  # noqa: E402
 from mtl.myrecord import RECORD_START as RECORD_FROM, record_block, tickers_of as record_tickers  # noqa: E402
-from mtl import backup_prices, health, paper as paper_rec  # noqa: E402
+from mtl import backup_prices, health, paper as paper_rec, payouts  # noqa: E402
 from mtl.phase import market_phase  # noqa: E402
 from mtl.fade import SWING_TH as FADE_SWING, VOL_TH as FADE_VOL, buy_ok as fade_buy_ok, fading as fade_check, ratios as fade_ratios  # noqa: E402
 from mtl.narrow import apply_narrow, narrow_cash_days, narrow_reading, narrow_state, narrow_warnings, NARROW_DAYS, NARROW_DELAY, NARROW_HIGH, NARROW_LAG, NARROW_VIX  # noqa: E402
@@ -132,6 +132,8 @@ def fetch(tickers, start='2008-06-01', chunk=100, adjusted=False, volumes=None):
     except Exception as e:   # noqa: BLE001 - a broken library release: the backups carry the run
         print(f"  yfinance unusable: {e}", file=sys.stderr)
         backup_prices.fill(out, tickers, adjusted, start, volumes)
+        if adjusted:
+            payouts.fix_all(out)
         return out
     for k in range(0, len(tickers), chunk):
         part = tickers[k:k + chunk]
@@ -157,8 +159,12 @@ def fetch(tickers, start='2008-06-01', chunk=100, adjusted=False, volumes=None):
                 blank[t] = raw.index[-1].date().isoformat()
         if blank:
             fill_from_minutes(out, blank, adjusted)
+    if adjusted:
+        payouts.fix_all(out)   # before the backups, so the saved copy holds the same prices
     backup_prices.fill(out, tickers, adjusted, start, volumes)
     fill_holes(out, tickers, adjusted, volumes, chunk)
+    if adjusted:
+        payouts.fix_all(out)   # a series that came from a backup; one already right stays as it is
     return out
 
 

@@ -7,7 +7,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from mtl import flowbox  # noqa: E402
+from mtl import flowbox, payouts  # noqa: E402
 
 OUT = os.path.join(ROOT, 'data', 'flow_box.json')
 
@@ -19,7 +19,7 @@ def closes(ticker, start):
     df = yf.Ticker(ticker).history(start=start, auto_adjust=True)
     if df is None or df.empty:
         return []
-    return [(i.date().isoformat(), float(c)) for i, c in zip(df.index, df['Close']) if c == c]
+    return payouts.fix(ticker, [(i.date().isoformat(), float(c)) for i, c in zip(df.index, df['Close']) if c == c])
 
 
 SIZES = os.path.join(ROOT, 'data', 'market_sizes.json')
