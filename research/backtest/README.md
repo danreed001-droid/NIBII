@@ -124,3 +124,13 @@ When a rule changes the default plan, update its variant in `overlay/scripts/imp
 variant gets a new name, update the `KEYS` in `build_track.py` and `ONLY` / `DUMP_CURVES` in `refresh.sh` too.
 Then run `python research/backtest/check_sync.py --update`: it records the live rules' fingerprint in
 `engine_sync.json`, and each refresh opens an issue when the live rules have changed since (it still publishes).
+
+## Rule test (one-off, information only)
+
+`ablate.sh` (the **Rule test** workflow, `.github/workflows/rule-test.yml`) asks how much of the default plan's backtest
+rests on rules chosen with all the years in view. It reruns the plan without each added rule in turn (`ablate.py`
+`RULES`), then the plan built from only the rules that helped on 2000-2018, and reads both on the years after. The
+report is `research/validation/rule_test_2018.md` (numbers in the `.json`). It never writes the track record, the plan
+history or the dashboard. Limits: each rule's own settings were still chosen on all the years, and dropping rules one
+at a time does not see how they work together. Start it from Run workflow, or by changing
+`research/validation/rule_test_kick.txt` on main.
