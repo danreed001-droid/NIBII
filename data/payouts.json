@@ -1,0 +1,6 @@
+{
+  "about": "Fund payouts the price source left out of its dividend-adjusted history, so the payout day showed as a fall. mtl/payouts.py takes each one out of the earlier prices, and leaves a series alone once the source counts the payout itself. before / after: the closes as traded on the last session before the ex-dividend day and on it. Information only: no plan rule reads a fund's payout.",
+  "payouts": [
+    {"t": "DBMF", "ex": "2026-12-30", "amount": 1.7659, "before": 32.15, "after": 30.5, "source": "stockanalysis.com dividend history, read Jan 2, 2027"}
+  ]
+}
