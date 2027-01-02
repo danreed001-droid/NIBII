@@ -88,3 +88,34 @@ def test_plain_words_summary():
     assert 'betting heavily on the Nasdaq-100 going up' in t and 'not a reliable warning' in t and 'other 1 markets' in t
     t = rs.crowding_plain([row('S&P 500 futures', 0.05, 'short')])
     assert 'going down' in t and 'higher 3 months later 79%' in t and 'does not act' in t
+
+
+def _yearly(missing, code=404):
+    """A downloader where the years in `missing` answer `code`; each other year holds 52 gold weeks."""
+    import urllib.error
+
+    def get(y):
+        if y in missing:
+            raise urllib.error.HTTPError('u', code, 'x', None, None)
+        return cot_zip([(d, '088691', 1000, 500 + i, 300) for i, d in enumerate(weeks(52, y))])
+    return get
+
+
+def test_a_new_year_without_its_file_yet_keeps_the_gauge():
+    from datetime import date
+    from mtl.crowding import fetch_years
+    g = gauge(fetch_years(range(2021, 2028), today=date(2027, 1, 2), get=_yearly({2027})))
+    assert g['rows'][0]['name'] == 'Gold' and g['asOf'] == weeks(52, 2026)[-1]      # the last report, with its own date
+    g = gauge(fetch_years(range(2021, 2028), today=date(2027, 1, 9), get=_yearly(())))
+    assert g['asOf'] == weeks(52, 2027)[-1]                                       # the file is out: it is read again
+
+
+def test_any_other_missing_file_still_fails():
+    import urllib.error
+    from datetime import date
+
+    import pytest
+    from mtl.crowding import fetch_years
+    for today, missing, code in ((date(2027, 2, 1), {2027}, 404), (date(2027, 1, 2), {2026}, 404), (date(2027, 1, 2), {2027}, 503)):
+        with pytest.raises(urllib.error.HTTPError):
+            fetch_years(range(2021, 2028), today=today, get=_yearly(missing, code))
