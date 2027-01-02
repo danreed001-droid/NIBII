@@ -78,6 +78,12 @@
    "src": "scan",
    "text": "Yahoo's daily price history skipped 2026-12-22 for 584 series tonight (e.g. A, AAPL, ABBV, ABNB, ABT). The day was filled from our saved copies of earlier runs where they had it and rebuilt from Yahoo's minute-by-minute prices for the rest (those closes can be a few cents off the official ones). Nothing to do.",
    "at": "2026-12-23T23:01:44+00:00"
+  },
+  {
+   "d": "2026-12-31",
+   "src": "scan",
+   "text": "The CFTC futures positions could not be downloaded, so the crowding gauge is missing tonight (it never affects the plan).",
+   "at": "2027-01-02T15:17:01+00:00"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "about": "The dominoes card (mtl/dominoes.py, scripts/dominoes.py). Information only.",
- "updated": "2026-12-31T23:37:36+00:00",
+ "updated": "2027-01-02T15:25:35+00:00",
  "asOf": "2026-12-31",
  "spxOff": -0.0708,
  "count": 4,
@@ -25,7 +25,7 @@
    "key": "banks",
    "label": "Banks",
    "on": true,
-   "value": -0.2478,
+   "value": -0.2511,
    "line": 0.1,
    "how": "off"
   },
@@ -33,7 +33,7 @@
    "key": "transport",
    "label": "Transports",
    "on": true,
-   "value": -0.1675,
+   "value": -0.1767,
    "line": 0.1,
    "how": "off"
   },
@@ -41,7 +41,7 @@
    "key": "junk",
    "label": "Junk bonds",
    "on": false,
-   "value": -0.0206,
+   "value": -0.0243,
    "line": 0.03,
    "how": "off"
   },
@@ -334,14 +334,14 @@
    }
   },
   "other": {
-   "days": 2176,
+   "days": 2177,
    "stretches": 85,
    "1": {
     "med": 0.0186,
     "p10": -0.0278,
     "p90": 0.0569,
-    "up": 0.7425,
-    "fall5": 0.1009,
+    "up": 0.7426,
+    "fall5": 0.1008,
     "fall10": 0.0138,
     "bonds": 0.0056,
     "gold": 0.0062
@@ -350,21 +350,21 @@
     "med": 0.0383,
     "p10": -0.0335,
     "p90": 0.1011,
-    "up": 0.7806,
-    "fall5": 0.1963,
+    "up": 0.7807,
+    "fall5": 0.1962,
     "fall10": 0.0736,
     "bonds": 0.017,
     "gold": 0.0223
    },
    "6": {
-    "med": 0.0624,
+    "med": 0.0623,
     "p10": -0.0252,
     "p90": 0.1714,
-    "up": 0.8412,
-    "fall5": 0.2896,
+    "up": 0.8413,
+    "fall5": 0.2894,
     "fall10": 0.1224,
-    "bonds": 0.041,
-    "gold": 0.0589
+    "bonds": 0.0412,
+    "gold": 0.0587
    }
   },
   "otherLabel": "0-2"
